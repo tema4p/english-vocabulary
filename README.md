@@ -28,6 +28,12 @@ Vocabulary files use the direct translation field.
 - YouTube: [youtube.com/@EasyEnglishInAction/playlists](https://www.youtube.com/@EasyEnglishInAction/playlists)
 - Telegram: [t.me/phrasals_idioms](https://t.me/phrasals_idioms)
 
+## License
+
+- Content in `content/` is licensed under `CC BY-NC 4.0`: see [LICENSE-CONTENT.md](/Users/art/Documents/Projects/github-vocabulary/LICENSE-CONTENT.md)
+- Reuse of the learning content must keep attribution; include a source link when practical: [ATTRIBUTION.md](/Users/art/Documents/Projects/github-vocabulary/ATTRIBUTION.md)
+- Commercial use of the learning content requires separate permission
+
 ## Repository Structure
 
 ```text
@@ -35,8 +41,6 @@ content/
   idioms/
   phrasal-verbs/
   vocabulary/
-scripts/
-  export-content.mjs
 ```
 
 ## Current Dataset Sizes

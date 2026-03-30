@@ -1,0 +1,5312 @@
+the - 그, 그(특정한)
+of - 의
+and - 그리고, 및
+to - 에게, ~로, (부정사: ~할)
+a - 하나의, 한
+in - 안에, 내에
+for - 위해, ~을 위해, 동안
+on - 위에, 켜져
+that - 그, 저, ~라는
+by - 옆에, 의해
+this - 이, 이것
+with - 함께, ~와 함께
+I - 나
+you - 너, 당신
+it - 그것, 이것
+not - 안, 아니다
+or - 또는, 아니면, 혹은
+be - 있다, 이다, 되다
+from - …로부터, …에서, …부터
+at - …에, …에서
+as - …로서, …처럼
+your - 너의, 당신의, 네
+all - 모두, 전부
+have - 가지다, 먹다, 경험하다
+new - 새로운, 새
+more - 더 많은, 더
+an - 한, 하나의
+we - 우리, 우리는
+will - 할 것이다, ~일 것이다
+home - 집, 집으로, 가정
+us - 우리, 우리를, 우리에게
+about - 약, ~에 관하여
+if - 만약, 만일
+page - 페이지, 장
+my - 내, 나의
+free - 무료, 한가한, 자유로운
+but - 하지만, 그러나
+our - 우리의, 우리
+other - 다른, 그 밖의
+no - 아니요, 없다, ~이 아닌
+information - 정보, 안내
+time - 시간, 때
+they - 그들, 그 사람들
+he - 그, 그는
+up - 위로, 위쪽으로, 올라가다
+May - 5월
+what - 무엇, 뭐
+which - 어느, 어떤
+their - 그들의
+news - 뉴스, 소식
+out - 밖, 밖으로
+use - 사용하다, 쓰다
+any - 어떤, 아무
+there - 거기, 저기
+see - 보다
+only - 오직, 단지, 유일한
+so - 그렇게, 그래서, 매우
+his - 그의
+when - 언제, ~할 때
+here - 여기
+business - 사업, 가게, 일
+who - 누구
+also - 또, 또한, 역시
+now - 지금, 이제, 바로
+help - 도와주다, 돕다, 도움
+get - 얻다, 받다, 사다
+online - 온라인, 인터넷상의
+first - 첫 번째, 첫, 처음
+would - …할 것이다, …하겠다, …하고 싶다
+how - 어떻게, 어떤 방법으로
+me - 나, 저, 나를, 저를
+some - 약간의, 몇몇의, 어떤
+its - 그것의, 자기의
+than - …보다
+find - 찾다, 발견하다
+price - 가격,값
+date - 날짜,일자
+back - 등,뒤,다시
+people - 사람들
+list - 목록,리스트
+name - 이름
+just - 방금,정확히
+over - 위에,넘어,끝나
+year - 년,연도
+day - 하루,일
+into - 안으로
+email - 이메일,메일
+two - 둘,2
+health - 건강
+world - 세계,세상
+next - 다음, 다음의
+go - 가다, 이동하다
+work - 일하다, 일, 작업
+most - 대부분의, 대부분, 가장
+music - 음악
+buy - 사다, 구매하다
+make - 만들다, 하다
+them - 그들, 그것들
+should - 해야 하다, ~하는 것이 좋다
+product - 제품, 상품
+post - 게시물, 게시하다, 우편으로 보내다
+her - 그녀의, 그녀를
+city - 도시
+add - 추가하다, 더하다
+number - 숫자, 번호
+please - 제발
+message - 메시지, 전갈
+after - 후에, 뒤에, 이후
+best - 최고, 가장 좋은
+then - 그다음, 그때
+good - 좋은, 좋다
+video - 비디오, 영상
+well - 잘, 건강한, 자
+where - 어디, 곳
+high - 높은, 높다
+school - 학교
+through - 통과하여, 끝까지
+each - 각각, 각자
+she - 그녀
+order - 주문, 주문하다
+very - 매우, 아주
+book - 책
+company - 회사, 업체
+read - 읽다
+group - 그룹, 무리
+need - 필요하다, 요구하다
+many - 많은, 수많은
+under - 아래에, 밑에
+university - 대학교, 대학
+January - 1월
+full - 가득한, 꽉 찬
+map - 지도
+life - 삶, 인생
+know - 알다, 알고 있다
+way - 방법, 길
+part - 부분, 몫, 일부
+could - 할 수 있었다, 도와주실 수 있나요
+great - 훌륭한, 멋진, 즐거운
+hotel - 호텔, 여관
+real - 진짜, 실제의
+must - 해야 한다, 반드시 ~해야 한다
+travel - 여행하다, 이동하다, 가다
+report - 보고서, 보고하다
+off - 끄다, 내리다, 떨어지다
+member - 회원, 구성원, 멤버
+line - 선, 줄
+before - 이전에, 전에
+send - 보내다, 발송하다
+right - 옳은, 오른쪽, 바로
+type - 종류, 유형
+because - 왜냐하면,때문에
+local - 지역의,현지의,동네의
+office - 사무실,오피스
+car - 자동차,차
+design - 디자인,설계,디자인하다,설계하다
+take - 집다,타다,데려가다
+internet - 인터넷
+address - 주소
+area - 지역,구역,면적
+want - 원하다,바라다,필요로 하다
+phone - 전화기,핸드폰,전화하다
+DVD - DVD,디브이디
+subject - 주제,과목
+between - 사이,사이에
+family - 가족, 가정
+show - 보여주다, 전시하다, 쇼
+even - 심지어, ~조차, 균등하게
+black - 검은, 까만, 검정색
+check - 확인하다, 점검하다
+special - 특별한, 특별히
+website - 웹사이트, 사이트
+much - 많은, 많이, 매우
+open - 열다, 열려 있다, 개방하다
+today - 오늘
+south - 남쪽, 남부
+project - 프로젝트, 과제, 계획
+same - 같은, 동일한
+section - 부분, 구역, 섹션
+own - 자신의, 소유의, (소유)
+house - 집, 주택
+both - 둘 다, 양쪽
+photo - 사진, 포토
+game - 게임, 놀이
+down - 아래로, 내려
+computer - 컴퓨터, 전산기
+three - 셋, 3
+place - 곳, 장소
+end - 끝, 마지막
+him - 그를, 그에게
+without - 없이
+think - 생각하다
+north - 북쪽, 북
+big - 큰
+water - 물
+history - 역사
+art - 예술, 미술
+personal - 개인적인, 개인의
+shop - 가게, 상점, 쇼핑하다
+change - 바꾸다, 변하다, 변화
+white - 흰색, 하얀
+text - 문자, 글, 텍스트
+small - 작은, 소형
+during - 동안, 중에
+return - 돌아오다, 반납, 귀환
+shopping - 쇼핑, 물건 사기
+form - 양식, 형태, 만들다
+love - 사랑, 좋아하다
+old - 오래된, 나이 많은
+main - 주된, 주요한
+call - 전화하다, 부르다, 전화, 호출
+title - 제목
+description - 설명,묘사
+another - 또 하나의,다른,또 다른
+why - 왜
+class - 수업,반
+CD - CD
+still - 여전히,아직
+money - 돈
+every - 모든,매
+country - 나라
+little - 작은,적은,조금
+visit - 방문하다,방문
+customer - 고객,손님
+December - 12월
+compare - 비교하다
+include - 포함하다, 포함되다
+college - 대학, 단과대학
+article - 기사, 글
+man - 남자, 성인 남성
+card - 카드, 카드(종이·플라스틱)
+food - 음식, 식품
+different - 다른, 서로 다른
+learn - 배우다, 익히다
+around - 주변에, 둘레에
+course - 강좌, 과정
+job - 직업, 일, 일자리
+room - 방, 공간
+too - 너무, 또한
+point - 점, 요점, 지점
+join - 참가하다, 합류하다, 가입하다
+science - 과학
+west - 서쪽, 서, 서쪽 방향
+look - 보다, 바라보다, 쳐다보다
+left - 왼쪽, 좌측, 왼편
+team - 팀, 단체
+box - 상자, 박스
+week - 주, 주간
+note - 메모, 쪽지, 노트
+large - 큰, 대형, 넓은
+table - 탁자, 식탁, 테이블
+however - 하지만, 그러나, 그럼에도
+June - 6월
+October - 10월
+November - 11월
+market - 시장, 마켓
+library - 도서관
+really - 정말, 진짜
+action - 행동, 행위
+start - 시작하다, 시작
+model - 모형, 모델
+air - 공기
+plan - 계획
+TV - 텔레비전, TV
+yes - 네, 예
+hot - 뜨거운, 더운
+cost - 비용, 값
+movie - 영화
+March - 3월
+September - 9월
+better - 더 좋은, 더 나은
+say - 말하다, 말
+July - 7월, 칠월
+test - 시험, 검사
+friend - 친구
+come - 오다, 다가오다
+study - 공부하다, 공부, 학습
+again - 다시, 또
+play - 놀다, 경기하다, 연주하다, 연극
+April - 4월, 사월
+never - 절대, 결코
+complete - 완전한, 완료된, 완성하다
+street - 거리, 도로
+topic - 주제, 화제
+person - 사람, 인물
+below - 아래, 아래에
+blog - 블로그
+party - 파티, 모임
+student - 학생
+let - 허락하다, 하게 하다
+above - 위, 위에
+park - 공원, 주차하다
+problem - 문제
+red - 빨간색, 빨간, 붉은
+give - 주다
+August - 8월
+language - 언어, 말
+story - 이야기, 줄거리
+sell - 팔다
+create - 만들다, 창조하다, 생성하다
+key - 열쇠, 핵심
+body - 몸, 신체
+young - 어린, 젊은
+important - 중요한
+few - 몇몇, 소수의
+east - 동쪽, 동
+paper - 종이
+age - 나이, 연령
+club - 클럽, 동아리
+example - 예, 예시, 사례
+something - 무언가, 어떤 것
+road - 길, 도로
+question - 질문, 물음
+night - 밤
+hard - 어려운, 열심히
+pay - 지불하다, 내다
+four - 넷, 네, 4
+building - 건물, 빌딩
+February - 2월
+always - 항상, 늘
+result - 결과, 성과
+write - 쓰다, 적다
+blue - 파란색, 파랑
+easy - 쉬운, 용이한
+event - 행사, 사건
+picture - 사진, 그림, 이미지
+possible - 가능한, 할 수 있는
+month - 달, 월
+star - 별, 항성
+future - 미래, 앞으로
+space - 공간, 여유, 빈칸
+hand - 손, 손바닥
+sun - 태양, 해
+meeting - 회의, 미팅
+become - 되다, ~이 되다
+interest - 흥미, 관심, 이자
+child - 아이, 어린이
+keep - 지키다, 갖고 있다, 보관하다
+share - 나누다, 공유하다
+similar - 비슷한, 유사한
+garden - 정원, 화단
+million - 백만
+baby - 아기, 유아
+run - 달리다, 뛰다
+popular - 인기 있는, 유명한
+film - 영화, 필름
+put - 놓다, 두다
+try - 시도하다, 해보다
+welcome - 환영하다, 어서 오세요
+head - 머리
+radio - 라디오
+until - …까지, …할 때까지
+away - 멀리, 떨어져
+once - 한때, 한 번
+sure - 확신하는, 확실한
+tell - 말하다, 알려주다
+fun - 재미, 즐거움
+green - 초록색, 녹색
+common - 흔한, 일반적인
+drive - 운전하다, 몰다
+short - 짧은, 짧다
+lot - 많은, 많이, 자주
+ask - 묻다, 요청하다
+beach - 해변, 해변가
+past - 과거, 지난
+natural - 자연의, 자연스러운, 천연
+five - 다섯, 5
+period - 기간, 시기
+weather - 날씨
+land - 땅, 육지
+window - 창문
+island - 섬
+style - 스타일, 방식
+front - 앞, 전면, 앞쪽
+statement - 진술, 성명, 진술문
+ever - 언제든,지금까지,한 번이라도,가끔
+early - 이른,일찍,조기
+sound - 소리,들리다,소리를 내다
+present - 현재의,참석한,선물
+ago - 전에,과거에
+word - 단어,말
+bill - 청구서,계산서,지폐
+talk - 말하다,이야기하다,대화하다
+final - 최종의,마지막의
+adult - 성인,어른
+thing - 물건,것,사항
+centre - 중심,중앙,센터
+cheap - 싸다,저렴한
+true - 진실인,사실인,참
+else - 다른,그 밖의,더
+third - 세 번째,3번째,셋째
+reading - 읽기,독서
+bad - 나쁜,안 좋은,형편없는
+usually - 보통,대개,일반적으로
+together - 함께,같이
+fast - 빠른,빠르게,신속한
+fact - 사실,현실
+meet - 만나다,회합하다
+far - 멀리,먼
+player - 선수,플레이어
+often - 자주,흔히,종종
+watch - 보다,시계,지켜보다
+feel - 느끼다,기분이 ~하다
+thanks - 감사,고마움,감사합니다
+everything - 모든 것,전부,모두
+town - 마을, 소도시
+choose - 선택하다, 고르다
+magazine - 잡지
+camera - 카메라, 사진기
+girl - 소녀, 여자아이
+half - 절반, 반
+quick - 빠른, 신속한
+Friday - 금요일
+later - 나중에, 이후에
+practice - 연습, 실습
+fire - 불, 화재
+holiday - 휴일, 휴가
+enough - 충분한, 충분히, 충분
+writing - 글쓰기, 글씨
+face - 얼굴
+remember - 기억하다, 생각해내다
+yellow - 노란색, 노란
+near - 가까이, 가까운, 근처에
+oh - 오, 아
+stay - 머무르다, 묵다, 남다
+turn - 돌다, 돌리다, 차례
+mean - 의미하다, 뜻하다
+Monday - 월요일
+activity - 활동
+river - 강
+stop - 멈추다, 정류장, 정지하다
+dog - 개
+build - 짓다, 건설하다, 만들다
+soon - 곧, 금방
+across - 건너서, 건너편에, 가로질러
+someone - 누군가, 어떤 사람
+anything - 무엇이든, 아무것
+believe - 믿다, 생각하다
+Sunday - 일요일
+menu - 메뉴, 메뉴판
+anyone - 누구든지, 아무나
+hope - 바라다, 희망하다
+nothing - 아무것도
+fine - 괜찮은, 좋은
+hour - 시간, 한 시간
+six - 여섯, 6
+advice - 충고, 조언
+career - 직업, 경력, 커리어
+leave - 떠나다, 떠나가다
+woman - 여성, 여자
+move - 움직이다, 옮기다, 이동하다, 이사하다
+Tuesday - 화요일
+object - 물건, 대상
+machine - 기계
+nice - 좋은, 친절한
+OK - 오케이, 괜찮은
+capital - 수도, 자본, 대문자
+follow - 따르다, 뒤를 가다
+Saturday - 토요일
+culture - 문화
+band - 밴드, 악단
+Thursday - 목요일
+hi - 안녕, 하이
+airport - 공항
+artist - 예술가, 아티스트
+outside - 밖에서, 밖에, 외부에
+letter - 편지
+Wednesday - 수요일
+summer - 여름
+song - 노래
+late - 늦은,늦게
+fall - 떨어지다,넘어지다
+idea - 생각,아이디어
+win - 이기다,우승하다
+reason - 이유,원인
+spring - 봄
+answer - 대답,답변
+friendly - 친절한,다정한
+bed - 침대
+police - 경찰
+everyone - 모두,모든 사람
+brown - 갈색, 밤색
+glass - 유리, 유리잔
+happy - 행복한, 기쁜
+thank - 감사하다, 고맙다
+telephone - 전화, 전화기, 전화하다
+sport - 운동, 스포츠
+ready - 준비된, 준비
+animal - 동물, 짐승
+station - 역, 정류장
+understand - 이해하다, 알아듣다
+probably - 아마, 아마도
+sea - 바다, 해
+cut - 자르다, 베다, 잘라내다
+improve - 향상시키다, 개선하다
+kitchen - 부엌, 주방
+strong - 강한,힘센,진한
+hospital - 병원
+perfect - 완벽한,흠없는
+hair - 머리카락,털
+tree - 나무
+wall - 벽
+extra - 추가의,여분의
+success - 성공,성취
+quite - 꽤,매우,완전히
+boy - 소년,남자아이
+beautiful - 아름다운,예쁜
+wine - 와인,포도주
+horse - 말
+useful - 유용한,쓸모 있는
+son - 아들
+rule - 규칙, 규정, 룰
+bring - 가져오다, 데려오다
+mother - 어머니, 엄마, 모친
+traffic - 교통, 교통량, 차량들
+programme - 프로그램, 일정, 계획
+modern - 현대의, 최신의, 모던한
+door - 문
+cool - 멋진, 시원한, 쿨한
+positive - 긍정적인, 좋은
+opinion - 의견, 소견
+football - 축구
+vacation - 휴가, 방학, 휴식기간
+century - 세기, 백 년
+mountain - 산
+behind - 뒤에, 뒤
+floor - 바닥, 마루
+morning - 아침, 오전
+plant - 식물, 화초
+pool - 수영장
+partner - 파트너, 동료, 짝
+fish - 물고기
+eye - 눈
+born - 태어나다
+maybe - 아마
+pretty - 예쁜, 꽤
+yourself - 자기 자신, 스스로
+winter - 겨울
+television - 텔레비전, TV
+interested - 관심 있는, 흥미 있는
+break - 깨다, 휴식
+dance - 춤, 춤추다
+reader - 독자, 책 읽는 사람
+dark - 어두운
+apple - 사과
+enjoy - 즐기다
+wrong - 틀린, 잘못된
+beginning - 시작, 처음
+fat - 뚱뚱한, 기름진
+father - 아버지, 아빠
+driver - 운전사, 운전자
+restaurant - 식당, 레스토랑
+trip - 여행, 외출
+poor - 가난한, 질이 낮은
+teacher - 선생님, 교사
+farm - 농장
+agree - 동의하다,같은 의견이다
+hear - 듣다,들리다
+sometimes - 때때로,가끔
+museum - 박물관
+interesting - 흥미로운,재미있는
+wife - 아내,부인
+ten - 열,십
+cat - 고양이
+die - 죽다
+flat - 아파트,집
+parent - 부모,부모님
+stand - 서다
+detail - 세부사항,상세
+begin - 시작하다,시작되다
+clean - 깨끗한,청소하다
+cup - 컵,잔
+diet - 식단,식습관
+difference - 차이,다름
+correct - 정확한,올바른,바로잡다
+piece - 조각,부분
+seven - 일곱,7
+ball - 공,볼
+listen - 듣다,경청하다
+discuss - 논의하다,토론하다
+situation - 상황,처지
+difficult - 어려운,힘든
+village - 마을,촌
+coffee - 커피
+ice - 얼음
+pink - 분홍색,핑크,연분홍
+bus - 버스
+dictionary - 사전
+cold - 차갑다, 감기
+chair - 의자
+bag - 가방, 봉지
+shirt - 셔츠
+foot - 발
+quickly - 빠르게, 신속하게
+miss - 그리워하다, 놓치다
+doctor - 의사
+exercise - 운동, 연습
+flight - 비행, 항공편
+walk - 걷다, 산책
+wait - 기다리다, 대기하다
+orange - 오렌지, 주황색
+rich - 부자, 부유한
+guitar - 기타
+quarter - 4분의 1, 쿼터, 25센트 동전
+breakfast - 아침 식사, 아침밥
+moment - 순간, 잠깐
+sorry - 미안해, 죄송해
+snow - 눈
+weekend - 주말
+dollar - 달러
+fill - 채우다, 가득 채우다
+chart - 차트, 도표, 그래프
+yesterday - 어제
+funny - 웃긴, 재미있는
+brother - 형제, 남자 형제
+boat - 보트, 배
+theatre - 극장, 연극장
+evening - 저녁, 저녁 시간
+mouse - 쥐, 마우스
+false - 거짓, 틀린
+flower - 꽃
+carry - 나르다, 들다, 옮기다
+hello - 안녕하세요, 안녕
+eight - 여덟, 8
+interview - 면접, 인터뷰
+desk - 책상
+festival - 축제, 페스티벌
+train - 기차, 열차
+speak - 말하다, 이야기하다
+cent - 센트, 1/100 달러
+apartment - 아파트
+bath - 목욕, 목욕탕
+negative - 부정적인, 부정의, 나쁜
+healthy - 건강한, 건강에 좋은
+married - 기혼의, 결혼한
+birthday - 생일
+wear - 입다, 착용하다, 신다
+finish - 끝내다, 마치다, 완료하다
+sleep - 자다, 잠자다
+bird - 새
+famous - 유명한, 잘 알려진
+writer - 작가, 글쓴이
+drink - 마시다, 음료, 마실 것
+eat - 먹다, 식사하다
+colour - 색, 색깔
+meaning - 뜻, 의미
+wonderful - 멋진, 훌륭한
+ticket - 표, 티켓
+guess - 추측하다, 짐작하다, 추측
+fly - 날다, 비행하다
+daughter - 딸
+hey - 이봐, 야
+tea - 차, 티
+dress - 드레스, 원피스, 옷을 입다, 옷을 입히다
+happen - 일어나다, 발생하다
+clothes - 옷, 의복
+newspaper - 신문
+slow - 느린
+nine - 아홉, 9
+spend - 쓰다(돈), 보내다(시간)
+grow - 자라다, 성장하다, 키우다
+amazing - 놀라운,대단한,굉장한
+clock - 시계
+feeling - 감정,느낌
+rain - 비,비가 오다
+tennis - 테니스
+bedroom - 침실,방
+ride - 타다
+pair - 한 쌍,한 켤레
+dinner - 저녁식사,저녁
+cream - 크림,생크림
+yeah - 응,네,그래
+fourth - 네 번째,넷째
+euro - 유로
+salt - 소금
+forget - 잊다
+sister - 자매,언니,누나,여동생
+explain - 설명하다
+paragraph - 단락,문단
+describe - 묘사하다,설명하다
+cook - 요리하다,조리하다
+hat - 모자
+bike - 자전거
+blonde - 금발의,금발
+favourite - 가장 좋아하는,좋아하는
+lose - 잃다,지다
+cooking - 요리,조리
+arm - 팔
+chocolate - 초콜릿
+husband - 남편
+concert - 콘서트,음악회
+mouth - 입
+fruit - 과일
+draw - 그리다
+warm - 따뜻한, 따뜻하다
+sugar - 설탕
+mile - 마일
+paint - 페인트, 물감, 칠하다
+dish - 그릇, 접시
+painting - 그림, 페인팅
+hate - 싫어하다, 혐오하다
+rice - 쌀, 밥
+twenty - 스무, 이십
+prepare - 준비하다
+tomorrow - 내일
+milk - 우유
+decide - 결정하다, 결심하다, 정하다
+boot - 부츠, 장화
+lunch - 점심, 점심식사
+chicken - 닭, 닭고기
+shower - 샤워
+tonight - 오늘 밤, 오늘 저녁
+dear - 사랑하는, 친애하는, 소중한
+beer - 맥주
+swimming - 수영, 헤엄치기
+classroom - 교실
+visitor - 방문자, 손님
+twice - 두 번, 두 차례
+sit - 앉다, 착석하다
+piano - 피아노
+journey - 여행, 여정
+teach - 가르치다, 가르쳐 주다
+afternoon - 오후
+exam - 시험
+hundred - 백
+grey - 회색, 잿빛
+bathroom - 욕실, 화장실
+lesson - 수업, 교훈
+cinema - 영화관
+expensive - 비싼
+plane - 비행기
+bottle - 병, (물)병
+thousand - 천
+meat - 고기
+busy - 바쁜
+fantastic - 환상적인, 굉장한
+imagine - 상상하다, 생각하다
+leg - 다리
+jacket - 재킷, 자켓, 겉옷
+dangerous - 위험한, 해로운
+exciting - 신나는, 흥미진진한
+nurse - 간호사
+quiet - 조용한, 잠잠한
+cheese - 치즈
+cake - 케이크, 과자
+cafe - 카페, 찻집
+pen - 펜, 볼펜
+shoe - 신발, 구두
+actor - 배우, 연기자
+fifth - 다섯 번째, 5번째
+dirty - 더러운, 지저분한
+worker - 일꾼,근로자,직원
+prefer - 더 좋아하다,선호하다
+sick - 아픈,몸이 안 좋은
+purple - 보라색,자주색
+skill - 기술,능력,기량
+dad - 아빠,아버지
+tourist - 관광객,여행자
+ear - 귀
+everybody - 모두,모든 사람
+nobody - 아무도,아무 사람도
+sentence - 문장
+tall - 키가 큰,높은
+dancing - 춤추기,무용
+wake - 깨다,일어나다,깨어나다
+repeat - 반복하다,다시 말하다,따라 말하다
+pound - 파운드(무게), 파운드(화폐), 세게 치기
+bread - 빵
+conversation - 대화, 이야기
+geography - 지리, 지리학
+phrase - 구, 표현
+introduce - 소개하다, 도입하다
+sad - 슬픈
+meal - 끼니, 식사
+egg - 달걀, 계란
+wash - 씻다, 세탁하다
+routine - 일상, 규칙적인 일과
+coat - 코트, 외투
+singer - 가수, 노래하는 사람
+thirty - 서른, 삼십
+opposite - 반대의, 맞은편의, 정반대의
+jeans - 청바지,데님 팬츠
+arrive - 도착하다
+dialogue - 대화,회화
+midnight - 자정,밤 12시
+lion - 사자
+twelve - 열두,12
+tired - 피곤한,지친
+sing - 노래하다
+somebody - 누군가,어떤 사람
+photograph - 사진
+juice - 주스,과일즙
+afraid - 두려운,무서운
+mistake - 실수,잘못
+farmer - 농부
+soup - 수프,국
+nose - 코
+skirt - 치마
+gym - 헬스장, 체육관
+laugh - 웃다, 웃음
+butter - 버터
+pepper - 고추, 후추
+autumn - 가을
+toilet - 변기, 화장실
+excited - 신이 난, 흥분한
+angry - 화가 난, 화난
+passport - 여권
+homework - 숙제
+sheep - 양
+salad - 샐러드
+relax - 쉬다, 휴식하다
+swim - 수영하다, 헤엄치다
+terrible - 끔찍한, 형편없는
+scientist - 과학자, 연구자
+spell - 철자하다, 철자를 말하다
+bicycle - 자전거, 두발자전거
+cow - 소
+hobby - 취미, 여가 활동
+fifty - 오십
+uncle - 삼촌, (부모의) 형제
+snake - 뱀
+delicious - 맛있는, 아주 맛있는
+vegetable - 야채, 채소
+forty - 마흔
+spelling - 철자, 맞춤법
+taxi - 택시
+pig - 돼지
+actress - 여배우
+boring - 지루한,재미없는
+bye - 안녕,잘 가
+potato - 감자
+onion - 양파
+sandwich - 샌드위치
+girlfriend - 여자친구
+fifteen - 열다섯
+hungry - 배고픈
+elephant - 코끼리
+eleven - 열한
+climb - 오르다,올라가다
+tomato - 토마토
+banana - 바나나
+tooth - 이, 치아
+pencil - 연필
+bored - 지루한, 심심한
+sixty - 예순, 60
+boyfriend - 남자친구, 연인(남성)
+goodbye - 안녕, 작별 인사, 안녕히 가세요
+aunt - 이모, 고모
+cousin - 사촌
+umbrella - 우산
+dancer - 무용수, 댄서
+grandfather - 할아버지, 조부
+trousers - 바지
+sweater - 스웨터, 니트
+mum - 엄마, 어머니
+grandmother - 할머니, 조모
+sixteen - 열여섯
+thirteen - 열셋
+eighteen - 열여덟
+fourteen - 열넷
+teenager - 십대, 청소년
+supermarket - 슈퍼마켓, 대형마트
+seventy - 일흔
+ninety - 아흔
+upstairs - 위층, 위에
+eighty - 여든
+metre - 미터
+seventeen - 열일곱
+carrot - 당근
+neighbour - 이웃
+downstairs - 아래층, 아래
+practise - 연습하다, 연습
+nineteen - 열아홉, 19
+waiter - 웨이터, 종업원
+policeman - 남자 경찰관, 경찰관
+thirsty - 목마른, 갈증이 나는
+grandparent - 조부모, 할아버지/할머니
+kilometre - 킬로미터, km
+cannot - 할 수 없다, 못하다
+bank - 은행, 금융기관
+can - 할 수 있다, 가능하다
+close - 닫다, 닫히다
+do - 하다, 수행하다
+have to - 해야 하다, ~해야 한다
+ice cream - 아이스크림, 냉동 디저트
+kind - 종류, 유형
+last - 마지막, 최종
+lie - 눕다, 놓여 있다
+light - 빛, 가벼운, 밝기
+like - 같은, ~처럼
+like - 좋아하다, 마음에 들다
+live - 살다, 거주하다
+long - 긴, 오래
+match - 시합, 경기, 어울리다, 맞다
+minute - 분, 1분
+next to - 옆에, 곁에
+no one - 아무도, 아무 사람도
+o’clock - 정각, 시
+one - 하나, 한
+second - 두 번째, 둘째
+second - 초
+T-shirt - 티셔츠
+as - 처럼, 만큼, 동안
+all - 완전히, 전부
+have - 가지다, 있다
+home - 집, 홈
+search - 찾다, 수색, 검색
+free - 무료로, 자유로운
+site - 장소, 부지, 사이트
+may - …일지도 모른다, …해도 되다
+use - 사용, 이용
+any - 어떤, 아무, 어느
+his - 그의
+web - 거미줄, 웹, 인터넷
+view - 전망, 경치
+first - 첫 번째, 최초의
+service - 서비스,봉사,근무
+back - 뒤의,뒷,후방의
+top - 맨 위,정상,꼭대기,최고
+state - 상태,주(州)
+data - 데이터,자료,정보
+system - 시스템,체계,구조
+number - 번호 매기다,수로 세다
+such - 그런,그와 같은,이러한
+please - 기쁘게 하다,만족시키다
+available - 이용 가능한,구할 수 있는,사용 가능한
+support - 지지하다,지원하다,돕다
+after - …후에,뒤에,나중에
+best - 가장 좋은,최고
+good - 선,이익,유익한 것
+public - 공공의,공개된,대중의
+high - 높이, 높은
+review - 리뷰, 검토
+book - 예약하다, 예매하다
+need - 필요, 필요성
+user - 사용자, 이용자
+general - 일반적인, 전반적인
+research - 연구, 조사
+mail - 우편, 우편물, 메일
+program - 프로그램, 과정
+united - 연합된, 단결된
+item - 품목, 항목
+international - 국제적인, 국제 간
+store - 가게, 상점
+report - 보고하다, 신고하다
+before - 이전에, ~하기 전에, 앞에
+education - 교육, 학습
+national - 국가의, 전국의
+community - 공동체, 지역사회
+between - 사이에, 사이
+based - 기반으로 한, 바탕으로 한
+code - 암호, 코드
+check - 확인, 점검
+sign - 표지판, 신호, 서명
+link - 연결, 관련, 링크
+technology - 기술, 테크놀로지
+case - 경우, 상자, 사례
+own - 소유하다, 가지다
+power - 힘, 권력, 권한, 전력
+while - 동안, ~하는 동안
+care - 돌봄, 관심, 보살핌
+network - 네트워크,망
+following - 다음,이후의
+download - 다운로드하다,내려받다,다운로드
+per - 당,~마다
+media - 미디어,언론
+law - 법,법률
+control - 통제,조절,제어
+size - 크기,사이즈
+since - 이래로,이후,~이므로,때문에
+including - 포함하여,포함한
+guide - 안내자,안내서,안내하다
+board - 판,칠판,게시판
+text - 문자하다,문자 메시지를 보내다
+rate - 비율,율,속도
+government - 정부,정권
+level - 수준, 높이, 단계, 수위
+digital - 디지털, 전자식
+profile - 프로필, 인물 소개
+image - 이미지, 사진, 그림
+department - 부서, 학과, 부문
+shall - 하겠다, 해야 한다, 안 된다
+quality - 품질, 질
+little - 적게, 조금
+save - 저장하다, 모으다, 절약하다
+low - 낮은, 낮게, 적은
+reply - 대답하다, 회신하다, 답변
+provide - 제공하다, 공급하다
+source - 근원, 출처, 원천
+author - 저자, 작가
+sale - 세일, 할인 판매, 판매
+print - 인쇄하다, 출력하다
+process - 과정, 절차
+training - 훈련, 교육
+credit - 신용, 외상, 인정
+look - 보기, 바라봄
+gallery - 갤러리, 화랑, 전시장
+start - 시작, 출발
+series - 시리즈, 연속물
+industry - 산업, 업계, 공업
+human - 사람, 인간, 인간의
+better - 더 잘, 더 나은
+medical - 의학의, 의료의
+comment - 댓글, 논평, 의견
+working - 일하는, 작동하는
+against - ~에 반대하여, ~에 붙어, ~에 비해
+mobile - 이동식, 휴대용, 휴대전화
+less - 더 적은, 덜, 적게
+equipment - 장비, 기구
+recent - 최근의, 요즘의
+side - 쪽, 면, 측면
+act - 행동하다, 조치를 취하다, 연기하다
+memory - 기억, 기억력, 추억
+social - 사회적인, 사교적인
+experience - 경험, 체험
+field - 들판, 운동장, 밭
+single - 하나의, 미혼, 싱글(음반)
+gift - 선물, 증정품
+question - 질문하다, 묻다
+pay - 급여, 보수, 임금
+war - 전쟁, 전투
+offer - 제안하다, 제공하다
+request - 요청하다, 부탁하다
+might - ~할지도 모르다, ~일 수 있다
+professional - 전문적인, 프로의
+yet - 아직, 아직까지
+major - 주요한, 중대한
+star - 주연하다, 출연하다
+future - 미래의, 장래의
+enter - 들어가다, 입장하다
+learning - 학습, 배움
+energy - 에너지, 힘
+run - 달리기, 뛰기
+term - 용어, 기간
+film - 촬영하다, 필름을 찍다
+welcome - 환영, 환영 인사
+president - 대통령, 회장, 대표
+notice - 알아차리다, 공지
+god - 신, 하나님
+original - 독창적인, 원래의
+track - 길, 선로
+discussion - 토론, 논의
+least - 가장 적은, 최소
+society - 사회, 공동체
+sure - 확실한, 물론
+further - 추가의, 더 먼
+able - 할 수 있는, 능력이 있는
+fun - 재미있는, 즐거운
+already - 이미
+drive - 드라이브, 자동차 여행
+specific - 구체적인, 특정한
+several - 여러, 몇몇
+gold - 금, 황금
+director - 감독, 이사, 책임자
+daily - 매일의, 일일
+past - 지난, 과거
+land - 착륙하다, 내려앉다
+average - 평균, 평균의
+region - 지역, 지방
+record - 기록, 기록물
+direct - 직접, 직행, 직설적인
+conference - 회의, 학회
+environment - 환경
+present - 주다, 증정하다, 제출하다
+either - 둘 중 하나, 어느 쪽
+document - 문서, 서류
+material - 재료, 천, 소재
+talk - 대화, 이야기, 말
+final - 기말시험, 결승, 마지막
+adult - 성인, 어른
+mark - 표시하다, 표시, 자국, 점
+third - 세 번째, 3분의 1
+individual - 개인, 개별, 개개인
+cover - 덮다, 가리다, 씌우다
+unit - 단위, 단원
+amount - 양, 액수
+included - 포함된, 포함하여
+weight - 무게, 체중
+heart - 심장, 마음
+advertising - 광고, 광고업
+knowledge - 지식, 앎
+error - 오류, 실수
+clear - 분명한, 명확한, 맑은
+golf - 골프
+receive - 받다, 수령하다
+wide - 넓은, 폭이 넓은
+manager - 관리자, 매니저, 책임자
+position - 위치, 자리
+sort - 종류, 유형
+half - 반, 절반
+step - 발걸음, 단계, 걸음
+simple - 간단한, 쉬운, 단순한
+none - 없음, 아무도, 아무것도
+lake - 호수
+whole - 전체의, 통째로, 전부
+later - 나중의, 이후의
+church - 교회, 예배당
+method - 방법, 방식
+active - 활동적인, 적극적인, 활발한
+response - 응답, 반응, 대답
+figure - 형상, 인물, 도형
+chat - 수다떨다, 잡담하다, 채팅하다
+along - 따라, 함께
+among - 사이, 가운데
+death - 죽음, 사망
+speed - 속도, 속력
+oil - 기름, 오일
+bit - 조금, 약간, 작은 조각
+increase - 증가하다, 늘리다, 증가, 상승
+advertise - 광고하다, 홍보하다
+thought - 생각, 아이디어
+stay - 머무르다,체류
+nature - 자연,자연계
+king - 왕
+copy - 복사하다,사본,복제
+although - 비록 ~이지만,~에도 불구하고
+drug - 약,약물,마약
+cash - 현금,지폐
+engine - 엔진,기관
+bar - 바,술집
+double - 두 배의,이중의,두 배로 하다
+screen - 화면,스크린
+electronic - 전자적인,전자식
+continue - 계속하다,이어가다
+season - 계절,시즌
+apply - 지원하다,적용하다,바르다
+printer - 프린터, 인쇄기
+condition - 상태, 조건
+organization - 조직, 단체
+effect - 효과, 영향, 결과
+mind - 마음, 정신, 신경 쓰다, 상관하다
+lost - 길을 잃은, 잃어버린
+tour - 여행, 투어, 관광
+cross - 건너다, 가로지르다, 십자가, 십자 표시
+hope - 희망, 바람
+silver - 은, 은색
+wish - 원하다, 바라다, 소원, 희망
+inside - 안, 내부, 안쪽
+solution - 해결책, 해법
+role - 역할, 임무, 배역
+rather - 오히려, 꽤, 차라리
+certain - 확실한, 분명한, 확정된
+running - 달리기, 뛰기
+necessary - 필요한, 필수적인
+clothing - 옷, 의복, 의류
+particular - 특정한, 특별한, 구체적인
+gas - 가스, 연료
+decision - 결정, 판단, 결심
+huge - 거대한, 엄청난, 막대한
+middle - 가운데, 중앙, 중간
+actually - 사실은, 실제로
+score - 득점, 점수, 기록
+choice - 선택, 고르기, 선택권
+foreign - 외국의, 이국적인, 외래의
+outside - 밖, 외부, 바깥
+furniture - 가구, 가구류, 집기
+structure - 구조,구성
+allow - 허락하다,허용하다
+degree - 도,학위
+button - 버튼,단추
+male - 남성,수컷
+matter - 문제,중요하다,물질
+almost - 거의,대략
+cause - 원인,초래하다
+focus - 집중하다,초점
+fall - 가을
+female - 여성,암컷
+tool - 도구,공구
+voice - 목소리,음성
+schedule - 일정,스케줄
+purpose - 목적,이유
+feature - 특징, 특성, 기능
+independent - 독립적인, 자립한
+physical - 신체적인, 물리적인
+hill - 언덕
+medicine - 약, 의약품
+deal - 거래하다, 처리하다, 다루다
+hold - 잡다, 쥐다, 안다
+safe - 안전한
+survey - 설문조사, 조사
+feed - 먹이를 주다, 먹이다
+population - 인구, 주민 수
+regular - 규칙적인, 정기적인
+evidence - 증거
+round - 둥근, 원형의, 주위에
+option - 선택, 옵션, 대안
+valley - 계곡, 골짜기
+recently - 최근에, 요즘에
+blood - 피
+hall - 홀, 복도
+earth - 지구, 땅
+introduction - 소개, 도입
+wedding - 결혼식, 혼례
+ground - 땅, 지면, 지반
+ship - 배, 선박
+disease - 병, 질병
+excellent - 훌륭한, 우수한, 탁월한
+opportunity - 기회, 찬스
+express - 표현하다, 나타내다
+award - 상, 수상
+distance - 거리, 거리감
+especially - 특히, 특별히
+forward - 앞으로, 앞쪽으로
+owner - 주인, 소유자
+strategy - 전략, 방책, 계획
+bin - 쓰레기통, 통
+teaching - 가르침, 교육, 교수법
+instead - 대신, 대신에
+normal - 정상적인, 보통의, 평범한
+metal - 금속, 쇠붙이
+likely - 있을 것 같다, ~할 것 같다, 가능성이 크다
+develop - 발전하다, 개발하다, 성장하다
+alternative - 대안, 대체, 다른 선택
+guest - 손님, 방문객, 게스트
+pass - 지나가다, 건네주다, 통과하다
+van - 밴, 승합차, 화물차
+skin - 피부,가죽
+pop - 펑,팝
+vehicle - 차량,탈것
+consider - 고려하다,생각하다
+deep - 깊은,심한
+plant - 심다,식물
+hit - 치다,때리다,타격
+fish - 낚다,낚시하다
+sense - 감각,느낌,이해
+pack - 싸다,포장하다,꾸러미
+stage - 단계,무대
+background - 배경,경력,배경지식
+target - 목표,과녁
+except - 제외하고,빼고
+character - 인물,성격,특징
+ability - 능력, 재능
+wood - 목재, 나무
+itself - 그 자체, 스스로
+device - 장치, 기기
+dark - 어둠, 어두운
+remove - 제거하다, 떼어내다
+variety - 다양성, 여러 가지
+repair - 수리하다, 고치다
+fair - 공정한, 공평한
+understanding - 이해, 이해력
+finally - 마침내, 결국
+fat - 지방, 살
+electric - 전기의, 전기식
+officer - 경찰관, 장교
+dead - 죽은, 사망한, 생명이 없는
+relationship - 관계, 사이
+farm - 농사짓다, 경작하다, 사육하다
+peace - 평화, 평온
+traditional - 전통적인, 전통의
+creative - 창의적인, 독창적인
+coast - 해안, 연안, 해변
+benefit - 이익, 혜택, 장점
+progress - 진전, 발전, 진보
+fiction - 소설, 허구, 픽션
+themselves - 자신들, 스스로
+fan - 팬, 선풍기
+transport - 운송, 수송, 교통
+flat - 평평한, 납작한
+helpful - 도움이 되는, 유익한, 친절한
+musical - 음악의, 음악적인, 뮤지컬의
+secretary - 비서, 서기
+employee - 직원, 종업원
+bottom - 바닥, 밑, 아래쪽
+pet - 애완동물, 반려동물
+guy - 남자, 사람
+connect - 연결하다, 잇다, 접속하다
+square - 정사각형, 네모
+attention - 주의, 관심
+army - 군대, 육군
+sheet - 시트, 얇은 천, 종이
+jump - 점프하다, 뛰다, 도약
+fashion - 유행, 패션, 스타일
+forest - 숲, 삼림
+whose - 누구의
+couple - 한 쌍, 두 사람, 두 개, 몇몇
+chance - 기회, 가능성
+ending - 끝, 결말
+accept - 받아들이다, 수락하다
+goal - 목표, 목적
+successful - 성공한, 성공적인
+appear - 나타나다, 보이다
+temperature - 온도, 기온
+patient - 환자
+stone - 돌, 돌멩이
+perhaps - 아마, 어쩌면
+fit - 맞다, 적합하다, 건강한
+pain - 통증, 고통
+easily - 쉽게, 수월하게
+poster - 포스터, 광고지
+closed - 닫힌, 영업하지 않는
+architecture - 건축, 건축학
+thinking - 생각, 사고
+recommend - 추천하다, 권하다
+fishing - 낚시, 어업
+professor - 교수, 교수님
+context - 맥락, 문맥, 상황
+crime - 범죄, 죄
+count - 세다, 계산하다
+driving - 운전, 운전하기
+permission - 허가, 허락
+heat - 열, 더위, 가열하다
+wild - 야생의, 거친
+task - 과제, 임무, 작업
+reduce - 줄이다, 감소시키다
+himself - 그 자신, 스스로
+leader - 지도자, 리더
+soft - 부드러운, 말랑한
+alone - 혼자, 단독으로
+wait - 기다림, 대기
+pocket - 주머니, 포켓
+argument - 논쟁, 주장
+competition - 경쟁, 대회
+fresh - 신선한, 상쾌한
+factor - 요인, 요소
+pick - 고르다, 따다, 선택하다
+serious - 심각한, 진지한
+quantity - 양, 수량
+myself - 나 자신, 스스로
+platform - 플랫폼, 승강장
+immediately - 즉시, 바로
+heavy - 무거운, 무겁다
+expert - 전문가, 숙련된
+protect - 보호하다, 지키다
+drop - 떨어뜨리다, 내리다
+prevent - 막다, 예방하다
+seem - ~인 것 같다,처럼 보이다
+touch - 만지다, 접촉하다
+towards - ~쪽으로, 향하여
+suggest - 제안하다, 권하다
+serve - 제공하다, 대접하다, 봉사하다
+avoid - 피하다, 회피하다
+manage - 관리하다, 운영하다
+corner - 모퉁이, 구석
+birth - 출생, 탄생
+virus - 바이러스, 병원체
+separate - 따로, 분리된, 별개의
+column - 기둥, 열
+identify - 식별하다, 확인하다, 알아보다
+missing - 없어진, 실종된, 없는
+reach - 도달하다, 닿다, 이르다
+attack - 공격, 공격하다
+lab - 실험실, 연구실
+plastic - 플라스틱, 플라스틱의
+produce - 생산하다, 만들다, 재배하다
+camp - 캠프, 야영하다, 야영
+bridge - 다리
+movement - 움직임, 동작, 운동
+baseball - 야구
+adventure - 모험
+assistant - 조수, 보조자, 보조의
+advertisement - 광고, 광고문
+expect - 기대하다, 예상하다
+parking - 주차, 주차장
+completely - 완전히, 전적으로
+electrical - 전기의, 전기(의)
+pattern - 무늬, 패턴
+classical - 고전의, 클래식
+direction - 방향, 지향
+basketball - 농구, 농구공
+criminal - 범죄자, 범인
+brain - 뇌, 두뇌
+dream - 꿈, 꿈꾸다
+advantage - 이점, 장점
+tourism - 관광, 관광업
+straight - 똑바로, 곧장, 직선의
+queen - 여왕,왕비
+clearly - 분명히,또렷이
+fix - 고치다,수리하다
+sweet - 달콤한,사탕,친절한
+truck - 트럭,화물차
+ocean - 바다,대양
+laptop - 노트북,랩탑
+train - 훈련시키다,가르치다
+exactly - 정확히,정확하게,꼭
+dry - 건조한,마른,말리다
+nearly - 거의,대략
+billion - 십억,빌리언
+route - 경로,루트,길
+broken - 부서진,고장 난
+blow - 불다,날리다
+expression - 표현, 표정
+speech - 말하기, 연설
+fight - 싸우다, 싸움
+height - 키, 높이
+zero - 영, 제로, 0
+speaker - 발표자, 스피커
+designer - 디자이너, 설계자
+secret - 비밀
+perform - 수행하다, 공연하다, 행하다
+injury - 부상, 상처
+lawyer - 변호사, 변호인
+fail - 실패하다
+jazz - 재즈
+finish - 끝, 결승선
+physics - 물리학
+extreme - 극단적인, 극심한
+cycle - 주기, 순환, 사이클
+contain - 포함하다, 담다
+rise - 오르다, 상승하다, 떠오르다
+sleep - 잠, 수면
+scene - 장면, 현장
+lady - 여성, 숙녀
+seat - 좌석, 자리
+recording - 녹음, 녹화, 녹음물
+tip - 조언, 팁
+ski - 스키, 스키를 타다, 스키용
+soccer - 축구
+connected - 연결된, 이어진
+moon - 달
+fly - 파리
+manner - 방식, 태도, 방법
+fear - 두려움, 공포
+beat - 때리다, 이기다, 두드리다
+smoking - 흡연, 담배 피우기
+achieve - 성취하다, 이루다, 달성하다
+sky - 하늘
+hide - 숨기다, 숨다
+refer - 참조하다, 언급하다, 의뢰하다
+certainly - 확실히, 물론, 분명히
+toy - 장난감, 완구
+mostly - 대부분, 주로
+factory - 공장, 제조공장
+onto - ~위로, ~에
+planet - 행성
+recipe - 레시피, 조리법
+empty - 빈, 비어 있는, 텅 빈
+hole - 구멍, 구덩이
+ride - 타기, 승차, 짧은 여행
+ideal - 이상적인, 완벽한, 최적의
+stress - 스트레스, 압박, 긴장
+discover - 발견하다, 알아내다, 찾아내다
+shape - 모양, 형태, 윤곽
+exist - 존재하다, 실재하다
+wheel - 바퀴, 휠
+noise - 소음, 소리
+climate - 기후
+instruction - 지시, 설명, 안내
+kill - 죽이다, 살해하다
+mathematics - 수학
+employer - 고용주, 회사
+trouble - 문제, 곤란
+coach - 코치, 감독
+audience - 관객, 청중
+cook - 요리사, 조리사
+affect - 영향을 주다, 영향을 미치다
+plate - 접시, 플레이트
+extremely - 매우, 극도로
+chemistry - 화학
+anyway - 어쨌든, 아무튼
+circle - 원, 동그라미, 빙글빙글 돌다
+anywhere - 어디든, 아무데나
+wet - 젖은, 축축한
+respond - 응답하다, 답하다
+wave - 파도, 물결
+symbol - 상징, 기호, 표시
+celebrity - 유명인, 연예인
+pub - 펍, 술집
+biology - 생물학, 생명과학
+ancient - 고대의, 오래된
+crazy - 미친, 터무니없는, 열광적인
+comedy - 코미디, 희극
+gun - 총, 화기
+discovery - 발견, 발견물
+neither - 둘 다 아니다, 어느 쪽도 아니다
+engineer - 엔지니어, 기술자
+lifestyle - 생활 방식, 라이프스타일
+replace - 교체하다, 대체하다
+exact - 정확한, 꼭 맞는
+formal - 공식적인, 격식을 차린
+lock - 잠그다, 자물쇠
+hockey - 하키, 아이스하키
+storm - 폭풍, 폭풍우
+bowl - 그릇, 사발
+kid - 아이, 어린이
+pilot - 조종사, 파일럿
+novel - 소설, 장편소설
+winner - 우승자, 승자
+mirror - 거울
+salary - 월급, 급여
+raise - 들다, 올리다
+drama - 드라마, 극
+push - 밀다, 밀치다
+typical - 전형적인, 일반적인
+tower - 탑, 타워
+yours - 너의 것, 당신의 것
+attend - 참석하다, 다니다
+dear - 어머나, 오 이런
+catch - 잡다, 타다
+sir - 선생님, 아저씨
+earn - 벌다, 얻다
+twin - 쌍둥이, 쌍의
+drawing - 그림, 소묘
+instrument - 도구, 악기, 기구
+normally - 보통, 평소에
+suit - 정장, 양복
+chip - 조각, 칩, 감자튀김
+wow - 와, 와우
+cartoon - 만화, 만화영화
+comfortable - 편안한, 안락한
+bright - 밝은, 선명한
+pull - 당기다, 끌다
+accident - 사고
+airline - 항공사
+narrow - 좁다, 좁은
+castle - 성, 성채
+strange - 이상한, 낯선
+mention - 언급하다, 말하다
+blank - 빈칸, 공백, 비어 있음
+flying - 비행, 날기
+camping - 캠핑, 야영
+jewellery - 장신구, 보석류
+bone - 뼈
+gate - 대문, 출입문
+neck - 목
+taste - 맛, 미각, 맛보다
+gap - 틈, 간격
+belt - 허리띠, 벨트
+disaster - 재난, 재앙
+instructor - 강사, 교관
+usual - 평소의, 보통의
+worst - 최악의, 가장 나쁜
+possibility - 가능성
+unfortunately - 안타깝게도, 불행히도
+pants - 바지, 팬츠
+luck - 운, 행운
+carefully - 주의해서, 조심히
+underground - 지하, 지하의, 지하철
+appearance - 외모, 겉모습, 모습
+smoke - 연기, 담배를 피우다
+prize - 상, 상품
+lecture - 강의,강연
+ill - 아픈,병든
+alive - 살아 있는,생존한
+promise - 약속하다,약속,장담하다
+thin - 얇은,가느다란,날씬한
+collect - 모으다,수집하다
+definitely - 확실히,틀림없이,반드시
+prison - 감옥,교도소
+everyday - 일상적인,매일의,평범한
+throw - 던지다,내던지다
+desert - 사막
+worse - 더 나쁜,더 심한
+impossible - 불가능한
+explanation - 설명,해명
+electricity - 전기,전력
+lift - 들다, 올리다, 태워주다
+motorcycle - 오토바이, 모터사이클
+diary - 일기장, 다이어리, 일기
+pollution - 오염, 공해
+abroad - 해외, 외국, 외국에
+tie - 묶다, 매다, 넥타이
+roof - 지붕, 옥상
+experiment - 실험
+surprise - 놀라움, 놀라게 하다, 깜짝 놀람
+lamp - 램프, 전등, 스탠드
+palace - 궁전, 왕궁
+ordinary - 보통의, 평범한, 일반적인
+boss - 상사, 보스, 사장
+reporter - 기자, 리포터
+uniform - 제복, 유니폼, 교복
+somewhere - 어딘가, 어딘 곳
+recognize - 알아보다, 인식하다
+publish - 출판하다, 발표하다
+behaviour - 행동, 태도
+charity - 자선, 자선단체
+intelligent - 똑똑한, 지적인
+stupid - 멍청한, 어리석은
+realize - 깨닫다, 인식하다
+lucky - 운이 좋은, 행운의
+thick - 두꺼운, 걸쭉한
+lovely - 사랑스러운, 아름다운
+smile - 미소 짓다, 웃다, 미소
+tradition - 전통, 관습
+finger - 손가락
+burn - 타다, 태우다
+ourselves - 우리 자신,우리 스스로
+wooden - 나무로 된,목제
+herself - 그녀 자신,혼자서
+solve - 풀다,해결하다
+ah - 아,아하
+weak - 약한,힘없는
+reception - 접수처,안내 데스크
+correctly - 올바르게,정확하게
+worry - 걱정하다,근심하다
+pleased - 기쁜,만족한
+danger - 위험,위험성
+slowly - 천천히,느리게
+communicate - 의사소통하다,전달하다
+hurt - 아프다,상처를 주다
+grass - 풀,잔디
+passenger - 승객, 탑승객
+wash - 세차, 세척, 세수
+illness - 병, 질병
+teenage - 십대의, 청소년의
+soap - 비누
+jam - 잼, 과일잼
+unusual - 특이한, 드문, 평범하지 않은
+hero - 영웅, 용사
+carpet - 카펫, 양탄자
+app - 앱, 응용프로그램, 애플리케이션
+shoulder - 어깨
+invite - 초대하다, 초청하다
+suppose - 생각하다, 추정하다, 가정하다
+involve - 포함하다, 수반하다, 관련시키다
+attractive - 매력적인, 보기 좋은
+careful - 조심하는, 주의하는, 신중한
+essay - 에세이, 수필, 리포트
+shut - 닫다, 닫힌, 닫혀 있는
+cry - 울다
+suddenly - 갑자기, 느닷없이
+arrangement - 계획, 정리, 배열, 약속
+beef - 쇠고기
+crowd - 군중, 사람들
+personality - 성격, 인격, 개성
+skiing - 스키 타기, 스키
+cloud - 구름
+knife - 칼, 부엌칼
+incredible - 믿기 어려운, 놀라운, 대단한
+everywhere - 도처에, 어디에나, 모든 곳에
+photograph - 사진 찍다, 촬영하다
+sauce - 소스, 양념
+railway - 철도, 기차
+flu - 독감, 인플루엔자
+tablet - 태블릿, 알약
+anybody - 누구든지, 아무나
+singing - 노래하기, 노래
+brilliant - 기발한, 훌륭한, 영리한
+depend - 의존하다, 달려 있다
+surprised - 놀란, 깜짝 놀란
+suggestion - 제안, 추천
+soldier - 군인, 병사
+brush - 솔, 붓, 닦다
+monkey - 원숭이
+oven - 오븐
+destroy - 파괴하다, 부수다
+stamp - 우표
+chef - 요리사, 셰프
+spider - 거미
+sailing - 항해, 요트타기
+compete - 경쟁하다, 겨루다
+belong - 속하다, 소유되다
+possession - 소유물, 소지품
+trainer - 트레이너, 코치
+lemon - 레몬
+joke - 농담, 우스갯소리
+celebrate - 축하하다, 기념하다
+architect - 건축가
+bean - 콩
+loud - 시끄러운, 크게
+knee - 무릎
+argue - 논쟁하다, 말다툼하다, 주장하다
+invention - 발명, 발명품
+washing - 세탁, 세척, 씻기
+informal - 비공식적인, 격식을 차리지 않는, 편한
+invitation - 초대, 초대장
+frog - 개구리
+disagree - 동의하지 않다, 의견이 다르다
+nervous - 긴장한, 불안한, 초조한
+farming - 농업, 농사
+fork - 포크, 식사용 포크
+organize - 조직하다, 정리하다, 준비하다
+arrange - 정리하다, 마련하다, 배열하다
+succeed - 성공하다, 이루다
+runner - 주자, 달리는 사람
+stomach - 위, 배
+penny - 페니,1센트 동전
+cigarette - 담배,시가렛
+enormous - 거대한,엄청난,막대한
+shake - 흔들다,떨다
+smell - 냄새 맡다,냄새,향기
+worried - 걱정하는,근심하는
+nut - 견과,견과류
+steal - 훔치다,도둑질하다
+predict - 예측하다,예상하다,예언하다
+differently - 다르게,다른 방식으로
+musician - 음악가,연주자,뮤지션
+researcher - 연구자,연구원
+traveller - 여행자,여행객
+journalist - 기자,저널리스트
+employ - 고용하다,채용하다,일자리를 주다
+lazy - 게으른,나태한
+nowhere - 어디에도,아무 데도
+scary - 무서운,무시무시한
+surprising - 놀라운,의외의
+fridge - 냉장고
+detective - 탐정,수사관
+colleague - 동료,직장동료
+badly - 심하게,서투르게,나쁘게
+sail - 항해하다,배로 가다
+awful - 끔찍한,지독한
+knock - 두드리다,노크하다
+continent - 대륙
+scared - 무서워하는,겁먹은
+athlete - 운동선수,선수
+towel - 수건,타월
+habit - 습관,버릇
+clever - 똑똑한,영리한
+dentist - 치과의사
+complain - 불평하다,불만을 말하다
+insect - 곤충,벌레
+marry - 결혼하다,혼인하다
+headache - 두통,머리 아픔
+smartphone - 스마트폰,휴대전화
+painter - 화가,페인트공
+cooker - 조리기구,레인지,밥솥
+ankle - 발목
+borrow - 빌리다,대출받다
+react - 반응하다,대응하다
+spoon - 숟가락,스푼
+fortunately - 다행히,운 좋게
+asleep - 잠든, 잠들어 있는
+shout - 외치다, 소리치다, 고함
+sadly - 슬프게, 안타깝게
+quietly - 조용히, 소리내지 않고
+laughter - 웃음
+sock - 양말
+noisy - 시끄러운, 요란한
+petrol - 휘발유, 가솔린
+rude - 무례한, 예의 없는
+disappear - 사라지다, 없어지다
+listener - 청취자, 경청자
+secondly - 둘째로, 둘째
+happily - 행복하게, 기쁘게
+crowded - 혼잡한, 붐비는
+maths - 수학
+behave - 행동하다,처신하다,예의 바르게 행동하다
+thief - 도둑,절도범
+lend - 빌려주다,대여하다
+unhappy - 불행한,기쁘지 않은,슬픈
+recycle - 재활용하다,다시 이용하다
+rubbish - 쓰레기,폐기물,헛소리
+upstairs - 위층,위에
+firstly - 우선,첫째로,먼저
+divorced - 이혼한
+boil - 끓이다,끓다
+curly - 곱슬의,곱슬머리의
+polite - 예의 바른,공손한,정중한
+hers - 그녀의 것,그것은 그녀의
+stair - 계단,층계
+greet - 인사하다,맞이하다
+tidy - 단정한, 정돈된, 깔끔한
+businessman - 사업가, 기업인
+biscuit - 비스킷, 쿠키, 과자
+downstairs - 아래층에, 아래층의, 아래층
+loudly - 크게, 시끄럽게
+invent - 발명하다, 고안하다, 만들어 내다
+cupboard - 찬장, 벽장, 수납장
+pronounce - 발음하다, 말하다
+lorry - 화물차, 트럭, 대형 트럭
+according to - ...에 따르면, ...에 의하면
+all right - 괜찮다, 좋아, 알겠어
+any more - 더 이상, 더는
+bear - 곰
+can - 캔, 통
+close - 가까운, 가까이
+last - 마지막, 마지막으로
+last - 지속하다, 계속되다
+lead - 지속되다,계속되다
+light - 이끌다,주도하다,지도하다
+light - 가벼운, 경량의
+mine - 내 것, 나의 것
+per cent - 퍼센트, 백분율, %
+race - 경주, 레이스, 경쟁
+refuse - 경주,레이스
+rest - 나머지, 남은 부분
+rest - 쉬다, 휴식, 쉼
+ring - 휴식,쉬다
+ring - 전화하다, 전화를 걸다
+rock - 돌, 바위
+rock - 바위,돌
+second - 두번째로, 둘째로
+used to - 예전에 ~하곤 했다, 이전에는 ~했다
+wind - 바람
+that - 그렇게, 그 정도로
+by - 옆에, ~에 의해
+this - 이렇게, 이 정도로
+IT - IT, 정보기술
+will - 의지, 결심
+contact - 연락, 연락처, 접촉
+now - 지금, 이제
+view - 보다, 관찰하다
+click - 클릭하다, 클릭
+state - 말하다, 진술하다, 고정된, 상태
+next - 다음, 다음 차례
+go - 시도, 차례, 도전
+policy - 정책, 방침
+software - 소프트웨어, 프로그램
+need - 필요하다, ~해야 하다
+program - 프로그래밍하다, 코딩하다, 프로그램을 만들다
+management - 경영, 관리
+store - 저장하다, 보관하다
+development - 개발, 발달, 성장
+type - 타이핑하다, 입력하다
+local - 현지인, 지역 주민
+within - ~안에, ~이내에
+file - 파일, 서류
+version - 버전, 판
+related - 관련된, 연관된
+security - 보안, 안전
+while - 동안,잠시,한동안
+total - 총계,합계,전체,총
+place - 두다,놓다,배치하다
+following - 지지층,팬,추종자
+access - 접근,이용,접속,접근권
+current - 현재의,지금의,최신
+water - 물을 주다,급수하다
+since - 이래로,이후,부터
+board - 탑승하다,승선하다,타다
+location - 위치,장소
+account - 계정,계좌,보고
+level - 수평의,평평한,차분한
+previous - 이전의,지난,앞선
+property - 재산,부동산,소유물
+still - 고요한,움직이지 않는,정지한
+private - 사적인, 개인적인, 비공개의
+value - 가치, 중요성, 유용성
+press - 누르다, 언론, 보도 기관
+point - 가리키다, 지적하다
+advanced - 고급의, 상급의, 진보한
+category - 범주, 카테고리, 분류
+note - 적어 두다, 메모하다, 기록하다
+market - 판매하다, 마케팅하다, 홍보하다
+better - 더 나은 것, 더 좋은 사람
+application - 신청서, 응용 프로그램, 지원서
+staff - 직원, 스태프
+comment - 논평하다, 의견을 말하다, 댓글
+financial - 재정의, 금융의, 재무의
+standard - 기준, 표준, 일반적인
+tax - 세금, 과세하다
+payment - 지불, 결제, 납부
+legal - 법적, 합법적인, 법률의
+act - 행동, 행위
+performance - 공연, 성과, 수행
+quote - 인용하다, 인용구, 인용문
+experience - 경험하다, 겪다
+key - 입력하다, 타이핑하다
+young - 청소년, 젊은이
+age - 나이가 들다, 숙성되다, 늙다
+latest - 최신의, 가장 최근의
+issue - 문제, 쟁점, 사안
+range - 범위, 폭, 범주
+court - 법원, 법정
+result - 결과로 일어나다, 초래하다, 이어지다
+release - 출시, 석방, 공개, 개봉
+analysis - 분석
+request - 요청하다, 부탁하다
+hand - 건네다, 건네주다
+share - 몫, 분담
+reference - 참고 자료, 참조
+net - 그물, 네트
+journal - 일기, 저널
+central - 중심의, 중앙의, 주요한
+original - 원본, 원작
+head - 이끌다, 지휘하다, 책임지다
+once - 일단, ...하자마자, 한때
+entertainment - 오락, 엔터테인먼트
+agreement - 합의, 동의, 계약
+safety - 안전, 안전성
+trade - 무역, 거래
+marketing - 마케팅, 판매촉진
+further - 더, 더 멀리, 더 나아가
+living - 살아 있는, 생활
+collection - 수집, 수집품, 모음
+daily - 매일, 일상적으로
+whether - ~인지, ~인지 아닌지
+due - 예정된, 기한이 된
+upon - 위에, ...하자마자
+planning - 계획, 기획
+official - 공식적인, 공식
+average - 평균을 내다, 평균 ~이다
+technical - 기술적인, 전문적인
+direct - 지시하다, 감독하다, 직접, 곧장
+update - 업데이트하다, 갱신하다, 업데이트
+resource - 자원, 자료
+written - 글로 된, 서면의, 적힌
+centre - 중심에 두다, 중앙에 놓다, 집중시키다
+cheap - 싸게, 저렴하게
+cover - 덮개, 커버, 보호 덮개
+function - 기능, 역할, 목적
+global - 전세계의, 세계적인, 지구적
+far - 먼, 멀리 떨어진
+economic - 경제의, 경제적인, 재정의
+though - 비록 ~이지만, 그러나, 그래도
+risk - 위험, 위험성, 무릅쓰다
+various - 여러 가지의, 다양한
+production - 생산, 제작
+commercial - 상업적인, 영리적인, 광고
+treatment - 치료, 처치, 대우
+currently - 현재, 지금
+clear - 명확한, 깨끗한, 치우다
+chapter - 장, 챕터
+beauty - 아름다움, 미
+sort - 분류하다, 정리하다
+engineering - 공학, 엔지니어링
+whole - 전체, 전부
+basic - 기본적인, 기초의, 단순한
+fire - 발사하다, 점화하다, 불을 붙이다
+loss - 손실, 상실, 잃음
+face - 직면하다, 마주하다
+brand - 브랜드, 상표, 브랜드화하다
+discount - 할인
+political - 정치의, 정치적인
+base - 기초, 기반, 본거지
+environmental - 환경의, 환경 관련
+stuff - 짐,물건,잡동사니
+entry - 항목,기록,등재
+summary - 요약,개요
+growth - 성장,증가,발전
+western - 서쪽의,서구의,서양의
+force - 힘,강제,강요하다
+employment - 고용,취업,일자리
+ad - 광고,광고문
+package - 소포,꾸러미,포장물
+port - 항구,포트
+album - 앨범,사진첩,음반
+double - 두 배의,두 배로
+exchange - 교환,주고받기,교환하다
+effective - 효과적인,유효한
+tour - 여행하다,관광하다,투어
+addition - 추가,부가,증축
+supply - 공급,공급량,제공
+union - 노조,연합,연맹
+move - 움직임,이동,이사,수
+length - 길이,길이 측정
+client - 고객,의뢰인,거래처
+sample - 샘플,견본,시료
+consumer - 소비자,구매자,이용자
+channel - 채널,경로,통로
+custom - 관습,풍습,습관
+located - 위치한,위치해 있는,~에 있는
+editor - 편집자,편집인
+responsible - 책임이 있는,책임감 있는
+win - 승리,우승
+primary - 주요한,주된,최우선의
+spring - 뛰어오르다,벌떡 일어나다,튀다
+communication - 의사소통,소통
+feature - 내세우다,특징으로 삼다
+deal - 거래,합의,협정
+therefore - 그러므로,따라서,그 결과
+simply - 간단히,단순히,그냥
+cut - 자른 상처,베인 상처,상처
+worldwide - 전 세계적인,전세계적으로,세계적인
+connection - 연결,관계,연관
+impact - 영향,충격,영향을 미치다
+accommodation - 숙박,숙소,거처
+basis - 기초,근거,바탕
+award - 수여하다,주다,수상시키다
+involved - 관련된,참여한,관여한
+extra - 추가,여분,추가 요금
+operation - 작업,운영,수술,작전
+warning - 경고,주의
+vote - 투표,표결,표
+directly - 직접,바로,곧장
+rule - 통치하다,지배하다,관리하다
+authority - 권한,권위,권력
+agent - 대리인,중개인,에이전트
+charge - 요금,청구하다,과금하다
+cool - 식히다,차게 하다,식다
+normal - 정상,보통,평상시
+educational - 교육적인,교육의,교훈적인
+leading - 선도적인,주요한,최고의
+fitness - 체력,건강,컨디션
+alternative - 대안,대체,다른 선택
+responsibility - 책임,의무,책임감
+pass - 지나가다, 건네다, 패스, 통과
+photography - 사진 촬영, 사진술, 사진
+academic - 학문의, 학업의, 학술적인
+expected - 예상된, 기대되는
+grade - 성적, 등급, 학년
+northern - 북부의, 북쪽의
+require - 필요로 하다, 요구하다
+outdoor - 야외의, 실외의
+deep - 깊은, 깊게
+politics - 정치, 정치학
+string - 끈, 줄, 실
+pack - 꾸러미, 팩, 무리
+goods - 상품, 물품
+unless - 만약 ...하지 않는 한, ...하지 않는다면
+except - 제외하고, ~을 제외하면
+southern - 남부의, 남쪽의
+battery - 배터리, 전지, 축전지
+youth - 젊음, 청소년, 청년기
+pressure - 압력, 압박, 압박감
+medium - 중간, 보통, 중간 크기
+throughout - 도처에, 내내, 전역에
+studio - 스튜디오, 작업실, 녹음실
+rent - 임대료, 빌리다, 임차하다
+remote - 외딴, 멀리 떨어진, 원격의
+theory - 이론, 학설, 가설
+surface - 표면, 겉, 외면
+host - 주최자, 사회자, 호스트
+block - 블록, 장애물, 막다
+repair - 수리, 고치다, 수선
+fixed - 고정된, 정해진, 변하지 않는
+wrong - 틀리게, 잘못, 부정확하게
+respect - 존경, 존중
+worth - 가치 있는, ~할 가치가 있는
+campus - 캠퍼스, 교내
+benefit - 이익을 얻다, 도움이 되다, 혜택
+transport - 운송하다, 수송하다, 운반하다
+complex - 복잡한, 난해한
+flow - 흐르다, 흐름
+literature - 문학, 문헌
+setting - 배경, 환경, 설정
+economy - 경제, 경기
+frame - 틀, 액자, 테두리, 구성하다
+musical - 뮤지컬, 음악극
+definition - 정의, 뜻, 설명
+path - 길, 경로, 오솔길
+royal - 왕실의, 왕의, 왕가의
+switch - 바꾸다, 전환하다, 갈아타다
+nation - 국가, 국민
+highly - 매우, 대단히, 강력히
+emergency - 비상사태, 긴급 상황, 응급
+currency - 통화, 화폐
+leather - 가죽, 가죽 재질
+determine - 결정하다, 알아내다, 판단하다
+historical - 역사적인, 역사와 관련된, 역사의
+scientific - 과학적인, 과학적, 과학과 관련된
+particularly - 특히, 특히나, 특별히
+cultural - 문화적, 문화적인, 문화와 관련된
+edge - 가장자리, 끝, 테두리
+balance - 균형, 균형 잡기, 균형을 맞추다
+graduate - 졸업하다, 졸업생
+label - 라벨,표,꼬리표
+waste - 낭비,쓰레기,폐기물
+effort - 노력,수고,애씀
+generally - 일반적으로,대체로,보통
+count - 세다,계산,총수
+religion - 종교,신앙
+claim - 주장하다,청구,주장
+generation - 세대,대(代)
+chemical - 화학물질,화학적인
+nor - 또한~않다,~도 아니다,nor
+diamond - 다이아몬드,금강석
+fuel - 연료
+eastern - 동쪽의,동부의,동쪽에 있는
+limit - 한계,제한,한도
+essential - 필수적인,본질적인,중요한
+covered - 덮인, 덮여 있는, 가려진
+drop - 물방울, 한 방울
+solid - 단단한, 고체의, 견고한
+presentation - 발표, 프레젠테이션
+theme - 주제, 테마
+campaign - 캠페인, 운동, 선거운동
+improvement - 개선, 향상
+spirit - 정신, 기운, 사기
+challenge - 도전, 어려운 과제
+touch - 만지기, 접촉, 손길
+hire - 고용하다, 채용하다
+election - 선거
+branch - 가지, 지점
+magic - 마법, 마술, 신비로운
+smart - 똑똑한, 영리한
+element - 요소, 성분, 원소
+separate - 분리하다, 나누다, 떼어놓다
+define - 정의하다, 뜻을 말하다
+racing - 경주, 레이싱, 경기
+religious - 종교적인, 신앙심이 깊은
+chain - 사슬, 체인, 연쇄
+approximately - 약, 대략, 거의
+comparison - 비교, 대비
+mental - 정신의, 정신적인, 마음의
+damage - 손상, 피해, 손해
+truth - 진실, 사실
+native - 원주민, 원어민, 모국, 토착의
+printing - 인쇄, 프린팅, 인쇄업
+equal - 같다, 동등한, 동일한
+profit - 이익, 수익, 이윤
+determined - 결심한, 단호한
+nuclear - 핵의, 원자력의
+signal - 신호, 표시, 신호하다
+criminal - 범죄의, 범인의
+powerful - 강력한, 영향력 있는
+promote - 홍보하다, 촉진하다
+flag - 깃발, 국기
+iron - 철, 다림질하다, 다리미
+script - 대본, 원고
+prepared - 준비된, 대비한
+mix - 섞다, 혼합
+frequently - 자주, 빈번하게
+measure - 측정하다, 척도
+duty - 의무, 임무
+laboratory - 실험실, 연구실
+lack - 부족, 결핍
+whatever - 어떤, 아무, 무슨
+explore - 탐험하다, 탐색하다
+reality - 현실
+destination - 목적지, 도착지
+intelligence - 지능, 지성
+battle - 전투, 싸움
+tape - 테이프, 띠
+judge - 판사, 판단하다
+remain - 남다, 머무르다, 유지하다
+marriage - 결혼, 결혼 생활
+roll - 굴리다, 구르다, 작은 빵
+translation - 번역
+slightly - 약간, 조금
+assist - 돕다, 보조하다
+rare - 드문,희귀한,드물다
+rise - 상승,오름,증가
+practical - 실용적인,현실적인,실용성 있는
+originally - 원래,처음에,본래
+aim - 목표로 삼다,겨누다,목표
+tip - 팁을 주다,사례를 주다
+secondary - 부차적인,2차적인,보조적인
+import - 수입(품),수입하다,들여오다
+ahead - 앞에,앞으로,미리
+despite - …에도 불구하고,…인데도
+strength - 힘,체력,강점
+proper - 적절한,알맞은,제대로 된
+fear - 두려워하다,무서워하다
+previously - 이전에,전에,예전에
+outdoors - 야외에서,밖에서
+luxury - 사치, 호화
+indeed - 정말, 확실히
+layer - 층, 겹
+slow - 늦추다, 느리게 하다
+spot - 반점, 장소, 점
+relative - 상대적인, 친척, 가족
+identity - 정체성, 신원
+influence - 영향, 영향력, 영향을 미치다
+importance - 중요성, 중요함
+empty - 비우다, 텅 비게 하다
+specifically - 구체적으로, 명확히
+represent - 대표하다, 나타내다
+cream - 크림색의, 연한 베이지
+aware - 알고 있는, 인식하는
+cap - 모자, 뚜껑
+competitive - 경쟁적인, 경쟁심이 강한
+poetry - 시, 시문학
+bell - 종, 벨
+pin - 핀, 압정
+alcohol - 알코올, 술
+sharp - 날카로운, 뾰족한
+export - 수출, 수출하다, 수출품
+occur - 발생하다, 일어나다
+percentage - 퍼센트, 백분율
+immediate - 즉시의, 즉각적인
+spread - 펴다, 퍼지다, 펼치다
+coach - 코치하다, 지도하다
+expand - 확대하다, 팽창하다, 넓히다
+participate - 참여하다, 참가하다
+experienced - 경험이 많은, 숙련된
+totally - 완전히, 전적으로, 아주
+indicate - 나타내다, 가리키다, 표시하다
+prince - 왕자
+soil - 흙, 토양
+wave - 손을 흔들다, (인사로) 흔들다
+cotton - 면, 목화
+border - 국경, 경계
+leisure - 여가, 자유시간
+historic - 역사적인, 유서 깊은
+reflect - 반사하다, 반영하다, 숙고하다
+deliver - 배달하다, 전달하다, 전하다
+wonder - 궁금해하다, 궁금함, 경이
+qualified - 자격을 갖춘, 적격의
+confirm - 확인하다, 확증하다
+warm - 따뜻하게 하다, 데우다
+neither - 둘 다 아니다, 어느 쪽도 아니다, 역시 아니다
+relation - 관계, 관련, 연관
+volunteer - 자원봉사자, 자원봉사하다
+encourage - 격려하다, 용기를 북돋우다, 장려하다
+continuous - 연속적인, 계속되는, 끊임없는
+pan - 팬, 프라이팬
+episode - 에피소드, 회, 편
+candidate - 후보자, 지원자
+hate - 증오, 혐오
+liquid - 액체, 유체
+reservation - 예약, 예약석
+guard - 경비원, 지키다
+properly - 제대로, 적절하게, 올바르게
+illegal - 불법의, 위법의
+keyboard - 키보드, 자판
+suitable - 적합한,알맞은,어울리는
+absolutely - 완전히,전적으로,틀림없이
+push - 밀다,밀어내다,밀치다
+muscle - 근육
+shell - 껍데기,껍질,조개껍데기
+reliable - 믿을 수 있는,신뢰할 수 있는,믿음직한
+doubt - 의심,의문
+unable - 할 수 없는,능력이 없는
+fighting - 싸움,전투,격투
+suit - 어울리다,맞다,적합하다
+shift - 변화,교대근무,이동
+spending - 지출,소비,사용
+effectively - 효과적으로,능률적으로
+treat - 대하다,대우하다,한턱내다
+poverty - 빈곤,가난
+mystery - 수수께끼,불가사의,미스터리
+pull - 당김,끌기,잡아당김
+technique - 기술,기법,방법
+plot - 줄거리,플롯,음모
+possibly - 아마,어쩌면
+typically - 보통,일반적으로,전형적으로
+smooth - 매끄러운,부드러운,순조로운
+mention - 언급,거론,말하기
+scan - 훑어보다,스캔하다,살펴보다
+reaction - 반응,응답
+aged - 나이 든,숙성된,연로한
+successfully - 성공적으로,무사히
+tight - 꽉 끼는,단단한,빡빡한
+contrast - 대조,대비,대조하다
+recommendation - 추천,권고,권장
+organized - 정리된, 조직적인
+seed - 씨앗, 종자
+eventually - 결국, 마침내
+conclusion - 결론
+valuable - 가치 있는, 귀중한
+forever - 영원히, 항상
+captain - 선장, 주장, 대장
+heating - 난방, 난방장치
+wing - 날개
+commit - 약속하다, 저지르다, 전념하다
+tiny - 아주 작은, 미세한
+tube - 관, 튜브, 튜브형 용기
+proud - 자랑스러운, 뿌듯한
+giant - 거대한, 거인
+alarm - 경보, 알람
+worst - 가장 나쁘게, 최악으로
+garage - 차고, 자동차 정비소
+pleasure - 기쁨, 즐거움
+prayer - 기도, 기원
+appointment - 약속, 예약, 진료 예약
+hurricane - 허리케인, 극심한 폭풍
+producer - 제작자, 프로듀서
+apart - 떨어져, 따로
+mad - 화난, 성난
+strongly - 강하게, 강력히
+horror - 공포, 끔찍함
+familiar - 익숙한, 친숙한
+till - 까지, ~할 때까지
+sand - 모래
+mainly - 주로, 대개
+substance - 물질, 재료
+pipe - 파이프, 관
+lay - 놓다, 두다, 눕히다
+donate - 기부하다, 기증하다
+prove - 증명하다, 입증하다
+exhibition - 전시회, 전람회
+necessarily - 반드시, 꼭
+trend - 경향, 추세, 유행
+obviously - 분명히, 명백히
+worse - 더 나쁜, 악화된
+escape - 탈출하다, 도망치다, 탈출, 도피
+obvious - 분명한, 명백한, 명료한
+folk - 사람들, 민속, 민간
+arrival - 도착, 도래
+princess - 공주, 왕녀
+mall - 쇼핑몰,몰,쇼핑센터
+yard - 마당,뜰,앞마당
+murder - 살인,살해
+pour - 붓다,따르다,쏟다
+dust - 먼지,분진
+seriously - 진지하게,심각하게
+atmosphere - 대기,분위기
+kiss - 키스하다,뽀뽀하다,입맞춤
+experiment - 실험하다,시도하다,시험하다
+assignment - 과제,숙제,임무
+glad - 기쁜,반가운,즐거운
+receipt - 영수증
+ghost - 유령,혼령
+champion - 우승자,챔피언,옹호자
+personally - 개인적으로,직접
+plenty - 충분, 풍부
+throat - 목, 목구멍
+ignore - 무시하다, 외면하다
+toe - 발가락
+whenever - 언제든지, ~할 때마다
+fairly - 꽤, 어느 정도
+enemy - 적, 적군
+repeat - 반복, 되풀이
+drum - 북, 드럼
+flood - 홍수, 범람
+announcement - 발표, 공지
+appreciate - 감사하다, 고마워하다
+clause - 절, 조항
+indoor - 실내의, 실내
+regularly - 규칙적으로, 정기적으로
+tend - 경향이 있다, 보통 ~하다
+hunt - 사냥하다, 찾다
+complaint - 불만, 불평, 항의
+locate - 찾다, 위치를 알아내다
+chest - 가슴, 상자, 흉부
+passion - 열정, 강한 흥미
+sight - 시력, 광경
+worry - 걱정, 우려
+leaf - 잎, 잎사귀
+combine - 합치다, 결합하다, 섞다
+romantic - 낭만적인, 로맨틱한
+examine - 조사하다, 검사하다, 살펴보다
+rugby - 럭비
+kick - 차다, 차기
+unlike - …와 달리, …와 다르게
+pot - 냄비, 솥, 단지
+achievement - 성취, 업적, 달성
+convenient - 편리한, 편한, 간편한
+silent - 조용한, 침묵의, 무언의
+childhood - 어린 시절, 유년기
+talent - 재능, 소질
+shoot - 쏘다, 발사하다, 슛하다
+robot - 로봇, 자동기계
+powder - 가루, 분말
+entrance - 입구, 출입구, 입장
+attitude - 태도, 자세
+engaged - 바쁜, 몰두한, 참여한
+difficulty - 어려움, 곤란
+container - 용기, 통, 그릇
+departure - 출발, 떠남
+belief - 믿음, 신념, 확신
+killing - 살해, 살인, 죽임
+attraction - 매력, 끌림, 명소
+ban - 금지하다, 금지, 금지령
+odd - 이상한, 특이한, 홀수의
+mood - 기분, 분위기, 감정 상태
+occasion - 경우, 행사, 특별한 때
+victim - 희생자, 피해자
+photographer - 사진작가, 사진사, 촬영기사
+coal - 석탄, 연료
+pleasant - 기분 좋은, 유쾌한, 쾌적한
+announce - 발표하다, 알리다, 공표하다
+rough - 거친, 울퉁불퉁한, 힘든
+shelf - 선반, 선반판
+decade - 십 년, 10년
+honest - 정직한, 솔직한
+hang - 걸다, 매달다, 걸쳐두다
+retired - 은퇴한, 퇴직한
+stadium - 경기장, 스타디움
+translate - 번역하다, 옮기다
+costume - 의상, 복장, 코스튬
+perfectly - 완벽하게, 완전히
+tin - 주석, 깡통
+portrait - 초상화, 인물화
+equally - 똑같이, 동일하게, 같게
+guilty - 죄책감 있는, 유죄의
+naturally - 자연스럽게, 저절로
+tail - 꼬리, 끝부분
+violent - 폭력적인, 난폭한, 격렬한
+underwear - 속옷, 언더웨어
+cottage - 오두막, 시골집, 작은 집
+drunk - 술에 취한, 취한
+documentary - 다큐멘터리, 사실 영화
+ceiling - 천장, 실내 천장
+afford - 여유가 있다, ~할 형편이 되다, 감당하다
+quit - 그만두다, 중단하다, 그만하다
+highlight - 강조하다, 돋보이게 하다, 하이라이트, 가장 중요한 부분
+spoken - 구두의, 말로 하는
+grain - 곡물, 낟알, 곡식
+breath - 숨, 호흡
+similarly - 비슷하게, 마찬가지로
+coin - 동전, 주화
+bomb - 폭탄, 폭발물, 폭격하다
+investigate - 조사하다, 수사하다
+repeated - 반복되는, 되풀이되는
+tongue - 혀
+invest - 투자하다
+cheat - 속이다, 부정행위하다, 사기꾼
+celebration - 축하, 축하 행사
+viewer - 시청자, 관람자
+cloth - 천
+weapon - 무기
+fold - 접다
+qualify - 자격을 얻다, 자격이 있다
+diagram - 도표, 도식
+attach - 붙이다, 첨부하다
+bend - 구부리다, 굽히다, 굽이
+unemployment - 실업
+profession - 직업, 전문직
+friendship - 우정
+frozen - 얼어붙은, 얼린, 멈춘
+ceremony - 의식, 행사
+nail - 못, 손톱
+mixture - 혼합물, 섞은 것
+impressive - 인상적인, 놀라운
+poem - 시, 시가
+hardly - 거의 ~않다, 거의 ~없다
+bubble - 거품, 방울, 비눗방울
+admit - 인정하다, 시인하다
+fancy - 원하다, 좋아하다, 고급의, 화려한
+relate - 관련시키다, 공감하다
+swim - 수영, 헤엄
+suffer - 겪다, 고통받다
+confused - 혼란스러운, 헷갈리는
+bee - 벌, 꿀벌
+bride - 신부
+surely - 확실히, 틀림없이
+pray - 기도하다, 빌다
+injured - 다친, 부상당한
+unlikely - 있음직하지 않은, 가능성이 낮은
+rarely - 드물게, 거의 안
+advise - 충고하다, 조언하다
+survive - 살아남다, 견디어 내다
+protest - 항의, 시위
+trick - 속임수, 요령
+dirt - 흙, 먼지
+heavily - 심하게, 많이
+sink - 가라앉다, 빠지다
+meanwhile - 그동안, 한편
+innocent - 결백한, 무죄의
+intention - 의도, 목적
+happiness - 행복, 기쁨
+impression - 인상, 느낌
+calm - 차분한, 진정시키다, 고요함
+lip - 입술
+gather - 모으다, 모이다
+indirect - 간접적인, 우회적인
+wool - 양모, 울
+arrest - 체포하다, 체포
+attract - 끌다, 끌어당기다
+lonely - 외로운
+confident - 자신감 있는, 확신하는
+ought - 해야 한다, 마땅하다
+ugly - 못생긴, 보기 흉한
+priest - 사제, 신부
+queue - 줄, 대기열, 줄서기
+sculpture - 조각, 조각상
+punishment - 처벌, 벌, 징계
+prediction - 예측, 예언, 예상
+mess - 엉망, 난장판, 지저분함
+sudden - 갑작스러운, 느닷없는
+rope - 밧줄, 로프, 줄
+gentle - 부드러운, 온화한, 상냥한
+headline - 헤드라인, 제목
+narrative - 이야기, 서술, 내러티브
+consist - 이루어지다, 구성되다, ~로 이루어지다
+shake - 흔들기, 흔들림, 흔들다
+silly - 어리석은, 바보같은, 우스꽝스러운
+mild - 순한, 온화한, 약한
+fur - 털, 모피
+fence - 울타리, 펜스
+breathing - 호흡, 숨쉬기
+divide - 나누다, 분할하다
+tent - 텐트, 천막
+qualification - 자격, 자격증, 조건
+consequence - 결과, 영향
+earthquake - 지진
+poet - 시인
+organizer - 주최자, 조직자, 정리 도구
+reject - 거절하다, 거부하다, 받아들이지 않다
+peaceful - 평화로운, 고요한
+conclude - 결론짓다, 끝내다
+talented - 재능 있는, 능력 있는, 재주 있는
+horrible - 끔찍한, 형편없는
+dressed - 옷을 입은, 차려입은
+intend - 의도하다, ~하려고 하다, 계획하다
+bite - 물다, 물기, 물린 자국
+mud - 진흙, 진창
+grateful - 감사하는, 고마워하는
+shine - 빛나다, 반짝이다
+explosion - 폭발, 폭발음
+concentrate - 집중하다, 전념하다
+keen - 열망하는, 관심이 많은, 열성적인
+needle - 바늘, 주사바늘
+generous - 관대한, 너그러운, 후한
+climb - 등반, 오르기
+fascinating - 매혹적인, 흥미로운
+educated - 교육받은, 학식 있는, 배운
+pale - 창백한, 옅은
+stranger - 낯선 사람, 모르는 사람
+painful - 아픈, 고통스러운, 괴로운
+remind - 상기시키다, 떠올려 주다, 생각나게 하다
+annoying - 성가신, 짜증나는, 귀찮은
+upset - 속상한, 화난, 걱정하는
+helicopter - 헬리콥터, 회전익 항공기
+freeze - 얼다, 얼리다, 냉동하다
+unnecessary - 불필요한, 필요 없는, 쓸데없는
+disappointed - 실망한, 낙담한
+excitement - 흥분, 설렘, 기대감
+sail - 항해, 돛, 항해하다
+brave - 용감한, 대담한, 용기 있는
+favour - 부탁, 호의, 부탁을 들어주다
+knock - 노크하다, 두드리다
+ours - 우리 것, 우리 거
+flour - 밀가루, 가루
+gentleman - 신사, 예의 바른 남자
+prisoner - 죄수, 수감자
+bother - 괴롭히다, 성가시게 하다, 신경 쓰이게 하다
+poison - 독, 독약, 독살하다
+countryside - 시골, 전원, 농촌
+incredibly - 굉장히, 믿을 수 없을 정도로, 매우
+similarity - 유사성, 닮음
+ingredient - 재료, 성분
+curtain - 커튼, 장막
+expedition - 원정, 탐험, 탐사
+sailor - 선원, 뱃사람
+statue - 조각상, 동상
+quotation - 인용문, 인용구
+relaxing - 편안한, 휴식을 주는
+emotion - 감정, 정서
+educate - 가르치다, 교육하다
+glove - 장갑, 손장갑
+slice - 조각, 얇게 썬 조각, 썰다
+relaxed - 편안한, 느긋한
+unfair - 불공평한, 부당한
+fry - 튀기다, 프라이하다
+servant - 하인, 시중드는 사람, 가정부
+clue - 단서, 실마리, 힌트
+shy - 수줍은, 부끄러워하는, 내성적인
+cruel - 잔인한, 잔혹한, 무자비한
+warn - 경고하다, 주의를 주다
+convince - 설득하다, 납득시키다
+alcoholic - 알코올성, 알코올 중독의
+breathe - 호흡하다, 숨을 쉬다
+coloured - 색깔 있는, 채색된, 컬러의
+bake - 굽다, 오븐에 굽다
+symptom - 증상, 징후
+unemployed - 실업자, 실직한
+definite - 확실한, 명확한
+immigrant - 이민자, 이주민
+neighbourhood - 동네, 이웃, 주변
+weigh - 무게를 재다, 달다
+hurry - 서두르다, 서두름, 급함
+retire - 은퇴하다, 퇴직하다
+sensible - 분별 있는, 합리적인, 현명한
+revise - 수정하다, 고치다, 검토하다
+backwards - 거꾸로, 뒤로
+competitor - 경쟁자, 경쟁 업체
+analyse - 분석하다, 분석
+ambitious - 야심 있는, 포부가 큰
+pretend - 가장하다, 척하다
+shiny - 반짝이는, 빛나는
+spicy - 매운, 향신료가 강한
+consume - 소비하다, 섭취하다
+amazed - 놀란, 감탄한
+uncomfortable - 불편한, 거북한
+bury - 묻다, 장사지내다
+entertain - 즐겁게 하다, 접대하다
+supporter - 지지자, 후원자, 팬
+ambition - 야망, 포부
+apologize - 사과하다, 미안하다고 말하다
+politician - 정치인, 정치가
+disadvantage - 단점, 불리함
+indoors - 실내에, 안에서
+disappointing - 실망스러운
+statistic - 통계, 통계치
+imaginary - 상상의, 가상의
+fashionable - 유행하는, 멋있는
+admire - 감탄하다, 존경하다
+summarize - 요약하다, 간단히 말하다
+theirs - 그들의 것
+decorate - 장식하다, 꾸미다
+dislike - 싫어하다, 좋아하지 않다
+punish - 처벌하다, 벌주다
+persuade - 설득하다, 납득시키다
+tyre - 타이어, 고무 타이어
+explode - 폭발하다, 터지다
+unpleasant - 불쾌한, 불편한
+cheerful - 쾌활한, 명랑한
+embarrassing - 당황스러운, 난처한
+annoyed - 짜증난, 화난, 성가신
+confuse - 혼란스럽게 하다, 혼동시키다, 헷갈리게 하다
+frightened - 겁먹은, 무서워하는, 놀란
+embarrassed - 당황한, 창피한, 쑥스러운
+frightening - 무서운, 겁나는, 두렵게 하는
+annoy - 짜증나게 하다, 성가시게 하다, 화나게 하다
+poisonous - 유독한, 독이 있는, 독성의
+careless - 부주의한, 조심성 없는, 소홀한
+injure - 다치게 하다, 상처를 입히다, 해치다
+fasten - 잠그다, 고정시키다, 매다
+frighten - 겁나게 하다, 무섭게 하다, 놀라게 하다
+bank - 둑, 제방, 강둑
+close - 가깝게, 가까이, 근처에
+content - 내용, 콘텐츠
+kind - 친절한, 상냥한, 친근한
+lead - 납
+lie - 거짓말하다, 거짓말
+like - 좋아함, 호감
+live - 생방송의, 실황의, 라이브
+mine - 광산, 탄광
+old-fashioned - 구식의, 옛날식
+plus - 더하기, 하나 더
+race - 인종
+ring - 반지
+row - 줄, 열
+set - 놓다, 두다
+set - 세트, 한 벌
+stick - 붙이다, 찌르다
+stick - 막대기, 나뭇가지
+used - 익숙한, 익숙해진
+used - 익숙한, 익숙해진
+free - 풀어주다, 해방하다, 자유롭게 하다
+but - 제외하고, 빼고
+time - 시간을 정하다, 때를 정하다, 타이밍을 맞추다
+price - 가격을 정하다, 값을 매기다, 가격을 표시하다
+date - 데이트하다, 사귀다, 만나 사귀다
+back - 지지하다, 후원하다, 지원하다
+make - 브랜드, 제조사, 메이커
+high - 정점, 최고치, 쾌감
+very - 매우, 아주, 바로, 정확히
+privacy - 사생활, 프라이버시, 개인정보
+map - 표시하다, 지도화하다, 계획하다
+way - 훨씬, 월등히
+line - 줄지어 세우다, 줄을 만들다, 늘어서게 하다
+national - 국민, 시민, 내국인
+address - 말하다, 글로 쓰다, 연설하다
+subject - 영향받기 쉬운, 대상인, ~에 따라
+even - 평평한, 고른, 같은
+being - 존재, 생명체
+file - 정리하다, 보관하다, 철하다
+project - 계획하다, 예측하다, 추정하다
+found - 설립하다, 창립하다
+house - 수용하다, 보관하다, 거주시키다
+county - 카운티, 군
+power - 전원을 공급하다, 작동시키다
+following - 후에, 다음의
+current - 흐름, 전류, 해류
+rate - 평가하다, 등급을 매기다, 판단하다
+account - 설명하다, 원인이 되다
+level - 평평하게 하다, 고르게 하다, 평준화하다
+title - 제목, 명칭, 칭호
+insurance - 보험
+low - 저점, 저조, 최저치
+value - 중요하게 생각하다, 소중히 여기다, 가치 있게 여기다
+print - 인쇄물, 인화본, 프린트
+process - 처리하다, 가공하다, 진행하다
+stock - 재고, 비축, 상품
+credit - 믿다, 인정하다, 돌리다
+estate - 부동산, 토지, 재산
+select - 선택하다, 고르다, 선발하다
+register - 등록하다, 기록하다, 등록부, 명부
+model - 모범을 보이다, 본보기로 삼다, 시범을 보이다
+feedback - 피드백, 반응, 의견
+additional - 추가의, 여분의, 부가적인
+latest - 최신, 최신 소식, 최신 정보
+status - 지위, 상태
+issue - 발행하다, 발표하다, 지급하다
+range - 걸치다, 포함하다, 다양하다
+picture - 묘사하다, 상상하다, 그리다
+professional - 전문가, 프로
+yet - 그러나, 그럼에도(불구하고)
+committee - 위원회, 위원단
+delivery - 배달, 전달
+term - 부르다, 명명하다, 칭하다
+try - 시도, 노력
+cell - 감방, 세포
+self - 자아, 자신
+council - 의회, 위원회
+track - 추적하다, 기록하다, 쫓다
+edition - 판, 호
+association - 협회,연관,연합
+display - 전시,표시,화면
+limited - 제한된,한정된
+means - 수단,방법,재력
+official - 공무원,관계자
+district - 구역,지구,지역
+document - 기록하다,문서화하다
+material - 물질적인,물리적인
+bill - 청구하다,계산서를 보내다
+via - 통해,경유하여
+finance - 재정,자금,자금을 조달하다
+edit - 편집하다,고치다
+function - 작동하다,기능하다
+submit - 제출하다
+amount - 달하다,총계가 되다
+feel - 느낌, 감촉, 감정
+construction - 건설, 공사
+protection - 보호, 방어, 보호장치
+loan - 대출, 융자, 빌린 돈
+position - 두다, 배치하다, 위치시키다
+step - 발을 내딛다, 한 걸음 물러나다, 들어오다
+annual - 연례의, 매년의
+corporate - 기업의, 회사의, 법인의
+purchase - 구매, 구입, 매입
+figure - 생각해내다, 알아내다, 계산하다
+speed - 속도를 내다, 과속하다
+discount - 할인하다, 깎아주다, 가격을 낮추다
+stuff - 채우다, 쑤셔넣다, 집어넣다
+agency - 기관, 대리점, 자율성
+income - 수입, 소득, 수익
+overall - 전반적인, 전체적인, 전반적으로
+commission - 수수료, 위원회, 의뢰하다
+package - 포장하다, 꾸러미
+regional - 지역의, 지방의
+administration - 행정, 관리
+bar - 막다, 금지하다
+institute - 연구소, 기관
+screen - 검사하다, 심사하다
+selection - 선택, 고르기
+volume - 부피, 음량
+executive - 임원, 경영의, 경영진
+lower - 내리다, 낮추다
+bush - 관목, 덤불
+military - 군대, 군사적, 군사
+leave - 휴가, 휴직
+cable - 케이블, 굵은 전선
+division - 나누기, 분배, 부서, 구분
+object - 반대하다, 이의 제기하다
+appropriate - 적절한, 알맞은
+sample - 시식하다, 샘플링하다, 시험해보다
+investment - 투자, 출자
+flash - 섬광, 번쩍임, 번쩍이다, 깜박이다
+structure - 구조화하다, 체계화하다, 조직하다
+fund - 기금, 자금, 지원하다
+contract - 계약, 계약서, 계약하다
+multiple - 여러, 복수의, 다수의
+distribution - 분배, 배포, 분포
+industrial - 산업의, 공업의, 산업용
+potential - 가능한, 잠재적인, 잠재력, 가능성
+associated - 관련된, 연관된, 제휴한
+cancer - 암
+schedule - 일정, 스케줄
+approach - 접근(방법), 접근하다, 다가가다
+hold - 쥐기, 잡기, 보유
+unique - 독특한, 유일한, 특이한
+survey - 설문조사하다, 조사하다
+feed - 사료, 먹이
+secure - 안전하게 하다, 확보하다, 안전한
+round - 라운드, 차례, 한 단계
+master - 달인, 숙련자, 숙달하다
+transfer - 옮기다, 전송하다, 이동
+ship - 배송하다, 발송하다, 배로 보내다
+classic - 고전적인, 클래식한, 명작
+command - 명령, 지시, 명령하다, 지휘하다
+assessment - 평가, 검사
+ensure - 확실히 하다, 보장하다, 확인하다
+thus - 이렇게, 따라서, 그러므로
+budget - 예산, 생활비 계획
+maximum - 최대, 최고
+forward - 앞으로 향한, 전진하는
+significant - 중요한, 상당한, 의미 있는
+housing - 주택, 주거
+senior - 연장자, 상급의
+grand - 호화로운, 웅장한
+trial - 시험, 재판, 실험
+entire - 전체의, 전부의
+positive - 긍정적인 면, 장점
+publication - 출판물, 간행물, 발행물
+trust - 신뢰, 믿다, 믿음
+session - 회기, 세션, 수업
+academic - 학문적인, 학업의, 교수의, 학자
+grade - 채점하다, 등급을 매기다
+panel - 판, 패널, 위원회
+otherwise - 그렇지 않으면, 다르게, 다른 방법으로
+mission - 임무, 사명, 미션
+sense - 감지하다, 느끼다, 알아차리다
+stage - 무대에 올리다, 조직하다, 개최하다
+internal - 내부의, 내적인
+detailed - 자세한, 세부적인
+target - 표적으로 삼다, 겨냥하다, 목표로 하다
+debt - 빚, 부채
+medium - 중간, 매체, 수단
+core - 핵심, 중심, 코어
+fee - 요금, 수수료, 비용
+virtual - 가상(의), 사실상의, 온라인
+external - 외부의, 외적인
+aid - 도움, 지원, 원조
+minimum - 최소, 최저
+visual - 시각의, 시각적인
+host - 주최하다, 개최하다, 진행하다
+civil - 예의 바른, 시민의, 민간의
+steel - 강철, 철강
+wrong - 잘못, 오류, 부정
+sector - 부문, 분야, 영역
+capacity - 용량, 수용력, 능력
+fully - 완전히, 전적으로
+unknown - 알려지지 않은, 미지의
+trip - 넘어지다, 발이 걸리다
+worth - 가치, 값어치
+progress - 진전되다, 진보하다, 발전하다
+funding - 자금, 재정 지원
+lord - 영주, 군주, 주님
+grant - 주다, 승인하다, 허가하다, 보조금
+beyond - 저편으로, 넘어서, 이상
+former - 예전의, 전의, 옛
+zone - 구역, 지역, 지대
+complex - 단지, 복합단지, 복합건물
+scale - 눈금, 척도, 규모
+stand - 가판대, 매대, 판매대
+critical - 중요한, 비판적인
+chief - 주요한,최고의,주된
+detail - 자세히 설명하다,상세히 말하다
+switch - 스위치,전환기
+relevant - 관련된,적절한
+justice - 정의,공정
+demand - 요구, 수요
+advance - 진전, 선금, 전진
+firm - 회사, 기업
+species - 종, 종류
+resort - 휴양지, 최후의 수단
+facility - 시설, 설비
+minister - 장관
+monitor - 모니터, 감시하다, 관찰하다
+vision - 시력, 비전
+patient - 참을성 있는, 인내심 있는
+actual - 실제의, 진짜의
+satellite - 위성
+root - 뿌리
+shot - 사격, 한 잔
+initial - 최초의, 초기의
+league - 연맹, 리그, 동맹
+chair - 의장하다, 주재하다
+phase - 단계, 국면
+motor - 모터, 엔진, 전동기
+install - 설치하다, 깔다
+mass - 대량, 군중, 질량
+breast - 가슴, 유방, 가슴살
+surgery - 수술, 외과
+component - 부품, 요소, 구성요소
+enable - 가능하게 하다, 활성화하다, ~할 수 있게 하다
+guarantee - 보장하다, 확약하다, 보증
+fuel - 연료를 공급하다, 부추기다, 자극하다
+freedom - 자유, 자유권
+stream - 개울, 시내, 흐름
+pick - 선택, 고름
+hearing - 청력, 청각, 심리, 청문회
+therapy - 치료, 요법, 상담
+upper - 위쪽의, 상부의, 윗
+prime - 최고의, 주된, 주요
+urban - 도시의, 도시적인
+load - 짐, 적재량, 싣다, 적재하다
+finding - 발견, 연구 결과, 소견
+challenge - 도전하다, 이의를 제기하다, 도전
+intended - 의도된, 의도한, 예정된
+hire - 고용, 임대, 대여
+mount - 오르다, 늘다, 장착하다
+rank - 지위, 순위, 등급, 순위를 매기다
+procedure - 절차, 방법, 순서
+leadership - 리더십, 지도력
+faith - 믿음, 신앙, 신뢰
+chain - 사슬로 묶다,연결하다
+domestic - 가정의,국내의
+reach - 손이 닿는 거리,도달 범위
+sequence - 연속,순서
+inch - 인치
+opening - 시작,공석,기회
+reserve - 비축,예약하다,따로 남겨두다
+produce - 농산물,생산물
+failure - 실패,고장
+approval - 승인,찬성
+draft - 초안,작성하다
+chart - 도표로 나타내다,차트로 그리다
+equal - 동등한 사람,대등한 상대
+matching - 어울리는,같은
+disc - 원반,디스크
+sponsor - 후원하다, 후원자
+cast - 던지다, 출연진, 배역을 정하다
+soul - 영혼, 정신
+maintain - 유지하다, 관리하다
+priority - 우선순위, 우선 사항
+brief - 짧은, 간단한
+fix - 수리, 해결책
+handle - 다루다, 손잡이
+associate - 연관시키다, 연상하다
+gain - 얻다, 증가, 이득
+depth - 깊이, 심도
+concept - 개념, 구상
+origin - 기원, 출처
+battle - 싸우다, 전투, 싸움
+wire - 전선, 철사
+rural - 농촌의, 시골의
+obtain - 얻다, 획득하다, 얻어내다
+negative - 부정, 음성
+proposal - 제안, 제의, 제안서
+conduct - 실시하다, 수행하다, 행동
+representative - 대표자, 전형적인, 대표적인
+frequency - 빈도, 빈번함
+minor - 사소한, 경미한
+extreme - 극단, 극한, 극심한
+creation - 창조, 창작, 제작
+chairman - 의장, 회장
+violence - 폭력
+permanent - 영구적인, 상설의
+seat - 앉히다, 좌석에 앉히다
+philosophy - 철학, 사상
+regulation - 규정, 규제, 규칙
+reduction - 감소, 축소
+junior - 하급의, 주니어
+whom - 누구를, 누구에게
+presence - 존재, 출석, 참석
+majority - 대다수, 과반수, 다수
+scheme - 계획, 제도, 안
+combination - 조합, 결합, 혼합
+comfort - 편안함, 위로, 안락
+appeal - 호소, 매력, 항소
+beat - 박자, 비트, 리듬
+household - 가정, 가구
+arms - 무기, 병기
+contemporary - 현대의, 동시대의
+spot - 발견하다, 알아차리다, 찾아내다
+reasonable - 합리적인, 타당한, 적당한
+relief - 안도, 완화, 해소
+permit - 허용하다, 허가증, 허락하다
+proof - 증거, 증명
+instance - 예, 사례, 경우
+ideal - 이상, 이상적인
+evil - 악, 사악한, 악한
+shape - 형성하다, 모양짓다, 형태
+concerned - 걱정하는, 관심 있는, 염려하는
+mixed - 섞인, 혼합된, 뒤섞인
+preparation - 준비, 대비
+attempt - 시도, 시도하다
+accurate - 정확한, 정밀한
+raw - 날것의, 가공되지 않은, 생
+establish - 설립하다, 세우다, 확립하다
+extent - 정도,범위
+aircraft - 항공기,비행기
+conflict - 갈등,충돌,충돌하다
+concern - 우려,걱정,관심
+trouble - 괴롭히다,곤란을 주다,문제
+spread - 확산,번짐,전파
+specialist - 전문가,전문가의,전문적인
+investigation - 조사,수사
+institution - 기관,단체,시설
+seek - 찾다,구하다,추구하다
+agenda - 의제,안건,일정
+psychology - 심리학,심리
+wildlife - 야생동물,자연생물
+plain - 단순한,평범한,밋밋한
+launch - 출시하다, 시작하다, 발사하다
+holy - 신성한, 성스러운, 거룩한
+bond - 유대, 결속, 결합
+requirement - 요구사항, 필요조건, 필수요건
+border - 접경하다, 경계를 이루다, 인접하다
+debate - 토론, 논쟁, 토의
+efficient - 효율적인, 능률적인
+commitment - 약속, 헌신, 전념
+constant - 끊임없는, 지속적인, 일정한
+pure - 순수한, 깨끗한, 혼합되지 않은
+hell - 지옥, 고통스러운 상황
+assume - 추정하다, 가정하다, 생각하다
+confidence - 자신감, 신뢰
+consistent - 일관된, 한결같은, 지속적인
+objective - 목표, 목적, 객관적인
+crew - 승무원, 제작진, 팀
+genre - 장르
+slide - 미끄러지다,미끄러짐
+enhance - 향상시키다,강화하다,높이다
+contribute - 기여하다,기부하다,보태다
+tank - 전차,저장탱크,탱크
+estimate - 추정하다,어림잡다,견적,추정
+cancel - 취소하다,중단하다
+delay - 지연시키다,늦추다,지연
+initiative - 주도성,진취성,주도권
+examination - 시험,검사,검진
+modify - 수정하다,변경하다,조정하다
+truly - 진정으로,정말로,참으로
+universe - 우주
+perspective - 관점,시각,견해
+consideration - 고려,숙고,배려
+broad - 넓은, 폭넓은, 광범위한
+labour - 노동, 노동력, 근로
+saving - 저축, 저금, 절약
+vary - 다르다, 변하다, 달라지다
+contest - 대회, 경쟁, 경쟁하다, 이의를 제기하다
+sum - 합계, 총액, 합하다
+significantly - 상당히, 크게, 현저히
+temporary - 일시적인, 임시의, 잠정적인
+contribution - 기여, 기부, 공헌
+measurement - 측정, 치수, 측정값
+solar - 태양의, 태양열의, 태양 에너지의
+catch - 잡기, 캐치, 포착
+transition - 전환, 이행, 변화
+split - 나누다, 쪼개다, 분열, 갈라짐
+heaven - 천국, 하늘나라, 큰 행복
+pregnant - 임신한, 임신의, 임신 중인
+spiritual - 영적인, 정신적인, 종교적인
+hunting - 사냥, 사냥하기, 추적
+shift - 옮기다, 이동시키다, 바꾸다
+flexible - 유연한, 융통성 있는, 탄력 있는
+numerous - 수많은, 다수의, 많은
+relatively - 상대적으로, 비교적
+crisis - 위기, 위급 상황, 긴급 사태
+massive - 거대한, 대규모의, 엄청난
+revolution - 혁명, 대변혁, 변혁
+landscape - 풍경, 경치, 지형
+rapid - 빠른, 급속한, 신속한
+sensitive - 민감한, 예민한, 감수성이 예민한
+calculate - 계산하다, 산정하다, 계산해서 알아내다
+broadcast - 방송하다, 송출하다, 방송
+anniversary - 기념일,주년
+resident - 거주자,주민,거주하는
+plot - 음모를 꾸미다,줄거리를 구성하다,계획하다
+regard - 여기다,간주하다,존경,관심
+strike - 치다,파업하다,타격
+narrow - 좁히다,좁아지다
+threat - 위협,협박,위험 요소
+willing - 기꺼이 하는,기꺼운,의향 있는
+operate - 작동하다,운영하다,수술하다
+stable - 안정된,견고한,안정적
+severe - 심각한,심한,엄한
+generate - 생성하다,만들어내다,발생시키다
+capture - 붙잡다,포착하다,기록하다
+desire - 욕구,열망,바라다
+rubber - 고무, 고무 재질
+inner - 내부의, 안쪽의, 내면의
+tone - 어조, 톤, 말투
+alarm - 놀라게 하다, 경보를 울리다, 불안하게 하다
+angle - 각도, 관점
+worst - 최악, 가장 나쁜 것
+convert - 바꾸다, 전환하다, 변환하다
+principle - 원칙, 원리
+gang - 갱단, 무리
+fellow - 동료의, 동료인
+blind - 눈먼, 시각장애인
+capable - 능력이 있는, 유능한
+victory - 승리, 승전
+joy - 기쁨, 즐거움
+parliament - 의회, 국회
+citizen - 시민, 국민
+absolute - 절대적인, 완전한
+concentration - 집중, 집중력
+evaluate - 평가하다, 판단하다
+tropical - 열대의, 열대성
+bet - 내기, 걸다, 장담하다
+existence - 존재, 실재
+apparently - 보아하니, 겉보기에는
+surrounding - 주변의, 둘러싼
+popularity - 인기
+desert - 버리다, 떠나다, 탈영하다
+worse - 더 나쁜 상황, 악화
+fundamental - 근본적인, 기본적인
+somewhat - 다소, 약간, 어느 정도
+emphasis - 강조, 중점
+aspect - 측면, 양상, 면
+crash - 충돌,사고,추락
+shadow - 그림자,음영
+infection - 감염,감염증
+expense - 비용,지출,경비
+extend - 늘리다,연장하다,확장하다
+entirely - 완전히,전적으로
+rescue - 구조하다,구출하다,구조
+closely - 자세히,면밀히,주의깊게
+shooting - 사격,총격,촬영
+elsewhere - 다른 곳에,다른 장소로
+conservative - 보수적인,전통적인,보수주의자
+shock - 충격,놀람,쇼크
+demonstrate - 보여주다,입증하다,설명하다
+rush - 서두르다,급히 가다,쇄도,급함
+whereas - 반면에,~인 반면
+acceptable - 허용되는, 용인되는
+satisfied - 만족한, 만족스러운
+sentence - 형을 선고하다, 판결을 내리다
+wealth - 부, 재산
+venue - 장소, 행사장, 공연장
+vital - 필수적인, 매우 중요한
+obligation - 의무, 책임
+insight - 통찰력, 통찰
+outcome - 결과, 성과
+armed - 무장한, 무기를 가진
+partly - 부분적으로, 어느 정도
+hunt - 사냥, 수색
+moral - 도덕적인, 윤리적인, 교훈
+burn - 화상, 화상 상처
+tough - 단단한, 힘든, 튼튼한
+incident - 사건,사고,일
+decrease - 줄다,감소하다,감소
+minority - 소수,소수집단
+defence - 방어,수비,옹호
+wise - 현명한,분별있는
+vitamin - 비타민,영양소
+widely - 널리,광범위하게,많이
+emotional - 감정적인,정서적인
+fault - 잘못,결함,탓
+silk - 비단,실크
+hurt - 상처,아픔,고통
+slip - 미끄러지다,슬쩍 넣다,몰래 넣다
+witness - 목격자,증인,목격하다
+assess - 평가하다,판단하다
+loose - 풀린,헐거운,느슨한
+increasingly - 점점, 점차
+routine - 일상적인, 정기적인, 틀에 박힌
+basically - 기본적으로, 본질적으로
+pace - 속도, 페이스
+wage - 임금, 급여
+observation - 관찰, 관측, 소견
+opposition - 반대, 저항
+recall - 기억하다, 상기하다
+rapidly - 급속히, 빠르게
+vast - 거대한, 광대한, 방대한
+outline - 개요, 윤곽, 개략적으로 설명하다
+wrap - 싸다, 감싸다, 포장하다
+licence - 면허, 허가증, 인가
+discipline - 훈련, 규율, 절제
+commonly - 흔히, 일반적으로, 보통
+inform - 알리다, 통지하다, 알려 주다
+cry - 울다, 외침
+largely - 대부분, 주로, 크게
+stretch - 늘이다, 펴다, 뻗다, 구간
+furthermore - 게다가, 더욱이, 또한
+decline - 거절하다, 감소하다, 쇠퇴
+adopt - 입양하다, 채택하다, 받아들이다
+outer - 바깥의, 외부의, 바깥쪽의
+crop - 농작물, 수확물, 작물
+reputation - 평판, 명성
+curve - 곡선, 구부러짐, 굽다
+passage - 구절, 통로, Passage
+logical - 논리적인, 합리적인
+criticism - 비판, 비난, 평론
+initially - 처음에, 초기에는, 처음에는
+pointed - 뾰족한, 날카로운
+mistake - 실수하다, 잘못 알다, 혼동하다
+mineral - 광물, 미네랄
+fortune - 운, 재산, 행운
+exploration - 탐험, 탐사, 조사
+tune - 멜로디, 곡, 선율
+slave - 노예
+ethical - 윤리적인, 도덕적인
+struggle - 애쓰다, 고군분투하다, 투쟁하다
+ultimately - 결국, 마침내, 최종적으로
+artificial - 인공의, 인조의, 인공적인
+constantly - 끊임없이, 계속, 항상
+resolve - 해결하다, 결심하다
+bunch - 다발, 무리, 송이
+lung - 폐, 허파
+tale - 이야기, 전설
+opposed - 반대하는, 반대의
+cure - 치료하다, 낫게 하다, 치료법
+harm - 해치다, 손상, 피해
+engage - 참여하다, 관여하다
+suspect - 의심하다, 용의자
+crucial - 중요한, 결정적인
+pitch - 음의 높이, 투구
+offensive - 모욕적인, 불쾌한
+dozen - 다스, 12개
+occasionally - 가끔, 때때로
+apparent - 분명한, 명백한
+recover - 회복하다, 회복되다
+fold - 주름, 접힌 부분
+approve - 승인하다, 찬성하다
+desperate - 절망적인, 절박한, 간절한
+participant - 참가자, 참여자
+drag - 끌다, 끌어당기다, 질질 끌다
+rely - 의지하다, 의존하다, 믿다
+silence - 침묵, 고요, 정적
+organ - 장기, 기관
+satisfy - 만족시키다, 충족시키다
+shelter - 피난처, 쉼터, 보호하다, 피신하다
+preserve - 보존하다, 보전하다, 지키다
+praise - 칭찬, 찬사, 칭찬하다
+realistic - 현실적인, 현실성 있는
+float - 떠다니다, 뜨다, 부유하다
+acquire - 얻다, 획득하다, 습득하다, 인수하다
+retain - 유지하다, 보관하다, 보유하다
+tunnel - 터널, 굴, 통로
+distribute - 나눠 주다,배포하다,분배하다
+dramatic - 극적인,드라마틱한
+nevertheless - 그럼에도 불구하고,하지만
+flame - 불꽃,화염
+elderly - 연로한,노년층,고령의
+extraordinary - 특별한,비범한,놀라운
+illustration - 삽화,설명 그림,예시
+construct - 건설하다,조립하다,만들다
+detect - 감지하다,발견하다,탐지하다
+complicated - 복잡한,곤란한,어려운
+collapse - 무너지다,붕괴하다,쓰러지다
+barrier - 장벽,장애물,차단물
+arise - 생기다,발생하다,일어나다
+reveal - 드러내다,밝히다,폭로하다
+strict - 엄격한,엄한,엄중한
+enquiry - 문의,질문
+intense - 강렬한,강한
+steady - 안정된,꾸준한
+blame - 탓하다,비난하다,책임
+decent - 괜찮은,적당한
+anger - 분노,화
+rid - 없애다,제거하다,정리하다
+alter - 바꾸다,변경하다
+reward - 보상,보상하다,상
+artistic - 예술적인,창의적인
+slight - 약간의,미미한,경미한
+deeply - 깊이,매우
+pursue - 추구하다,추격하다,쫓다
+grab - 집다,낚아채다,붙잡다
+observe - 관찰하다,보다,주목하다
+bacteria - 박테리아, 세균
+transform - 변형시키다, 바꾸다, 변환하다
+bullet - 총알, 탄환
+encounter - 만나다, 마주치다, 조우
+notion - 생각, 관념, 발상
+defend - 방어하다, 지키다, 옹호하다
+aggressive - 공격적인, 과격한
+dig - 파다, 굴착하다
+deny - 부인하다, 거절하다, 인정하지 않다
+folding - 접이식의, 접을 수 있는
+prospect - 전망, 가능성, 가망
+cite - 인용하다, 언급하다, 출처를 밝히다
+imagination - 상상력, 상상
+shade - 그늘, 음영
+rhythm - 리듬, 박자
+unexpected - 뜻밖의,예상치못한,불의의
+characteristic - 특징,특성,특질
+defeat - 패배,무찌르다,이기다
+shame - 수치심,부끄러움,창피함
+wherever - 어디에서나,어디든지,어디에나
+surround - 둘러싸다,에워싸다,포위하다
+divide - 분할,분열,차이
+deserve - 받을 자격이 있다,값지다,자격이 있다
+nerve - 용기,신경,담력
+acknowledge - 인정하다,확인하다,알아주다
+impressed - 감명받은,감동한,인상깊은
+slope - 경사,비탈,기울기
+lean - 기대다,몸을 기울이다,숙이다
+excuse - 변명,핑계,용서하다
+courage - 용기,담력,배짱
+settle - 가라앉히다,해결하다,정착하다,결정하다
+propose - 제안하다,제시하다
+criterion - 기준,척도
+phenomenon - 현상,사건
+conscious - 의식이 있는,자각하는
+remark - 말,발언,언급
+convinced - 확신하는,납득한
+gradually - 점차,서서히
+afterwards - 그 후에,이후에
+opponent - 상대,반대자
+wound - 상처,부상,상처를 입히다
+elect - 선출하다,뽑다
+sticky - 끈적거리는,달라붙는
+delight - 기쁨,즐거움,기쁘게 하다
+declare - 선언하다,발표하다
+affair - 사건, 일, 불륜, 행사
+heel - 발뒤꿈치, 굽
+justify - 정당화하다, 옳다고 하다, 변명하다
+possess - 소유하다, 소장하다, 지니다
+hollow - 속이 빈, 텅 빈, 비어 있는
+harmful - 유해한, 해로운
+mysterious - 신비한, 수수께끼 같은, 불가사의한
+pose - 자세를 취하다, 제기하다, 제시하다
+nightmare - 악몽, 끔찍한 경험
+impose - 부과하다, 강요하다
+favour - 선호하다, 편들다
+urge - 재촉하다, 촉구하다, 권고하다
+creature - 생물, 피조물, 생명체
+sympathy - 동정, 연민
+resist - 저항하다, 견디다, 거부하다
+bent - 구부러진, 굽은
+interpret - 해석하다, 통역하다, 설명하다
+bitter - 쓴, 쓰라린, 원한에 찬
+honour - 영광, 명예, 존경
+illustrate - 설명하다, 예증하다, 보여주다
+shallow - 얕은, 깊지 않은, 피상적인
+pile - 더미, 쌓다, 무더기
+humour - 유머, 재치
+offence - 범죄, 위반, 모욕
+decoration - 장식, 장식물, 꾸밈
+adapt - 적응하다, 조정하다, 맞추다
+neat - 깔끔한, 정돈된, 멋진
+imply - 암시하다, 넌지시 말하다
+critic - 비평가, 평론가
+enthusiasm - 열정, 열의
+confusing - 혼란스러운, 헷갈리는
+weakness - 약점, 약함
+scream - 비명, 소리치다
+emerge - 나타나다, 드러나다
+pupil - 학생, 제자, 동공
+expectation - 기대, 예상, 기대치
+interrupt - 방해하다, 끼어들다
+shocked - 충격을 받은, 깜짝 놀란
+delighted - 매우 기쁜, 기뻐하는
+judgement - 판단, 평가
+regret - 후회하다, 후회, 유감
+oppose - 반대하다, 저항하다
+lively - 활기찬, 활발한
+sweep - 쓸다, 청소하다
+expose - 드러내다, 폭로하다, 노출시키다
+inspire - 영감을 주다, 고무하다, 격려하다
+stiff - 뻣뻣한, 굳은, 경직된
+accompany - 동행하다, 동반하다, 함께하다
+hesitate - 주저하다, 망설이다
+rub - 문지르다, 비비다, 문질러 닦다
+emphasize - 강조하다, 중점을 두다
+steep - 가파른, 급경사의
+forgive - 용서하다, 너그러이 봐주다
+depressed - 우울한, 의기소침한
+wealthy - 부유한, 돈 많은, 유복한
+govern - 통치하다, 지배하다, 관리하다
+feather - 깃털, 깃
+owe - 빚지다, 갚아야 하다, 신세를 지다
+melt - 녹다, 녹이다
+curved - 굽은, 곡선의, 휘어진
+swear - 맹세하다, 욕하다
+threaten - 위협하다, 협박하다
+enthusiastic - 열정적인, 열광적인
+anxious - 불안한, 걱정하는, 초조한
+insist - 주장하다, 고집하다, 요구하다
+deliberately - 고의로, 일부러, 의도적으로
+obey - 따르다, 복종하다, 준수하다
+multiply - 곱하다, 증가시키다, 늘리다
+humorous - 유머러스한, 익살스러운, 웃기는
+dominate - 지배하다, 우세하다, 장악하다
+abandon - 버리다, 포기하다, 떠나다
+psychologist - 심리학자, 상담사
+beg - 간청하다, 애원하다, 구걸하다
+sincere - 진실된, 성실한, 진심의
+dismiss - 해고하다, 무시하다, 기각하다
+deliberate - 의도적인,신중한
+impress - 감동시키다,감명을 주다,인상을 주다
+circumstance - 상황,정황,환경
+whisper - 속삭이다,속삭임
+unconscious - 의식을 잃은,무의식의
+ashamed - 부끄러운,창피한
+stare - 응시하다,빤히 보다
+upwards - 위로,위쪽으로,상향으로
+depressing - 우울한,낙담하게 하는
+offend - 불쾌하게 하다,모욕하다
+criticize - 비판하다,비난하다
+accuse - 비난하다,고발하다,혐의를 제기하다
+dishonest - 부정직한,정직하지 않은
+impatient - 참을성 없는,초조한
+downwards - 아래로,아래쪽으로,하향으로
+bear - 견디다,참다
+close - 종결,마감,끝
+long-term - 장기적인,장기간의
+pension - 연금,퇴직연금
+plus - 게다가,추가,플러스
+tear - 찢다,뜯다
+tear - 눈물
+wind - 감다,감아 돌리다
+can - (할) 수 있다,캔,깡통
+one - 하나,한,일
+do - 하다,수행하다
+like - 좋아하다,같은,유사한
+last - 마지막,지난,지속되다
+long - 긴,오랜
+live - 살다,생중계의,거주하다
+second - 둘째, 초, 두 번째
+light - 가벼운, 빛, 켜다
+close - 가까운, 닫다, 끝
+bank - 은행
+kind - 친절한, 종류
+match - 경기, 어울리다
+minute - 미세한, 분
+lie - 거짓말, 거짓말하다
+o'clock - 정각에, 시
+info - 정보
+terms - 조건, 용어
+forum - 포럼, 토론장
+index - 색인, 찾아보기
+rating - 평가, 평점
+password - 비밀번호
+audio - 오디오, 음성
+making - 제작, 만들기, 제조
+id - 이드, 본능
+format - 형식, 포맷, 서식
+electronics - 전자공학, 전자기기, 전자제품
+database - 데이터베이스, 자료 저장소
+federal - 연방의, 연방정부의, 중앙정부의
+mortgage - 주택담보대출, 모기지
+corporation - 기업, 법인, 회사
+teens - 십대, 10대, 청소년기
+bid - 입찰,제안,응찰
+logo - 로고, 상징, 표지
+registration - 등록, 신청
+mode - 모드, 방식, 상태
+super - 아주 좋은, 훌륭한, 최고의
+foundation - 기초, 기반, 토대
+prior - 이전의, 사전의, 앞선
+navigation - 길찾기, 항해, 내비게이션
+kit - 키트, 세트, 도구 세트
+retail - 소매, 소매업, 리테일
+input - 입력, 투입, 의견
+valid - 유효한, 타당한, 정당한
+testing - 시험, 테스트, 검사
+abstract - 추상적인, 관념적인
+output - 출력, 산출, 결과물
+resolution - 결심, 해결, 결의
+assistance - 도움, 지원
+graphics - 그래픽, 시각 자료, 이미지
+protein - 단백질
+transportation - 교통, 운송, 교통수단
+membership - 회원권, 회원 자격
+moving - 감동적인, 가슴 아픈
+programming - 프로그래밍, 프로그램 작성, 코딩
+evaluation - 평가, 평가하기
+monthly - 월간의, 매월의, 한 달에 한 번의
+basket - 바구니, 바스켓
+weekly - 주간의, 매주의
+installation - 설치, 설치 작업
+auction - 경매, 옥션
+random - 무작위의, 임의의, 우연한
+certificate - 증명서, 자격증, 수료증
+motion - 움직임, 동작, 제안
+trading - 거래, 무역, 트레이딩
+coverage - 보호 범위, 보장, 취재 범위
+naked - 벌거벗은, 나체의, 보호가 없는
+publishing - 출판, 출간, 출판업
+palm - 손바닥, 손바닥 부분
+manufacturing - 제조, 제조업
+fantasy - 판타지, 환상
+bug - 벌레, 버그, 결함
+rose - 장미, 로즈
+joint - 공동의, 합동의, 관절
+reporting - 보도, 보고
+nursing - 간호, 간호학
+recovery - 회복, 복구
+comprehensive - 포괄적인, 종합적인, 광범위한
+universal - 보편적인, 전반적인
+counter - 카운터, 계산대, 반박하다
+automatically - 자동으로, 자동적으로
+workshop - 워크숍, 실습, 강습
+extension - 확장, 연장, 추가 부분
+golden - 황금색의, 귀중한, 금빛의
+lighting - 조명, 조명 장치
+gene - 유전자
+icon - 아이콘, 상징, 우상
+delete - 삭제하다, 지우다
+aids - 도움, 보조, 보조 도구
+graphic - 그래픽, 생생한, 잔혹한
+tag - 태그, 꼬리표, 표식
+framework - 틀, 체계, 프레임워크
+disk - 디스크, 원판
+revenue - 수익, 수입, 매출
+gaming - 게임, 게임하기, 게이밍
+clip - 클립, 집게, 고정핀
+partnership - 파트너십, 협력관계, 제휴
+editorial - 사설,편집의,논설
+economics - 경제학,경제
+acid - 산,산성의
+failed - 실패한,낙제한
+ultimate - 최종의,궁극적인,최고의
+forecast - 예보,예측,예측하다
+accuracy - 정확성,정확도
+dynamic - 역동적인,동적인,역동성
+gender - 성별,젠더
+agriculture - 농업,농학
+infrastructure - 인프라,기반시설,사회기반시설
+nutrition - 영양,영양학
+instant - 즉시의,즉각적인,인스턴트
+automatic - 자동의,자동적인,자동
+healthcare - 의료,보건의료,건강관리
+participation - 참여, 참가
+convention - 대회, 회의, 총회
+principal - 주된, 주요한, 교장
+cruise - 크루즈, 유람선 여행, 순항하다
+dealer - 딜러, 판매업자, 상인
+nearby - 가까운, 근처의, 근처에
+exposure - 노출, 접촉, 경험
+signature - 서명, 사인
+circuit - 회로, 순환로, 서킷
+hip - 엉덩이, 골반
+promotion - 승진, 판촉, 홍보
+dot - 점, 작은 점
+hidden - 숨겨진, 감춰진, 비밀의
+revision - 수정, 개정
+conservation - 보존, 보호, 절약
+evolution - 진화,발전,변화
+operator - 운영자,조작자,사업자
+usage - 사용,이용,사용량
+ink - 잉크,먹물
+lane - 차선,도로,길
+sporting - 스포츠맨십 있는,공정한,페어플레이의
+organic - 유기농의,자연스러운
+equivalent - 동등한,상응하는,동등물
+curriculum - 교육과정,교과과정,커리큘럼
+investor - 투자자,투자가,투자회사
+elementary - 기초적인,초급의,기본의
+exit - 출구,나가다,퇴장
+highway - 고속도로,국도,대도로
+booking - 예약,예매,신청
+portion - 부분,일부,몫
+notebook - 공책, 노트
+disabled - 장애가 있는, 비활성화된
+retirement - 은퇴, 퇴직
+visa - 비자, 입국허가
+lens - 렌즈, 광학렌즈
+democratic - 민주적인, 민주주의의
+bound - 묶인, 제한된
+recognition - 인지, 인정, 알아봄
+territory - 영토, 영역, 구역
+disability - 장애, 장애(상태)
+extensive - 광범위한, 대규모의
+affordable - 저렴한, 감당할 수 있는
+outstanding - 탁월한, 뛰어난
+tournament - 토너먼트, 대회
+terminal - 말기의, 최종의, 터미널
+empire - 제국
+newly - 새로, 최근에
+expansion - 확장, 팽창
+downtown - 도심, 시내
+implement - 시행하다, 실행하다, 도입하다
+sufficient - 충분한
+awareness - 인식, 자각, 인지
+governor - 주지사, 지사
+democracy - 민주주의
+insert - 넣다, 삽입하다
+biological - 생물학적, 생체의
+romance - 로맨스, 연애, 사랑 이야기
+bargain - 특가, 싸게 산 물건
+satisfaction - 만족, 만족감
+intellectual - 지적인, 지식인
+carbon - 탄소,카본
+interaction - 상호작용,교류
+dependent - 의존하는,의지하는,종속적인
+mechanical - 기계의,기계적인,기계식
+applicant - 지원자,신청자
+diversity - 다양성,다양함
+deposit - 보증금,예치금,예금
+seminar - 세미나,강의,토론회
+specify - 명시하다,구체적으로 말하다,지정하다
+concrete - 구체적인,콘크리트,콘크리트 재료
+completion - 완료,완성,종결
+voting - 투표,표결
+consumption - 소비,섭취
+consultant - 컨설턴트,자문가,상담가
+ownership - 소유권,소유,소유상태
+sustainable - 지속 가능한, 지속가능한
+innovation - 혁신, 새 아이디어
+parallel - 평행한, 유사한, 병렬의
+bold - 대담한, 용감한, 뚜렷한
+opera - 오페라, 음악극
+asset - 자산, 재산, 자원
+exception - 예외, 제외
+duration - 기간, 지속 시간, 소요 시간
+fabric - 직물, 천, 구조
+primarily - 주로, 주된
+recruitment - 채용, 모집, 인력 채용
+cute - 귀여운, 사랑스러운, 깜찍한
+expertise - 전문 지식, 전문성, 숙련
+mechanism - 메커니즘, 기구, 장치
+welfare - 복지, 복리, 복지 제도
+peer - 또래, 동료
+innovative - 혁신적인, 새로운, 창의적인
+legend - 전설, 전설적인 인물
+monster - 괴물, 거대한 무서운 존재
+formation - 형성, 구성, 대형
+rail - 레일, 철로, 난간
+determination - 결심, 결단력, 투지
+animation - 애니메이션, 만화영화
+rob - 강탈하다, 훔치다
+ongoing - 계속되는, 진행 중인
+era - 시대, 시대적 시기
+analyst - 분석가, 애널리스트
+attachment - 첨부 파일, 애착
+comic - 코믹한, 웃긴, 만화(책)
+jet - 제트기, 제트 여객기
+crack - 금, 균열, 금이 가다
+craft - 공예, 솜씨, 제작하다
+terrorism - 테러, 테러리즘
+ethnic - 민족의, 민족적
+vertical - 수직의, 세로의, 수직
+interpretation - 해석, 해석하다
+deck - 갑판, 데크, 마루
+temple - 사원, 절, 관자놀이
+genetic - 유전의, 유전적인, 유전자
+immigration - 이민, 이주
+inquiry - 문의, 조사, 질의
+exhibit - 전시, 전시품, 전시하다
+visible - 보이는, 가시적인
+receiver - 수신자, 수령인, 수신기
+progressive - 진보적인, 점진적인, 발전적인
+championship - 선수권, 챔피언십, 우승대회
+depression - 우울증, 우울감, 불경기
+tissue - 티슈, 휴지
+fraud - 사기, 사기죄
+workplace - 직장, 근무지, 작업장
+clinic - 클리닉, 의원, 진료소
+packet - 봉지, 패킷, 소포
+placement - 배치, 위치, 배정
+subsequent - 이후의, 다음의
+mayor - 시장, 시장님
+adequate - 충분한, 적절한, 괜찮은
+hence - 따라서, 그러므로, 그래서
+occupation - 직업, 직종, 업무
+radiation - 방사선, 방사능
+overseas - 해외, 외국의, 해외로
+globe - 지구,지구본
+medication - 약,약물
+pride - 자부심,긍지,자랑스러움
+independence - 독립,자립
+survival - 생존,존속
+screening - 검사,선별,검색
+lifetime - 평생,수명,일생
+puzzle - 퍼즐,수수께끼,난제
+penalty - 벌칙,벌금,처벌
+casual - 캐주얼,격식 없는,편안한
+divorce - 이혼,이혼하다
+boost - 증가,증대,증진,향상
+scholarship - 장학금,학비지원
+pension - 연금,퇴직연금
+diverse - 다양한,다채로운
+genuine - 진짜,진실된,진정한
+overnight - 하룻밤 사이,밤새,하루아침에
+exceed - 초과하다,넘다
+probability - 가능성,확률
+literary - 문학의,문학적인
+pill - 알약,정제
+theft - 도둑질,절도
+seeker - 찾는 사람,탐구자,구직자
+wisdom - 지혜,현명함
+deadline - 마감일,마감 기한
+shore - 해안,기슭,물가
+destruction - 파괴,파손
+disorder - 장애,질환
+conventional - 전통적인,관습적인,인습적인
+habitat - 서식지,서식 환경
+punk - 펑크, 펑크 음악, 펑크족
+besides - 게다가,또한,그 밖에,외에
+collector - 수집가, 컬렉터
+convenience - 편의, 편리함, 편의 시설
+terror - 공포, 두려움
+clerk - 점원, 사무원, 직원
+orchestra - 오케스트라, 관현악단
+moreover - 게다가, 더욱이
+lottery - 복권, 로또
+aside - 옆으로, 한쪽으로, 따로
+trace - 자취, 흔적, 추적하다
+voluntary - 자발적인, 임의의
+consult - 상담하다, 의논하다, 참조하다
+greatly - 크게, 매우, 대단히
+arrow - 화살, 화살표
+weird - 이상한, 기묘한
+oxygen - 산소
+stroke - 한 번의 동작, 뇌졸중
+headquarters - 본사, 본부
+hook - 갈고리, 걸다
+proceed - 진행하다, 계속하다
+timing - 타이밍, 시기
+donation - 기부, 기증
+workforce - 노동력, 직원
+founder - 창립자, 설립자
+steam - 증기
+restore - 복원하다, 회복시키다
+variation - 변화, 변형
+chase - 쫓다, 추격
+fame - 명성, 유명세
+extract - 발췌, 추출하다, 추출
+eliminate - 제거하다, 없애다, 배제하다
+preference - 선호, 기호, 선호도
+shaped - 모양의, 형태의
+instantly - 즉시, 곧바로, 바로
+artwork - 예술 작품, 작품
+terrorist - 테러리스트, 테러범
+suffering - 고통, 고난
+neutral - 중립적인, 어느 쪽도 아닌
+rat - 쥐, 들쥐
+spectacular - 장관의, 인상적인, 멋진
+jury - 배심원, 배심원단
+potentially - 잠재적으로, 가능성 있게
+considerable - 상당한, 많은, 중요한
+alien - 이국적인, 외계의, 외국인, 외계인
+thesis - 논문, 학위논문
+frequent - 자주, 빈번한
+distinct - 뚜렷한, 다른, 특유의
+hopefully - 바라건대, 희망컨대, 잘되길 바라며
+differ - 다르다, 차이가 있다
+candle - 양초, 초
+formerly - 이전에, 예전에는, 전에는
+comparative - 비교의, 비교적인, 비교적
+strictly - 엄격히, 엄밀히, 엄격하게
+psychological - 심리적인, 정신적인
+elegant - 우아한, 세련된, 품격 있는
+margin - 여백, 마진, 차이
+fake - 가짜, 위조의, 허위의
+commander - 지휘관, 사령관
+interval - 간격, 사이, 시간 간격
+spare - 여분의, 아끼다, 할애하다
+proportion - 비율, 비중
+significance - 중요성, 의의
+scenario - 시나리오, 상황
+exotic - 이국적인, 색다른
+mate - 친구, 짝, 짝짓다
+grocery - 식료품점, 식료품
+emission - 배출, 방출
+balanced - 균형 잡힌, 균형된
+exclude - 제외하다, 배제하다
+anxiety - 불안, 걱정
+prompt - 촉발하다, 재촉하다
+precious - 귀중한, 소중한
+annually - 매년, 연간
+essentially - 본질적으로, 사실상
+isolated - 고립된, 외딴
+compound - 화합물, 혼합물
+technological - 기술적인, 기술적
+demonstration - 시위, 시위집회
+addiction - 중독, 의존
+identical - 똑같은, 동일한
+observer - 관찰자, 목격자
+somehow - 어떻게든, 어쩐지
+adjust - 조정하다, 조절하다
+sophisticated - 정교한, 세련된
+darkness - 어둠, 암흑
+manufacture - 제조하다, 생산하다
+challenging - 도전적인, 어려운
+landing - 착륙, 층계참
+composer - 작곡가
+bias - 편견, 편향
+dairy - 유제품, 우유의
+tap - 두드리다, 수도꼭지
+additionally - 게다가, 추가로
+martial - 군사적인, 무술의
+wheat - 밀
+unity - 단결, 통합
+parade - 퍼레이드, 행진
+trigger - 유발하다, 방아쇠, 촉발 요인
+fever - 열, 발열
+inflation - 인플레이션, 물가 상승
+reasonably - 합리적으로, 적당히
+treasure - 보물, 소중한 것
+limitation - 제한, 한계
+curious - 호기심 많은, 궁금한
+stunning - 눈부신,아름다운,놀라운
+ton - 톤
+immune - 면역된,영향을 받지 않는
+incorrect - 틀린,잘못된,부정확한
+perception - 인식,지각,인지
+canal - 운하,수로
+dive - 잠수,다이빙,뛰어들기
+assumption - 가정,추정,전제
+incentive - 장려책,유인책,동기,장려금
+assure - 확신시키다,보장하다,안심시키다
+brick - 벽돌
+shortly - 곧,잠시 후,곧바로
+cabin - 오두막,오두막집,산장
+journalism - 저널리즘,언론,보도
+interact - 상호작용하다,교류하다,상호작용
+gorgeous - 아름다운, 화려한, 멋진
+tribe - 부족
+skilled - 숙련된, 능숙한
+confusion - 혼란
+medal - 메달
+harbour - 항구, 포구
+bat - 박쥐, 방망이, 치다
+precise - 정확한, 정밀한
+cave - 동굴
+creativity - 창의성
+overcome - 극복하다
+inspector - 검사관, 감독관
+trap - 덫, 함정, 가두다
+fool - 바보, 어리석은 사람
+racial - 인종의, 인종적인
+integrate - 통합하다, 결합하다, 통합시키다
+jail - 감옥, 구치소, 투옥
+scratch - 긁다, 흠집, 긁힌 자국, 할퀴다
+rocket - 로켓, 발사체
+nasty - 불쾌한, 더러운, 비열한, 끔찍한
+invasion - 침략, 침공, 침입
+strengthen - 강화하다, 튼튼하게 하다
+motivation - 동기, 동기부여, 의욕
+consistently - 꾸준히, 일관되게, 계속해서
+subsequently - 그 후에, 이후에, 나중에
+thumb - 엄지손가락, 엄지
+restriction - 제한, 규제, 제약
+incorporate - 포함하다, 통합하다, 도입하다
+dominant - 지배적인, 우세한, 우월한
+sponsorship - 후원, 스폰서십, 협찬
+fraction - 일부분,분수
+uncertainty - 불확실성,불안감
+marker - 마커,표시펜
+beneficial - 유익한,이로운,도움이 되는
+fabulous - 멋진,굉장한,놀라운
+literally - 말 그대로,문자 그대로
+spice - 향신료,양념
+tension - 긴장,긴장감,팽팽함
+envelope - 봉투
+remarkable - 놀라운,주목할 만한,뛰어난
+assign - 할당하다,배정하다,지정하다
+accommodate - 수용하다,맞추다,편의를 제공하다
+lyric - 가사,노랫말
+dump - 버리다,내버리다,폐기하다
+warming - 따뜻해짐,온난화,예열
+entrepreneur - 기업가,창업자,사업가
+excessive - 지나친,과도한
+consequently - 그 결과,따라서,그래서
+freely - 자유롭게,마음대로
+briefly - 잠시,간단히,짧게
+genius - 천재,영재
+barely - 간신히,거의
+balloon - 풍선
+urgent - 긴급한,절박한
+indication - 징후,표시,신호
+roughly - 대략,대강,약
+accurately - 정확하게,정확히
+thoroughly - 철저히,완전히,꼼꼼히
+questionnaire - 설문지,질문지
+dare - 감히 ~하다,도전하다,용기를 내다
+conspiracy - 음모, 공모
+evident - 분명한, 명백한
+tackle - 다루다, 태클하다, 해결하려 하다
+panic - 공황, 당황, 패닉
+basement - 지하실, 지하층
+efficiently - 효율적으로, 능률적으로
+textbook - 교과서, 학습서
+entertaining - 재미있는, 흥미로운
+hypothesis - 가설, 가정
+precisely - 정확히, 정확하게
+widespread - 널리 퍼진, 광범위한
+homeless - 집이 없는, 노숙자, 거주할 곳이 없는
+publicity - 마라톤, 장거리 달리기
+marathon - 배지, 표찰
+badge - 배지, 명찰, 휘장
+wrist - 손목
+civilization - 문명,문명사회
+helmet - 헬멧,안전모
+tsunami - 쓰나미,해일
+scholar - 학자,연구자
+accomplish - 성취하다,이루다,달성하다
+myth - 신화,미신
+gig - 공연,단기 일
+accent - 억양,사투리
+fare - 요금,운임
+herb - 허브,약초
+cliff - 절벽,벼랑
+ballet - 발레
+distant - 먼,떨어진,냉담한
+worm - 지렁이,벌레
+deadly - 치명적인, 치사적인
+necessity - 필수품, 필요
+obesity - 비만, 비만증
+survivor - 생존자, 살아남은 사람
+undertake - 떠맡다, 착수하다, 맡다
+tear - 눈물, 찢다
+tragedy - 비극, 참사
+lately - 최근에, 요즘
+likewise - 마찬가지로, 또한
+charming - 매력적인, 사랑스러운
+restrict - 제한하다, 통제하다
+beside - 옆에, 곁에
+ladder - 사다리
+dramatically - 극적으로, 급격하게
+negotiation - 협상, 교섭
+controversial - 논란이 되는, 논쟁의
+blanket - 담요, 이불
+pursuit - 추구, 추적
+greenhouse - 온실, 비닐하우스
+colony - 식민지, 군락
+temporarily - 일시적으로, 잠시
+transmit - 전송하다, 전달하다, 전하다
+hunger - 배고픔, 굶주림
+surgeon - 외과 의사, 수술 의사
+magnificent - 웅장한, 훌륭한, 장엄한
+norm - 규범, 표준
+fossil - 화석
+therapist - 치료사, 상담사
+promising - 유망한, 장래가 밝은
+thorough - 철저한, 꼼꼼한, 완전한
+cope - 대처하다, 극복하다, 잘 처리하다
+controversy - 논쟁, 논란
+choir - 성가대, 합창단
+spokesman - 대변인, 공식 대변인
+sufficiently - 충분히, 충분하게
+racism - 인종차별, 인종주의
+modest - 겸손한, 수수한, 크지 않은
+clarify - 명확히 하다, 분명히 하다, 설명하다
+activate - 작동시키다, 활성화하다, 작동하게 하다
+depart - 출발하다, 떠나다
+considerably - 상당히, 크게
+useless - 쓸모없는, 소용없는, 무용한
+enjoyable - 즐거운, 재미있는, 유쾌한
+negotiate - 협상하다, 교섭하다
+exploit - 착취하다, 이용하다, 악용하다
+permanently - 영구적으로, 영원히
+distinguish - 구별하다, 구분하다, 식별하다
+patience - 인내심, 참을성
+sometime - 언젠가, 어느 때에
+alongside - 옆에, 함께, 나란히
+probable - 있을 것 같은, 아마
+appropriately - 적절하게, 알맞게
+withdraw - 인출하다, 철수하다, 물러나다
+pause - 일시 중지, 잠깐 멈춤, 중단
+globalization - 세계화, 글로벌화
+corridor - 복도, 통로, 회랑
+rebuild - 다시 짓다, 재건하다, 복구하다
+memorable - 기억에 남는, 잊을 수 없는
+monument - 기념물, 기념비, 기념탑
+loyal - 충성스러운, 충실한
+spite - 앙심, 악의, 원한
+guideline - 지침, 안내지침, 가이드라인
+tendency - 경향, 성향, 추세
+embrace - 받아들이다, 포옹하다, 수용하다
+purely - 단지, 전적으로, 순전히
+skull - 두개골, 해골, 머리뼈
+adequately - 충분히, 적절히
+fragment - 조각, 파편, 단편
+recruit - 신입사원, 신병, 모집하다, 채용하다
+ambulance - 구급차
+scandal - 스캔들, 추문
+rival - 경쟁자, 라이벌, 경쟁하는
+accountant - 회계사, 경리
+offender - 범죄자, 위반자, 가해자
+refugee - 난민, 피난민
+mechanic - 정비공, 수리공, 정비사
+firmly - 단단히, 확고히, 굳게
+outfit - 의상, 옷차림, 복장
+altogether - 완전히, 전적으로, 합해서
+equip - 장비를 갖추다, 제공하다, 준비시키다
+compulsory - 의무적인, 강제적인, 필수의
+severely - 심하게, 심각하게, 심히
+whoever - 누구든, 누구라도, 어느 사람이든
+regulate - 규제하다, 조절하다, 통제하다
+shortage - 부족, 결핍, 결여
+spill - 쏟다, 흘리다, 엎지르다
+goodness - 선함, 착함, 맙소사
+bombing - 폭격, 폭탄 공격, 폭발
+inevitable - 피할 수 없는, 불가피한, 필연적인
+swallow - 삼키다, 넘기다
+cue - 신호, 큐
+drought - 가뭄
+heal - 치유하다, 낫다, 치료하다
+passionate - 열정적인, 열렬한
+economist - 경제학자
+litter - 쓰레기, 오물
+viewpoint - 관점, 시각
+cheer - 환호, 응원, 환호하다, 응원하다
+extensively - 광범위하게, 자세히
+ridiculous - 터무니없는, 우스꽝스러운
+elbow - 팔꿈치
+specialize - 전문화하다, 전문화하다
+stimulate - 자극하다, 촉진하다
+hilarious - 아주 웃긴, 우스꽝스러운
+unfortunate - 안타까운, 불운한, 불행한
+defender - 수비수, 방어자, 수호자
+racist - 인종차별주의자, 인종차별적인
+convey - 전하다, 전달하다, 나타내다
+fond - 좋아하는, 애정이 있는, 좋아하는 편인
+prohibit - 금지하다, 못하게 하다
+suspend - 중단하다, 정학시키다, 매달다
+illusion - 환상, 착각, 착시
+tragic - 비극적인, 참혹한
+stance - 자세, 입장, 태도
+derive - 유래하다, 얻다, 파생되다
+dull - 지루한, 무딘, 흐릿한
+critically - 비판적으로, 면밀히, 비평적으로
+fortunate - 받아들일 수 없는, 용납할 수 없는
+unacceptable - 용납할 수 없는, 받아들일 수 없는, 부적절한
+honesty - 정직, 솔직함
+suburb - 교외, 교외 지역
+relieve - 완화하다, 덜어주다, 경감시키다
+evolve - 발전하다, 진화하다, 점차 발달하다
+scare - 깜짝 놀람, 공포, 겁주다, 놀라게 하다
+historian - 역사가, 역사학자
+comprise - 구성하다, 포함하다, 이루다
+referee - 심판, 주심, 심판관
+broadly - 대체로, 넓게, 전반적으로
+speculation - 추측, 억측, 추정
+shocking - 충격적인, 놀라운, 끔찍한
+anticipate - 예상하다, 기대하다, 대비하다
+unite - 통합하다, 결합하다, 단합시키다
+ruin - 망치다, 파괴하다, 폐허
+openly - 공개적으로, 솔직하게, 숨김없이
+convincing - 설득력 있는, 납득시키는, 믿을 만한
+optimistic - 낙관적인, 긍정적인
+certainty - 확신, 확실성
+cheek - 뺨, 볼, 엉덩이
+predictable - 예측 가능한, 예상 가능한
+pity - 연민, 동정, 안타까움
+accidentally - 우연히, 실수로, 의도치 않게
+steadily - 꾸준히, 지속적으로
+undergo - 겪다, 받다, 경험하다
+troop - 부대, 무리, 병력
+inevitably - 불가피하게, 필연적으로, 어쩔 수 없이
+nowadays - 요즘, 현대에는, 현재
+perceive - 인식하다, 알아차리다, 느끼다
+disappointment - 실망, 낙담
+robbery - 강도, 강도 사건, 강탈
+amusing - 재미있는, 웃기는, 즐거운
+risky - 위험한, 모험적인
+desperately - 절박하게, 필사적으로
+reinforce - 강화하다, 보강하다, 지지하다
+emotionally - 감정적으로, 정서적으로
+absorb - 흡수하다, 받아들이다
+occupy - 차지하다, 점유하다, 사용하다
+chop - 썰다, 자르다
+compose - 작성하다, 구성하다, 작곡하다
+miner - 광부
+spectator - 관중, 구경꾼, 관람자
+obstacle - 장애물, 방해물, 장애
+gesture - 제스처, 몸짓, 신호
+litre - 리터
+fundamentally - 근본적으로, 본질적으로
+metaphor - 은유, 비유
+furious - 몹시 화난, 격노한
+sympathetic - 동정적인, 공감하는, 이해심 있는
+isolate - 격리하다, 분리하다
+remarkably - 놀랍게도, 현저하게
+stall - 가판대, 노점, 교착상태
+miserable - 몹시 불행한, 비참한
+trillion - 조(1조), 1,000,000,000,000
+apology - 사과, 사죄
+awkward - 어색한, 불편한
+wander - 거닐다, 헤매다, 배회하다
+relieved - 안도하는, 안심한
+ancestor - 조상, 선조
+mosque - 모스크, 이슬람 사원
+terribly - 몹시, 매우, 끔찍하게
+implication - 암시, 함축, 내포
+sibling - 형제자매, 형제, 자매
+genuinely - 진심으로, 진정으로
+flavour - 맛, 풍미, 향미
+motivate - 동기를 주다, 자극하다, 격려하다
+coincidence - 우연의 일치, 우연
+confess - 고백하다, 자백하다
+fulfil - 이행하다, (약속을) 지키다, 충족시키다
+disagreement - 의견 차이, 불일치
+firefighter - 소방관
+slogan - 슬로건, 표어
+classify - 분류하다, 구분하다
+leaflet - 전단지, 안내책자
+trait - 특성, 특징
+spokesperson - 대변인, 공보담당자
+resign - 사직하다, 물러나다, 그만두다
+recession - 불황, 경기 침체
+astonishing - 놀라운, 놀랄 만한
+devote - 바치다, 전념하다, 헌신하다
+discourage - 낙담시키다, 단념시키다
+colourful - 화려한, 다채로운
+novelist - 소설가
+inherit - 상속받다, 물려받다
+spoil - 망치다, 상하게 하다, 버릇없게 만들다
+invade - 침략하다, 침입하다
+ethic - 윤리, 도덕
+spokeswoman - 여대변인, 여성 대변인
+broadcaster - 방송사, 방송인
+disturb - 방해하다, 불편하게 하다
+forbid - 금지하다, 못하게 하다
+reckon - 생각하다, 추정하다
+infer - 추론하다,추정하다,추측하다
+unfold - 펼치다,펴다,전개되다
+speculate - 추측하다,짐작하다,예상하다
+tonne - 톤,미터톤
+distract - 산만하게 하다,주의를 빼앗다,집중을 방해하다
+disappoint - 실망시키다,낙담시키다,기대를 저버리다
+precede - 앞서다,선행하다,먼저 오다
+settler - 정착민,개척민,이주민
+starve - 굶주리다,굶다,기아에 시달리다
+firework - 불꽃놀이,폭죽
+erupt - 분출하다,폭발하다,터져 나오다
+inhabitant - 주민,거주자,서식자
+protester - 시위자,항의자,데모 참가자
+terrify - 무섭게 하다,겁주다,공포에 떨게 하다
+full-time - 전일제,전일 근무,정규직
+make-up - 메이크업, 화장
+part-time - 파트타임, 시간제, 비정규직
+short-term - 단기, 단기간의, 짧은 기간의
+so-called - 소위, 이른바, 이라고 불리는
+rock - 바위, 돌, 흔들다
+lead - 이끌다, 선두, 앞서다
+ring - 반지, 울리다
+rest - 휴식, 쉬다
+race - 경주, 경주하다, 경쟁
+wind - 바람, 감다, 둘러감다
+bear - 곰, 견디다, 참다
+mine - 광산, 내 것
+refuse - 거부하다, 거절하다
+copyright - 저작권
+shipping - 배송, 선적, 운송
+directory - 디렉터리, 주소록, 목록, 폴더
+listing - 목록, 매물 광고
+thread - 실, 스레드, 글줄
+archive - 아카이브, 기록 보관소, 보관소
+log - 기록, 로그, 일지
+auto - 자동차, 자동(기능), 오토
+newsletter - 뉴스레터, 소식지, 안내문
+domain - 영역, 분야, 도메인
+license - 허가하다, 면허를 주다, 인가하다
+hardware - 하드웨어, 장비, 물리적 부품
+kingdom - 왕국
+storage - 저장 공간, 보관, 스토리지
+availability - 이용 가능성, 가용성, 사용 가능 여부
+bay - 만, 베이
+casino - 카지노, 도박장
+mature - 성숙한, 성숙해지다, 어른스러운
+rental - 임대, 임대료, 대여
+browser - 브라우저, 웹브라우저, 인터넷 브라우저
+interface - 인터페이스, 접점, 사용자 화면
+enterprise - 기업, 사업, 엔터프라이즈
+processing - 처리, 가공, 처리과정
+republic - 공화국
+filter - 필터, 여과기, 걸러내다
+default - 기본값, 초기값, 기본 설정
+faculty - 교수진, 학부, 교수들
+maintenance - 유지보수, 정비, 관리
+desktop - 데스크탑, 바탕화면, 데스크톱
+implementation - 실행, 이행, 구현
+respective - 각자의, 각기
+suite - 스위트, 스위트룸, 세트
+skip - 건너뛰다, 거르다, 뛰어넘다
+gear - 기어, 장비, 장치
+documentation - 문서, 설명서, 문서화
+clinical - 임상적인, 진료의
+commerce - 상업, 상거래, 무역
+amateur - 아마추어, 비전문가, 취미로 하는
+oral - 구두의, 구술의
+functional - 기능적인, 작동하는, 실용적인
+patch - 패치, 덧댐, 부분
+saint - 성인, 성자
+premium - 프리미엄, 추가요금, 고급
+attorney - 변호사, 법률대리인
+upgrade - 업그레이드, 개선, 교체
+administrative - 행정의, 관리의, 행정적인
+integrated - 통합된, 통합의, 결합된
+configuration - 구성, 설정, 배치
+merchant - 상인, 무역상, 상점주
+compliance - 준수, 순응
+marine - 해양, 바다의
+acceptance - 수락, 승인, 인정, 받아들임
+abuse - 학대, 남용
+interactive - 상호작용적인, 인터랙티브한
+offering - 제공물, 기부, 제안
+variable - 가변적인, 변수, 변동이 있는
+applicable - 적용 가능한, 해당되는
+laser - 레이저
+dedicated - 헌신적인, 전념하는, 전용의
+assembly - 집회, 조립, 모임
+personnel - 직원, 인원, 인사
+anonymous - 익명의, 이름 없는
+alert - 경계하는, 경보, 알리다
+integration - 통합, 결합
+vice - 악습, 악덕, 나쁜 버릇
+ray - 광선, 빛줄기
+eligible - 자격이 있는, 적격의
+handling - 처리, 다루기, 취급
+residential - 주거의, 거주용
+protocol - 절차, 규약
+query - 질문, 문의
+replacement - 교체, 대체, 대체자
+strategic - 전략적인, 전략상의
+spam - 스팸, 원치 않는 메일
+ministry - 부처, (정부)부서
+legislation - 법률, 입법
+administrator - 관리자, 행정관
+dual - 이중의, 두 가지의
+crystal - 수정, 크리스탈
+academy - 학원, 아카데미, 학술원
+portfolio - 포트폴리오, 작품집
+exclusive - 독점적인, 배타적인, 한정된
+toll - 통행료, 요금
+prevention - 예방, 방지
+utility - 유용성, 공과금, 공공 서비스
+amendment - 수정, 개정, 개정안
+standing - 서 있는, 직립한
+bonus - 보너스, 상여금, 추가 혜택
+subscription - 구독, 정기 가입, 구독료
+gambling - 도박, 내기
+provision - 공급, 준비물, 제공, 지원
+removal - 제거, 삭제, 옮김
+trademark - 상표,트레이드마크,상표권
+interior - 내부,실내,안쪽
+optical - 광학의,시각의
+conversion - 전환,변환,개조
+serial - 연속적인,연재의
+broadband - 초고속 인터넷,광대역,브로드밴드
+ratio - 비율,비
+bass - 저음,베이스,배스(물고기)
+prescription - 처방전,처방
+marketplace - 시장,장터,온라인시장
+remains - 잔여,잔해,남은 것
+generic - 일반적인,비특정의,제네릭
+peak - 정점,최고점,절정
+transit - 통과,운송,대중교통
+angel - 천사,은인
+accordance - 준수, 따라, 일치
+width - 너비, 폭
+array - 배열, 목록
+compensation - 보상, 보수, 보상금
+backup - 백업, 복사본
+heritage - 유산, 전통, 문화유산
+agricultural - 농업의, 농사의
+plug - 마개, 플러그, 막다, 꽂다
+transmission - 전송, 전달, 전파
+logic - 논리, 이치, 논리적 사고
+identification - 신원 확인, 신분증, 식별
+guidance - 안내, 지침, 조언
+trail - 오솔길, 자취, 뒤따르다
+enforcement - 집행, 시행, 단속
+buddy - 친구, 동료, 벗
+poll - 여론조사, 설문조사
+notify - 알리다, 통지하다, 통보하다
+scope - 범위, 영역
+pregnancy - 임신, 임신 기간
+biography - 전기, 인물 전기
+upcoming - 다가오는, 곧 있을, 예정된
+efficiency - 효율성, 능률
+linear - 직선의, 선형의
+reform - 개혁, 개선, 개정
+alliance - 동맹, 연합, 제휴
+suck - 빨다, 형편없다
+rear - 뒤, 뒤쪽, 후방
+parameter - 매개변수, 한계, 기준
+processor - 프로세서, 처리기, 처리 장치
+supreme - 최고의, 최상위의, 최우선의
+submission - 제출, 제출물
+regulatory - 규제의, 규제 관련
+inspection - 검사, 점검
+transaction - 거래, 트랜잭션
+outlet - 매체, 판매점, 배출구, 표현 수단
+execution - 실행, 집행, 처형
+contractor - 계약자, 하청업체, 공사업자
+patent - 특허, 특허권
+slot - 틈, 슬롯, 시간대
+catalogue - 카탈로그, 목록
+behalf - 대신, 이익, 대표로
+loop - 고리, 순환, 루프
+resume - 재개하다, 다시 시작하다
+premier - 최고의, 일류, 주요
+consent - 동의,허락,승인,허가
+audit - 감사, 회계감사
+chamber - 방, 회의실, (의회)회의장
+province - 도, 지방, 주
+formula - 공식, 방법, 수식
+constitution - 헌법, 기본법
+consultation - 상담, 협의, 진찰
+resistance - 저항, 반대, (전기)저항
+memorial - 기념물, 추모비
+forth - 앞으로, 이때부터
+spy - 스파이, 첩자, 염탐하다, 감시하다
+classification - 분류, 구분
+physician - 의사, 내과의
+cutting - 자르기, 절단, 오려낸 조각
+superior - 우수한, 상급의, 우월한
+magnetic - 자성의, 자석의, 끌어당기는
+outlook - 전망, 관점, 시각
+echo - 메아리, 반향, 되풀이
+grid - 격자, 그리드, 바둑판무늬
+experimental - 실험적인, 시험적인
+earnings - 수입, 수익, 벌이
+banner - 현수막, 배너, 깃발
+charter - 헌장, 인가서, 규약
+acquisition - 획득, 인수, 습득
+reverse - 반대, 역, 후진, 뒷면
+pulse - 맥박, 맥, 박동
+strip - 띠, 조각, 벗기다
+specification - 명세서, 규격, 사양
+accessible - 접근 가능한, 이용하기 쉬운, 이해하기 쉬운
+representation - 표현, 대표, 대리, 대표성
+pump - 펌프, 펌프질하다, 양수기
+legislative - 입법의, 입법기관의
+trailer - 트레일러, 예고편
+residence - 거주지, 주택
+density - 밀도, 농도
+statistical - 통계의, 통계적인
+bulk - 대부분, 대량
+sin - 죄, 죄악
+adoption - 입양, 채택
+grace - 우아함, 품위
+collaboration - 협력, 공동 작업
+detection - 발견, 탐지
+entity - 실체, 개체, 단체
+settlement - 합의, 정착지
+operational - 작동하는, 가동 중인
+liberal - 자유주의자, 진보적인, 관대한
+corresponding - 해당하는,상응하는,일치하는
+excess - 과도한,초과한,여분,과잉
+mining - 채굴,광업,채광
+liberty - 자유,자유권
+commissioner - 위원,위원장,국장
+reliability - 신뢰성,신뢰도,안정성
+respectively - 각각,저마다
+productivity - 생산성,생산량
+crown - 왕관,정상,꼭대기
+diagnosis - 진단,진단명
+gross - 역겨운,총액의,총수입
+admission - 물개,밀봉하다,봉인
+seal - 바다표범, 봉인하다, 밀봉하다
+structural - 지방자치의,시의,시(읍)의
+municipal - 시의, 지방자치의
+simulation - 시뮬레이션, 모의실험
+layout - 배치, 레이아웃, 구성
+cabinet - 수납장, 찬장, 캐비닛
+dose - 복용량, 1회분, 투여량
+composition - 구성, 작문, 작곡
+nationwide - 전국적인, 전국의
+buffer - 완충재, 완충 장치, 완충 역할
+commentary - 해설, 논평, 주석
+mutual - 상호의, 서로의, 상호
+pipeline - 파이프라인, 송유관, 진행 과정
+attribute - 특성, 속성, (~의) 탓으로 돌리다
+coordinator - 코디네이터, 조정자, 진행자
+summit - 정상(꼭대기), 정상회담
+substantial - 상당한, 실질적인
+glance - 흘끗보다, 흘끗 봄, 한눈
+foster - 육성하다,돌보다
+passing - 지나감,통과
+spectrum - 스펙트럼,범위
+venture - 모험,벤처,모험하다
+involvement - 참여,연루
+disclosure - 폭로,공개
+establishment - 기관,시설,설립
+senator - 상원의원
+yield - 수확량,산출량,산출하다,양보하다
+radar - 레이더
+undergraduate - 학부생
+combat - 전투,싸움,전투하다
+effectiveness - 병동,구역,병실
+ward - 야수,짐승,괴물(비유)
+beast - 야수, 짐승, 괴물
+absence - 부재, 결석, 결근
+cluster - 무리, 집단, 송이
+partial - 부분적인, 불완전한, 일부분의
+ranking - 순위, 등급, 랭킹
+verify - 확인하다, 검증하다, 증명하다
+copper - 구리
+warehouse - 창고, 물류창고, 저장소
+violation - 위반, 침해, 위배
+stability - 안정, 안정성
+institutional - 제도적인, 기관의, 조직의
+solo - 혼자, 단독, 솔로
+excellence - 탁월함, 우수성, 우수
+vacuum - 진공청소기, 진공
+quest - 탐색, 탐구, 모색
+pioneer - 선구자, 개척자, 개척하다
+coastal - 해안의, 연안의
+segment - 부분, 구획, 세그먼트
+regardless - 관계없이, 상관없이
+latter - 후자, 후자의
+syndrome - 증후군
+attendance - 출석, 참석, 참석자 수
+ease - 용이함, 편안함, 완화하다
+arena - 경기장, 아레나
+deputy - 부대표, 대리인, 부관
+governance - 지배구조, 통치, 관리
+mill - 제분소, 공장
+chronic - 만성의, 만성적인
+tobacco - 담배, 담뱃잎
+worship - 숭배, 예배
+capability - 능력, 역량
+precision - 정밀함, 정확성
+reproduction - 복제, 번식, 재생
+sole - 유일한, 단독의
+franchise - 프랜차이즈, 가맹사업
+rehabilitation - 재활, 회복
+odds - 가능성, 확률, 승산
+insider - 내부자, 관계자
+integrity - 정직성, 성실성, 진실성
+discrimination - 차별, 구별
+legacy - 유산, 유물, 남긴 것
+intermediate - 중급의, 중간의
+pad - 패드, 받침, 깔개
+glory - 영광, 영예, 명예
+versus - 대, 대비
+rod - 막대,봉,장대
+preliminary - 예비의,임시의,사전의
+suspension - 정지,중단,보류
+correction - 수정,정정,교정
+supplement - 보충,보충제,추가
+infant - 유아,갓난아기,영아
+fluid - 유체,유동체,액체
+machinery - 기계,기계장치,기계류
+equation - 방정식,등식,식
+dimension - 차원,크기,치수
+devil - 악마,마귀,사탄
+comply - 따르다,준수하다,복종하다
+funeral - 장례식,장례
+orientation - 오리엔테이션,예비 교육,안내
+swing - 흔들다,그네,흔들림
+flexibility - 유연성, 융통성
+boundary - 경계, 한계
+elite - 엘리트, 정예
+spin - 회전, 돌리다, 빙글돌다
+jurisdiction - 관할권, 재판권
+declaration - 선언, 발표
+noble - 고귀한, 귀족의, 고결한
+recipient - 수령인, 수취인, 수혜자
+migration - 이주, 이동
+judicial - 사법의, 재판의
+adjustment - 조정, 조절, 변경
+collective - 집단적, 공동의
+coalition - 연합, 연정, 연합체
+dawn - 새벽, 동틀 무렵
+torture - 고문, 고통, 괴롭힘
+restoration - 복원,복구,회복
+confirmation - 확인,확증,확인서
+supervisor - 감독자,상사,관리자
+liver - 간
+liable - 책임이 있는,법적 책임이 있는,~할 것 같은
+petition - 청원,청원서,탄원
+literacy - 문해력,읽고 쓰는 능력
+intervention - 개입,중재,간섭
+modification - 수정,변경,조정
+moderate - 적당한,온건한,중간의
+assurance - 확신,보장,안심
+beam - 들보,광선,빔
+minimal - 최소의,매우 적은,미미한
+allocation - 배분,할당,배정
+disposal - 처분,폐기,제거
+mask - 마스크,가면,위장
+intent - 의도,목적,계획
+engagement - 약속,참여,관여
+blade - 칼날,날,블레이드
+merely - 단지,그저,단순히
+cooperative - 협조적인,협력적인,협동적인
+transformation - 변화,변형,전환
+facilitate - 촉진하다,용이하게 하다,돕다
+subscriber - 구독자,가입자
+organizational - 조직의,조직적,구성의
+dispute - 분쟁,논쟁,이의
+adverse - 불리한,해로운,부정적인
+discharge - 방출하다,퇴원시키다,배출하다
+acute - 급성의,심각한,예리한
+methodology - 방법론,방법,절차
+sue - 고소하다, 소송을 제기하다
+creator - 창작자, 제작자, 창조자
+underlying - 근본적인, 기초적인, 숨겨진
+suicide - 자살
+gathering - 모임, 집회
+projection - 추정, 전망, 예상
+mathematical - 수학의, 수리적인
+specialized - 전문화된, 특수한, 전용의
+courtesy - 예의, 공손함
+injection - 주사, 주입
+protective - 보호하는, 방어용
+indicator - 지표, 표시, 지시기
+canvas - 캔버스, 천
+threshold - 문턱, 한계, 기준
+parish - 교구, 본당
+cemetery - 묘지, 공동묘지
+stem - 줄기, 유래, 막다
+opt - 선택하다, 택하다
+bishop - 주교
+constitutional - 헌법의, 합헌의
+mobility - 이동성, 유동성
+prospective - 예비의, 장래의, 잠재적인
+coordination - 조정, 협력
+activation - 활성화, 작동
+charm - 매력
+lawn - 잔디, 잔디밭
+complexity - 복잡성, 복잡함
+presidential - 대통령의, 대통령 선거의
+legislature - 입법부, 의회
+fleet - 함대, 선단
+theoretical - 이론적인, 이론상
+surveillance - 감시, 감시 활동
+substitute - 대체물, 대체자, 대신하다
+inclusion - 포함, 포용
+civic - 시민의, 도시의
+authentic - 진짜의, 진품의, 진정한
+regime - 정권, 체제
+architectural - 건축의, 건축학적인
+situated - 위치한, 자리한, 놓여 있는
+expenditure - 지출, 비용
+solely - 오로지, 단지, 전적으로
+spotlight - 스포트라이트, 주목
+assault - 폭행, 공격, 습격
+junction - 교차로, 합류 지점, 접합부
+intensive - 집중적인, 강도 높은
+noon - 정오, 낮 12시
+correspondence - 서신, 편지, 문서 교환
+supervision - 감독, 지도
+separation - 분리, 구분, 이별
+testimony - 증언, 진술
+mandatory - 의무적인, 필수의, 강제적인
+adjacent - 인접한, 옆의, 바로 붙어 있는
+tuition - 수업료, 학비
+spouse - 배우자, 남편, 아내
+surgical - 외과의, 수술의, 수술용
+deployment - 배치, 전개, 배포
+cargo - 화물, 적하물
+burden - 부담, 짐, 부담감
+blend - 혼합, 섞다, 블렌드
+bow - 활, 리본, 절, 인사
+probe - 조사, 탐사, 탐색
+timely - 시기적절한, 제때의, 때맞춘
+explicit - 명확한, 분명한, 명시적인
+calculation - 계산, 산출, 셈
+exceptional - 예외적인, 뛰어난, 특별한
+whilst - 동안, ~하는 동안, 반면에
+sensitivity - 민감성, 감수성, 민감함
+preservation - 보존, 보호, 보전
+interim - 임시의, 중간의, 일시적인
+divine - 신성한, 신의, 훌륭한
+intensity - 강도, 강렬함, 격렬함
+abortion - 낙태, 유산
+blast - 폭발, 돌풍, 강한 소리
+pole - 막대, 장대, 기둥
+harvest - 수확, 거두다, 추수
+constitute - 구성하다, 이루다
+sacred - 신성한, 성스러운
+synthesis - 종합, 합성
+pond - 연못, 못
+dam - 댐, 둑
+warrant - 영장, 정당한 이유, 정당화하다
+rally - 집회, 결집하다, 회복하다
+strain - 압력, 부담
+provincial - 지방의, 주의, 편협한
+treaty - 조약, 협약
+vocal - 목소리를 내는, 솔직한
+toxic - 유독한, 유해한
+span - 기간, 걸치다, 폭
+vulnerability - 취약성, 약점
+accountability - 책임, 설명의무
+bench - 벤치, 긴 의자, 작업대
+accordingly - 그에 따라, 따라서, 적절히
+nursery - 탁아소, 보육실, 유아원
+ash - 재, 재가루
+tender - 부드러운, 연한, 민감한, 다정한
+discretion - 신중함, 재량, 분별
+veteran - 베테랑, 노련한 사람, 참전 용사
+integral - 필수적인, 불가결한
+congressional - 의회의, 국회 관련의
+sword - 검, 칼
+absent - 결석한, 부재중인, 없는
+contrary - 반대의, 정반대의
+vessel - 배, 선박, 용기
+equality - 평등, 동등함
+companion - 동반자, 동행, 반려자
+squad - 분대, 팀, 소대
+execute - 실행하다, 수행하다
+chaos - 혼돈, 무질서, 혼란
+accused - 피고, 피고인, 고발된 사람
+indigenous - 토착의, 원주민의, 고유한
+anchor - 닻, 앵커, 버팀목
+corruption - 부패, 타락, 부정
+transcript - 전사본, 필기록, 녹취록
+bare - 벌거벗은, 드러난, 단순한
+cattle - 가축, 소, 소떼
+radical - 급진적인, 근본적인, 과격한
+pit - 구덩이, 구멍, 움푹 파인 곳
+coordinate - 조정하다, 조율하다, 협력하다
+exclusively - 오로지, 독점적으로, 전적으로
+compile - 편집하다, 작성하다, 집계하다
+inspiration - 영감,자극,격려,고무
+tribal - 부족의, 부족적
+tribute - 헌사, 경의, 찬사
+thereby - 그로써, 그렇게 하여
+circulation - 순환, 유통
+cognitive - 인지적, 인지의, 인지
+closure - 폐쇄, 마무리
+raid - 급습, 습격
+timber - 목재, 재목
+ruling - 판결, 결정
+withdrawal - 철수, 인출, 철회
+screw - 나사, 나사못, 나사를 돌리다
+intake - 섭취량, 섭취
+relevance - 관련성, 타당성
+reflection - 성찰, 반사, 반사상
+grip - 쥐다, 쥐기, 붙잡기
+naval - 해군의, 해군
+medieval - 중세의, 중세
+warrior - 전사, 용사
+consensus - 합의, 일치된 의견
+horn - 뿔, 경적
+hazard - 위험, 위험 요소
+mainland - 본토, 육지
+snap - 딱 부러지다, 딱 닫다
+substantially - 상당히, 크게
+bizarre - 기묘한, 이상한
+handy - 편리한, 유용한
+correlation - 상관관계, 연관성
+superb - 훌륭한, 최고의
+transparent - 투명한, 솔직한
+boom - 쾅 하는 소리, 급증
+inappropriate - 부적절한, 적절치 않은, 어울리지 않는
+harmony - 조화, 화음, 하모니
+rip - 찢다, 뜯다, 찢어지다
+amend - 수정하다, 고치다, 개정하다
+hydrogen - 수소
+comparable - 비교할 만한, 비슷한, 견줄 만한
+advocate - 옹호자, 지지자, 옹호하다, 지지하다
+vulnerable - 취약한, 연약한, 상처받기 쉬운
+breed - 품종, 종, 번식시키다, 사육하다
+mainstream - 주류, 주류의, 대중적인
+colonial - 식민지의, 식민지 시대의
+embassy - 대사관
+proceeds - 수익금, 수입금, 판매대금
+horizon - 지평선, 시야, 영역
+tolerance - 관용, 관대함, 포용력
+reminder - 알림, 상기
+simultaneously - 동시에
+kidney - 신장, 콩팥
+verse - 연, 절, 시구
+custody - 양육권, 보호
+alignment - 정렬, 조정, 일치
+consciousness - 의식, 자각
+beneath - 아래에, 밑에, 아래쪽에
+mere - 단지, 단순한, 겨우
+surplus - 잉여, 과잉, 여분
+appreciation - 감사, 감상, 고마움
+gravity - 중력
+essence - 본질, 핵심
+humanity - 인류, 인간성, 인간애
+twist - 비틀다, 비틀기, 반전
+partially - 부분적으로, 일부, 다소
+minimize - 최소화하다, 줄이다
+debut - 데뷔, 첫 출연, 첫무대
+trio - 3인조, 트리오, 세 사람
+proceeding - 절차, 소송절차, 진행
+breakdown - 고장, 세부 내역, 실패
+reconstruction - 재건, 재건축, 복원
+clarity - 명확성, 명료함, 분명함
+encouraging - 격려하는, 고무적인, 희망적인
+fate - 운명, 숙명
+robust - 튼튼한, 견고한, 강한
+battlefield - 전장, 전투터
+ecological - 생태학적, 생태계의, 환경의
+donor - 기부자, 기증자
+homeland - 고향, 조국, 본국
+eternal - 영원한, 영구적인
+rotation - 회전, 교대, 순환
+productive - 생산적인, 결실 있는
+varied - 다양한, 여러 가지의
+isolation - 고립, 격리
+rational - 합리적인, 이성적인
+grave - 심각한, 중대한, 무덤
+legitimate - 정당한, 합법적인, 적법한
+investigator - 조사관, 수사관
+footage - 영상, 녹화된 장면
+worthy - 가치 있는, ~할 만한
+duo - 2인조, 듀오
+lobby - 로비, 로비하다
+punch - 주먹질, 때리다
+distinction - 구별, 차이
+tenant - 세입자, 임차인
+mercy - 자비, 관용
+readily - 기꺼이, 쉽게
+revolutionary - 혁명적인, 획기적인
+civilian - 민간인, 일반인
+fatal - 치명적인, 치사적인
+remedy - 치료법, 해결책
+meaningful - 의미 있는, 뜻깊은
+flesh - 살, 과육
+retreat - 후퇴, 휴양지
+meditation - 명상
+instrumental - 결정적인, 중요한
+shed - 떨구다, 흘리다, 빠지다
+memo - 메모, 회람
+tide - 조수, 썰물, 밀물
+invisible - 보이지 않는, 눈에 보이지 않는
+sheer - 가파른, 순전한, 얇은, 완전한
+commodity - 상품, 원자재, 물품
+bind - 묶다, 결속시키다, 구속하다
+buck - 숫사슴, 달러(속어)
+acre - 에이커
+revenge - 복수, 앙갚음
+patrol - 순찰, 순찰하다
+consecutive - 연속적인, 연이은
+parliamentary - 의회의, 국회 관련의
+barrel - 통, 배럴
+deficit - 적자, 부족, 결손
+renew - 갱신하다, 연장하다, 새롭게 하다
+texture - 질감, 식감, 결
+caution - 주의, 조심, 신중
+namely - 즉, 다시 말해
+rebel - 반역자, 반항자, 반란자
+systematic - 체계적인, 조직적인
+magnitude - 규모, 크기, 중요성
+fundraising - 기금 모금, 모금 활동
+theology - 신학, 종교학
+sake - 위함, 목적, 이익
+merit - 가치, 장점
+arbitrary - 임의의, 자의적인
+prominent - 두드러진, 유명한, 저명한
+retrieve - 되찾다, 회수하다, 검색하다
+occasional - 가끔의, 이따금의, 때때로의
+drain - 빼다, 배수하다, 고갈시키다
+explicitly - 명확히, 분명히, 명시적으로
+citizenship - 시민권, 국적
+strand - 가닥, 올, 실
+lawsuit - 소송, 고소
+hierarchy - 계층, 위계, 서열
+complement - 보완하다, 보충하다
+cult - 컬트, 사이비 집단, 사이비 종교
+passive - 수동적인, 소극적인
+lap - 무릎 위, 무릎
+doctrine - 교리, 원칙
+consistency - 일관성, 지속성
+rage - 격노, 분노
+incidence - 발생률, 빈도, 발생
+alike - 비슷한, 비슷하게, 닮은
+interference - 간섭, 방해, 간섭현상
+parental - 부모의, 부모로서의
+lesser - 덜 중요한, 하위의, 더 적은
+proposition - 제안, 제의, 안건
+allowance - 용돈, 수당, 허가
+denial - 부정, 거부, 부인
+tremendous - 엄청난, 대단한, 굉장한
+ballot - 투표용지, 투표지, 투표권
+validity - 유효성, 타당성, 유효함
+trustee - 수탁자, 신탁관리인, 수탁인
+realm - 영역, 왕국, 분야
+ambassador - 대사, 외교관, 사절
+striking - 눈에 띄는, 두드러진, 인상적인
+weed - 잡초, 들풀
+utilize - 활용하다, 이용하다, 사용하다
+pledge - 서약, 약속, 공약
+merger - 합병, 인수합병, 합동
+hint - 힌트, 암시, 단서
+reasoning - 추론,추리,논리적 사고
+merge - 합치다,합병하다,통합하다
+privilege - 특권,특혜,우대
+breach - 위반,침해,파괴
+benchmark - 벤치마크,기준,표준
+competent - 유능한,능숙한,적격한
+momentum - 추진력,모멘텀,탄력
+pastor - 목사
+contributor - 기여자,공헌자,기부자
+desirable - 바람직한,원하는,매력적인
+dip - 담그다,찍다,적시다
+magical - 마법 같은,마법의,신비로운
+miracle - 기적,경이
+conviction - 확신,신념,유죄 판결
+apparatus - 장비,기구,장치
+terrain - 지형, 지세
+nomination - 지명, 추천
+empirical - 실증적, 경험적
+dependence - 의존, 의존성
+remainder - 나머지, 잔여
+intimate - 친밀한, 사적인
+exclusion - 제외, 배제
+brutal - 잔인한, 혹독한
+selective - 선택적인, 선별적인
+sacrifice - 희생, 희생하다
+suburban - 교외의, 교외 지역의
+humanitarian - 인도주의의, 인도적
+nest - 둥지, 보금자리
+tribunal - 재판소, 심판 위원회
+cop - 경찰, 경찰관
+adolescent - 청소년,사춘기 청소년
+occurrence - 사건,발생,일어남
+disclose - 공개하다,밝히다
+mentor - 멘토,지도자,조언자
+sphere - 구,구체,구형
+maximize - 최대화하다,극대화하다
+workout - 운동,운동 세션,트레이닝
+likelihood - 가능성,확률
+compromise - 타협,절충,화해
+align - 정렬하다,일치시키다,맞추다
+bless - 축복하다,축복을 빌다
+engaging - 매력적인,흥미로운,사로잡는
+triumph - 승리,대성공,의기양양함
+electoral - 선거의,선거와 관련된
+surge - 급증,급등,급격한 증가
+trauma - 트라우마, 외상
+defensive - 방어적인, 수비적인
+practitioner - 실무자, 개업의, 전문가
+dumb - 말 못하는, 멍청한, 어리석은
+revelation - 폭로, 계시, 새로운 사실
+delegation - 대표단, 위임
+backing - 지지, 후원, 지원
+transparency - 투명성, 투명함, 명확성
+endless - 끝없는, 무한한
+spine - 척추, 등뼈, 척추뼈
+feat - 위업, 업적, 공적
+endorsement - 지지, 보증, 추천
+missile - 미사일, 탄도미사일
+persistent - 끈질긴, 지속적인, 집요한
+adaptation - 적응, 각색, 개작
+continually - 계속, 끊임없이
+communist - 공산주의의, 공산당의
+verbal - 구두의, 말의
+presently - 곧, 현재
+render - 만들다, 제공하다
+thereafter - 그 후, 이후
+forge - 구축하다, 위조하다, 만들다
+dense - 빽빽한, 밀집한
+harassment - 괴롭힘
+aluminium - 알루미늄
+subtle - 미묘한, 섬세한
+legendary - 전설적인, 전설의
+wit - 재치, 기지
+virtue - 미덕, 덕
+burst - 터지다, 폭발하다
+mandate - 명령, 지시
+fibre - 섬유, 섬유질
+reproduce - 복제하다, 번식하다
+crude - 거친, 조잡한, 천박한
+compute - 계산하다, 연산하다
+insertion - 삽입, 넣기
+constraint - 제한, 제약
+asylum - 피난처, 망명, 보호
+stake - 이해관계, 지분, 판돈
+cocktail - 칵테일, 혼합주
+costly - 비싼, 비용이 많이 드는
+rifle - 소총, 라이플
+notable - 주목할 만한, 유명한, 두드러진
+warfare - 전쟁, 전투
+forthcoming - 다가오는, 곧 있을, 솔직한
+detention - 구금, 방과후 처벌, 유치
+gallon - 갤런
+psychiatric - 정신과의, 정신의학의, 정신의
+distinctive - 독특한, 특징적인, 특색 있는
+supportive - 지지하는, 지원하는, 격려하는
+enforce - 시행하다, 집행하다, 강제하다
+landlord - 집주인, 임대인
+leak - 누수, 누출, 누설
+compelling - 매혹적인, 설득력 있는, 강렬한
+turnover - 매출, 이직률, 회전율
+imagery - 이미지, 심상, 묘사
+competence - 능력, 역량, 솜씨
+inadequate - 부적절한, 불충분한, 충분하지 않은
+scattered - 흩어진, 산재한, 흩어져 있는
+abundance - 풍부함, 다량, 풍부
+insufficient - 불충분한, 부족한
+spark - 촉발하다, 일으키다
+pathway - 길, 경로, 진로
+stir - 젓다, 저어 섞다
+tactical - 전술적인, 전략적인
+prosecution - 기소, 검찰
+viable - 실행 가능한, 실현 가능한
+defect - 결함, 결점
+loyalty - 충성심, 충성
+beloved - 사랑받는, 소중한
+whatsoever - 전혀, 조금도
+leap - 도약, 뛰어넘다
+manipulation - 조작, 조종
+trophy - 트로피, 상
+profitable - 수익성 있는, 이익이 나는
+prejudice - 편견, 선입견
+evolutionary - 진화의, 진화론적, 진화적
+tenure - 재임 기간, 재직 기간, 임기
+regulator - 규제 기관, 규제자, 감독관
+carriage - 마차, 차량, 캐리지
+terminate - 종결하다, 종료하다, 끝내다
+landmark - 랜드마크, 주요 명소
+idiot - 바보, 멍청이, 얼간이
+symbolic - 상징적인, 상징적
+demon - 악마, 마귀, 악령
+renowned - 유명한, 저명한, 명성 있는
+philosophical - 철학적인, 철학적
+justification - 정당한 이유, 정당화, 근거
+manuscript - 원고, 필사본
+inherent - 내재하는, 본질적인, 고유한
+grief - 슬픔, 비탄
+taxpayer - 납세자
+deficiency - 결핍, 부족
+wholly - 완전히, 전적으로
+initiate - 시작하다, 개시하다
+critique - 비평, 평론, 평가
+prevalence - 유병률, 만연, 보급도
+authorize - 권한을 주다, 승인하다, 허가하다
+bounce - 튀다, 튀기다
+dedication - 헌신, 전념, 몰두
+marginal - 미미한, 근소한, 중요하지 않은
+collision - 충돌, 충돌 사고
+pirate - 해적
+propaganda - 선전, 선전선동
+melody - 멜로디, 선율, 가락
+burial - 장례식, 매장
+neglect - 무시, 방치, 소홀
+discourse - 담론, 담화, 토론
+socialist - 사회주의자, 사회주의의, 사회주의적
+slavery - 노예 제도, 노예제
+credibility - 신뢰성, 믿음
+deed - 행위, 업적, 행동
+sustain - 지속하다, 유지하다, 부양하다
+rejection - 거절, 배제, 거부
+shareholder - 주주, 주식 소유자
+eager - 열망하는, 간절한, 기대하는
+counselling - 상담, 상담 서비스
+profound - 깊은, 심오한, 강한
+strive - 노력하다, 분투하다, 애쓰다
+sketch - 스케치, 초안, 개요
+harsh - 거친,혹독한,가혹한,거센
+substitution - 대체,교체
+cease - 멈추다,중단하다,그치다
+overwhelming - 압도적인,감당하기 힘든,벅찬
+dignity - 품위,존엄,위엄
+accumulation - 축적,누적
+activist - 활동가,운동가
+exploitation - 착취,부당한 이용
+surrender - 항복하다,포기하다,양도하다
+dub - 명명하다,칭하다
+niche - 틈새,특화된 영역
+nonetheless - 그럼에도 불구하고,그럼에도
+liberation - 해방,석방
+blessing - 축복,행운
+presidency - 대통령직,대통령 임기
+delicate - 섬세한, 연약한
+intact - 온전한, 손상되지 않은
+delegate - 대표, 대의원, 파견자
+refuge - 피난처, 은신처, 보호 장소
+prestigious - 명성 있는, 명망 있는, 권위 있는
+deploy - 배치하다, 배포하다
+drift - 표류하다, 떠내려가다, 흘러가다
+inability - 무능력, 할 수 없음, 능력 부족
+theatrical - 연극의, 연극적인, 과장된
+ritual - 의식, 의례, 절차
+slam - 쾅 닫다, 쾅 내려놓다
+correspond - 일치하다, 해당하다, 서신을 주고받다
+straightforward - 간단한, 명백한, 솔직한
+monopoly - 독점, 전매
+debris - 잔해, 파편, 파손물
+widow - 미망인, 과부
+troubled - 괴로운, 곤란한, 걱정스러운
+vibrant - 활기찬, 선명한, 생기 있는
+corrupt - 부패한, 부정한, 타락한
+correspondent - 특파원, 통신원, 기자
+ignorance - 무지, 무식, 모르고 있음
+explosive - 폭발성의, 폭발적인
+prosperity - 번영, 번성, 번창
+seemingly - 겉보기에, 보기에는, 외견상
+breakthrough - 획기적 발견, 돌파구, 큰 진전
+administer - 관리하다, 투여하다, 시행하다
+glorious - 영광스러운, 장엄한, 멋진
+bail - 보석금, 보석, 석방금
+endorse - 지지하다, 승인하다, 보증하다
+objection - 반대, 이의, 이의 제기
+appoint - 임명하다,지명하다
+humble - 겸손한,겸허한
+hostile - 적대적인,비우호적인
+diplomatic - 외교적인,신중한
+ego - 자아,자존심
+conception - 개념,구상
+willingness - 기꺼이 하는 마음,의지
+terrific - 굉장한,훌륭한,대단한
+congregation - 회중,신도들,모임
+misleading - 오해를 일으키는,현혹하는
+predator - 포식자,포식동물,약탈자
+whereby - 그에 의해,그에 따라,그 방법으로
+capitalism - 자본주의
+inequality - 불평등,격차
+educator - 교육자,교사,강사
+interfere - 간섭하다, 방해하다
+guilt - 죄책감, 죄책
+fade - 희미해지다, 바래다
+scrutiny - 정밀 조사, 면밀한 검토
+nonsense - 터무니없는 말, 헛소리
+mob - 큰 무리, 폭도, 군중
+monk - 수도사, 승려
+conscience - 양심
+crush - 으깨다, 완전히 이기다
+enthusiast - 열광자, 애호가
+meantime - 그동안, 한편
+revival - 부흥, 회복
+specimen - 표본, 견본
+councillor - 시의원, 지방의원, 의원
+influential - 영향력 있는, 유력한
+beneficiary - 수혜자, 수령인, 이익자
+offspring - 자손, 자식, 새끼
+clash - 충돌, 격돌, 충돌하다
+emergence - 출현, 등장, 발생
+feminist - 페미니스트, 여성운동가, 페미니즘 지지자
+compassion - 동정, 연민, 자비
+pronounced - 뚜렷한, 현저한, 분명한
+reign - 통치, 치세, 군림하다
+accountable - 책임이 있는, 책임져야 하는
+appealing - 매력적인, 호소력 있는, 끌리는
+stark - 뚜렷한, 극명한, 적나라한
+consolidate - 통합하다, 합치다, 강화하다
+refusal - 거절, 거부
+secular - 세속적인, 비종교적인
+distress - 고통, 괴로움, 곤경
+notably - 특히,눈에 띄게,현저히
+presumably - 아마,아마도,추정컨대
+plea - 간청,애원,탄원
+prey - 먹이,사냥감
+violate - 위반하다,침해하다,어기다
+whip - 채찍질하다,휙 움직이다,휘두르다
+lifelong - 평생의,일생의
+handful - 한 줌,소수,소량
+expire - 만료되다,끝나다
+midst - 한복판,가운데
+appetite - 식욕,욕구
+sensation - 감각,느낌
+morality - 도덕,윤리,도덕성
+successor - 후임자,계승자
+prosecutor - 검사,기소자
+aide - 보좌관, 조수
+columnist - 칼럼니스트, 논설가
+elaborate - 정교한, 상세한, 정성들인
+descent - 하강, 혈통, 내리막
+disturbing - 불안하게 하는, 충격적인, 거슬리는
+notorious - 악명 높은, 소문난
+residue - 잔여물, 잔류물, 찌꺼기
+assert - 주장하다, 단언하다, 확언하다
+inspect - 점검하다, 검사하다, 살피다
+casualty - 사상자, 피해자, 부상자, 희생자
+designate - 지정하다, 임명하다, 지명하다
+grasp - 이해, 파악, 움켜잡다
+irrelevant - 무관한, 관련 없는, 상관 없는
+shrink - 줄어들다, 줄이다, 수축하다
+fairness - 공정성, 공평함, 공평
+quota - 할당량,쿼터
+unprecedented - 전례 없는,유례없는
+frustration - 좌절,불만
+ally - 동맹,동맹국,협력자
+solidarity - 연대,단결
+frustrated - 좌절한,답답한
+verdict - 평결,판결,결정
+nominee - 후보자,지명자
+allegedly - 주장에 따르면,전해진 바에 따르면,이른바
+rhetoric - 수사,수사학,미사여구
+accelerate - 가속하다,속도를 높이다,빨라지다
+hatred - 증오,혐오
+manifest - 드러내다,나타내다,분명히 하다
+smash - 부수다,박살내다,깨트리다
+destructive - 파괴적인,해로운,파멸적인
+countless - 무수한, 셀 수 없이 많은
+sigh - 한숨, 한숨을 쉬다
+frankly - 솔직히, 솔직하게
+encouragement - 격려, 격려의 말
+cooperate - 협력하다, 협조하다
+premise - 전제, 가정
+epidemic - 유행병, 전염병
+realization - 깨달음, 실현
+reportedly - 보도에 따르면, 전해진 바에 따르면
+dilemma - 딜레마, 진퇴양난
+aesthetic - 미적인, 심미적인
+outbreak - 발병, 발생
+vein - 정맥, 줄무늬
+lethal - 치명적인, 치사적인
+succession - 연속, 잇따름
+allocate - 할당하다,배분하다
+aftermath - 여파,후유증,결과
+squeeze - 짜다,압착하다,밀어넣다
+amid - 가운데,속에서
+worthwhile - 가치 있는,보람 있는
+ideology - 이데올로기,이념
+gut - 배,내장,직감
+suspicious - 수상한,의심스러운
+imprisonment - 투옥,징역
+halt - 정지, 멈춤, 멈추다
+autonomy - 자율성,자치권
+slash - 베다,긋다,대폭 줄이다
+assertion - 주장,단언
+dismissal - 해고,기각,해산
+supposedly - 추정상,소문에 따르면
+patron - 후원자, 단골
+induce - 야기하다, 유도하다, 유발하다
+sovereignty - 주권, 통치권, 자주권
+credible - 믿을 만한, 신뢰할 수 있는
+crawl - 기어가다, 천천히 움직이다
+rotate - 회전하다, 교대하다
+fragile - 깨지기 쉬운, 연약한
+wipe - 닦다, 닦아내다
+referendum - 국민투표, 레퍼렌덤
+subsidy - 보조금, 지원금
+exile - 망명, 추방
+reside - 거주하다, 살다
+hail - 칭찬하다, 환영하다, 극찬하다
+genocide - 집단학살, 대량학살
+seldom - 드물게, 좀처럼
+vague - 모호한, 애매한
+diagnose - 진단하다, 판별하다
+curiosity - 호기심, 궁금증
+thoughtful - 사려 깊은, 배려하는
+damaging - 해로운, 손상시키는
+successive - 연속적인, 잇따른
+philosopher - 철학자, 사상가
+lengthy - 긴, 장황한
+undoubtedly - 틀림없이, 의심할 여지없이
+reluctant - 마지못해 하는, 꺼리는
+inclined - ~하는 경향이 있는, 경사진
+utterly - 완전히, 전혀
+solicitor - 변호사, 법률 고문
+glimpse - 흘끗 봄, 잠깐 봄
+attain - 달성하다, 이루다
+riot - 폭동, 소요
+adhere - 달라붙다, 고수하다
+enquire - 문의하다, 묻다
+toss - 던지다, 휙 던지다
+aspire - 열망하다, 지향하다
+fixture - 고정물, 설비, 정기 행사
+massacre - 학살, 대학살
+problematic - 문제가 되는, 곤란한
+assemble - 조립하다, 모으다
+predominantly - 주로, 대부분
+restraint - 자제, 제약
+disruption - 중단, 혼란
+manipulate - 조작하다, 조종하다
+collaborate - 협력하다, 공동으로 일하다
+fierce - 거센, 매서운
+resignation - 사임, 사직, 사표
+sack - 자루에 넣다, 해고하다
+aggression - 공격성, 공격
+halfway - 중간에, 도중에, 절반쯤
+compensate - 보상하다, 보충하다
+suspicion - 의심, 혐의
+privatization - 민영화, 사유화
+peculiar - 특이한, 이상한, 기묘한
+commence - 시작하다, 개시하다
+obsession - 집착, 강박관념
+grind - 갈다, 빻다, 혹독하게 일하다
+albeit - 비록 ~이지만, 이긴 하지만
+rebellion - 반란, 봉기, 저항
+misery - 비참, 고통, 불행
+sentiment - 감정, 의견, 정서
+frustrating - 답답한, 좌절감을 주는
+coup - 쿠데타, 정변
+dominance - 지배, 우월성
+overly - 지나치게, 과도하게
+chunk - 덩어리, 큰 조각
+limb - 팔다리, 사지
+immense - 거대한, 엄청난
+capitalist - 자본주의적인, 자본가의
+affection - 애정, 정, 애착
+vicious - 사나운, 잔인한
+stimulus - 자극, 자극물
+constituency - 선거구, 유권자들
+invoke - 행사하다, 적용하다, 호소하다
+memoir - 회고록, 회상록
+dispose - 처분하다, 버리다, 제거하다
+intriguing - 흥미로운, 흥미진진한
+flaw - 결함, 흠
+conquer - 정복하다, 극복하다
+testify - 증언하다, 증거를 말하다
+analogy - 비유, 유추
+irony - 아이러니, 역설
+concession - 양보, 양해
+nod - 끄덕이다
+suppress - 억누르다, 은폐하다, 참다
+precedent - 전례, 판례, 선례
+steer - 조종하다, 운전하다, 이끌다
+confession - 자백, 고백
+absurd - 터무니없는, 우스꽝스러운
+motive - 동기, 이유
+infamous - 악명 높은, 악명
+gaze - 응시, 시선
+assassination - 암살, 살해
+lad - 소년, 젊은이
+characterize - 특징짓다, 규정하다
+hostage - 인질
+contention - 논쟁, 다툼
+cater - 음식을 제공하다, 케이터링하다
+simulate - 모의하다, 모사하다, 시뮬레이션하다
+grin - 활짝 웃다, 활짝 웃음
+contempt - 경멸, 멸시
+erect - 세우다, 건립하다
+confront - 직면하다, 맞서다, 대면하다
+inmate - 수감자, 재소자
+thrilled - 매우 기쁜, 들뜬, 황홀한
+indictment - 기소, 기소장
+flawed - 결함이 있는,흠이 있는,잘못된
+imminent - 임박한,곧 닥칠
+injustice - 부당함,불공정,불의
+slap - 때리다,찰싹 때리다,탁 치다
+prescribe - 처방하다,지시하다
+nominate - 지명하다,추천하다,후보로 삼다
+firearm - 총기,화기
+ideological - 이념적인,이데올로기적인,사상적
+bleed - 피를 흘리다,출혈하다
+incur - 초래하다,부담하다,발생시키다
+hopeful - 희망적인,낙관적인,희망이 있는
+predecessor - 전임자,선임자
+discard - 버리다,폐기하다,처분하다
+weave - 짜다,엮다,누비다
+insult - 모욕,모욕하다,모독
+differentiate - 구별하다,분간하다,차별화하다
+instinct - 본능,직감
+empower - 권한을 주다,권력을 부여하다,자율성을 주다
+prevail - 이기다,우세하다,승리하다
+undermine - 약화시키다,손상시키다,훼손하다
+endure - 견디다,참다,지속하다
+inhibit - 억제하다,저해하다,막다
+oversee - 감독하다,관리하다,지휘하다
+contradiction - 모순,상반
+tolerate - 참다,용인하다,견디다
+neighbouring - 인접한,이웃의,근처의
+seize - 붙잡다,압수하다,장악하다
+decisive - 결단력 있는,단호한,결정적인
+accomplishment - 성취,업적,달성
+cautious - 조심스러운,신중한,주의 깊은
+counterpart - 동료,상대,대응자
+militia - 민병대,의용군
+formulate - 만들다,공식화하다,정리하다
+arguably - 아마도,주장하건대
+endeavour - 노력,시도
+thrive - 번성하다,성공하다,잘 자라다
+turnout - 참석자 수,투표율
+persist - 지속되다,계속하다
+creep - 살금살금 움직이다,서서히 증가하다
+supervise - 감독하다,관리하다,지도하다
+confrontation - 대립,충돌,대결
+backdrop - 배경,무대 배경
+articulate - 분명히 말하다,표현하다
+ironic - 아이러니한,역설적인
+await - 기다리다,대기하다
+soar - 솟아오르다, 높이 날다, 급등하다
+flee - 도망가다, 달아나다, 탈출하다
+favourable - 유리한, 호의적인, 좋은
+optimism - 낙관주의, 낙관, 긍정적인 태도
+accumulate - 모으다, 축적하다, 쌓이다
+ironically - 아이러니하게도, 역설적으로, 뜻밖에
+regain - 되찾다, 회복하다, 되돌리다
+soak - 담그다, 적시다, 흠뻑 젖게 하다
+infect - 감염시키다, 전염시키다
+outing - 소풍, 나들이, 외출
+instruct - 지시하다, 가르치다, 알려주다
+plunge - 갑자기 떨어지다, 급락하다, 뛰어들다
+resemble - 닮다, 유사하다, 비슷하다
+yell - 소리치다, 외치다, 고함치다
+intervene - 개입하다, 중재하다, 끼어들다
+tactic - 전술, 전략
+stab - 찌르다, 찌르기
+sanction - 제재, 승인
+magistrate - 치안판사, 판사
+faction - 파벌, 분파
+bureaucracy - 관료제, 관료주의
+conserve - 보존하다, 절약하다, 아껴 쓰다
+overlook - 간과하다, 못 보고 지나치다, 용서하다
+militant - 호전적인, 과격한, 투쟁적인
+outrage - 분노, 격분, 분개
+encompass - 포함하다, 아우르다
+contend - 주장하다, 다투다
+indulge - 만끽하다, 탐닉하다, 마음껏 즐기다
+coincide - 동시에 일어나다, 일치하다
+enrich - 풍요롭게 하다, 풍부하게 하다, 향상시키다
+preach - 설교하다, 가르치다
+thankfully - 다행히, 감사하게도
+depict - 묘사하다, 표현하다, 그리다
+confer - 상의하다, 협의하다, 상담하다
+dictate - 지시하다, 받아쓰게 하다, 명령하다
+condemn - 비난하다, 규탄하다, 책망하다
+cynical - 냉소적이다, 염세적이다
+diminish - 줄이다, 감소시키다, 약화시키다
+originate - 유래하다, 비롯되다, 시작되다
+peasant - 농민, 소작농, 촌민
+spectacle - 장관, 광경, 볼만한 것
+hostility - 적대감, 적의, 반감
+tighten - 조이다, 단단히 하다, 강화하다
+dictator - 독재자, 전제군주
+disrupt - 방해하다, 중단시키다, 혼란시키다
+deem - 간주하다, 여기다, 생각하다
+guerrilla - 게릴라, 유격대원
+diplomat - 외교관
+loom - 어렴풋이 나타나다, 위협적으로 다가오다
+devise - 고안하다, 계획하다, 발명하다
+uphold - 지키다, 지지하다, 유지하다
+dissolve - 녹다, 용해되다, 해산하다
+allegation - 혐의, 주장
+conceive - 상상하다, 임신하다, 생각하다
+disastrous - 재앙적인, 참혹한
+presume - 추정하다, 가정하다, 짐작하다
+enact - 제정하다, 법을 만들다, 시행하다
+revive - 소생시키다, 회복시키다, 부활시키다
+embarrassment - 난처함, 당혹감, 창피함
+boast - 자랑하다, 뽐내다
+embed - 삽입하다, 끼워넣다, 박다
+flourish - 번창하다, 번영하다, 잘 자라다
+stabilize - 안정시키다, 안정화하다
+inject - 주사하다, 주입하다
+widen - 넓히다, 확장하다
+outsider - 외부인, 아웃사이더, 소외된 사람
+drown - 익사하다, 잠기게 하다
+aspiration - 열망, 포부, 희망
+cultivate - 경작하다, 기르다, 개발하다
+plead - 간청하다, 탄원하다
+vow - 맹세하다, 서약하다, 약속하다
+commentator - 해설자, 논평가, 중계자
+conceal - 숨기다, 은닉하다, 감추다
+congratulate - 축하하다, 축하를 전하다
+stumble - 발을 헛디디다, 비틀거리다, 더듬거리다
+exert - 행사하다, 가하다, 발휘하다
+portray - 묘사하다, 표현하다, 그리다
+prosecute - 기소하다, 고발하다, 소추하다
+embark - 시작하다, 착수하다, 탑승하다
+descend - 내려가다, 하강하다, 내려오다
+contender - 후보, 경쟁자, 도전자
+correlate - 상관관계가 있다, 연관되다
+weaken - 약화시키다, 약해지다
+complication - 합병증, 복잡한 문제, 난관
+stun - 깜짝 놀라게 하다, 기절시키다, 멍하게 하다
+compel - 강요하다, 억지로 시키다, 강제하다
+divert - 우회시키다, 전환하다, 돌리다
+proclaim - 선포하다, 공표하다, 선언하다
+haunt - 출몰하다, 괴롭히다, 떠돌다
+circulate - 순환하다, 유통되다, 전달되다
+provoke - 유발하다, 도발하다
+carve - 새기다, 조각하다, 깎다
+cling - 달라붙다, 매달리다, 꼭 붙잡다
+rumour - 소문, 루머
+foreigner - 외국인
+extremist - 극단주의자, 과격분자
+contemplate - 심사숙고하다, 숙고하다, 고려하다
+applaud - 박수치다, 칭찬하다, 환호하다
+abolish - 폐지하다, 없애다, 철폐하다
+counsellor - 상담사, 카운슬러, 상담원
+vanish - 사라지다, 없어지다, 소멸하다
+postpone - 연기하다, 미루다
+enrol - 등록하다, 입학하다, 수강신청하다
+mobilize - 동원하다, 결집시키다, 준비시키다
+stereotype - 고정관념, 편견
+accusation - 비난, 고발, 혐의
+convict - 유죄를 선고하다, 유죄 판결을 내리다
+recount - 이야기하다, 상세히 말하다, 다시 이야기하다
+evoke - 불러일으키다, 떠올리게 하다
+elevate - 높이다, 올리다, 격상시키다
+defy - 거역하다, 반항하다, 도전하다
+unveil - 공개하다, 발표하다, 베일을 벗기다
+concede - 인정하다, 시인하다, 수긍하다
+intensify - 강화하다, 심해지다, 격화시키다
+shrug - 어깨를 으쓱하다, 무관심한 태도를 보이다
+deprive - 빼앗다, 박탈하다, 앗아가다
+evacuate - 대피시키다, 철수시키다, 비우다
+linger - 머무르다, 남아 있다, 오래 끌다
+distort - 왜곡하다, 비틀다, 일그러뜨리다
+inflict - 가하다, 입히다, 주다
+allege - 주장하다, 혐의를 제기하다
+unify - 통합하다, 하나로 만들다
+motorist - 운전자, 자동차 운전사
+overturn - 뒤집다, 뒤엎다, (결정) 뒤집다
+reassure - 안심시키다, 위로하다
+embody - 구현하다, 구체화하다, 상징하다
+confine - 제한하다, 가두다, 국한하다
+betray - 배신하다, 누설하다
+villager - 마을 주민, 촌민
+deteriorate - 악화되다, 더 나빠지다
+youngster - 젊은이, 청소년
+kidnap - 납치하다, 유괴하다
+escalate - 심화되다, 확대되다, 악화되다
+shatter - 산산조각나다, 박살내다
+overwhelm - 압도하다, 감당 못하게 하다
+preside - 주재하다, 사회를 보다, 주관하다
+tempt - 유혹하다, 꾀다, 마음을 끌다
+displace - 대체하다, 옮기다, 쫓아내다
+detain - 구금하다, 붙들다, 억류하다
+denounce - 비난하다, 규탄하다, 고발하다
+entitle - 권리를 주다, 자격을 주다
+sceptical - 회의적인, 의심 많은, 믿지 않는
+oblige - 강요하다, 돕다, 의무를 지우다
+heighten - 높이다, 강화하다, 고조시키다
+ensue - 뒤따르다, 이어지다, 결과로 생기다
+atrocity - 잔혹 행위, 만행, 극악무도한 행위
+exaggerate - 과장하다, 부풀리다, 지나치게 강조하다
+imprison - 투옥하다, 감금하다, 수감하다
+devastate - 황폐화시키다, 망가뜨리다, 큰 충격을 주다
+obsess - 집착하다, 사로잡히다, 괴로워하다
+decision-making - 의사결정, 결정 과정
+film-maker - 영화제작자, 영화감독
+high-profile - 주목받는, 유명한
+large-scale - 대규모의, 대형의
+line-up - 라인업, 출연진
+long-standing - 오랜, 오래된
+long-time - 오랜, 오랫동안의
+non-profit - 비영리의, 비영리단체
+post-war - 전후의, 전쟁 이후의
+set-up - 설정, 준비, 구성
+thought-provoking - 생각을 자극하는, 시사하는
+well-being - 복지, 웰빙, 안녕
+used - 중고의, 사용된
+set - 세트, 놓다, 준비하다
+content - 내용, 만족한
+plus - 플러스, 더하기, 게다가, 여분의
+row - 줄, 열
+stick - 막대기, 나뭇가지, 붙이다

@@ -1,0 +1,5312 @@
+the - de, het
+of - van
+and - en
+to - naar, aan, te
+a - een
+in - in
+for - voor
+on - op, aan, door
+that - dat, die
+by - door, bij
+this - deze, dit
+with - met
+I - ik
+you - jij, je, u
+it - het, dat
+not - niet,geen
+or - of
+be - zijn,bestaan
+from - van,uit
+at - op,bij,in,om
+as - als
+your - jouw,uw
+all - alle,alles
+have - hebben
+new - nieuw,nieuwe
+more - meer
+an - een
+we - wij,we
+will - zal,zullen
+home - thuis,huis,naar huis
+us - ons
+about - over, ongeveer
+if - als, indien
+page - pagina, bladzijde
+my - mijn
+free - gratis, vrij
+but - maar
+our - ons, onze
+other - ander, andere
+no - nee, geen
+information - informatie
+time - tijd
+they - zij, ze
+he - hij
+up - omhoog, naar boven
+May - mei
+what - wat, welke
+which - welk, welke
+their - hun
+news - nieuws
+out - buiten, uit
+use - gebruiken
+any - enige, enkele
+there - daar
+see - zien
+only - alleen, slechts
+so - zo, dus
+his - zijn
+when - wanneer, toen
+here - hier
+business - bedrijf, zaak, onderneming
+who - wie
+also - ook, tevens
+now - nu, meteen
+help - helpen, hulp, bijstand
+get - krijgen, halen, worden
+online - online, op internet
+first - eerste, eerst
+would - zou
+how - hoe
+me - mij, me
+some - wat, enkele
+its - zijn
+than - dan
+find - vinden, ontdekken, terugvinden
+price - prijs, kosten
+date - datum, afspraak
+back - rug, achterkant, terug
+people - mensen
+list - lijst, vermelden, opschrijven
+name - naam, noemen
+just - net, precies, slechts
+over - boven, over, voorbij, afgelopen
+year - jaar
+day - dag
+into - in, naar binnen
+email - e-mail, mailen
+two - twee
+health - gezondheid
+world - wereld
+next - volgende, daarna, vervolgens
+go - gaan, vertrekken
+work - werken, werk
+most - meeste, de meesten, het meest
+music - muziek
+buy - kopen
+make - maken, doen
+them - hen, ze
+should - zou moeten, moet
+product - product, artikel
+post - bericht, posten, versturen
+her - haar
+city - stad
+add - toevoegen, optellen
+number - nummer, getal
+please - alsjeblieft, alstublieft
+message - bericht, boodschap
+after - na, nadat
+best - beste
+then - daarna, toen, dan
+good - goed
+video - video, filmpje
+well - goed, gezond, nou
+where - waar
+high - hoog
+school - school
+through - door, doorheen, helemaal
+each - elk, ieder, per
+she - zij, ze
+order - bestellen,bestelling
+very - erg, zeer, heel
+book - boek
+company - bedrijf, firma
+read - lezen
+group - groep
+need - nodig hebben, nodig
+many - veel
+under - onder
+university - universiteit
+January - januari
+full - vol
+map - kaart
+life - leven
+know - weten, kennen
+way - manier, weg
+part - deel, stuk
+could - kon, zou kunnen
+great - geweldig, groot
+hotel - hotel
+real - echt
+must - moet
+travel - reizen, reis
+report - verslag, rapport
+off - uit, af, naast, van
+member - lid
+line - lijn, rij
+before - voor, eerder dan
+send - sturen, verzenden
+right - juist, rechts, rechterkant, precies
+type - soort, type
+because - omdat
+local - lokaal, plaatselijk
+office - kantoor
+car - auto
+design - ontwerp, design
+take - nemen, meenemen
+internet - internet
+address - adres
+area - gebied, omgeving
+want - willen
+phone - telefoon, bellen
+DVD - dvd
+subject - onderwerp, vak
+between - tussen
+family - familie, gezin
+show - tonen, laten zien
+even - zelfs, gelijk
+black - zwart
+check - controleren, nakijken
+special - speciaal, bijzonder
+website - website
+much - veel
+open - open, openen
+today - vandaag
+south - zuid, zuiden, zuidwaarts
+project - project, opdracht
+same - dezelfde, hetzelfde
+section - sectie, gedeelte, deel
+own - eigen
+house - huis, woning
+both - beide, allebei
+photo - foto
+game - spel, wedstrijd
+down - omlaag, naar beneden
+computer - computer, pc
+three - drie
+place - plaats, plek
+end - einde, eindigen
+him - hem
+without - zonder
+think - denken, vinden
+north - noord, noorden, noordelijk
+big - groot
+water - water
+history - geschiedenis
+art - kunst
+personal - persoonlijk
+shop - winkel, winkelen
+change - veranderen, verandering
+white - wit
+text - tekst
+small - klein
+during - tijdens
+return - terugkeren, teruggeven
+shopping - winkelen, boodschappen doen
+form - formulier, vormen
+love - liefde, houden van
+old - oud
+main - belangrijkste, hoofd-
+call - bellen, roepen, telefoontje
+title - titel, naam
+description - beschrijving
+another - nog een, een andere
+why - waarom
+class - les, klas
+CD - cd, compactdisc
+still - nog, nog steeds, toch
+money - geld
+every - elk, ieder
+country - land
+little - klein, weinig
+visit - bezoeken, bezoek
+customer - klant
+December - december
+compare - vergelijken
+include - omvat, bevatten
+college - college, hogeschool
+article - artikel, stuk
+man - man
+card - kaart, pas
+food - voedsel, eten
+different - anders, verschillend
+learn - leren
+around - rond, rondom
+course - cursus
+job - baan, werk
+room - kamer, ruimte
+too - te, ook
+point - punt, idee
+join - aansluiten, meedoen
+science - wetenschap
+west - west, westen
+look - kijken, kijken naar
+left - links, linker, linksaf
+team - team, ploeg
+box - doos, kist
+week - week
+note - briefje, notitie, aantekening
+large - groot, ruim
+table - tafel
+however - echter, maar, toch
+June - juni
+October - oktober
+November - november
+market - markt, marktplaats
+library - bibliotheek
+really - echt,werkelijk
+action - actie,handeling
+start - beginnen,starten
+model - model,voorbeeld
+air - lucht
+plan - plan,plannen
+TV - televisie,tv
+yes - ja
+hot - heet,warm
+cost - kosten,bedrag
+movie - film
+March - maart
+September - september
+better - beter
+say - zeggen
+July - juli
+test - test,toets,examen
+friend - vriend,vriendin
+come - komen
+study - studie,studeren,studietijd
+again - weer,opnieuw
+play - spelen,spel,voorstelling
+April - april
+never - nooit
+complete - compleet,volledig,afmaken,voltooien
+street - straat
+topic - onderwerp
+person - persoon
+below - onder, beneden, hieronder
+blog - blog, weblog
+party - feest, feestje
+student - student, leerling
+let - laten, toestaan
+above - boven, bovenop
+park - park
+problem - probleem
+red - rood
+give - geven
+August - augustus
+language - taal
+story - verhaal
+sell - verkopen
+create - maken, creëren, aanmaken
+key - sleutel, belangrijk
+body - lichaam
+young - jong
+important - belangrijk
+few - weinig, enkele
+east - oost
+paper - papier
+age - leeftijd
+club - club, vereniging
+example - voorbeeld
+something - iets
+road - weg
+question - vraag
+night - nacht
+hard - moeilijk, hard
+pay - betalen
+four - vier
+building - gebouw,pand
+February - februari
+always - altijd
+result - resultaat,uitkomst
+write - schrijven,opschrijven
+blue - blauw
+easy - makkelijk,gemakkelijk
+event - evenement,gebeurtenis
+picture - foto,afbeelding
+possible - mogelijk,denkbaar
+month - maand
+star - ster
+future - toekomst
+space - ruimte,plek
+hand - hand,handen
+sun - zon
+meeting - vergadering,bijeenkomst
+become - worden,geraken
+interest - interesse,belang
+child - kind,kindje
+keep - houden,bewaren,behouden
+share - delen,verdelen
+similar - vergelijkbaar,soortgelijk,gelijk
+garden - tuin
+million - miljoen
+baby - baby,zuigeling
+run - rennen,hardlopen
+popular - populair,beroemd
+film - film,bioscoopfilm
+put - zetten,plaatsen,leggen
+try - proberen,uitproberen
+welcome - welkom,verwelkomen,ontvangen
+head - hoofd,kop
+radio - radio
+until - tot,totdat
+away - weg,ver weg
+once - eens,ooit,eenmaal
+sure - zeker,natuurlijk
+tell - vertellen,zeggen
+fun - plezier,leuk,pret
+green - groen,groentint
+common - veelvoorkomend,algemeen,gewoon
+drive - rijden,autorijden,sturen
+short - kort,kortstondig
+lot - veel, een hoop
+ask - vragen, stellen
+beach - strand
+past - verleden, vorig, voorbij
+natural - natuurlijk
+five - vijf
+period - periode, tijdvak
+weather - weer
+land - land, grond
+window - raam
+island - eiland
+style - stijl
+front - voorkant, voorste, front
+statement - verklaring, uitspraak
+ever - ooit
+early - vroeg
+sound - geluid,klinken
+present - geven,aanwezig,huidig,cadeau
+ago - geleden
+word - woord
+bill - rekening,nota
+talk - praten,spreken
+final - laatste,finale
+adult - volwassene, volwassen
+thing - ding,voorwerp,zaak
+centre - centrum,middelpunt
+cheap - goedkoop
+true - waar,echt
+else - anders,nog
+third - derde
+reading - lezen, het lezen
+bad - slecht
+usually - gewoonlijk, meestal
+together - samen, bij elkaar, tegelijk
+fast - snel, vlug
+fact - feit
+meet - ontmoeten, afspreken
+far - ver, ver weg
+player - speler
+often - vaak, dikwijls
+watch - kijken (naar), horloge
+feel - voelen, zich voelen
+thanks - bedankt, dankjewel, dank
+everything - alles
+town - stadje, plaats
+choose - kiezen, uitkiezen
+magazine - tijdschrift
+camera - camera
+girl - meisje
+half - half, helft
+quick - snel
+Friday - vrijdag
+later - later
+practice - oefening, training
+fire - vuur
+holiday - vakantie, vrije dag
+enough - genoeg, voldoende
+writing - schrijven, handschrift
+face - gezicht
+remember - onthouden, herinneren
+yellow - geel
+near - dichtbij, nabij, binnenkort
+oh - oh
+stay - blijven, verblijven
+turn - draaien, slaan, beurt
+mean - betekenen, bedoelen
+Monday - maandag
+activity - activiteit, bezigheid
+river - rivier
+stop - stoppen, halte
+dog - hond
+build - bouwen
+soon - binnenkort,snel
+across - over, aan de overkant
+someone - iemand
+anything - iets, wat dan ook
+believe - geloven, menen
+Sunday - zondag
+menu - menu
+anyone - iemand
+hope - hopen
+nothing - niets
+fine - goed, prima, oké
+hour - uur
+six - zes
+advice - advies, raad
+career - carrière, loopbaan
+leave - verlaten, vertrekken, weggaan
+woman - vrouw
+move - verplaatsen, bewegen, verhuizen
+Tuesday - dinsdag
+object - voorwerp, object
+machine - machine, apparaat
+nice - aardig, prettig, leuk
+OK - oké, prima
+capital - hoofdstad, kapitaal
+follow - volgen
+Saturday - zaterdag
+culture - cultuur
+band - band, muziekgroep
+Thursday - donderdag
+hi - hallo, hoi
+airport - luchthaven, vliegveld
+artist - kunstenaar, artiest
+outside - buiten
+letter - brief
+Wednesday - woensdag
+summer - zomer
+song - lied, liedje
+late - laat
+fall - vallen
+idea - idee
+win - winnen
+reason - reden
+spring - lente
+answer - antwoord, antwoorden
+friendly - vriendelijk
+bed - bed
+police - politie
+everyone - iedereen
+brown - bruin,kastanjebruin
+glass - glas
+happy - blij,gelukkig
+thank - bedanken,danken
+telephone - telefoon,bellen
+sport - sport
+ready - klaar,gereed
+animal - dier,beest
+station - station,halte
+understand - begrijpen,snappen
+probably - waarschijnlijk,vermoedelijk
+sea - zee
+cut - snijden,knippen
+improve - verbeteren,beter worden
+kitchen - keuken
+strong - sterk
+hospital - ziekenhuis
+perfect - perfect
+hair - haar
+tree - boom
+wall - muur
+extra - extra
+success - succes
+quite - tamelijk,heel,redelijk
+boy - jongen
+beautiful - mooi
+wine - wijn
+horse - paard
+useful - nuttig
+son - zoon
+rule - regel,voorschrift
+bring - meebrengen,brengen,meenemen
+mother - moeder,mama
+traffic - verkeer
+programme - programma,schema
+modern - modern,hedendaags
+door - deur
+cool - cool,gaaf,koel
+positive - positief,optimistisch
+opinion - mening,opvatting
+football - voetbal
+vacation - vakantie,verlof
+century - eeuw,honderd jaar
+mountain - berg
+behind - achter,achteraan
+floor - vloer
+morning - ochtend
+plant - plant
+pool - zwembad
+partner - partner, collega
+fish - vis
+eye - oog
+born - geboren, ter wereld gekomen
+maybe - misschien
+pretty - mooi, tamelijk
+yourself - jezelf
+winter - winter
+television - televisie, tv
+interested - geïnteresseerd
+break - breken, pauze
+dance - dansen, dans
+reader - lezer, lezeres
+dark - donker
+apple - appel
+enjoy - genieten, leuk vinden
+wrong - fout, verkeerd
+beginning - begin
+fat - dik, vet
+father - vader
+driver - chauffeur, bestuurder
+restaurant - restaurant
+trip - reis, uitstapje
+poor - arm, slecht
+teacher - leraar, lerares
+farm - boerderij, landbouwbedrijf
+agree - eens zijn, instemmen
+hear - horen
+sometimes - soms, af en toe
+museum - museum
+interesting - interessant
+wife - echtgenote, vrouw
+ten - tien
+cat - kat
+die - sterven
+flat - appartement, flat
+parent - ouder
+stand - staan
+detail - detail, bijzonderheid
+begin - beginnen
+clean - schoon,net,rein,proper
+cup - kopje, beker
+diet - dieet, voeding
+difference - verschil
+correct - juist, correct, verbeteren, corrigeren
+piece - stuk, stukje, deel
+seven - zeven
+ball - bal
+listen - luisteren
+discuss - bespreken
+situation - situatie, toestand
+difficult - moeilijk
+village - dorp
+coffee - koffie
+ice - ijs
+pink - roze, lichtrood
+bus - bus
+dictionary - woordenboek
+cold - koud, verkoudheid
+chair - stoel
+bag - tas
+shirt - shirt, hemd
+foot - voet
+quickly - snel, vlug
+miss - missen
+doctor - dokter
+exercise - oefening, lichaamsbeweging
+flight - vlucht
+walk - lopen, wandeling
+wait - wachten
+orange - sinaasappel, oranje
+rich - rijk, vermogend
+guitar - gitaar
+quarter - kwart, kwartje
+breakfast - ontbijt
+moment - moment, ogenblik
+sorry - sorry, het spijt me
+snow - sneeuw, sneeuwen
+weekend - weekend
+dollar - dollar
+fill - vullen, volmaken
+chart - grafiek, diagram, tabel
+yesterday - gisteren
+funny - grappig, komisch
+brother - broer
+boat - boot, vaartuig
+theatre - theater, schouwburg
+evening - avond
+mouse - muis, computermuis
+false - onwaar, vals
+flower - bloem
+carry - dragen, meenemen
+hello - hallo, hoi
+eight - acht
+interview - interview, sollicitatiegesprek
+desk - bureau, schrijftafel
+festival - festival, feest
+train - trein
+speak - spreken, praten
+cent - cent
+apartment - appartement, flat
+bath - bad,badkuip
+negative - negatief,ontkennend
+healthy - gezond
+married - getrouwd,gehuwd
+birthday - verjaardag
+wear - dragen,aanhebben
+finish - afmaken,voltooien
+sleep - slapen
+bird - vogel
+famous - beroemd,bekend
+writer - schrijver,auteur
+drink - drinken,drank,drankje
+eat - eten
+colour - kleur
+meaning - betekenis
+wonderful - geweldig,prachtig,heerlijk
+ticket - kaartje,ticket,toegangsbewijs
+guess - raden,gissen,gok
+fly - vliegen
+daughter - dochter
+hey - hé,hoi
+tea - thee
+dress - jurk,aankleden,kleden
+happen - gebeuren,plaatsvinden
+clothes - kleding,kleren,kledingstukken
+newspaper - krant,dagblad
+slow - langzaam,traag
+nine - negen
+spend - uitgeven,besteden
+grow - groeien
+amazing - geweldig, fantastisch, verbazingwekkend
+clock - klok, uurwerk
+feeling - gevoel
+rain - regen
+tennis - tennis
+bedroom - slaapkamer
+ride - rijden, fietsen
+pair - paar
+dinner - avondeten, diner
+cream - room, slagroom
+yeah - ja
+fourth - vierde
+euro - euro
+salt - zout
+forget - vergeten
+sister - zus
+explain - uitleggen, verklaren
+paragraph - alinea, paragraaf
+describe - beschrijven
+cook - koken, bereiden
+hat - hoed, pet
+bike - fiets
+blonde - blond
+favourite - favoriet, lievelings
+lose - verliezen, kwijtraken
+cooking - koken
+arm - arm
+chocolate - chocolade
+husband - echtgenoot, man
+concert - concert, muziekoptreden
+mouth - mond
+fruit - fruit, vrucht
+draw - tekenen
+warm - warm
+sugar - suiker
+mile - mijl
+paint - schilderen, verven
+dish - schaal, bord
+painting - schilderij
+hate - haten
+rice - rijst
+twenty - twintig
+prepare - voorbereiden, klaarmaken
+tomorrow - morgen
+milk - melk
+decide - beslissen, besluiten
+boot - laars, laarzen
+lunch - lunch, middagmaal
+chicken - kip
+shower - douche
+tonight - vanavond, vannacht
+dear - lief, dierbaar
+beer - bier
+swimming - zwemmen
+classroom - klaslokaal
+visitor - bezoeker
+twice - twee keer, tweemaal
+sit - zitten, gaan zitten
+piano - piano
+journey - reis
+teach - lesgeven,onderwijzen,leren
+afternoon - middag
+exam - examen,toets
+hundred - honderd
+grey - grijs
+bathroom - badkamer,toilet
+lesson - les
+cinema - bioscoop
+expensive - duur,prijzig
+plane - vliegtuig
+bottle - fles
+thousand - duizend
+meat - vlees
+busy - druk,bezig
+fantastic - fantastisch,geweldig
+imagine - zich voorstellen, bedenken
+leg - been
+jacket - jas, jasje
+dangerous - gevaarlijk
+exciting - spannend, opwindend
+nurse - verpleegkundige, zuster
+quiet - stil, rustig
+cheese - kaas
+cake - cake, taart
+cafe - café, koffietent
+pen - pen
+shoe - schoen
+actor - acteur, actrice
+fifth - vijfde
+dirty - vies, vuil
+worker - werker, arbeider
+prefer - liever hebben, de voorkeur geven aan
+sick - ziek
+purple - paars, purper
+skill - vaardigheid, bekwaamheid
+dad - vader, papa
+tourist - toerist
+ear - oor
+everybody - iedereen, allemaal
+nobody - niemand
+sentence - zin
+tall - lang, hoog
+dancing - dansen
+wake - wakker worden, wekken
+repeat - herhalen, nogmaals zeggen
+pound - pond, klap
+bread - brood
+conversation - gesprek
+geography - aardrijkskunde, geografie
+phrase - uitdrukking, woordgroep
+introduce - voorstellen, introduceren
+sad - verdrietig, triest
+meal - maaltijd
+egg - ei
+wash - wassen
+routine - routine, gewoonte
+coat - jas
+singer - zanger, zangeres
+thirty - dertig
+opposite - tegenovergesteld, tegenover, tegenpool, omgekeerd
+jeans - jeans, spijkerbroek
+arrive - aankomen, arriveren
+dialogue - dialoog, gesprek
+midnight - middernacht
+lion - leeuw
+twelve - twaalf
+tired - moe
+sing - zingen
+somebody - iemand
+photograph - foto, afbeelding
+juice - sap
+afraid - bang, bezorgd
+mistake - fout, vergissing
+farmer - boer
+soup - soep
+nose - neus
+skirt - rok
+gym - sportschool
+laugh - lachen, lach
+butter - boter
+pepper - paprika, peper
+autumn - herfst
+toilet - toilet, wc
+excited - enthousiast, opgewonden
+angry - boos
+passport - paspoort
+homework - huiswerk
+sheep - schaap
+salad - salade
+relax - ontspannen, uitrusten
+swim - zwemmen
+terrible - vreselijk, verschrikkelijk
+scientist - wetenschapper, onderzoeker
+spell - spellen
+bicycle - fiets
+cow - koe
+hobby - hobby, vrijetijdsbesteding
+fifty - vijftig
+uncle - oom
+snake - slang
+delicious - heerlijk, smakelijk
+vegetable - groente
+forty - veertig
+spelling - spelling
+taxi - taxi
+pig - varken
+actress - actrice
+boring - saai
+bye - doei, dag
+potato - aardappel
+onion - ui
+sandwich - sandwich, broodje
+girlfriend - vriendin
+fifteen - vijftien
+hungry - hongerig
+elephant - olifant
+eleven - elf
+climb - klimmen
+tomato - tomaat
+banana - banaan
+tooth - tand
+pencil - potlood
+bored - verveeld
+sixty - zestig
+boyfriend - vriend, vriendje
+goodbye - dag, tot ziens, afscheid
+aunt - tante
+cousin - neef, nicht
+umbrella - paraplu
+dancer - danser, danseres
+grandfather - grootvader, opa
+trousers - broek
+sweater - trui
+mum - mama, moeder
+grandmother - grootmoeder, oma
+sixteen - zestien
+thirteen - dertien
+eighteen - achttien
+fourteen - veertien
+teenager - tiener, adolescent
+supermarket - supermarkt
+seventy - zeventig
+ninety - negentig
+upstairs - boven, naar boven
+eighty - tachtig
+metre - meter
+seventeen - zeventien
+carrot - wortel, peen
+neighbour - buur, buurman
+downstairs - beneden, naar beneden
+practise - oefenen, trainen
+nineteen - negentien
+waiter - ober, kelner
+policeman - politieman
+thirsty - dorstig
+grandparent - grootouder
+kilometre - kilometer
+cannot - kan niet, niet kunnen
+bank - bank
+can - kan, kunnen
+close - sluiten, dichtdoen
+do - doen
+have to - moeten
+ice cream - ijs, roomijs
+kind - soort, type
+last - laatste
+lie - liggen
+light - licht
+like - zoals,als
+like - leuk vinden,houden van
+live - wonen,leven
+long - lang
+match - wedstrijd,passen
+minute - minuut
+next to - naast
+no one - niemand
+o’clock - uur
+one - één,een
+second - tweede
+second - seconde
+T-shirt - T-shirt
+as - als, terwijl
+all - alle, helemaal
+have - hebben
+home - thuis, huis-
+search - zoeken, zoekactie
+free - gratis, vrij
+site - locatie, site
+may - mag, kan
+use - gebruik, nut
+any - wat, enig
+his - zijn
+web - web, spinnenweb
+view - uitzicht, zicht
+first - eerste
+service - service, dienstverlening
+back - achter, achterste, achterbank
+top - top, bovenkant, bovenste, beste
+state - toestand, staat
+data - gegevens, data, informatie
+system - systeem, stelsel
+number - nummeren, tellen
+such - zo'n, zulke, dergelijke
+please - behagen, tevredenstellen, blijmaken
+available - beschikbaar, aanwezig, verkrijgbaar
+support - ondersteunen, steun, hulp
+after - na, daarna, nadat
+best - beste, best
+good - goed, goedheid, voordeel
+public - openbaar, publiek, algemeen
+high - hoog
+review - recensie,herzien,beoordelen
+book - boeken,reserveren
+need - behoefte
+user - gebruiker
+general - algemeen
+research - onderzoek,onderzoeken
+mail - post,mailen,versturen
+program - programma
+united - verenigd
+item - artikel,item
+international - internationaal
+store - winkel
+report - melden,rapporteren
+before - voor, voordat
+education - onderwijs, opleiding
+national - nationaal, landelijk
+community - gemeenschap, buurt
+between - tussen
+based - gebaseerd op, op basis van
+code - code
+check - controle, nakijken, controleren
+sign - teken, bord, handtekening
+link - verbinding, link, verband
+technology - technologie, techniek
+case - geval, etui, doos
+own - bezitten, eigen
+power - macht, kracht, stroom
+while - terwijl, gedurende
+care - zorg, verzorging, zich zorgen maken om, geven om
+network - netwerk
+following - volgend
+download - download, downloaden
+per - per
+media - media
+law - wet
+control - controle, beheersen, bedienen
+size - grootte
+since - sinds, omdat
+including - inclusief
+guide - gids, begeleiden
+board - bord, plank
+text - sms'en, texten
+rate - snelheid, tempo, percentage, hartslag
+government - regering, overheid
+level - niveau, hoogte
+digital - digitaal, elektronisch
+profile - profiel, beschrijving
+image - afbeelding, beeld, foto
+department - afdeling, departement
+shall - zal, moet
+quality - kwaliteit
+little - weinig, klein
+save - opslaan, bewaren, sparen
+low - laag, gering
+reply - antwoorden, antwoord
+provide - geven, voorzien, bieden
+source - bron, afkomst
+author - auteur, schrijver
+sale - uitverkoop, verkoop, aanbieding
+print - print, afdrukken, printen
+process - proces
+training - training, opleiding
+credit - krediet, erkenning, kredietering
+look - kijk, blik, uitzicht
+gallery - galerij, galerij
+start - begin, start
+series - serie, reeks
+industry - industrie, sector
+human - menselijk, mens
+better - beter
+medical - medisch
+comment - opmerking, reactie
+working - werkend, werkzaam, aan het werk
+against - tegen
+mobile - mobiel, mobiele telefoon, beweegbaar
+less - minder
+equipment - uitrusting, apparatuur
+recent - recent, recentelijk
+side - zijde, kant, zijkant
+act - handelen, acteren, optreden
+memory - geheugen, herinnering
+social - sociaal, maatschappelijk
+experience - ervaring
+field - veld, terrein
+single - enkel, alleenstaand, single
+gift - geschenk, cadeau
+question - vragen, vraag
+pay - loon, salaris, betaling
+war - oorlog
+offer - aanbieden,bieden
+request - verzoek,aanvraag
+might - zou kunnen,misschien
+professional - professioneel,beroepsmatig
+yet - nog,nog steeds
+major - groot,belangrijk
+star - de hoofdrol spelen,spelen
+future - toekomst,toekomstig
+enter - binnenkomen,betreden
+learning - leren,leerproces
+energy - energie,kracht
+run - hardlooprondje,loop
+term - term,termijn,begrip
+film - filmen,opnemen
+welcome - welkom,ontvangst
+president - president,voorzitter
+notice - opmerken,merken,mededeling,aankondiging
+god - god
+original - origineel,oorspronkelijk
+track - spoor,pad
+discussion - discussie,bespreking
+least - minst,het minst,minste,laagste
+society - samenleving,maatschappij
+sure - zeker,natuurlijk
+further - verder,meer
+able - in staat,capabel
+fun - leuk,plezierig
+already - al,reeds
+drive - rit,autorit
+specific - specifiek,precies
+several - enkele, verschillende, een paar
+gold - goud, gouden, goudkleurig
+director - directeur, regisseur
+daily - dagelijks
+past - voorbij, langs, vroeger
+land - landen, neerstrijken, op de grond komen
+average - gemiddeld, doorsnee, normaal
+region - regio, streek, gebied
+record - registratie, dossier, registreren
+direct - direct, rechtstreeks, rechtstreekse
+conference - conferentie, congres, bijeenkomst
+environment - milieu, omgeving, natuur
+present - geven, overhandigen, presenteren
+either - een van de twee, beide, ook niet, geen van beide
+document - document, akte, papieren
+material - materiaal, stof
+talk - gesprek, praatje, toespraak
+final - laatste, eindtoets, finale
+adult - volwassen, meerderjarig
+mark - markeren, merkteken, teken, vlek
+third - derde, een derde
+individual - individu, persoon, afzonderlijk, individueel
+cover - bedekken, afdekken
+unit - eenheid, unit, onderdeel
+amount - hoeveelheid, bedrag
+included - inbegrepen, opgenomen
+weight - gewicht
+heart - hart
+advertising - reclame, advertentie, advertentiewezen
+knowledge - kennis
+error - fout, vergissing, foutmelding
+clear - duidelijk, helder
+golf - golf, golfsport
+receive - ontvangen, krijgen
+wide - breed, wijd
+manager - manager, leidinggevende, bedrijfsleider
+position - positie, plaats
+sort - soort, type
+half - half, halverwege
+step - stap
+simple - simpel, eenvoudig
+none - geen, niets
+lake - meer
+whole - heel, geheel, volledig
+later - later
+church - kerk, kerkgebouw
+method - methode, manier, werkwijze
+active - actief, energiek
+response - antwoord, reactie, respons
+figure - figuur, persoon, vorm
+chat - kletsen, chatten, gesprek, praatje
+along - langs, mee, vooruit, samen
+among - tussen, temidden van, onder
+death - dood, overlijden
+speed - snelheid, tempo
+oil - olie, vet
+bit - beetje, stukje, deel
+increase - toenemen, verhogen, toename, stijging
+advertise - adverteren, reclame maken, aankondigen
+thought - gedachte, idee, overweging
+stay - blijven,verblijf
+nature - natuur
+king - koning
+copy - kopie,kopiëren
+although - hoewel
+drug - drug,medicijn
+cash - contant,contant geld
+engine - motor
+bar - bar,café
+double - dubbel,tweemaal,verdubbelen
+screen - scherm
+electronic - elektronisch
+continue - doorgaan,verdergaan
+season - seizoen
+apply - solliciteren,aanvragen,aanbrengen,toepassen
+printer - printer,afdrukker
+condition - toestand,conditie,situatie
+organization - organisatie,instelling,vereniging
+effect - effect,gevolg,uitwerking
+mind - mind,geest,verstand,er iets van vinden
+lost - verdwaald,kwijt,verloren
+tour - rondleiding,toer,excursie
+cross - oversteken,kruis,doorkruisen
+hope - hoop,wens,verwachting
+silver - zilver,zilverkleurig
+wish - wensen,wens,verlangen
+inside - binnen,binnenkant,innerlijk
+solution - oplossing,antwoord
+role - rol,functie,taak
+rather - eerder,liever,tamelijk
+certain - zeker,bepaald
+running - hardlopen,rennen
+necessary - noodzakelijk,nodig
+clothing - kleding,kleren
+particular - specifiek,bijzonder
+gas - gas,aardgas
+decision - beslissing,besluit
+huge - enorm,reusachtig
+middle - midden,middel,centrum
+actually - eigenlijk,in feite
+score - scoren,score,punten
+choice - keuze,optie
+foreign - buitenlands,vreemd
+outside - buiten, buitenkant
+furniture - meubilair, meubels
+structure - structuur, opbouw
+allow - toestaan, toelaten, laten
+degree - graad, temperatuurgraad, diploma
+button - knop, drukknop
+male - mannelijk, man
+matter - kwestie, zaak, materie
+almost - bijna, haast
+cause - oorzaak, aanleiding, reden
+focus - concentreren, focussen, richten
+fall - herfst
+female - vrouwelijk, vrouw, vrouwtje
+tool - gereedschap, hulpmiddel
+voice - stem
+schedule - schema, rooster, planning
+purpose - doel, bedoeling
+feature - kenmerk, functie
+independent - onafhankelijk, zelfstandig
+physical - fysiek, lichamelijk
+hill - heuvel
+medicine - medicijn, geneesmiddel
+deal - behandelen, zaken doen, omgaan met
+hold - vasthouden, houden
+safe - veilig
+survey - enquête, onderzoek
+feed - voeden, voeren
+population - bevolking
+regular - regelmatig, gewoon
+evidence - bewijs, aanwijzing
+round - rond, rondom
+option - optie, keuze
+valley - vallei
+recently - recentelijk, onlangs
+blood - bloed
+hall - hal
+earth - aarde, grond
+introduction - inleiding, introductie
+wedding - bruiloft, huwelijk
+ground - grond, bodem
+ship - schip
+disease - ziekte
+excellent - uitstekend, voortreffelijk
+opportunity - kans, gelegenheid
+express - uiten, uitdrukken
+award - prijs, onderscheiding
+distance - afstand, verte
+especially - vooral, in het bijzonder
+forward - vooruit, naar voren
+owner - eigenaar, bezitter
+strategy - strategie, plan, aanpak
+bin - afvalbak, vuilnisbak, container
+teaching - lesgeven, onderwijs
+instead - in plaats daarvan, in plaats van
+normal - normaal, gewoon
+metal - metaal
+likely - waarschijnlijk, vermoedelijk
+develop - ontwikkelen, groeien
+alternative - alternatief, andere optie
+guest - gast, bezoeker
+pass - passeren, doorgeven, voorbijgaan
+van - bestelwagen, busje
+skin - huid, vel
+pop - knal, popmuziek, populair
+vehicle - voertuig, auto
+consider - overwegen, beschouwen
+deep - diep, diepgaand
+plant - planten, zetten
+hit - slaan, raken, klap
+fish - vissen, hengelen
+sense - gevoel, zintuig
+pack - inpakken, pakken
+stage - fase, podium
+background - achtergrond, achtergrondinformatie
+target - doel, mikpunt
+except - behalve, uitgezonderd
+character - personage, karakter, figuur
+ability - vaardigheid, bekwaamheid, vermogen
+wood - hout
+itself - zichzelf, zelf
+device - apparaat, toestel
+dark - donker, duister
+remove - verwijderen, wegnemen
+variety - verscheidenheid, variatie, variëteit
+repair - repareren, herstellen
+fair - eerlijk, rechtvaardig, billijk
+understanding - begrip, inzicht
+finally - eindelijk, uiteindelijk
+fat - vet, vetlaag
+electric - elektrisch
+officer - officier, agent
+dead - dood
+relationship - relatie, verhouding
+farm - verbouwen, houden, boeren
+peace - vrede, rust
+traditional - traditioneel, volgens traditie
+creative - creatief, vindingrijk
+coast - kust, kuststreek
+benefit - voordeel, nut
+progress - vooruitgang, progressie
+fiction - fictie, verzonnen verhaal
+themselves - zichzelf
+fan - fan, ventilator, supporter
+transport - transport, vervoer
+flat - vlak, plat
+helpful - behulpzaam, nuttig
+musical - muzikaal, muziek-
+secretary - secretaris, secretaresse, assistent
+employee - werknemer, medewerker
+bottom - onderkant, bodem, onderste
+pet - huisdier
+guy - gast, kerel, man, gozer
+connect - verbinden, aansluiten, koppelen
+square - vierkant
+attention - aandacht
+army - leger
+sheet - laken, blad
+jump - springen, sprong
+fashion - mode, trend
+forest - bos, woud
+whose - wiens, van wie
+couple - paar, stel, een paar
+chance - kans,mogelijkheid
+ending - einde,slot
+accept - accepteren,aannemen
+goal - doel,doelstelling
+successful - succesvol,geslaagd
+appear - verschijnen,leren, lijken
+temperature - temperatuur, warmte
+patient - patiënt,zieke
+stone - steen,steentje
+perhaps - misschien,wellicht
+fit - passen,geschikt,fit
+pain - pijn
+easily - gemakkelijk,makkelijk,eenvoudig
+poster - poster,affiche
+closed - gesloten,dicht
+architecture - architectuur,bouwkunst
+thinking - denken,nadenken,gedachten
+recommend - aanraden,aanbevelen
+fishing - vissen,hengelen
+professor - professor,hoogleraar
+context - context,achtergrond
+crime - misdaad,delict,criminaliteit
+count - tellen
+driving - autorijden,rijden
+permission - toestemming,vergunning
+heat - hitte,warmte,verwarmen
+wild - wild,ongetemd
+task - taak,opdracht,klus
+reduce - verminderen,verlagen,terugbrengen
+himself - zichzelf,zelf,hemzelf
+leader - leider, aanvoerder
+soft - zacht
+alone - alleen
+wait - wachten, wachttijd
+pocket - zak, broekzak
+argument - argument, meningsverschil
+competition - wedstrijd, competitie
+fresh - vers, fris
+factor - factor, oorzaak
+pick - kiezen, plukken
+serious - serieus, ernstig
+quantity - hoeveelheid
+myself - mezelf, zelf
+platform - perron, platform
+immediately - onmiddellijk, meteen
+heavy - zwaar
+expert - deskundige,expert
+protect - beschermen,beveiligen
+drop - laten vallen,vallen
+prevent - voorkomen,verhinderen
+seem - lijken
+touch - aanraken,voelen
+towards - richting,naar
+suggest - voorstellen,aanraden,suggereren
+serve - serveren,bedienen,dienen
+avoid - vermijden
+manage - beheren,regelen,leiden
+corner - hoek
+birth - geboorte
+virus - virus
+separate - apart, gescheiden, afzonderlijk
+column - kolom, zuil
+identify - identificeren, vaststellen, herkennen
+missing - ontbrekend, zoek, vermist
+reach - bereiken, reiken, halen
+attack - aanval, aanvallen
+lab - laboratorium, lab
+plastic - plastic, kunststof
+produce - produceren, maken, telen
+camp - kamp, kamperen
+bridge - brug
+movement - beweging, verplaatsing
+baseball - honkbal
+adventure - avontuur
+assistant - assistent, hulp
+advertisement - advertentie, reclame
+expect - verwachten, aannemen
+parking - parkeerplaats, parkeergelegenheid
+completely - volledig, helemaal
+electrical - elektrisch
+pattern - patroon, motief
+classical - klassiek, klassieke
+direction - richting, koers
+basketball - basketbal
+criminal - crimineel, misdadiger
+brain - hersenen, brein
+dream - droom, dromen
+advantage - voordeel, pluspunt
+tourism - toerisme
+straight - rechtdoor, recht, direct
+queen - koningin
+clearly - duidelijk, helder
+fix - repareren, herstellen
+sweet - zoet, lief, snoepje
+truck - vrachtwagen, truck
+ocean - oceaan, zee
+laptop - laptop, draagbare computer
+train - trainen, opleiden
+exactly - precies, exact
+dry - droog, drogen
+nearly - bijna
+billion - miljard
+route - route, traject, weg
+broken - kapot, stuk
+blow - blazen, waaien
+expression - uitdrukking,expressie
+speech - toespraak,spraak
+fight - vechten,gevecht
+height - lengte,hoogte
+zero - nul,0
+speaker - spreker,luidspreker
+designer - ontwerper,designer
+secret - geheim,verborgen
+perform - uitvoeren,optreden
+injury - verwonding,letsel
+lawyer - advocaat,jurist
+fail - mislukken,falen
+jazz - jazz,jazzmuziek
+finish - finish,einde
+physics - natuurkunde,fysica
+extreme - extreem, uiterst
+cycle - cyclus, kringloop, cyclen
+contain - bevatten, inhouden
+rise - stijgen, rijzen, omhooggaan
+sleep - slaap
+scene - scène, tafereel
+lady - dame, mevrouw
+seat - zitplaats, stoel
+recording - opname, registratie
+tip - tip, advies, fooi
+ski - skiën, ski, ski-
+soccer - voetbal
+connected - verbonden, gekoppeld
+moon - maan
+fly - vlieg
+manner - manier, wijze
+fear - angst, vrees
+beat - slaan, kloppen, verslaan
+smoking - roken
+achieve - bereiken, verwezenlijken
+sky - lucht, hemel
+hide - verstoppen, verbergen
+refer - verwijzen, refereren
+certainly - zeker, beslist
+toy - speelgoed, nep
+mostly - voornamelijk, meestal
+factory - fabriek
+onto - op
+planet - planeet
+recipe - recept
+empty - leeg
+hole - gat
+ride - rit
+ideal - ideaal
+stress - stress, nadruk
+discover - ontdekken
+shape - vorm
+exist - bestaan
+wheel - wiel
+noise - lawaai, geluid
+climate - klimaat
+instruction - instructie, aanwijzing
+kill - doden
+mathematics - wiskunde
+employer - werkgever
+trouble - probleem, problemen
+coach - coach, trainer
+audience - publiek, luisteraars
+cook - kok
+affect - beïnvloeden, aantasten
+plate - bord, schotel
+extremely - extreem, ontzettend
+chemistry - scheikunde
+anyway - hoe dan ook, toch, in ieder geval
+circle - cirkel, rondje, cirkelen
+anywhere - ergens, nergens, waar dan ook
+wet - nat, vochtig
+respond - antwoorden, reageren
+wave - golf, golfslag
+symbol - symbool, teken
+celebrity - beroemdheid, celebrity
+pub - kroeg, café, pub
+biology - biologie
+ancient - oud, antiek
+crazy - gek, waanzinnig
+comedy - komedie, komische film
+gun - vuurwapen, pistool, wapen
+discovery - ontdekking
+neither - geen van beide, noch
+engineer - ingenieur, technicus
+lifestyle - levensstijl, leefstijl
+replace - vervangen
+exact - exact, precies
+formal - formeel, officieel
+lock - vergrendelen, op slot doen, slot
+hockey - hockey
+storm - storm
+bowl - kom
+kid - kind
+pilot - piloot
+novel - roman
+winner - winnaar
+mirror - spiegel
+salary - salaris, loon
+raise - optillen, verhogen, hijsen
+drama - drama
+push - duwen
+typical - typisch
+tower - toren
+yours - jouw, van jou, uw
+attend - gaan, bijwonen
+dear - ach, o jee
+catch - vangen, nemen
+sir - meneer, heer
+earn - verdienen
+twin - tweeling, identiek
+drawing - tekening, schets
+instrument - instrument, gereedschap
+normally - normaal, gewoonlijk
+suit - pak, kostuum
+chip - stukje, chip
+wow - wauw, wow
+cartoon - cartoon, tekenfilm
+comfortable - comfortabel, prettig
+bright - fel, helder
+pull - trekken
+accident - ongeluk,ongeval
+airline - luchtvaartmaatschappij
+narrow - smal,eng
+castle - kasteel,burcht
+strange - vreemd,raar
+mention - vermelden,noemen
+blank - leeg,blanco,lege plek,leeg veld
+flying - vliegen,vliegend
+camping - kamperen
+jewellery - sieraden,juwelen
+bone - bot
+gate - poort,hek
+neck - nek
+taste - smaak, proeven
+gap - opening, ruimte, gat
+belt - riem, ceintuur
+disaster - ramp, catastrofe
+instructor - instructeur, docent
+usual - gebruikelijk, gewoon
+worst - slechtste, ergste
+possibility - mogelijkheid, optie
+unfortunately - helaas, jammer genoeg
+pants - broek, pantalon
+luck - geluk, fortuin
+carefully - voorzichtig, zorgvuldig
+underground - ondergronds, ondergrondse, metro
+appearance - uiterlijk, verschijning
+smoke - rook, roken
+prize - prijs, beloning
+lecture - lezing,college
+ill - ziek,niet lekker
+alive - levend,niet dood
+promise - beloven,belofte
+thin - dun,slank
+collect - verzamelen,inzamelen
+definitely - zeker,absoluut
+prison - gevangenis
+everyday - alledaags,dagelijks
+throw - gooien,werpen
+desert - woestijn
+worse - slechter
+impossible - onmogelijk
+explanation - uitleg,verklaring
+electricity - elektriciteit,stroom
+lift - optillen, lift
+motorcycle - motorfiets, motor
+diary - dagboek
+pollution - vervuiling
+abroad - in het buitenland, naar het buitenland
+tie - strikken, vastbinden, stropdas
+roof - dak
+experiment - experiment, proef
+surprise - verrassing, verrassen
+lamp - lamp
+palace - paleis
+ordinary - gewoon, normaal
+boss - baas, chef
+reporter - verslaggever, reporter
+uniform - uniform
+somewhere - ergens, ergens heen
+recognize - herkennen
+publish - publiceren, uitgeven
+behaviour - gedrag
+charity - liefdadigheid, goed doel
+intelligent - intelligent, slim
+stupid - dom, stom
+realize - beseffen, zich realiseren
+lucky - gelukkig
+thick - dik
+lovely - lief, mooi, heerlijk
+smile - glimlachen, glimlach
+tradition - traditie, gebruik
+finger - vinger
+burn - branden, verbranden
+ourselves - onszelf, ons
+wooden - houten, van hout
+herself - zichzelf, alleen
+solve - oplossen, uitzoeken
+ah - ah, ach, o
+weak - zwak
+reception - receptie, balie
+correctly - juist, correct
+worry - zorgen maken, zich zorgen maken
+pleased - blij, tevreden
+danger - gevaar
+slowly - langzaam
+communicate - communiceren, overleggen
+hurt - pijn doen, pijn hebben
+grass - gras
+passenger - passagier, reiziger
+wash - wasbeurt, was
+illness - ziekte, aandoening
+teenage - tiener, adolescent
+soap - zeep
+jam - jam, confituur
+unusual - ongewoon, ongebruikelijk, bijzonder
+hero - held
+carpet - tapijt, vloerkleed
+app - app, applicatie
+shoulder - schouder
+invite - uitnodigen
+suppose - veronderstellen, aannemen
+involve - betrekken, omvatten, inhouden
+attractive - aantrekkelijk, aanlokkelijk
+careful - voorzichtig,oplettend
+essay - essay,opstel
+shut - dichtdoen,sluiten
+cry - huilen,wenen
+suddenly - plotseling,opeens
+arrangement - afspraak,regeling,opstelling
+beef - rundvlees
+crowd - menigte,publiek
+personality - persoonlijkheid,karakter
+skiing - skiën
+cloud - wolk
+knife - mes
+incredible - ongelooflijk,indrukwekkend
+everywhere - overal
+photograph - fotograferen
+sauce - saus,jus
+railway - spoorweg,spoor
+flu - griep,influenza
+tablet - tablet,pil
+anybody - iemand,wie dan ook
+singing - zingen,zang
+brilliant - briljant,geweldig,slim
+depend - afhangen,afhankelijk zijn
+surprised - verrast,verbaasd
+suggestion - suggestie,voorstel,advies
+soldier - soldaat,militair
+brush - borstel,poetsen,borstelen
+monkey - aap
+oven - oven,bakoven
+destroy - vernietigen,verwoesten
+stamp - postzegel, zegel
+chef - chef, kok
+spider - spin
+sailing - zeilen, zeilsport
+compete - wedijveren, concurreren, strijden
+belong - behoren, horen bij, toebehoren
+possession - bezit, eigendom
+trainer - trainer, instructeur, coach
+lemon - citroen
+joke - grap, mop
+celebrate - vieren
+architect - architect
+bean - boon, bonen
+loud - luid, hard
+knee - knie
+argue - ruzie maken, discussiëren, argumenteren
+invention - uitvinding, vondst
+washing - wassen, was
+informal - informeel, ongedwongen, los
+invitation - uitnodiging, uitnodigingsbericht
+frog - kikker
+disagree - het oneens zijn, verschillen van mening, niet eens zijn
+nervous - nerveus, gespannen, ongerust
+farming - landbouw, veeteelt, boerenbedrijf
+fork - vork
+organize - organiseren, ordenen, regelen
+arrange - regelen, organiseren, rangschikken
+succeed - slagen, succesvol zijn, lukken
+runner - loper, hardloper
+stomach - maag
+penny - cent,penny
+cigarette - sigaret
+enormous - enorm,enorme,reusachtig,gigantisch
+shake - schudden,schokken
+smell - ruiken,geur
+worried - bezorgd
+nut - noot
+steal - stelen
+predict - voorspellen
+differently - anders
+musician - muzikant,musicus
+researcher - onderzoeker
+traveller - reiziger
+journalist - journalist
+employ - in dienst nemen,aannemen
+lazy - lui
+nowhere - nergens
+scary - eng
+surprising - verrassend
+fridge - koelkast
+detective - detective, speurder
+colleague - collega
+badly - slecht, erg, dringend
+sail - varen
+awful - vreselijk, afschuwelijk
+knock - kloppen
+continent - continent
+scared - bang
+athlete - atleet
+towel - handdoek
+habit - gewoonte
+clever - slim
+dentist - tandarts
+complain - klagen
+insect - insect
+marry - trouwen
+headache - hoofdpijn
+smartphone - smartphone
+painter - schilder,verver
+cooker - fornuis,kooktoestel
+ankle - enkel
+borrow - lenen
+react - reageren
+spoon - lepel
+fortunately - gelukkig
+asleep - in slaap, slapend
+shout - schreeuwen, roepen, kreet
+sadly - verdrietig, helaas
+quietly - stilletjes, zachtjes
+laughter - gelach, lachen
+sock - sok, kous
+noisy - luidruchtig, lawaaierig
+petrol - benzine, brandstof
+rude - onbeleefd, grof
+disappear - verdwijnen
+listener - luisteraar, toehoorder
+secondly - ten tweede
+happily - vrolijk, gelukkig
+crowded - druk, overvol
+maths - wiskunde
+behave - zich gedragen
+thief - dief
+lend - uitlenen, lenen
+unhappy - ongelukkig, niet blij
+recycle - recyclen, hergebruiken
+rubbish - afval, rommel, vuilnis
+upstairs - boven, (op) de bovenverdieping
+firstly - ten eerste, allereerst, eerst
+divorced - gescheiden
+boil - koken, laten koken
+curly - krullig, krullend
+polite - beleefd, hoffelijk
+hers - van haar
+stair - trede, trap
+greet - begroeten, groeten
+tidy - opgeruimd, netjes, opruimen, ordenen
+businessman - zakenman, ondernemer
+biscuit - koekje, beschuit
+downstairs - beneden, op de benedenverdieping
+loudly - luid, hard
+invent - uitvinden, bedenken
+cupboard - kast, keukenkast
+pronounce - uitspreken, articuleren
+lorry - vrachtwagen, truck
+according to - volgens, naar
+all right - oké, in orde, prima
+any more - niet meer
+bear - beer
+can - blik, conservenblik
+close - dichtbij, nabij
+last - laatst, laatste
+last - duren
+lead - leiden
+light - verlichten, aansteken
+light - licht
+mine - de mijne
+per cent - procent
+race - race, wedstrijd
+refuse - weigeren
+rest - rest
+rest - rust, uitrusten
+ring - ring
+ring - bellen, opbellen
+rock - steen, rots
+rock - rock
+second - tweede,daarna,ten tweede
+used to - vroeger,gebruikte te
+wind - wind,bries
+that - zo,dat
+by - bij,door,naast
+this - dit,zo
+IT - IT,ICT,informatietechnologie
+will - wil,wilskracht
+contact - contact,contactpersoon,bereik
+now - nu
+view - bekijken,kijken
+click - klikken,klik
+state - vaststaand,vermelden
+next - volgende,de volgende
+go - poging,beurt
+policy - beleid, richtlijn, reglement
+software - software, programmatuur
+need - moeten, nodig hebben
+program - programmeren
+management - management, beheer, leiding
+store - opslaan, bewaren
+development - ontwikkeling
+type - typen
+local - inwoner, lokale bewoner
+within - binnen
+file - bestand, dossier
+version - versie, uitvoering
+related - gerelateerd, verwant
+security - beveiliging, veiligheid
+while - tijdje, poosje, periode
+total - totaal, geheel, som, totaalbedrag
+place - plaatsen, zetten, leggen, neerzetten
+following - aanhang, volgers, supporters
+access - toegang, toegang krijgen, benaderen, bereiken
+current - huidig, actueel, lopend
+water - water geven, besproeien, gieten
+since - sinds
+board - instappen, aan boord gaan
+location - locatie, plaats, ligging
+account - rekening, account, verslag
+level - waterpas, vlak, kalm
+previous - vorig, vorige, eerder
+property - eigendom, bezit, onroerend goed
+still - stil, rustig, onbeweeglijk
+private - privé, persoonlijk
+value - waarde, belang
+press - pers, drukken, strijken
+point - punt, aanwijzen, wijzen
+advanced - gevorderd, geavanceerd
+category - categorie, rubriek
+note - noteren, aantekenen
+market - markt, vermarkten, verkopen
+better - beter, verbetering
+application - aanvraag, applicatie, toepassing
+staff - personeel, staf
+comment - reageren, commentaar, opmerking
+financial - financieel, geldelijk
+standard - norm, standaard
+tax - belasting, belasten, heffing
+payment - betaling
+legal - wettelijk, legaal, juridisch
+act - daad, handeling
+performance - prestatie, uitvoering, voorstelling
+quote - citeren, aanhalen, citaat
+experience - ervaren, meemaken
+key - intoetsen, typen, invoeren
+young - jongere, jeugd
+age - ouder worden, verouderen, rijpen
+latest - laatste, nieuwste, meest recent
+issue - probleem, kwestie, onderwerp
+range - assortiment, bereik, prijsklasse
+court - rechtbank, hof
+result - resulteren, leiden tot, tot gevolg hebben
+release - vrijlaten, loslaten, uitbrengen, uitgave
+analysis - analyse, onderzoek
+request - vragen, verzoeken
+hand - geven, overhandigen
+share - deel, aandeel, portie
+reference - referentie, naslagwerk, bron
+net - net, visnet
+journal - dagboek, journaal
+central - centraal, middelpunt
+original - origineel
+head - leiden, aanvoeren
+once - zodra, eens
+entertainment - vermaak, amusement
+agreement - overeenkomst, akkoord, afspraak
+safety - veiligheid
+trade - handel, verhandelen, ruilen
+marketing - marketing, reclame
+further - verder
+living - levend, levensonderhoud
+collection - collectie, verzameling
+daily - dagelijks, iedere dag
+whether - of
+due - verschuldigd, te betalen
+upon - op, bij
+planning - planning, plannen
+official - officieel, ambtelijk
+average - gemiddeld
+technical - technisch
+direct - leiden, rechtstreeks
+update - bijwerken, update
+resource - bron, hulpbron
+written - schriftelijk, geschreven
+centre - centreren, in het midden zetten
+cheap - goedkoop
+cover - hoes, afdekking
+function - functie, taak
+global - wereldwijd, globaal
+far - ver, veraf
+economic - economisch
+though - hoewel, toch
+risk - risico, riskeren
+various - verschillende, diverse
+production - productie, vervaardiging
+commercial - commercieel, reclame
+treatment - behandeling
+currently - momenteel, op dit moment
+clear - vrijmaken, opruimen
+chapter - hoofdstuk
+beauty - schoonheid
+sort - sorteren, rangschikken
+engineering - techniek, engineering
+whole - geheel, heel, totaal
+basic - basis, eenvoudig, fundamenteel
+fire - afvuren, schieten, ontsteken
+loss - verlies
+face - onder ogen zien, het hoofd bieden aan, voorstaan
+brand - merk, branden, positioneren
+discount - korting
+political - politiek
+base - basis, baseren (op)
+environmental - milieu-, ecologisch
+stuff - spul, spullen, dingen
+entry - vermelding, invoer
+summary - samenvatting, overzicht
+growth - groei, toename
+western - westers, westelijk
+force - kracht, dwang
+employment - werk, baan, dienstverband
+ad - advertentie, reclame
+package - pakket, pakje
+port - haven
+album - album, fotoalbum
+double - dubbel, twee keer zoveel
+exchange - ruilen, uitwisseling, wisselen
+effective - effectief, doeltreffend
+tour - rondwandelen, bezoeken
+addition - toevoeging, aanvulling
+supply - voorraad, leveren, levering, bevoorraden
+union - vakbond, unie, vereniging
+move - verhuizing, beweging, zet
+length - lengte
+client - klant, cliënt
+sample - monster, staal, voorbeeld
+consumer - consument, verbruiker
+channel - kanaal, zender
+custom - gewoonte, gebruik, traditie
+located - gelegen, gevestigd
+editor - redacteur
+responsible - verantwoordelijk
+win - zege, overwinning, winst
+primary - belangrijkste, primair, hoofd-
+spring - springen, opspringen
+communication - communicatie
+feature - tonen, bevatten
+deal - deal, overeenkomst
+therefore - daarom, dus
+simply - simpelweg, gewoon
+cut - snee, snijwond
+worldwide - wereldwijd
+connection - verbinding, relatie
+impact - impact, invloed
+accommodation - accommodatie, verblijf
+basis - basis, grondslag
+award - toekennen, uitreiken
+involved - betrokken
+extra - extra, bijkomend, toeslag
+operation - operatie,handeling,actie
+warning - waarschuwing,signaal
+vote - stem,stemmen
+directly - rechtstreeks,direct
+rule - regeren,heersen,besturen
+authority - autoriteit,gezag
+agent - agent,vertegenwoordiger,tussenpersoon
+charge - vergoeding,kosten,tarief
+cool - koelen,afkoelen
+normal - normaal,het normale
+educational - educatief,leerzaam,onderwijzend
+leading - leidend,toonaangevend
+fitness - conditie,fitheid
+alternative - alternatief,andere optie
+responsibility - verantwoordelijkheid,plicht
+pass - pas, toegangspas, kaart
+photography - fotografie
+academic - academisch
+expected - verwacht
+grade - cijfer, beoordeling
+northern - noordelijk
+require - vereisen, nodig hebben
+outdoor - buiten, buitenlucht, openlucht
+deep - diep
+politics - politiek
+string - touw, koord
+pack - pakket, pak, roedel
+goods - goederen, waren
+unless - tenzij
+except - behalve
+southern - zuidelijk
+battery - batterij
+youth - jeugd, jongeren
+pressure - druk
+medium - middelgroot, gemiddeld
+throughout - door het hele, gedurende
+studio - studio
+rent - huur
+remote - afgelegen, ver weg
+theory - theorie
+surface - oppervlak
+host - gastheer, presentator
+block - blok, blokkeren
+repair - reparatie, herstel
+fixed - vast, vastgesteld
+wrong - verkeerd, fout
+respect - respect, achting
+worth - waard, de moeite waard
+campus - campus, universiteitscampus
+benefit - profiteren, voordeel hebben
+transport - vervoeren, transporteren
+complex - complex, ingewikkeld
+flow - stromen, vloeien, stroom
+literature - literatuur
+setting - decor, setting, omgeving
+economy - economie
+frame - lijst, raamkozijn, inlijsten
+musical - musical
+definition - definitie, betekenis
+path - pad, weg
+royal - koninklijk, vorstelijk
+switch - overschakelen, wisselen, schakelen
+nation - natie, land, volk
+highly - zeer, erg, hoogst
+emergency - noodgeval, spoedgeval
+currency - valuta, munteenheid
+leather - leer, leder
+determine - bepalen, vaststellen
+historical - historisch
+scientific - wetenschappelijk
+particularly - vooral, in het bijzonder
+cultural - cultureel
+edge - rand, oever
+balance - balans, evenwicht, balanceren
+graduate - afgestudeerde, afstuderen
+label - etiket, label, sticker
+waste - verspilling, afval, verspillen
+effort - inspanning, moeite
+generally - over het algemeen, doorgaans, meestal
+count - tellen, telling, aantal
+religion - religie, godsdienst
+claim - beweren, bewering, vordering
+generation - generatie, leeftijdsgroep
+chemical - chemisch, chemische stof, chemische middelen
+nor - noch, evenmin
+diamond - diamant
+fuel - brandstof
+eastern - oostelijk, oost-
+limit - limiet, beperking, grens
+essential - essentieel, noodzakelijk, onmisbaar
+covered - bedekt, overdekt
+drop - druppel
+solid - vast, solide, vaste stof
+presentation - presentatie
+theme - thema
+campaign - campagne, actie
+improvement - verbetering
+spirit - geest, moraal
+challenge - uitdaging
+touch - aanraking
+hire - aannemen, inhuren
+election - verkiezing
+branch - tak, filiaal
+magic - magie, magisch
+smart - slim, intelligent
+element - element, bestanddeel
+separate - scheiden, apart houden, afzonderen
+define - definiëren, omschrijven
+racing - racen, autoracen, wedstrijd
+religious - religieus, godsdienstig
+chain - ketting, keten
+approximately - ongeveer, circa
+comparison - vergelijking
+mental - mentaal, psychisch
+damage - schade, beschadigen
+truth - waarheid
+native - inheems, autochtoon, moedertaalspreker, inwoner
+printing - drukwerk, drukken, drukkerij
+equal - gelijk, even
+profit - winst
+determined - vastbesloten, vastberaden
+nuclear - nucleair, kern
+signal - signaal, teken, signaleren, seinen
+criminal - crimineel, strafbaar
+powerful - krachtig, machtig
+promote - bevorderen, promoten, stimuleren
+flag - vlag, banier
+iron - ijzer, strijken
+script - script, scenario, draaiboek
+prepared - voorbereid, gereed, klaar
+mix - mix, mengen, mengsel
+frequently - vaak, frequent
+measure - meten, maat, hoeveelheid, maatstaf
+duty - plicht, taak, verplichting
+laboratory - laboratorium, lab
+lack - gebrek, ontbreken, missen
+whatever - wat dan ook, om het even welke
+explore - ontdekken, verkennen, onderzoeken
+reality - realiteit, werkelijkheid
+destination - bestemming, doel
+intelligence - intelligentie, verstand
+battle - slag, gevecht, strijd
+tape - plakband, band
+judge - rechter, oordelen, beoordelen
+remain - blijven, overblijven
+marriage - huwelijk, echtverbintenis
+roll - rollen, rol, broodje, worp
+translation - vertaling
+slightly - enigszins, lichtjes
+assist - helpen, assisteren
+rare - zeldzaam, schaars, ongewoon
+rise - stijging, toename
+practical - praktisch, nuttig
+originally - oorspronkelijk, aanvankelijk
+aim - richten, streven, doel
+tip - fooi geven
+secondary - secundair, ondergeschikt
+import - invoeren, importeren, invoer
+ahead - vooruit, voor
+despite - ondanks
+strength - kracht, sterkte
+proper - juist, gepast, geschikt
+fear - vrezen, bang zijn voor
+previously - voorheen, eerder
+outdoors - buiten, in de open lucht
+luxury - luxe,weelde
+indeed - inderdaad,zeker
+layer - laag,laagje
+slow - vertragen,langzamer maken
+spot - vlek,plek
+relative - relatief,familielid,verwant
+identity - identiteit
+influence - invloed,beïnvloeden
+importance - belang
+empty - leegmaken,legen
+specifically - specifiek,precies
+represent - vertegenwoordigen,staan voor
+cream - crème,crèmekleurig
+aware - bewust
+cap - pet,dop
+competitive - competitief, strijdlustig
+poetry - poëzie, dichtkunst
+bell - bel, klok
+pin - speld, vastmaken
+alcohol - alcohol, alcoholische drank
+sharp - scherp, puntig
+export - export, uitvoeren
+occur - gebeuren, voorkomen
+percentage - percentage, procent
+immediate - onmiddellijk, direct, meteen
+spread - spreiden, verspreiden, smeren
+coach - trainen, coachen, begeleiden
+expand - uitbreiden, vergroten, uitzetten
+participate - deelnemen, meedoen
+experienced - ervaren, deskundig
+totally - helemaal
+indicate - aangeven, wijzen op, tonen
+prince - prins
+soil - bodem, grond, aarde
+wave - zwaaien, wuiven
+cotton - katoen
+border - grens
+leisure - vrije tijd, ontspanning
+historic - historisch
+reflect - weerspiegelen, nadenken, reflecteren
+deliver - bezorgen, afleveren, leveren
+wonder - zich afvragen, zich verwonderen, verwondering
+qualified - gekwalificeerd, bevoegd, bekwaam
+confirm - bevestigen
+warm - verwarmen, warm maken
+neither - noch, ook niet, geen van beide
+relation - relatie, verband, verhouding
+volunteer - vrijwilliger, zich vrijwillig aanbieden
+encourage - aanmoedigen, stimuleren
+continuous - continu, voortdurend, onafgebroken
+pan - pan, koekenpan
+episode - aflevering, episode
+candidate - kandidaat, sollicitant
+hate - haat, afkeer
+liquid - vloeistof, vloeibaar
+reservation - reservering, boeking
+guard - bewaker, bewaken
+properly - goed, correct, naar behoren
+illegal - illegaal, onwettig, verboden
+keyboard - toetsenbord, klavier
+suitable - geschikt, passend
+absolutely - absoluut, helemaal
+push - duw, stoot
+muscle - spier
+shell - schaal, schelp, omhulsel
+reliable - betrouwbaar, degelijk
+doubt - twijfel, betwijfelen
+unable - niet in staat
+fighting - geweld, gevecht, gevechten
+suit - passen, staan
+shift - verschuiving, dienst, nachtdienst
+spending - uitgaven, bestedingen
+effectively - doeltreffend, effectief
+treat - behandelen, trakteren
+poverty - armoede
+mystery - mysterie, raadsel
+pull - ruk, trek
+technique - techniek, methode
+plot - verhaallijn, plot
+possibly - misschien, mogelijk, wellicht
+typically - gewoonlijk, typisch, normaal
+smooth - glad, soepel, vlot
+mention - vermelding, opmerking
+scan - scannen, snel doornemen
+reaction - reactie, respons
+aged - oud, bejaard, gerijpt
+successfully - met succes, succesvol
+tight - krap, strak, stevig
+contrast - tegenstelling, contrast, contrasteren
+recommendation - aanbeveling, advies
+organized - georganiseerd, ordelijk
+seed - zaad, zaadje
+eventually - uiteindelijk, tenslotte
+conclusion - conclusie, slot
+valuable - waardevol, kostbaar, nuttig
+forever - voor altijd, voor eeuwig
+captain - kapitein, aanvoerder
+heating - verwarming, verwarmingssysteem
+wing - vleugel
+commit - zich verplichten, zich inzetten, plegen
+tiny - piepklein, heel klein, minuscuul
+tube - buis, tube
+proud - trots
+giant - reusachtig, enorm, reus
+alarm - alarm, waarschuwingssignaal
+worst - slechtst, het slechtst
+garage - garage, autogarage
+pleasure - genoegen, plezier
+prayer - gebed
+appointment - afspraak, ontmoeting
+hurricane - orkaan
+producer - producent, maker
+apart - apart, gescheiden, uit elkaar
+mad - boos, kwaad, razend
+strongly - sterk, nadrukkelijk
+horror - afschuw, horror
+familiar - vertrouwd, bekend
+till - totdat, tot
+sand - zand
+mainly - voornamelijk, vooral, hoofdzakelijk
+substance - stof, substantie, materiaal
+pipe - pijp, buis, leiding
+lay - leggen, neerleggen, plaatsen
+donate - doneren, schenken, geven
+prove - bewijzen, aantonen
+exhibition - tentoonstelling, expositie
+necessarily - noodzakelijkerwijs, per se
+trend - trend, ontwikkeling, tendens
+obviously - duidelijk, uiteraard, vanzelfsprekend
+worse - erger, slechter
+escape - ontsnappen, vluchten, ontsnapping, uitweg
+obvious - duidelijk, voor de hand liggend, vanzelfsprekend
+folk - volk, mensen, volks
+arrival - aankomst, komst
+princess - prinses
+mall - winkelcentrum, overdekt winkelcentrum
+yard - tuin, erf
+murder - moord, vermoorden
+pour - gieten, inschenken
+dust - stof, stofdeeltjes
+seriously - serieus, ernstig
+atmosphere - atmosfeer, sfeer
+kiss - kussen, kus
+experiment - experimenteren, uitproberen
+assignment - opdracht, taak
+glad - blij, tevreden
+receipt - bon, ontvangstbewijs, kassabon
+ghost - spook, geest
+champion - kampioen, voorvechter
+personally - persoonlijk, voor mij
+plenty - genoeg, veel
+throat - keel
+ignore - negeren, voorbijgaan aan
+toe - teen
+whenever - wanneer, elke keer dat
+fairly - tamelijk, redelijk
+enemy - vijand
+repeat - herhaling
+drum - trommel, drum
+flood - overstroming, overstromen
+announcement - aankondiging, mededeling
+appreciate - waarderen, dankbaar zijn voor
+clause - zin, clausule
+indoor - binnen, overdekt
+regularly - regelmatig
+tend - neigen,geneigd zijn
+hunt - jagen,zoeken
+complaint - klacht,bezorgdheid
+locate - vinden,loceren
+chest - borst,kist
+passion - passie,hartstocht
+sight - zicht,aanblik
+worry - zorg,bezorgdheid
+leaf - blad,bladje
+combine - combineren,samenvoegen
+romantic - romantisch
+examine - onderzoeken,bekijken
+rugby - rugby
+kick - schoppen,trappen
+unlike - anders dan,in tegenstelling tot
+pot - pan, pot
+achievement - prestatie, succes
+convenient - handig, gemakkelijk
+silent - stil, zwijgend
+childhood - jeugd, kinderjaren
+talent - talent, aanleg
+shoot - schieten
+robot - robot
+powder - poeder, stof
+entrance - ingang, entree
+attitude - houding, instelling
+engaged - bezig, betrokken
+difficulty - moeilijkheid, probleem
+container - container, bak
+departure - vertrek
+belief - overtuiging, geloof
+killing - doding, moord
+attraction - aantrekking, attractie
+ban - verbieden, verbod
+odd - vreemd, eigenaardig
+mood - stemming, humeur
+occasion - gelegenheid, gebeurtenis
+victim - slachtoffer
+photographer - fotograaf
+coal - steenkool, kolen
+pleasant - aangenaam, prettig
+announce - aankondigen, bekendmaken
+rough - ruw, moeilijk
+shelf - plank, schap
+decade - decennium, tien jaar
+honest - eerlijk
+hang - ophangen, hangen
+retired - gepensioneerd, met pensioen
+stadium - stadion
+translate - vertalen
+costume - kostuum, verkleedkleding
+perfectly - perfect
+tin - tin, blik
+portrait - portret
+equally - gelijk, evenveel
+guilty - schuldig
+naturally - natuurlijk
+tail - staart
+violent - gewelddadig, heftig
+underwear - ondergoed
+cottage - vakantiehuisje, huisje, cottage
+drunk - dronken
+documentary - documentaire
+ceiling - plafond
+afford - veroorloven, zich veroorloven
+quit - stoppen, opzeggen
+highlight - markeren, benadrukken, hoogtepunt
+spoken - gesproken, mondeling
+grain - graan, korrel
+breath - adem
+similarly - evenzo, op vergelijkbare wijze
+coin - munt, muntstuk
+bomb - bom, bombarderen
+investigate - onderzoeken, uitzoeken
+repeated - herhaald, herhaaldelijk
+tongue - tong
+invest - investeren, beleggen
+cheat - valsspelen, bedriegen, valsspeler
+celebration - viering, feest
+viewer - kijker, toeschouwer
+cloth - doek, stof
+weapon - wapen
+fold - vouwen, plooien
+qualify - in aanmerking komen, kwalificeren
+diagram - diagram, schema
+attach - bijvoegen, bevestigen, toevoegen
+bend - buigen, bocht
+unemployment - werkloosheid
+profession - beroep, vak
+friendship - vriendschap
+frozen - bevroren
+ceremony - ceremonie, plechtigheid
+nail - spijker, nagel
+mixture - mengsel
+impressive - indrukwekkend
+poem - gedicht
+hardly - bijna niet, nauwelijks
+bubble - bubbel, bel, zeepbel
+admit - toegeven
+fancy - zin hebben in, chique
+relate - zich herkennen in, begrijpen
+swim - zwemmen, zwembeurt
+suffer - lijden
+confused - in de war, verward
+bee - bij
+bride - bruid
+surely - zeker, vast
+pray - bidden
+injured - gewond
+unlikely - onwaarschijnlijk
+rarely - zelden, bijna nooit
+advise - aanraden, adviseren
+survive - overleven
+protest - protest, demonstratie, protesteren
+trick - truc, foppen, list
+dirt - vuil, aarde
+heavily - zwaar, hevig, sterk
+sink - zinken
+meanwhile - ondertussen, intussen
+innocent - onschuldig
+intention - intentie, voornemen
+happiness - geluk, blijdschap
+impression - indruk, gevoel
+calm - kalmte, rust, kalm, kalmeren
+lip - lip
+gather - verzamelen, bijeenbrengen, samenkomen
+indirect - indirect, niet direct
+wool - wol
+arrest - arresteren, arrestatie
+attract - aantrekken, trekken, lokken
+lonely - eenzaam, alleen
+confident - zelfverzekerd, vol vertrouwen
+ought - zou moeten, moeten
+ugly - lelijk, onaantrekkelijk
+priest - priester, pastoor
+queue - rij, wachtrij
+sculpture - beeld, beeldhouwwerk
+punishment - straf
+prediction - voorspelling
+mess - rommel, puinhoop
+sudden - plotseling, onverwacht
+rope - touw
+gentle - zacht, vriendelijk
+headline - krantkop, kop
+narrative - verhaal, narratief
+consist - bestaan uit
+shake - schok, schudbeweging
+silly - dom, flauw
+mild - mild, zacht
+fur - vacht, bont
+fence - hek, schutting
+breathing - ademhaling
+divide - verdelen, delen, scheiden
+tent - tent, kampeertent
+qualification - kwalificatie, diploma, bevoegdheid
+consequence - gevolg, consequentie
+earthquake - aardbeving
+poet - dichter, dichteres
+organizer - organisator, planner
+reject - weigeren, afwijzen, verwerpen
+peaceful - vredig, rustig, vredelievend
+conclude - concluderen, besluiten, afronden
+talented - talentvol, getalenteerd, begaafd
+horrible - vreselijk, verschrikkelijk, afschuwelijk
+dressed - gekleed, aangekleed
+intend - van plan zijn, bedoelen
+bite - bijten, beet
+mud - modder
+grateful - dankbaar
+shine - schijnen, glanzen
+explosion - explosie, ontploffing
+concentrate - zich concentreren, focussen
+keen - enthousiast, geïnteresseerd, gretig
+needle - naald
+generous - gul, vrijgevig
+climb - klim, beklimming
+fascinating - fascinerend, boeiend
+educated - opgeleid, geschoold
+pale - bleek, vaal
+stranger - vreemdeling, onbekende
+painful - pijnlijk
+remind - herinneren, eraan herinneren
+annoying - irritant, vervelend
+upset - van streek, overstuur
+helicopter - helikopter
+freeze - bevriezen, invriezen
+unnecessary - onnodig
+disappointed - teleurgesteld
+excitement - opwinding, spanning
+sail - tocht, zeiltocht
+brave - moedig
+favour - gunst
+knock - klop
+ours - van ons, ons
+flour - meel
+gentleman - heer,gentleman
+prisoner - gevangene,gedetineerde
+bother - storen,ergeren,lastigvallen
+poison - gif,vergif,vergiftigen
+countryside - platteland,landelijk gebied
+incredibly - ongelooflijk,zeer,ontzettend
+similarity - overeenkomst,gelijkenis
+ingredient - ingrediënt,bestanddeel
+curtain - gordijn
+expedition - expeditie,onderzoekstocht
+sailor - zeeman,matroos
+statue - beeld,standbeeld
+quotation - citaat,aanhaling
+relaxing - ontspannend,rustgevend,kalmerend
+emotion - emotie,gevoel
+educate - onderwijzen, leren, opvoeden
+glove - handschoen
+slice - sneetje, plak, snijden
+relaxed - ontspannen, kalm
+unfair - oneerlijk, onrechtvaardig
+fry - bakken, frituren
+servant - dienaar, bediende
+clue - aanwijzing, hint, spoor
+shy - verlegen, schuchter
+cruel - wreed, gemeen
+warn - waarschuwen, verwittigen
+convince - overtuigen, overhalen
+alcoholic - alcoholisch, alcoholist
+breathe - ademen
+coloured - gekleurd, gekleurd
+bake - bakken
+symptom - symptoom
+unemployed - werkloos, werkzoekend
+definite - duidelijk, zeker
+immigrant - immigrant, migrant
+neighbourhood - buurt, wijk
+weigh - wegen
+hurry - haast, zich haasten
+retire - met pensioen gaan, pensioneren
+sensible - verstandig, redelijk
+revise - herzien, aanpassen
+backwards - achteruit, achterstevoren
+competitor - concurrent, tegenstander
+analyse - analyseren, onderzoeken
+ambitious - ambitieus
+pretend - doen alsof, veinzen, zich voordoen als
+shiny - glanzend, glimmend, blinkend
+spicy - pittig, kruidig, scherp
+consume - consumeren, verbruiken, opeten
+amazed - verbaasd, onder de indruk, verrast
+uncomfortable - ongemakkelijk, oncomfortabel, niet prettig
+bury - begraven, ingraven, verstoppen
+entertain - amuseren, vermaken, entertainen
+supporter - aanhanger, supporter, voorstander, fan
+ambition - ambitie, streven
+apologize - zich verontschuldigen, excuseren, sorry zeggen
+politician - politicus, politica
+disadvantage - nadeel, bezwaar, minpunt
+indoors - binnen, in huis
+disappointing - teleurstellend, tegenvallend
+statistic - statistiek
+imaginary - denkbeeldig, imaginair
+fashionable - modieus, hip
+admire - bewonderen, respecteren
+summarize - samenvatten
+theirs - van hen, de hunne
+decorate - versieren, decoreren
+dislike - niet leuk vinden, afkeer
+punish - straffen
+persuade - overtuigen, overreden
+tyre - band
+explode - ontploffen
+unpleasant - onaangenaam, vervelend
+cheerful - vrolijk, opgewekt
+embarrassing - genant, beschamend
+annoyed - geërgerd, geïrriteerd
+confuse - verwarren, in de war brengen
+frightened - bang, angstig
+embarrassed - beschaamd, in verlegenheid
+frightening - angstaanjagend, eng
+annoy - irriteren, ergeren
+poisonous - giftig, vergiftig
+careless - onzorgvuldig, slordig
+injure - verwonden, kwetsen
+fasten - vastmaken, vastdoen
+frighten - bang maken, doen schrikken
+bank - oever, wal
+close - dichtbij, vlakbij
+content - inhoud
+kind - vriendelijk, aardig
+lead - lood
+lie - liegen, leugen
+like - voorkeur, genegenheid
+live - live, rechtstreeks
+mine - mijn
+old-fashioned - ouderwets
+plus - plus
+race - ras
+ring - ring
+row - rij
+set - zetten, plaatsen
+set - set, stel
+stick - plakken, steken
+stick - stok
+used - gewend, gewend aan
+used - gewend, gewend aan, gewoon
+free - bevrijden, loslaten, vrijlaten
+but - behalve, uitgezonderd
+time - inplannen, timen, plannen
+price - prijzen, prijs bepalen, in prijs zetten
+date - daten, uitgaan met, verkeren met
+back - steunen, ondersteunen
+make - merk, type
+high - hoogtepunt, hoogte, roes
+very - precies, exact, heel
+privacy - privacy, privéleven, persoonlijke ruimte
+map - in kaart brengen, brengen in kaart, uittekenen
+way - veel, veel te, verreweg
+line - in een rij zetten, opstellen, langs zetten
+national - staatsburger, burger, landgenoot
+address - aanspreken,toespreken,aanpakken
+subject - onderhevig,afhankelijk,vatbaar
+even - vlak,gelijk,effen
+being - wezen,levend wezen,persoon
+file - archiveren,indelen,opbergen
+project - plannen,voorspellen,ramen
+found - oprichten,stichten,beginnen
+house - huisvesten,onderbrengen,herbergen
+county - graafschap,district,county
+power - aandrijven,voeden,van stroom voorzien
+following - na,volgend op,vervolgens
+current - stroom,stroming,elektrische stroom
+rate - beoordelen,waarderen,inschatten
+account - verklaren,verantwoorden,uitleggen
+level - egaliseren,nivelleren,effenen
+title - benoemen,titelen
+insurance - verzekering
+low - dieptepunt,laagtepunt
+value - waarderen,waarde hechten aan
+print - afdruk,print
+process - verwerken,bewerken
+stock - voorraad
+credit - geloven,toekennen
+estate - landgoed,nalatenschap,bezit
+select - kiezen,selecteren
+register - registreren,inschrijven,register
+model - voordoen,modelleren
+feedback - terugkoppeling,feedback
+additional - aanvullend,extra
+latest - laatste,meest recent
+status - status, positie, toestand
+issue - uitgeven, uitreiken, bekendmaken
+range - variëren, lopen van, reiken
+picture - beschrijven, uitbeelden, voorstellen
+professional - professional, vakman, deskundige
+yet - maar, toch
+committee - commissie, comité
+delivery - bezorging, levering
+term - noemen, benoemen
+try - poging
+cell - cel, gevangeniscel
+self - zelf, mezelf, zichzelf
+council - raad, gemeenteraad
+track - volgen, bijhouden, traceren
+edition - editie, uitgave
+association - associatie, vereniging, verband
+display - tonen, tentoonstellen, scherm
+limited - beperkt, gering
+means - middel, manier, middelen
+official - ambtenaar, functionaris
+district - district, wijk, gebied
+document - documenteren, vastleggen, registreren
+material - materieel, stoffelijk
+bill - factureren, in rekening brengen
+via - via, door middel van
+finance - financiën, financiering, financieren
+edit - bewerken, redigeren, wijzigen
+function - functioneren, werken
+submit - indienen, voorleggen, inleveren
+amount - bedragen, optellen tot
+feel - gevoel, sfeer
+construction - bouw, constructie
+protection - bescherming
+loan - lening, krediet
+position - plaatsen, positioneren, zetten
+step - stappen, stappen naar binnen
+annual - jaarlijks, per jaar
+corporate - bedrijfs, bedrijfsmatig
+purchase - aankoop, kopen
+figure - uitzoeken, uitvinden
+speed - snel rijden, te hard rijden
+discount - korting geven, prijs verlagen
+stuff - proppen, vullen, instoppen
+agency - agentschap, handelingsvrijheid
+income - inkomen, opbrengst
+overall - over het algemeen, in totaal, algeheel
+commission - commissie, provisie, opdracht geven
+package - verpakken, inpakken
+regional - regionaal, streekgebonden
+administration - beheer, administratie, bestuur
+bar - verbieden, weren, afsluiten
+institute - instituut, instelling
+screen - screenen, controleren, onderzoeken
+selection - selectie, keuze, assortiment
+volume - volume, inhoud, geluidssterkte
+executive - leidinggevende, directeur, uitvoerend
+lower - verlagen, laten zakken, omlaag brengen
+bush - struik, bosje
+military - militair, militair-
+leave - verlof, vrijaf
+cable - kabel
+division - verdeling, afdeling
+object - bezwaar maken, bezwaar aantekenen, tegen zijn
+appropriate - geschikt, gepast, passend
+sample - proeven, testen, uitproberen
+investment - investering
+flash - flits, flitsen, tonen
+structure - structureren, ordenen, opbouwen
+fund - fonds, financieren
+contract - contract, overeenkomst, sluiten, uitbesteden
+multiple - meerdere, talrijke
+distribution - verdeling, verspreiding, distributie
+industrial - industrieel
+potential - potentieel, potentiële, potentie
+associated - gerelateerd, geassocieerd, verbonden
+cancer - kanker
+schedule - plannen, inplannen
+approach - benadering, benaderen, naderen
+hold - greep, houvast
+unique - uniek, bijzonder
+survey - peilen, enquêteren, onderzoeken
+feed - voer, voeder
+secure - beveiligen, vergrendelen, veilig
+round - ronde
+master - meester, expert, baas, beheersen
+transfer - overzetten, verplaatsen, overdragen
+ship - verzenden, verschepen
+classic - klassiek, klassieker
+command - bevel, bevelen, commanderen
+assessment - beoordeling, toets, evaluatie
+ensure - ervoor zorgen,garanderen,verzekeren
+thus - dus,daardoor
+budget - begroting,budget
+maximum - maximum,maximaal,hoogst
+forward - vooruit,voorwaarts,naar voren
+significant - belangrijk,aanzienlijk,significant
+housing - huisvesting,woningen,woonruimte
+senior - senior,oudere,meer ervaren
+grand - prachtig,groots,imposant
+trial - proef,rechtszaak,test
+entire - geheel,volledig,heel
+positive - voordeel,positief punt,positief
+publication - publicatie,uitgave,publicering
+trust - vertrouwen,vertrouwen op,geloven
+session - sessie,bijeenkomst,zitting
+academic - academicus, wetenschapper, docent
+grade - beoordelen, nakijken
+panel - paneel, panel, commissie
+otherwise - anders, anderszins
+mission - missie, taak, opdracht
+sense - aanvoelen, voelen, waarnemen
+stage - organiseren, opvoeren, in scène zetten
+internal - intern, binnen
+detailed - gedetailleerd, uitvoerig, nauwkeurig
+target - richten op, mikken op, als doelwit nemen
+debt - schuld, schulden
+medium - midden, middel, medium
+core - kern, kern-, essentieel, centraal
+fee - vergoeding, tarief, kosten
+virtual - virtueel, digitaal
+external - extern, buiten
+aid - hulp, bijstand, helpen
+minimum - minimum, minimaal
+visual - visueel
+host - organiseren, ontvangen, presenteren
+civil - beleefd, burgerlijk, civiel
+steel - staal
+wrong - onrecht, fout
+sector - sector, branche
+capacity - capaciteit, inhoud
+fully - volledig, geheel
+unknown - onbekend
+trip - struikelen
+worth - waarde
+progress - vooruitgang boeken, vorderen
+funding - financiering, subsidie
+lord - heer, Heer
+grant - toekennen, verlenen, subsidie
+beyond - voorbij, buiten, na, boven
+former - voormalig, vroeger
+zone - zone, gebied
+complex - complex, gebouwcomplex
+scale - schaal
+stand - kraam, stand
+critical - kritisch, cruciaal
+chief - belangrijkste, hoofd, leider
+detail - detailleren, in detail beschrijven
+switch - schakelaar, knop
+relevant - relevant, van toepassing
+justice - rechtvaardigheid, gerechtigheid
+demand - vraag, eis, eisen, vereisen
+advance - vooruitgang, voorschot, verbeteren, vooraf
+firm - bedrijf, firma
+species - soort
+resort - vakantieoord, toevluchtsoord, redmiddel
+facility - voorziening, faciliteit
+minister - minister
+monitor - monitor, scherm, controleren, volgen
+vision - zicht, visie
+patient - geduldig
+actual - werkelijk, feitelijk
+satellite - satelliet
+root - wortel
+shot - schot, slokje
+initial - initieel, aanvankelijk, eerste
+league - competitie,liga,bond
+chair - voorzitten,leiden
+phase - fase,stadium
+motor - motor,motorisch
+install - installeren,monteren,plaatsen
+mass - massa,massaal
+breast - borst
+surgery - operatie,chirurgie
+component - onderdeel,component,bestanddeel
+enable - mogelijk maken,in staat stellen,inschakelen
+guarantee - garanderen,waarborgen,garantie
+fuel - aandrijven,voeden,aanwakkeren
+freedom - vrijheid,onafhankelijkheid
+stream - beek,stroom
+pick - keuze,selectie
+hearing - gehoor, hoorzitting
+therapy - therapie, behandeling
+upper - bovenste, hoger
+prime - prima, voornaamste
+urban - stedelijk, stads
+load - laden, lading, last
+finding - bevinding, ontdekking, resultaat
+challenge - uitdagen, betwisten
+intended - bedoeld, bestemd
+hire - huur, verhuur
+mount - bestijgen, stijgen, monteren
+rank - rang, rangschikken, plaatsen, staan
+procedure - procedure, werkwijze
+leadership - leiderschap, leidinggeven
+faith - geloof, vertrouwen
+chain - ketenen, verbinden, aaneenschakelen
+domestic - huiselijk, binnenlands
+reach - bereik, reikwijdte
+sequence - volgorde, reeks
+inch - inch, duim
+opening - opening, begin, vacature
+reserve - reserveren, reserve, voorraad
+produce - groenten en fruit, landbouwproducten, verse producten
+failure - mislukking, falen
+approval - goedkeuring, toestemming
+draft - concept, ontwerp
+chart - in kaart brengen, grafisch weergeven, uittekenen
+equal - gelijke, evenknie
+matching - bijpassend, overeenkomend, matchend
+disc - schijf, cd, disk
+sponsor - sponsoren, sponsor
+cast - werpen, casten, rolbezetting
+soul - ziel
+maintain - onderhouden, behouden
+priority - prioriteit, voorrang
+brief - kort, beknopt
+fix - reparatie, oplossing
+handle - handelen, handvat, handgreep
+associate - associëren, samenwerken, verbinden
+gain - krijgen, toename, verbetering
+depth - diepte, diepgang
+concept - concept, begrip, idee
+origin - oorsprong, herkomst
+battle - vechten, strijden, gevecht
+wire - draad, kabel
+rural - landelijk, plattelands
+obtain - verkrijgen, krijgen
+negative - negatief, nee
+proposal - voorstel
+conduct - uitvoeren, houden, gedrag
+representative - vertegenwoordiger, representatief
+frequency - frequentie
+minor - klein, gering, minder belangrijk
+extreme - extreem, uiterste
+creation - creatie, schepping
+chairman - voorzitter
+violence - geweld
+permanent - permanent, blijvend
+seat - plaatsen, laten zitten
+philosophy - filosofie
+regulation - regel,verordening
+reduction - vermindering,verlaging
+junior - junior,minder ervaren
+whom - wie
+presence - aanwezigheid
+majority - meerderheid,grootste deel
+scheme - plan,regeling
+combination - combinatie,mengsel
+comfort - troost,comfort,gemak
+appeal - appèl,beroep,aantrekken
+beat - ritme,slag
+household - huishouden,gezin
+arms - wapens
+contemporary - hedendaags,modern
+spot - zien,opmerken,herkennen
+reasonable - redelijk
+relief - opgeluchtheid, verlichting
+permit - toestaan, vergunning
+proof - bewijs
+instance - voorbeeld, geval
+ideal - ideaal
+evil - kwaadaardig, slecht, kwaad
+shape - vormen
+concerned - bezorgd
+mixed - gemengd
+preparation - voorbereiding
+attempt - proberen, poging
+accurate - nauwkeurig, accuraat
+raw - rauw, ongekookt
+establish - oprichten, vaststellen, vestigen
+extent - omvang,mate
+aircraft - vliegtuig,luchtvaartuig
+conflict - conflict,botsen
+concern - zorg,bezorgdheid,betreffen
+trouble - probleem,lastigvallen,problemen veroorzaken
+spread - verspreiding,uitbreiding
+specialist - specialist,specialistisch,gespecialiseerd
+investigation - onderzoek
+institution - instelling,organisatie
+seek - zoeken,nastreven
+agenda - agenda,dagorde
+psychology - psychologie
+wildlife - wildleven,wilde dieren,flora en fauna
+plain - eenvoudig,simpel
+launch - lanceren, lancering, introductie, starten
+holy - heilig, gewijd
+bond - band, verbintenis
+requirement - vereiste, eis
+border - grenzen aan, aangrenzen
+debate - debat, debatteren
+efficient - efficiënt, doeltreffend
+commitment - verbintenis, toewijding, inzet
+constant - voortdurend, constant
+pure - zuiver, puur
+hell - hel
+assume - aannemen, veronderstellen
+confidence - vertrouwen, zelfvertrouwen
+consistent - consistent, consequent
+objective - doel, doelstelling; objectief
+crew - bemanning, ploeg, team
+genre - genre, soort
+slide - glijden, schuiven, glijbeweging
+enhance - verbeteren, versterken, vergroten
+contribute - bijdragen, doneren, meewerken
+tank - tank, vat, reservoir
+estimate - schatten, inschatten, raming
+cancel - annuleren, afzeggen, intrekken
+delay - vertragen, uitstellen, vertraging
+initiative - initiatief
+examination - examen, onderzoek
+modify - wijzigen, aanpassen, veranderen
+truly - echt, werkelijk
+universe - heelal, universum
+perspective - perspectief, gezichtspunt, invalshoek
+consideration - overweging, aandacht, beschouwing
+broad - breed, ruim, algemeen
+labour - arbeid, werk, arbeiders
+saving - spaargeld, besparing
+vary - variëren, verschillen
+contest - wedstrijd, betwisten, wedijveren
+sum - som, totaal, optelling
+significantly - aanzienlijk, aanmerkelijk
+temporary - tijdelijk, voorlopig
+contribution - bijdrage, aandeel
+measurement - meting, maat
+solar - zonne-, van de zon
+catch - vangen, vangst, grijpen
+transition - overgang, transitie
+split - splitsen, verdelen, scheiding
+heaven - hemel, paradijs
+pregnant - zwanger, in verwachting
+spiritual - spiritueel, geestelijk, religieus
+hunting - jacht, jagen
+shift - verschuiven, verplaatsen, verleggen
+flexible - flexibel, soepel, buigzaam
+numerous - talrijk, veel, vele
+relatively - relatief, tamelijk, redelijk
+crisis - crisis, crisissituatie
+massive - massief, enorm, groot
+revolution - revolutie, omwenteling
+landscape - landschap, terrein, uitzicht
+rapid - snel, snelgaand, vlug
+sensitive - gevoelig, kwetsbaar
+calculate - berekenen, uitrekenen, rekenen
+broadcast - uitzenden, uitzending
+anniversary - verjaardag,huwelijksverjaardag,jubileum
+resident - inwoner,bewoner,resident
+plot - plannen,samenzweren,uitwerken
+regard - beschouwen,achten,respect,aanzien
+strike - slaan,treffen,staken
+narrow - vernauwen,versmallen,beperken
+threat - dreiging,bedreiging
+willing - bereid,bereidwillig
+operate - werken,bedienen,opereren
+stable - stabiel,constant
+severe - ernstig,hevig,zwaar
+generate - genereren,produceren,opwekken,creëren
+capture - vangen,vastleggen,innemen
+desire - verlangen,wens,begeerte
+rubber - rubber,latex
+inner - binnen, binnenste, innerlijk
+tone - toon, klank, intonatie
+alarm - alarmeren, ongerust maken, waarschuwen
+angle - hoek, invalshoek
+worst - ergst, slechtst, het ergste
+convert - omzetten, converteren, veranderen
+principle - principe, beginsel, grondregel
+gang - bende, groep, groepering
+fellow - collega, medestudent, kameraad
+blind - blind
+capable - in staat, bekwaam, capabel
+victory - overwinning, zege, triomf
+joy - vreugde, blijdschap
+parliament - parlement, volksvertegenwoordiging
+citizen - burger, staatsburger
+absolute - absoluut,volledig
+concentration - concentratie,aandacht
+evaluate - evalueren,beoordelen
+tropical - tropisch,van de tropen
+bet - wedden,weddenschap
+existence - bestaan,existentie
+apparently - blijkbaar,kennelijk
+surrounding - omringend,omliggende
+popularity - populariteit,bekendheid
+desert - verlaten,in de steek laten
+worse - slechter,erger
+fundamental - fundamenteel,grondleggend
+somewhat - enigszins,wat
+emphasis - nadruk,klemtoon
+aspect - aspect,kant
+crash - botsing, crash, knal
+shadow - schaduw
+infection - infectie, besmetting
+expense - kosten, uitgave
+extend - verlengen, uitbreiden
+entirely - volledig, helemaal, geheel
+rescue - redden, redding
+closely - nauwlettend, nauw
+shooting - schietpartij, opname
+elsewhere - ergens anders
+conservative - conservatief, behoudend
+shock - schok, verbijstering, schokken
+demonstrate - demonsteren, aantonen, laten zien
+rush - haast, drukte, opwinding
+whereas - waarentegen, terwijl
+acceptable - aanvaardbaar, acceptabel
+satisfied - tevreden, voldaan
+sentence - veroordelen, straf opleggen
+wealth - rijkdom, vermogen, welvaart
+venue - locatie, plaats, evenementenlocatie
+vital - essentieel, levensbelangrijk, noodzakelijk
+obligation - verplichting, plicht
+insight - inzicht, begrip
+outcome - uitkomst, resultaat
+armed - gewapend, bewapend
+partly - gedeeltelijk, deels
+hunt - jacht, zoektocht
+moral - moreel, moraal, zedelijk
+burn - brandwond, verbranding
+tough - stevig, taai, moeilijk
+incident - incident
+decrease - afnemen, verminderen, dalen
+minority - minderheid
+defence - verdediging, bescherming
+wise - wijs
+vitamin - vitamine
+widely - wijdverspreid, op grote schaal
+emotional - emotioneel, gevoelig
+fault - fout, schuld
+silk - zijde
+hurt - pijn, gekwetstheid
+slip - uitglijden, schuiven
+witness - getuige, getuigen
+assess - beoordelen, inschatten
+loose - los, wijd
+increasingly - steeds meer,in toenemende mate,steeds vaker
+routine - routine,gebruikelijk,routinematig
+basically - in wezen,in feite,eigenlijk
+pace - tempo,snelheid,ritme,heen en weer lopen
+wage - loon,salaris,uurloon
+observation - waarneming,observatie,opmerking
+opposition - tegenstand,oppositie,weerstand
+recall - zich herinneren,herinneren
+rapidly - snel,rap
+vast - enorm,uitgestrekt,zeer groot
+outline - overzicht,schets,schetsen,overlopen
+wrap - inpakken,omwikkelen,wikkelen
+licence - vergunning,rijbewijs,licentie
+discipline - discipline,zelfdiscipline,orde
+commonly - vaak,gebruikelijk,veelal
+inform - informeren, meedelen, melden
+cry - kreet, geschreeuw, gehuil
+largely - grotendeels, voornamelijk, voor het grootste deel
+stretch - strekken, rekken, uitrekken, stuk
+furthermore - bovendien, daarnaast, verder
+decline - weigeren, afnemen, dalen, achteruitgang
+adopt - adopteren, aannemen, overnemen
+outer - buitenste, uiterste, buiten-
+crop - gewas, oogst
+reputation - reputatie, naam, faam
+curve - kromming, bocht, boog
+passage - doorgang, passage, fragment
+logical - logisch, rationeel, verstandig
+criticism - kritiek, commentaar, aanmerking
+initially - aanvankelijk, in het begin, eerst
+pointed - scherp, puntig
+mistake - verwisselen, verwarren, vergissen
+mineral - mineraal, mineralen
+fortune - geluk, fortuin, vermogen
+exploration - verkenning, onderzoek
+tune - melodie, deuntje, wijs
+slave - slaaf
+ethical - ethisch, moreel
+struggle - worstelen, moeite hebben, strijd
+ultimately - uiteindelijk, ten slotte
+artificial - kunstmatig, artificieel
+constantly - voortdurend, constant, steeds
+resolve - oplossen, besluiten
+bunch - tros, groep
+lung - long
+tale - verhaal,fabel,vertelling
+opposed - tegen,gekant,afwijzend
+cure - genezen,geneesmiddel,behandeling
+harm - schade,beschadigen,benadelen
+engage - deelnemen,betrekken,zich inzetten
+suspect - vermoeden,verdachte
+crucial - cruciaal,essentieel,zeer belangrijk
+pitch - toonhoogte,klankhoogte
+offensive - aanstootgevend,beledigend
+dozen - dozijn,twaalf
+occasionally - af en toe,sporadisch
+apparent - duidelijk,blijkbaar,schijnbaar
+recover - herstellen,beter worden,terugkrijgen
+fold - vouw,vouwen,plooien
+approve - goedkeuren,keuren goed,toestaan
+desperate - wanhopig, radeloos
+participant - deelnemer, deelneemster
+drag - slepen, trekken
+rely - vertrouwen op, rekenen op
+silence - stilte
+organ - orgaan, lichaamsorgaan
+satisfy - bevredigen, tevredenstellen
+shelter - schuilen, onderdak, opvang, beschermen
+preserve - behouden, bewaren, beschermen
+praise - prijzen, lof, loven
+realistic - realistisch, reëel
+float - drijven, zweven
+acquire - verwerven, overnemen, verkrijgen
+retain - behouden, bewaren, vasthouden
+tunnel - tunnel, tunnelgang
+distribute - verdelen, verspreiden
+dramatic - dramatisch, indrukwekkend
+nevertheless - desondanks, toch, niettemin
+flame - vlam
+elderly - oudere, bejaarde
+extraordinary - buitengewoon, uitzonderlijk
+illustration - illustratie, afbeelding, voorbeeld
+construct - bouwen, maken
+detect - detecteren, ontdekken, opsporen
+complicated - ingewikkeld, complex
+collapse - instorten, inzakken, instorting
+barrier - barrière, hindernis, obstakel
+arise - ontstaan, zich voordoen
+reveal - onthullen, bekendmaken, tonen
+strict - streng, strikt
+enquiry - vraag, navraag
+intense - intens, hevig
+steady - stabiel, constant
+blame - schuld, de schuld geven, beschuldigen
+decent - fatsoenlijk, redelijk, behoorlijk
+anger - woede, boosheid
+rid - ontdoen van, vrijmaken van
+alter - wijzigen, aanpassen, veranderen
+reward - beloning, belonen
+artistic - artistiek, kunstzinnig, creatief
+slight - klein, licht, gering
+deeply - diep, zeer
+pursue - nastreven, volgen, vervolgen
+grab - pakken, grijpen, snel nemen
+observe - observeren, waarnemen, bekijken
+bacteria - bacterie, bacteriën
+transform - transformeren, veranderen, omvormen
+bullet - kogel, projectiel
+encounter - ontmoeten, tegenkomen, ontmoeting
+notion - idee, opvatting, begrip
+defend - verdedigen, beschermen
+aggressive - agressief, aanvallend
+dig - graven, opgraven
+deny - ontkennen, weigeren
+folding - opvouwbaar, inklapbaar
+prospect - vooruitzicht, kans, perspectief
+cite - citeren, aanhalen, noemen
+imagination - verbeelding, fantasie
+shade - schaduw
+rhythm - ritme
+unexpected - onverwacht
+characteristic - kenmerk,karakteristiek,typisch
+defeat - verslaan,nederlaag,overwinnen
+shame - schaamte
+wherever - waar ook,waarheen ook
+surround - omringen,omgeven
+divide - kloof,scheiding
+deserve - verdienen
+nerve - moed,zenuw,lef
+acknowledge - erkennen,bevestigen,toegeven
+impressed - onder de indruk,geïmponeerd
+slope - helling,aflopen
+lean - leunen,hellen
+excuse - excuus,verontschuldiging,excuseren
+courage - moed,dapperheid
+settle - oplossen, wennen, beslissen
+propose - voorstellen, suggereren
+criterion - criterium, maatstaf
+phenomenon - fenomeen, verschijnsel
+conscious - bewust, bij bewustzijn
+remark - opmerking, opmerken
+convinced - overtuigd, zeker
+gradually - geleidelijk, langzaam
+afterwards - daarna, later
+opponent - tegenstander, opponent
+wound - wond, verwonden
+elect - kiezen, verkiezen
+sticky - plakkerig, kleverig
+delight - verheugen, vreugde, genot
+declare - verklaren, aankondigen
+affair - aangelegenheid,affaire,zaak
+heel - hiel,hak
+justify - rechtvaardigen,verantwoorden
+possess - bezitten,hebben
+hollow - hol,leeg
+harmful - schadelijk,gevaarlijk
+mysterious - mysterieus,raadselachtig
+pose - poseren,opleveren,plaatsen
+nightmare - nachtmerrie,ramp
+impose - opleggen,opdringen
+favour - voorkeur geven,begunstigen,bevoordelen
+urge - aansporen,dringend aanraden
+creature - schepsel,wezen,dier
+sympathy - sympathie,medeleven
+resist - weerstaan,zich verzetten tegen
+bent - gebogen,krom
+interpret - uitleggen,interpreteren
+bitter - bitter,verbitterd
+honour - eer,eren,nabesef, respect
+illustrate - illustreren,toelichten
+shallow - ondiep,oppervlakkig
+pile - stapel,ophopen,stapelen
+humour - humor
+offence - overtreding,aanstoot
+decoration - versiering,decoratie
+adapt - aanpassen,zich aanpassen
+neat - net,netjes,slim
+imply - suggereren,impliceren,doen vermoeden
+critic - kriticus,recensent
+enthusiasm - enthousiasme
+confusing - verwarrend,onduidelijk
+weakness - zwakte,zwak punt
+scream - schreeuwen,gil
+emerge - opduiken,verschijnen
+pupil - leerling,pupil
+expectation - verwachting
+interrupt - onderbreken
+shocked - geschokt,ontzet
+delighted - verheugd,blij
+judgement - oordeel,beoordeling
+regret - spijt,betreuren
+oppose - tegen zijn,bestrijden
+lively - levendig,energiek
+sweep - vegen
+expose - blootleggen,onthullen
+inspire - inspireren, bezielen, aanzetten
+stiff - stijf, stug
+accompany - vergezellen, meegaan
+hesitate - aarzelen, twijfelen
+rub - wrijven, inwrijven
+emphasize - benadrukken, onderstrepen
+steep - steil, scherp hellend
+forgive - vergeven, pardon geven
+depressed - depressief, neerslachtig
+wealthy - rijk, welvarend
+govern - besturen, regeren, regelen
+feather - veer
+owe - verschuldigd zijn, moeten betalen
+melt - smelten, laten smelten
+curved - gebogen, gekromd, rond
+swear - zweren, vloeken
+threaten - dreigen, bedreigen
+enthusiastic - enthousiast
+anxious - bezorgd, nerveus
+insist - aandringen, erop staan
+deliberately - opzettelijk, bewust
+obey - gehoorzamen, opvolgen
+multiply - vermenigvuldigen, zich vermenigvuldigen
+humorous - humoristisch, grappig
+dominate - domineren, overheersen
+abandon - verlaten, achterlaten
+psychologist - psycholoog
+beg - smeken, bedelen
+sincere - oprecht
+dismiss - wegsturen, afwijzen
+deliberate - opzettelijk, bewust, doelbewust
+impress - indruk maken (op), imponeren
+circumstance - omstandigheid, situatie
+whisper - fluisteren, gefluister
+unconscious - bewusteloos, buiten bewustzijn
+ashamed - beschaamd, schuldig
+stare - staren, turen
+upwards - omhoog, naar boven
+depressing - deprimerend, sombermakend
+offend - beledigen, krenken
+criticize - bekritiseren, kritiek geven op
+accuse - beschuldigen, verwijten
+dishonest - oneerlijk, onbetrouwbaar
+impatient - ongeduldig
+downwards - omlaag, naar beneden
+bear - verdragen, uithouden
+close - einde, afsluiting, slot
+long-term - langetermijn, op lange termijn
+pension - pensioen, pensioenuitkering
+plus - plus, extra, bovendien
+tear - scheuren, verscheuren
+tear - traan
+wind - kronkelen, wikkelen
+can - blik, kunnen
+one - één
+do - doen, uitvoeren, maken
+like - leuk vinden, zoals, voorkeur
+last - laatst, laatste, duren
+long - lang
+live - wonen, leven, live
+second - tweede, seconde
+light - licht, lichtgewicht, lamp, aansteken
+close - dicht, dicht bij, sluiten
+bank - bank, bankinstelling
+kind - vriendelijk, aardig, soort
+match - wedstrijd, passen, overeenkomen
+minute - klein, minuut
+lie - leugen, liegen
+o'clock - uur
+info - informatie
+terms - voorwaarden, termen
+forum - forum, discussieforum
+index - index, register
+rating - beoordeling, rating
+password - wachtwoord
+audio - audio, geluid
+making - maken, productie, vervaardiging
+id - id, het id
+format - formaat, indeling, opmaak
+electronics - elektronica, electronica
+database - database, databank
+federal - federaal, nationaal
+mortgage - hypotheek, hypotheeklening
+corporation - bedrijf, onderneming, vennootschap, corporatie
+teens - tienerjaren, tieners, adolescentie
+bid - bod, bieden
+logo - logo, merkteken, embleem
+registration - registratie, inschrijving
+mode - modus, stand, manier
+super - super, geweldig, uitstekend
+foundation - fundament, fundering, basis
+prior - vorig, eerder, voorafgaand
+navigation - navigatie, routebepaling
+kit - kit, set, pakket
+retail - detailhandel, retail, kleinhandel
+input - input, invoer, inbreng
+valid - geldig, rechtsgeldig
+testing - testen, test, controle
+abstract - abstract, theoretisch
+output - output, uitvoer, productie, opbrengst
+resolution - besluit, resolutie, oplossing
+assistance - hulp, assistentie, ondersteuning
+graphics - graphics, grafische afbeeldingen, beeldmateriaal
+protein - eiwit, proteïne
+transportation - vervoer, transport
+membership - lidmaatschap
+moving - ontroerend
+programming - programmeren, programmering
+evaluation - evaluatie, beoordeling
+monthly - maandelijks, maandelijkse
+basket - mand
+weekly - wekelijks, wekelijkse
+installation - installatie
+auction - veiling
+random - willekeurig, toevallig
+certificate - certificaat, getuigschrift
+motion - beweging, motie
+trading - handel, handelen
+coverage - dekking, verslaggeving
+naked - naakt, bloot, kaal
+publishing - uitgeverij, uitgeven, publicatie
+palm - handpalm, palm
+manufacturing - productie, fabricage, vervaardiging
+fantasy - fantasie, fantasieverhaal
+bug - insect, fout, bug
+rose - roos
+joint - gezamenlijk, gemeenschappelijk, gewricht
+reporting - verslaggeving, rapportage
+nursing - verpleegkunde, verpleging, verzorging
+recovery - herstel, revalidatie
+comprehensive - uitgebreid, volledig, allesomvattend
+universal - universeel, algemeen, alomvattend
+counter - toonbank, aanrecht, teller, tegengaan
+automatically - automatisch, vanzelf
+workshop - workshop, cursus, oefensessie
+extension - uitbreiding, verlenging
+golden - goudkleurig, gouden, waardevol
+lighting - verlichting, licht
+gene - gen
+icon - icoon, symbool
+delete - verwijderen, wissen
+aids - hulpmiddelen, hulp, hulpmiddel
+graphic - grafisch, duidelijk, schokkend
+tag - label, etiket, labelen, taggen
+framework - kader, raamwerk, structuur
+disk - inkomsten, opbrengst
+revenue - gamen, gaming, videogames
+gaming - klem, clip, knip
+clip - partnerschap, samenwerking
+partnership - partnerschap, samenwerking, vennootschap
+editorial - redactioneel,commentaar
+economics - economie,economische wetenschap
+acid - zuur,bijtend middel
+failed - mislukt,gefaald
+ultimate - ultiem,uiteindelijk,definitief
+forecast - voorspelling,prognose
+accuracy - nauwkeurigheid,precisie
+dynamic - dynamisch,dynamiek
+gender - gender,geslacht
+agriculture - landbouw,agrarische sector
+infrastructure - infrastructuur,basisvoorzieningen
+nutrition - voeding,voedingsleer
+instant - onmiddellijk,direct
+automatic - automatisch,vanzelfsprekend
+healthcare - gezondheidszorg,zorg
+participation - deelname, participatie
+convention - conferentie, congres, conventie
+principal - belangrijkste, directeur
+cruise - cruise, varen
+dealer - verkoper, handelaar, dealer
+nearby - dichtbij, in de buurt
+exposure - blootstelling, contact
+signature - handtekening, paraaf
+circuit - circuit, kring, baan
+hip - heup
+promotion - promotie, bevordering, actie
+dot - punt, stip
+hidden - verborgen, verstopt
+revision - herziening, revisie, wijziging
+conservation - behoud, natuurbehoud, conservering
+evolution - evolutie, ontwikkeling
+operator - operator, bediener, uitbater
+usage - gebruik, gebruiksfrequentie
+ink - inkt
+lane - rijstrook, baan, weg
+sporting - sportief, fair
+organic - biologisch, organisch
+equivalent - gelijkwaardig, equivalent, gelijk
+curriculum - leerplan, curriculum, lesprogramma
+investor - belegger, investeerder
+elementary - elementair, basis, eenvoudig
+exit - uitgang, vertrekken, verlaten
+highway - snelweg, hoofdweg
+booking - reservering, boeking
+portion - gedeelte, portie, deel
+notebook - notitieboekje, schrift, blocnote
+disabled - gehandicapt, uitgeschakeld, invalide
+retirement - pensioen, pensionering
+visa - visum
+lens - lens, objectief
+democratic - democratisch
+bound - gebonden, vastgebonden, verplicht
+recognition - erkenning, herkenning
+territory - gebied, territorium
+disability - handicap, beperking, invaliditeit
+extensive - uitgebreid, omvangrijk, groot
+affordable - betaalbaar, niet te duur
+outstanding - uitstekend, opmerkelijk, voortreffelijk
+tournament - toernooi, kampioenschap
+terminal - terminaal, terminal, eindstation
+empire - rijk, imperium, keizerrijk
+newly - recent, pas, recentelijk
+expansion - uitbreiding, expansie, groei
+downtown - binnenstad, stadscentrum, centrum
+implement - uitvoeren, implementeren, doorvoeren
+sufficient - voldoende, toereikend
+awareness - bewustzijn, bewustwording, kennis
+governor - gouverneur, bestuurder
+democracy - democratie
+insert - invoegen, steken, plaatsen
+biological - biologisch
+romance - romantiek, liefdesverhaal
+bargain - koopje, aanbieding, voordelige deal
+satisfaction - tevredenheid, voldoening
+intellectual - intellectueel, denker
+carbon - koolstof
+interaction - interactie,wisselwerking
+dependent - afhankelijk
+mechanical - mechanisch,automatisch
+applicant - aanvrager,sollicitant
+diversity - diversiteit,verscheidenheid
+deposit - borg,aanbetaling,storting
+seminar - seminar,werkgroep
+specify - specificeren,opgeven,aangeven
+concrete - concreet,tastbaar,beton
+completion - voltooiing,afronding
+voting - stemmen
+consumption - consumptie,verbruik
+consultant - consultant,adviseur
+ownership - eigendom,bezit,eigenaarschap
+sustainable - duurzaam,bestendig,houdbaar
+innovation - innovatie,vernieuwing
+parallel - parallel, gelijklopend, overeenkomst
+bold - moedig,gedurfd,dapper
+opera - opera,operastuk
+asset - bezit,aanwinst,activa
+exception - uitzondering,afwijking
+duration - duur,tijdsduur,termijn
+fabric - stof,materiaal,structuur,weefsel
+primarily - voornamelijk,hoofdzakelijk,vooral
+recruitment - werving,aanwerving,rekrutering
+cute - schattig,leuk,aardig
+expertise - deskundigheid,expertise,vaardigheid
+mechanism - mechanisme,werkwijze,mechaniek
+welfare - welzijn,bijstand,welzijnszorg
+peer - leeftijdsgenoot, gelijke
+innovative - innovatief, vernieuwend, baanbrekend
+legend - legende, mythe, beroemdheid
+monster - monster, beest, griezel
+formation - formatie, vorming, structuur
+rail - spoor, reling, rail
+determination - vastberadenheid, doorzettingsvermogen
+animation - animatie, tekenfilm
+rob - beroven, roven, stelen
+ongoing - gaande, voortdurend, lopend
+era - tijdperk, era, tijdsperiode
+analyst - analist, deskundige, onderzoeker
+attachment - bijlage, hechting
+comic - komisch, grappig, strip, stripverhaal
+jet - straalvliegtuig, jet
+crack - barst, scheur
+craft - ambacht, handwerk, vakmanschap
+terrorism - terrorisme
+ethnic - etnisch
+vertical - verticaal, rechtop
+interpretation - interpretatie, uitleg
+deck - dek, terras
+temple - tempel, slaap
+genetic - genetisch
+immigration - immigratie
+inquiry - navraag, onderzoek, vraag
+exhibit - exponaat, tentoonstelling, tentoonstellen
+visible - zichtbaar
+receiver - ontvanger, ontvangstapparaat
+progressive - progressief, vooruitstrevend
+championship - kampioenschap,titelstrijd
+depression - depressie,neerslachtigheid
+tissue - zakdoek,papieren zakdoek
+fraud - fraude,oplichting
+workplace - werkplek,werkplaats
+clinic - kliniek,polikliniek
+packet - pakje,pakket
+placement - plaatsing,plaats,positie
+subsequent - vervolgend,opvolgend,later
+mayor - burgemeester
+adequate - voldoende,toereikend
+hence - daarom,dus
+occupation - beroep,werk
+radiation - straling,radioactiviteit
+overseas - overzees, in het buitenland, naar het buitenland
+globe - wereldbol, globe
+medication - medicatie, medicijn, geneesmiddel
+pride - trots, fierheid
+independence - onafhankelijkheid, zelfstandigheid
+survival - overleving, voortbestaan
+screening - controle, screening, onderzoek
+lifetime - leven, levenstijd, levensduur
+puzzle - puzzel, raadsel
+penalty - straf, boete
+casual - informeel, nonchalant, alledaags
+divorce - scheiding, echtscheiding
+boost - impuls, boost, versterking
+scholarship - beurs, studiebeurs
+pension - pensioen, uitkering
+diverse - divers, gevarieerd, verschillend
+genuine - echt, oprecht, werkelijk
+overnight - 's nachts, binnen één nacht
+exceed - overschrijden, meer zijn dan
+probability - kans, waarschijnlijkheid
+literary - literair, letterkundig
+pill - pil, tablet
+theft - diefstal
+seeker - zoeker, werkzoekende
+wisdom - wijsheid, inzicht
+deadline - deadline, uiterste termijn
+shore - oever, kust
+destruction - vernietiging, verwoesting
+disorder - stoornis, aandoening
+conventional - conventioneel, traditioneel, gangbaar
+habitat - leefgebied, habitat
+punk - punk, punker
+besides - naast, bovendien, behalve
+collector - verzamelaar, verzamelaarster
+convenience - gemak, comfort
+terror - angst, verschrikking
+clerk - klerk, medewerker, winkelbediende
+orchestra - orkest
+moreover - bovendien, daarbij
+lottery - loterij
+aside - opzij, terzijde, apart
+trace - spoor, teken
+voluntary - vrijwillig
+consult - raadplegen, overleggen
+greatly - zeer, erg, aanzienlijk
+arrow - pijl, pijlpunt
+weird - vreemd, raar, eigenaardig
+oxygen - zuurstof
+stroke - slag, beroerte
+headquarters - hoofdkantoor, hoofdkwartier
+hook - haak, haakje, haken, ophangen
+proceed - doorgaan, verdergaan, voortzetten
+timing - timing, tijdstip
+donation - donatie, gift
+workforce - personeel, arbeidskrachten
+founder - oprichter, stichter
+steam - stoom
+restore - herstellen, restaureren
+variation - variatie, verschil
+chase - achtervolging, achtervolgen, najagen
+fame - roem, faam
+extract - uittreksel, winnen, extraheren
+eliminate - uitsluiten, elimineren, verwijderen
+preference - voorkeur
+shaped - gevormd, van vorm
+instantly - onmiddellijk, direct, meteen
+artwork - kunstwerk, illustratie
+terrorist - terrorist
+suffering - lijden, leed
+neutral - neutraal, onpartijdig
+rat - rat
+spectacular - spectaculair, indrukwekkend
+jury - jury
+potentially - mogelijk, potentieel
+considerable - aanzienlijk, belangrijk
+alien - buitenaards, vreemd, buitenlander
+thesis - scriptie, proefschrift
+frequent - vaak, frequent, veelvuldig
+distinct - duidelijk, onderscheidend
+hopefully - hopelijk
+differ - verschillen, afwijken
+candle - kaars, waxinelichtje
+formerly - vroeger, voorheen
+comparative - vergelijkend, relatief
+strictly - strikt, streng
+psychological - psychologisch, psychisch
+elegant - elegant, stijlvol, sierlijk
+margin - marge, rand
+fake - nep, vals, namaak
+commander - commandant, bevelhebber
+interval - interval, pauze, tussentijd
+spare - reserve,extra
+proportion - proportie,deel,verhouding
+significance - belang,betekenis
+scenario - scenario,mogelijke situatie
+exotic - exotisch,vreemd
+mate - maat,vriend,partner,paren
+grocery - kruidenierswinkel,boodschappen
+emission - uitstoot,emissie
+balanced - gebalanceerd,evenwichtig
+exclude - uitsluiten,niet opnemen
+anxiety - angst,zorg
+prompt - aanmoedigen,ertoe brengen
+precious - kostbaar,waardevol
+annually - jaarlijks,elk jaar
+essentially - in wezen,essentieel
+isolated - afgezonderd, geïsoleerd, afgelegen
+compound - verbinding, samenstelling
+technological - technologisch, technisch
+demonstration - demonstratie, betoging
+addiction - verslaving, afhankelijkheid
+identical - identiek, precies hetzelfde
+observer - waarnemer, observator
+somehow - op de een of andere manier
+adjust - aanpassen, bijstellen
+sophisticated - verfijnd, geavanceerd
+darkness - duisternis, donkerte
+manufacture - produceren, vervaardigen, fabriceren
+challenging - uitdagend, moeilijk
+landing - landing, aankomst, overloop
+composer - componist, muziekcomponist
+bias - vooroordeel, vooringenomenheid
+dairy - zuivel, melkproducten
+tap - kraan, tikken, licht aanraken
+additionally - daarnaast, bovendien
+martial - militair, krijgs-
+wheat - tarwe
+unity - eenheid, saamhorigheid
+parade - optocht, parade
+trigger - trigger, oorzaak, aanleiding
+fever - koorts
+inflation - inflatie, prijsstijging
+reasonably - redelijk, tamelijk
+treasure - schat
+limitation - beperking, limiet
+curious - nieuwsgierig
+stunning - adembenemend,prachtig
+ton - ton,tonne
+immune - immuun,beschermd
+incorrect - onjuist,fout
+perception - waarneming,perceptie
+canal - kanaal,gracht
+dive - duiken,duik
+assumption - aanname,veronderstelling
+incentive - stimulans,aansporing
+assure - verzekeren,geruststellen
+brick - baksteen
+shortly - binnenkort,straks
+cabin - hut,blokhut
+journalism - journalistiek
+interact - interageren,omgaan
+gorgeous - prachtig, schitterend, beeldschoon
+tribe - stam, volk
+skilled - bekwaam, vaardig, kundig
+confusion - verwarring, onduidelijkheid
+medal - medaille, onderscheiding
+harbour - haven, aanlegplaats
+bat - vleermuis, knuppel
+precise - precies, nauwkeurig, exact
+cave - grot, holte
+creativity - creativiteit, vindingrijkheid
+overcome - overwinnen, te boven komen
+inspector - inspecteur, toezichthouder
+trap - val, valstrik, lokval
+fool - dwaas, sukkel
+racial - raciaal, van ras
+integrate - integreren, samenvoegen, opnemen
+jail - gevangenis, cel
+scratch - kras, schram, krabben
+rocket - raket, ruimtevaartuig
+nasty - gemeen, vies, onaangenaam
+invasion - invasie, binnenval
+strengthen - versterken, sterker maken
+motivation - motivatie, drijfveer
+consistently - constant, consequent, steeds
+subsequently - vervolgens, daarna, later
+thumb - duim
+restriction - beperking, restrictie
+incorporate - opnemen, verwerken, integreren
+dominant - dominant, overheersend
+sponsorship - sponsoring, ondersteuning
+fraction - fractie,deel
+uncertainty - onzekerheid,twijfel
+marker - marker,viltstift,stift
+beneficial - gunstig,voordelig,nuttig
+fabulous - fantastisch,geweldig,schitterend
+literally - letterlijk,echt
+spice - kruid,specerij
+tension - spanning,stress,druk
+envelope - envelop,omslag
+remarkable - opmerkelijk,bijzonder,uitzonderlijk
+assign - toewijzen,opdragen,opgeven
+accommodate - accommoderen,onderbrengen,plaats bieden aan
+lyric - songtekst,tekst
+dump - dumpen,weggooien,storten
+warming - opwarming,verwarming,opwarmen
+entrepreneur - ondernemer,onderneemster
+excessive - overmatig,te veel
+consequently - bijgevolg,als gevolg daarvan
+freely - vrij,zonder beperkingen
+briefly - kort,kortstondig
+genius - genie,geniaal persoon
+barely - nauwelijks,net
+balloon - ballon
+urgent - dringend,spoedeisend
+indication - aanwijzing,teken
+roughly - ongeveer,grofweg
+accurately - nauwkeurig,precies
+thoroughly - grondig,zorgvuldig
+questionnaire - vragenlijst,enquête
+dare - durven,wagen
+conspiracy - samenzwering
+evident - duidelijk
+tackle - aanpakken,tackle
+panic - paniek
+basement - kelder
+efficiently - efficiënt,doeltreffend
+textbook - leerboek
+entertaining - vermakelijk,onderhoudend
+hypothesis - hypothese,veronderstelling
+precisely - precies
+widespread - wijdverspreid,veelvoorkomend
+homeless - dakloos
+publicity - publiciteit
+marathon - marathon
+badge - badge,insigne
+wrist - pols
+civilization - beschaving,civilisatie
+helmet - helm
+tsunami - tsunami
+scholar - geleerde
+accomplish - bereiken,volbrengen,presteren
+myth - mythe
+gig - optreden,klus
+accent - accent
+fare - tarief,ritprijs,prijs
+herb - kruid,kruiden
+cliff - rotswand,klif
+ballet - ballet
+distant - ver,afstandelijk,veraf
+worm - worm,regenworm
+deadly - dodelijk, levensgevaarlijk
+necessity - noodzaak, noodzakelijkheid
+obesity - obesitas, ernstig overgewicht
+survivor - overlevende, overblijver
+undertake - ondernemen, op zich nemen
+tear - traan, scheuren
+tragedy - tragedie, ramp
+lately - de laatste tijd, onlangs, recent
+likewise - eveneens, evenzo
+charming - charmant, innemend
+restrict - beperken, inperken
+beside - naast
+ladder - ladder, trapladder
+dramatically - dramatisch, ingrijpend
+negotiation - onderhandeling, overleg
+controversial - omstreden, controversieel
+blanket - deken
+pursuit - streven, achtervolging
+greenhouse - kas
+colony - kolonie
+temporarily - tijdelijk
+transmit - zenden, overdragen
+hunger - honger
+surgeon - chirurg
+magnificent - prachtig, schitterend
+norm - norm, standaard
+fossil - fossiel
+therapist - therapeut
+promising - veelbelovend
+thorough - grondig
+cope - omgaan (met), aankunnen
+controversy - controverse, ophef
+choir - koor
+spokesman - woordvoerder, vertegenwoordiger
+sufficiently - voldoende, genoeg
+racism - racisme
+modest - bescheiden, eenvoudig
+clarify - ophelderen, verduidelijken
+activate - activeren, inschakelen
+depart - vertrekken, weggaan
+considerably - aanzienlijk, veel
+useless - nutteloos, waardeloos
+enjoyable - plezierig, aangenaam
+negotiate - onderhandelen, bespreken
+exploit - uitbuiten, exploiteren
+permanently - voorgoed, permanent
+distinguish - onderscheiden, herkennen
+patience - geduld
+sometime - eens, op een gegeven moment
+alongside - naast, samen met
+probable - waarschijnlijk, aannemelijk
+appropriately - passend, op de juiste manier
+withdraw - opnemen, zich terugtrekken
+pause - pauze, onderbreking
+globalization - globalisering
+corridor - gang, hal
+rebuild - herbouwen, opnieuw opbouwen
+memorable - gedenkwaardig, onvergetelijk
+monument - monument, gedenkteken
+loyal - trouw, loyaal
+spite - nijd, wrok
+guideline - richtlijn, leidraad
+tendency - neiging, tendens
+embrace - omarmen, accepteren
+purely - uitsluitend, louter, enkel
+skull - schedel
+adequately - voldoende, adequaat
+fragment - fragment, stukje
+recruit - rekruteren, werven, rekruut, nieuweling
+ambulance - ambulance
+scandal - schandaal
+rival - rivaal, concurrent, tegenstander
+accountant - accountant, boekhouder
+offender - dader, overtreder
+refugee - vluchteling
+mechanic - monteur, automonteur
+firmly - stevig, krachtig
+outfit - outfit, tenue, kleding
+altogether - helemaal, in totaal, geheel
+equip - uitrusten, voorzien, voorbereiden
+compulsory - verplicht
+severely - ernstig, zwaar
+whoever - wie dan ook, wie ook
+regulate - regelen, reguleren, beheersen
+shortage - tekort, gebrek
+spill - morsen, knoeien
+goodness - goedheid, goede genade
+bombing - bombardement, bomaanval
+inevitable - onvermijdelijk, onontkoombaar
+swallow - slikken, innemen, doorslikken
+cue - signaal, aanwijzing
+drought - droogte
+heal - genezen, helen
+passionate - gepassioneerd, enthousiast, vurig
+economist - econoom
+litter - zwerfafval, rommel
+viewpoint - standpunt, gezichtspunt, oogpunt
+cheer - gejuich, juichen, toejuichen
+extensively - uitgebreid, grondig
+ridiculous - belachelijk, absurd
+elbow - elleboog
+specialize - specialiseren, zich specialiseren
+stimulate - stimuleren, aanmoedigen
+hilarious - hilarisch, ontzettend grappig
+unfortunate - ongelukkig, jammerlijk
+defender - verdediger, beschermer
+racist - racist, raciaal
+convey - overbrengen, overdragen, meedelen
+fond - dol op, verzot op, graag zien
+prohibit - verbieden, verbod opleggen
+suspend - opschorten, schorsen, ophangen
+illusion - illusie
+tragic - tragisch
+stance - houding, standpunt
+derive - afleiden, ontlenen, afkomstig zijn van
+dull - saai, stomp, dof
+critically - kritisch
+fortunate - gelukkig, fortuinlijk, gunstig
+unacceptable - onaanvaardbaar, ontoelaatbaar
+honesty - eerlijkheid, oprechtheid
+suburb - voorstad,buitenwijk,woonwijk
+relieve - verlichten,verminderen
+evolve - ontwikkelen,evolueren,geleidelijk veranderen
+scare - bang maken,schrik,afschrikken
+historian - historicus,geschiedkundige
+comprise - bestaan uit,omvatten,bevatten
+referee - scheidsrechter,arbiter
+broadly - in grote lijnen,algemeen,grofweg
+speculation - speculatie,gissing,veronderstelling
+shocking - schokkend,onthutsend
+anticipate - verwachten,voorzien
+unite - verenigen,samenvoegen,samenbrengen
+ruin - verwoesten,ruïne,vernielen
+openly - openlijk,eerlijk
+convincing - overtuigend,geloofwaardig
+optimistic - optimistisch, hoopvol
+certainty - zekerheid
+cheek - wang, bil
+predictable - voorspelbaar
+pity - medelijden
+accidentally - per ongeluk, per vergissing
+steadily - gestaag, voortdurend
+undergo - ondergaan, ondervinden
+troop - troep, groep
+inevitably - onvermijdelijk
+nowadays - tegenwoordig
+perceive - waarnemen, merken, beschouwen
+disappointment - teleurstelling
+robbery - overval, diefstal met geweld
+amusing - grappig, vermakelijk
+risky - riskant, gevaarlijk
+desperately - wanhopig, dringend
+reinforce - versterken, ondersteunen
+emotionally - emotioneel, gevoelsmatig
+absorb - absorberen, opnemen
+occupy - innemen, bezetten, gebruiken
+chop - hakken, snijden
+compose - componeren, samenstellen, schrijven
+miner - mijnwerker, mijnbouwwerker
+spectator - toeschouwer, kijker
+obstacle - obstakel, hindernis, belemmering
+gesture - gebaar, geste
+litre - liter
+fundamentally - fundamenteel, in wezen
+metaphor - metafoor, beeldspraak
+furious - woedend, razend
+sympathetic - meelevend, sympathiek
+isolate - isoleren, afzonderen
+remarkably - opmerkelijk, verbazingwekkend
+stall - kraam, stalletje, stilstand
+miserable - ellendig, miserabel
+trillion - biljoen
+apology - verontschuldiging, excuses
+awkward - ongemakkelijk, pijnlijk
+wander - zwerven, rondlopen
+relieved - opgelucht
+ancestor - voorouder, voorvader
+mosque - moskee
+terribly - vreselijk, erg
+implication - implicatie, bijbetekenis
+sibling - broer, zus
+genuinely - oprecht, echt, werkelijk
+flavour - smaak, aroma
+motivate - motiveren, aansporen, stimuleren
+coincidence - toeval, samenloop
+confess - toegeven, bekennen
+fulfil - vervullen, nakomen, voldoen aan
+disagreement - meningsverschil, onenigheid
+firefighter - brandweerman, brandweervrouw
+slogan - slogan, slagzin
+classify - indelen, classificeren, rangschikken
+leaflet - folder, pamflet
+trait - eigenschap, karaktertrek, kenmerk
+spokesperson - woordvoerder, persvoorlichter, woordvoerster
+resign - ontslag nemen, aftreden, opzeggen
+recession - recessie,economische neergang
+astonishing - verbazingwekkend,verbluffend
+devote - toewijden,wijden aan
+discourage - ontmoedigen,afschrikken
+colourful - kleurrijk,bont
+novelist - romanschrijver,romanschrijfster
+inherit - erven
+spoil - bederven,verwennen
+invade - binnenvallen,veroveren
+ethic - ethiek,moraal
+spokeswoman - woordvoerster,spreekster
+broadcaster - omroep,zender
+disturb - storen,verstoren
+forbid - verbieden,niet toestaan
+reckon - denken,aannemen,schatten
+infer - afleiden, concluderen
+unfold - ontvouwen, uitvouwen
+speculate - speculeren, gissen
+tonne - ton, tonne
+distract - afleiden, storen
+disappoint - teleurstellen
+precede - voorafgaan, voorafgaan aan
+settler - kolonist, settelaar
+starve - verhongeren, uithongeren
+firework - vuurwerk
+erupt - uitbarsten, ontploffen
+inhabitant - inwoner, bewoner
+protester - demonstrant, betoger
+terrify - angstaanjagen, verschrikken
+full-time - voltijds, fulltime
+make-up - make-up, cosmetica
+part-time - parttime, deeltijds
+short-term - kortdurend, op korte termijn
+so-called - zogenaamde, zogenaamd
+rock - steen, rots, wiegen
+lead - leiden, voorsprong, leiding
+ring - ring, bel, rinkelen
+rest - rust, pauze, rusten
+race - race, wedstrijd, racen
+wind - wind, winden, wikkelen
+bear - beer, dragen, verdragen
+mine - mijn, van mij
+refuse - weigeren, afwijzen
+copyright - auteursrecht, copyright
+shipping - verzending, transport, verzendkosten
+directory - gids,map,telefoongids
+listing - lijst,vermelding,advertentie
+thread - draad,discussiedraad
+archive - archief,archiefbewaarplaats
+log - logboek,logbestand,registratie
+auto - auto,automatisch
+newsletter - nieuwsbrief,informatieblad
+domain - domein,vakgebied,domeinnaam
+license - licentiëren,vergunnnen,licenseren
+hardware - hardware,apparatuur
+kingdom - koninkrijk,rijk
+storage - opslag,opslagruimte
+availability - beschikbaarheid
+bay - baai
+casino - casino,speelhal
+mature - volwassen,rijp
+rental - huur,huurovereenkomst
+browser - browser,webbrowser
+interface - interface,gebruikersinterface
+enterprise - onderneming,bedrijf,project
+processing - verwerking,behandeling
+republic - republiek
+filter - filter,zeef
+default - standaard,voorinstelling
+faculty - faculteit,docenten
+maintenance - onderhoud,bijhouding
+desktop - bureaublad,desktop
+implementation - implementatie,uitvoering
+respective - respectievelijk,eigen
+suite - suite,pakket
+skip - overslaan, overspringen, huppelen, springen
+gear - uitrusting, versnelling, tandwiel
+documentation - documentatie, handleiding
+clinical - klinisch, medisch
+commerce - handel, commercie
+amateur - amateur, liefhebber, niet-professioneel
+oral - mondeling, gesproken
+functional - functioneel, praktisch, werkend
+patch - lap, pleister, plek
+saint - heilige
+premium - premie, extra bedrag
+attorney - advocaat, raadsman, jurist
+upgrade - upgraden, upgrade, verbetering, bijwerken
+administrative - administratief, bestuurlijk
+integrated - geïntegreerd, samengevoegd
+configuration - configuratie, opstelling, instelling
+merchant - handelaar, koopman
+compliance - naleving, voldoen
+marine - marien, maritiem
+acceptance - acceptatie, aanvaarding
+abuse - misbruik, mishandeling, misbruiken
+interactive - interactief
+offering - aanbod, schenking, aanbieding
+variable - variabel, veranderlijk, variabele
+applicable - toepasbaar, van toepassing
+laser - laser
+dedicated - toegewijd, speciaal bestemd
+assembly - vergadering, assemblage, montage
+personnel - personeel, medewerkers
+anonymous - anoniem
+alert - alert, waakzaam, waarschuwing, waarschuwen
+integration - integratie, samenvoeging
+vice - ondeugd, slechte gewoonte
+ray - straal, stralingsstraal
+eligible - gerechtigd, in aanmerking komend, geschikt
+handling - afhandeling, hantering, weggedrag
+residential - residentieel, woon-, woning
+protocol - protocol, procedure, richtlijn
+query - vraag, navraag, query
+replacement - vervanging, vervanger
+strategic - strategisch
+spam - spam, ongewenste reclame, junkmail
+ministry - ministerie, departement
+legislation - wetgeving, wetten
+administrator - beheerder, administrateur
+dual - duaal,dubbel,rechtstreeks
+crystal - kristal,kristallen
+academy - academie,instituut,school
+portfolio - portfolio,werkmap,map met werk
+exclusive - exclusief,uitsluitend,alleen voor
+toll - tol
+prevention - preventie,voorkoming
+utility - nut,nutsvoorziening,nutsbedrijf
+amendment - wijziging,amendement,aanvulling
+standing - staand,rechtop,rechtopstaand
+bonus - bonus,extra beloning,extra
+subscription - abonnement,inschrijving,lidmaatschap
+gambling - gokken,kansspelen,weddenschap
+provision - voorziening,voorzieningen,voorraad
+removal - verwijdering,het weghalen,verwijderen
+trademark - handelsmerk, merk
+interior - interieur, binnenkant, binnen-
+optical - optisch
+conversion - omzetting, conversie, verandering
+serial - serieel, serieel, in delen
+broadband - breedband, breedbandinternet
+ratio - verhouding, ratio, verhoudingstverhouding
+bass - bas (geluid), baars (vis)
+prescription - recept, doktersrecept, voorschrift
+marketplace - markt, marktplaats
+remains - resten, overblijfselen, restanten
+generic - generiek, algemeen, niet-merkgebonden
+peak - piek, hoogtepunt, top
+transit - transit, doorvoer, openbaar vervoer
+angel - engel
+accordance - overeenstemming, in overeenstemming
+width - breedte, wijdte
+array - array, reeks, rij
+compensation - vergoeding, compensatie, schadevergoeding
+backup - back-up, reservekopie
+heritage - erfgoed, nalatenschap, traditie
+agricultural - landbouw-, agrarisch
+plug - stop, stekker, stoppen, aansluiten
+transmission - overdracht, transmissie, verzending
+logic - logica, redenering
+identification - identificatie, identiteitsbewijs
+guidance - begeleiding, advies, leiding
+trail - pad, spoor, traject
+enforcement - handhaving, afdwinging
+buddy - maat, vriend, kameraad
+poll - peiling,enquête
+notify - informeren,op de hoogte brengen,melden
+scope - omvang,bereik
+pregnancy - zwangerschap
+biography - biografie,levensbeschrijving
+upcoming - aankomend,aanstaand,binnenkort
+efficiency - efficiëntie,doeltreffendheid
+linear - lineair,rechtlijnig
+reform - hervorming, hervormen, wijziging, verbetering
+alliance - alliantie,verbond,samenwerking
+suck - zuigen,zuigen aan; slecht zijn (informeel)
+rear - achter, achterkant, achterzijde
+parameter - parameter,begrenzing,instelling
+processor - processor,verwerker
+supreme - opperste,hoogste,superieur
+submission - inzending, indiening
+regulatory - regelgevend, regulerend
+inspection - inspectie, controle
+transaction - transactie, handeling
+outlet - medium, verkooppunt, uitlaatklep
+execution - uitvoering, executie, doodstraf
+contractor - aannemer, opdrachtnemer
+patent - octrooi, patent
+slot - gleuf, opening, tijdslot
+catalogue - catalogus, overzicht
+behalf - namens, ten behoeve van, voordeel
+loop - lus, kring, cyclus
+resume - hervatten, hernemen
+premier - toonaangevend, voornaamste, eerste
+consent - toestemming, instemming, akkoord
+audit - audit, controle
+chamber - kamer, zaal
+province - provincie
+formula - formule
+constitution - grondwet
+consultation - consultatie, overleg
+resistance - weerstand, verzet
+memorial - gedenkteken, monument
+forth - voortaan, vooruit
+spy - spion, bespioneren, spioneren
+classification - classificatie, indeling
+physician - arts
+cutting - snijden, knipsel
+superior - superieur, beter
+magnetic - magnetisch
+outlook - perspectief,toekomstverwachting,kijk
+echo - echo,weerklinken
+grid - raster,rooster
+experimental - experimenteel
+earnings - inkomsten,verdiensten
+banner - spandoek,banier
+charter - handvest,charter
+acquisition - overname,verwerving,aankoop
+reverse - omkeren,omgekeerd,tegenovergestelde
+pulse - hartslag,pols,puls
+strip - strook,verwijderen
+specification - specificatie
+accessible - toegankelijk,bereikbaar
+representation - weergave,vertegenwoordiging
+pump - pomp,pompen
+legislative - wetgevend
+trailer - aanhangwagen, trailer
+residence - woonplaats, woning, residentie
+density - dichtheid
+statistical - statistisch
+bulk - grote hoeveelheid, groot deel, bulk
+sin - zonde
+adoption - gratie, sierlijkheid, hoffelijkheid
+grace - samenwerking
+collaboration - detectie, opsporing, ontdekking
+detection - entiteit, organisatie, rechtspersoon
+entity - schikking, nederzetting, overeenkomst
+settlement - schikking, nederzetting, vestiging
+operational - liberaal, ruimdenkend
+liberal - liberaal, ruimdenkend
+corresponding - overeenkomend, overeenkomstig
+excess - overschot, overtollig, te veel
+mining - mijnbouw, mijnbedrijf
+liberty - vrijheid
+commissioner - commissaris, bestuurder
+reliability - betrouwbaarheid
+respectively - respectievelijk
+productivity - productiviteit, opbrengst
+crown - kroon
+diagnosis - diagnose
+gross - walgelijk, smerig, bruto
+admission - toegang, toelating, bekentenis
+seal - zeehond, verzegelen, afdichten
+structural - structureel, bouwkundig
+municipal - gemeentelijk, stedelijk
+simulation - simulatie,oefening
+layout - indeling,lay-out
+cabinet - kast
+dose - dosis
+composition - samenstelling,compositie
+nationwide - landelijk
+buffer - buffer,beschermlaag
+commentary - commentaar,toelichting
+mutual - wederzijds,gemeenschappelijk
+pipeline - pijpleiding,traject
+attribute - eigenschap,toeschrijven
+coordinator - coördinator
+summit - top,topbijeenkomst
+substantial - aanzienlijk,substantieel
+glance - blik, glimp, oogopslag
+foster - bevorderen, verzorgen
+passing - voorbijgaan, passeren
+spectrum - spectrum, reeks
+venture - onderneming, avontuur, wagen, ondernemen
+involvement - betrokkenheid, deelname
+disclosure - openbaarmaking, onthulling
+establishment - instelling, etablissement
+senator - senator, lid van de senaat
+yield - opbrengst, opleveren, toegeven
+radar - radar
+undergraduate - bachelorstudent, student
+combat - gevecht, bestrijden
+effectiveness - doeltreffendheid, effectiviteit
+ward - afdeling, wijk
+beast - beest, dier
+absence - afwezigheid, ontbreken
+cluster - cluster, groep
+partial - gedeeltelijk, partieel
+ranking - ranglijst, positie, rangorde
+verify - controleren, verifiëren, nagaan
+copper - koper
+warehouse - magazijn, opslagplaats, pakhuis
+violation - overtreding, schending
+stability - stabiliteit, evenwicht
+institutional - institutioneel, instellings-
+solo - solo, alleen
+excellence - uitmuntendheid, excellentie
+vacuum - stofzuiger, vacuum
+quest - zoektocht, queeste
+pioneer - pionier, baanbreker, pionieren
+coastal - kust-, kustachtig, aan de kust
+segment - segment, deel, gedeelte
+regardless - ongeacht, los van
+latter - laatste, laatstgenoemde
+syndrome - syndroom, aandoening
+attendance - aanwezigheid, opkomst
+ease - gemak, verlichten, vergemakkelijken
+arena - arena, stadion
+deputy - plaatsvervanger, adjunct
+governance - bestuur, governance
+mill - molen, fabriek, maalderij
+chronic - chronisch, aanhoudend
+tobacco - tabak
+worship - aanbidding, verering, aanbidden
+capability - vermogen, capaciteit, bekwaamheid
+precision - nauwkeurigheid, precisie
+reproduction - reproductie, voortplanting, kopie
+sole - enige, uitsluitend
+franchise - franchise, ketenformule
+rehabilitation - rehabilitatie, herstel
+odds - kans, waarschijnlijkheid
+insider - insider, ingewijde
+integrity - integriteit, eerlijkheid
+discrimination - discriminatie, onderscheid
+legacy - erfenis, nalatenschap
+intermediate - intermediair, gemiddeld
+pad - kussen, pad, matje
+glory - glorie, roem, eer
+versus - tegen, met
+rod - stok, stang, staaf
+preliminary - voorlopig, voorbereidend, inleidend
+suspension - opschorting, schorsing, stopzetting
+correction - correctie, verbetering, rectificatie
+supplement - aanvulling, supplement, extra
+infant - zuigeling, baby
+fluid - vloeistof, vloeibaar
+machinery - machines, machinepark, apparatuur
+equation - vergelijking, gelijkheid
+dimension - afmeting, dimensie, maat
+devil - duivel, boze geest
+comply - zich houden aan, voldoen aan, naleven
+funeral - begrafenis, uitvaart, rouwdienst
+orientation - oriëntatie, introductie, inwerkprogramma
+swing - schommelen, schommel
+flexibility - flexibiliteit, aanpassingsvermogen, buigzaamheid
+boundary - grens, scheidslijn
+elite - elite, top
+spin - draai, wenteling, draaien
+jurisdiction - jurisdictie, rechtsgebied, bevoegdheid
+declaration - verklaring, proclamatie, bekendmaking
+noble - nobel, adellijk, eervol
+recipient - ontvanger, begunstigde
+migration - migratie, trek, verhuizing
+judicial - gerechtelijk, juridisch
+adjustment - aanpassing, bijstelling, wijziging
+collective - collectief, gezamenlijk
+coalition - coalitie, verbond, alliantie
+dawn - dageraad, zonsopgang, ochtendgloren
+torture - marteling, foltering, kwelling
+restoration - restauratie, herstel, herstelling
+confirmation - bevestiging
+supervisor - leidinggevende, supervisor, toezichthouder
+liver - lever
+liable - aansprakelijk, waarschijnlijk
+petition - petitie, verzoekschrift
+literacy - geletterdheid, leesvaardigheid
+intervention - interventie, tussenkomst
+modification - wijziging, aanpassing
+moderate - matig, gematigd
+assurance - zekerheid, garantie
+beam - balk, straal
+minimal - minimaal, gering
+allocation - toewijzing, allocatie
+disposal - verwijdering, afvalverwerking
+mask - masker, vermomming
+intent - bedoeling, opzet, voornemen
+engagement - afspraak, betrokkenheid, verbintenis
+blade - lemmet, mesblad, snijvlak
+merely - slechts, alleen, louter
+cooperative - coöperatief, meewerkend, behulpzaam
+transformation - transformatie, verandering, omvorming
+facilitate - vergemakkelijken, faciliteren, bevorderen
+subscriber - abonnee, inschrijver
+organizational - organisatorisch
+dispute - geschil, ruzie, conflict
+adverse - nadelig, ongunstig, schadelijk
+discharge - ontslaan, lozen, uitstoten
+acute - acuut, scherp, hevig
+methodology - methodologie, werkwijze, methodiek
+sue - dagvaarden, aanklagen, procederen
+creator - maker, schepper, creatieveling
+underlying - onderliggend, achterliggend
+suicide - zelfmoord, zelfdoding
+gathering - bijeenkomst, samenkomst
+projection - prognose, voorspelling, raming
+mathematical - wiskundig, mathematisch
+specialized - gespecialiseerd
+courtesy - beleefdheid, hoffelijkheid
+injection - injectie, prik
+protective - beschermend
+indicator - indicator, teken, aanwijzing
+canvas - doek, canvas
+threshold - drempel, grens
+parish - parochie
+cemetery - begraafplaats, kerkhof
+stem - stengel, stam, oorsprong, remmen
+opt - kiezen, besluiten
+bishop - bisschop
+constitutional - grondwettelijk, constitutioneel
+mobility - mobiliteit, beweeglijkheid
+prospective - toekomstig, mogelijk
+coordination - coördinatie, afstemming
+activation - activering, activatie
+charm - charme, aantrekkingskracht
+lawn - gazon, grasveld
+complexity - complexiteit, ingewikkeldheid
+presidential - presidentieel
+legislature - wetgevende macht, parlement
+fleet - vloot, wagenpark
+theoretical - theoretisch, hypothetisch
+surveillance - toezicht, bewaking
+substitute - vervanger, vervangen
+inclusion - inclusie, opname
+civic - burgerlijk, stedelijk
+authentic - echt, authentiek
+regime - regime, bewind
+architectural - architectonisch, bouwkundig
+situated - gelegen, gesitueerd
+expenditure - uitgave, uitgaven
+solely - uitsluitend, alleen
+spotlight - schijnwerpers, spotlicht, schijnwerper
+assault - aanval, aanvallen
+junction - knooppunt, kruising
+intensive - intensief
+noon - twaalf uur, middag
+correspondence - correspondentie, briefwisseling, post
+supervision - toezicht, supervisie
+separation - scheiding, afscheiding, splitsing
+testimony - getuigenis, verklaring, bewijs
+mandatory - verplicht, bindend
+adjacent - aangrenzend, naastgelegen, nabij
+tuition - collegegeld, schoolgeld, lesgeld
+spouse - echtgenoot, echtgenote, partner
+surgical - chirurgisch, operatief
+deployment - inzet, uitrol, implementatie
+cargo - lading, vracht
+burden - last, belasting, financiële last
+blend - mengen, mengsel, mix
+bow - boog, strik, buigen
+probe - onderzoek, sonde, onderzoeken, peilen
+timely - tijdig, op tijd
+explicit - expliciet, duidelijk
+calculation - berekening, calculatie
+exceptional - uitzonderlijk, uitstekend
+whilst - terwijl
+sensitivity - gevoeligheid, sensitiviteit
+preservation - behoud, conservering
+interim - interim, tijdelijk, voorlopig
+divine - goddelijk, hemels
+intensity - intensiteit, hevigheid
+abortion - abortus
+blast - explosie, knal, uitbarsting
+pole - paal, stok
+harvest - oogst, oogsten
+constitute - uitmaken, vormen
+sacred - heilig, gewijd
+synthesis - synthese, samenvoeging
+pond - vijver
+dam - dam, stuwdam
+warrant - bevoegdheid, huiszoekingsbevel, arrestatiebevel
+rally - bijeenkomst, demonstratie, zich herpakken, samenkomen
+strain - spanning, druk, belasting
+provincial - provinciaal, regionaal, bekrompen
+treaty - verdrag, overeenkomst
+vocal - uitgesproken, vocaal
+toxic - giftig, toxisch, schadelijk
+span - overspanning, spanwijdte, bestrijken, overspannen
+vulnerability - kwetsbaarheid, zwakte
+accountability - verantwoordingsplicht, aansprakelijkheid, verantwoordelijkheid
+bench - bank, werkbank
+accordingly - daarom,bijgevolg,dientengevolge
+nursery - kinderopvang,crèche,kinderdagverblijf
+ash - as
+tender - teder,zacht,mals,gevoelig
+discretion - discretie,terughoudendheid,voorzichtigheid
+veteran - veteraan,ervaren persoon,oud-militair
+integral - essentieel,onmisbaar,integraal
+congressional - van het congres,congresgerelateerd
+sword - zwaard
+absent - afwezig,niet aanwezig
+contrary - tegenovergesteld,in tegenstelling,tegendeel
+vessel - schip,vaartuig,vat
+equality - gelijkheid,gelijkberechtiging
+companion - metgezel,gezelschap,kameraad
+squad - ploeg,team,eenheid
+execute - uitvoeren, volbrengen
+chaos - chaos
+accused - beschuldigde, verdachte
+indigenous - inheems, autochtoon
+anchor - anker, steunpilaar
+corruption - corruptie
+transcript - transcriptie, schriftelijk verslag
+bare - bloot, kaal, eenvoudig
+cattle - vee, runderen
+radical - radicaal, grondig
+pit - put, kuil
+coordinate - coördineren, afstemmen
+exclusively - uitsluitend, exclusief
+compile - samenstellen, verzamelen
+inspiration - inspiratie
+tribal - tribaal, stam-
+tribute - hulde, eerbetoon
+thereby - daardoor, daarmee
+circulation - circulatie, verspreiding
+cognitive - cognitief, mentaal
+closure - sluiting, afsluiting
+raid - inval, overval
+timber - hout, balken
+ruling - uitspraak, beslissing, vonnis
+withdrawal - opname, terugtrekking, intrekking
+screw - schroef, schroeven
+intake - inname, opname
+relevance - relevantie, belang
+reflection - reflectie, weerspiegeling, overdenking
+grip - greep, vat
+naval - maritiem, marine
+medieval - middeleeuws
+warrior - krijger, strijder
+consensus - consensus, overeenstemming
+horn - hoorn, claxon, signaalhoorn
+hazard - gevaar, risico
+mainland - vasteland, vaste land
+snap - knakken, klappen
+substantially - aanzienlijk, substantieel
+bizarre - bizar, vreemd, eigenaardig
+handy - handig, praktisch, bruikbaar
+correlation - correlatie, verband
+superb - uitstekend, voortreffelijk
+transparent - transparant, doorzichtig, open
+boom - dreun, opleving, boom
+inappropriate - ongepast, ongeschikt
+harmony - harmonie, overeenstemming
+rip - scheuren, rukken
+amend - wijzigen, verbeteren
+hydrogen - waterstof
+comparable - vergelijkbaar, gelijkwaardig
+advocate - pleitbezorger, pleiten
+vulnerable - kwetsbaar, weerloos
+breed - ras, fokken
+mainstream - hoofdstroom, gangbaar
+colonial - koloniaal
+embassy - ambassade
+proceeds - opbrengsten, opbrengst
+horizon - horizon, vergezicht
+tolerance - tolerantie, verdraagzaamheid
+reminder - herinnering, geheugensteuntje
+simultaneously - tegelijk, gelijktijdig
+kidney - nier
+verse - strofe, couplet
+custody - voogdij, gezag
+alignment - uitlijning, afstemming
+consciousness - bewustzijn
+beneath - onder, beneden
+mere - slechts, louter
+surplus - overschot
+appreciation - waardering, dankbaarheid
+gravity - zwaartekracht
+essence - essentie, wezen
+humanity - mensheid, menselijkheid
+twist - draaien, verdraaien, wending, plotwending
+partially - gedeeltelijk, deels
+minimize - minimaliseren, verkleinen, beperken
+debut - debuut, première
+trio - trio, drietal
+proceeding - procedure, zitting, proces
+breakdown - pech, storing, uitsplitsing
+reconstruction - herbouw, reconstructie, heropbouw
+clarity - duidelijkheid, helderheid
+encouraging - bemoedigend, aanmoedigend, stimulerend
+fate - lot, noodlot
+robust - robuust, stevig, sterk
+battlefield - slagveld, strijdtoneel
+ecological - ecologisch
+donor - donor, schenker, gever
+homeland - vaderland, thuisland, geboorteland
+eternal - eeuwig, eeuwigdurend
+rotation - rotatie, draaiing, omwenteling
+productive - productief, vruchtbaar, doeltreffend
+varied - gevarieerd, afwisselend, verschillend
+isolation - isolatie, afzondering
+rational - rationeel, logisch, verstandig
+grave - ernstig, graf
+legitimate - legitiem, wettig, gerechtvaardigd
+investigator - onderzoeker, speurder, rechercheur
+footage - beeldmateriaal, opnames, filmbeelden
+worthy - waardig, de moeite waard
+duo - duo, tweetal, paar
+lobby - lobby, hal, lobbyen, beïnvloeden
+punch - vuistslag, stoot, slaan
+distinction - onderscheid, verschil
+tenant - huurder
+mercy - genade,barmhartigheid
+readily - gemakkelijk,vlot,bereidwillig
+revolutionary - revolutionair,radicaal,ingrijpend
+civilian - burger,civiel,niet-militair
+fatal - dodelijk,fataal
+remedy - middel,oplossing,remedie
+meaningful - zinvol,betekenisvol
+flesh - vlees,vruchtvlees,vleesweefsel
+retreat - terugtrekking,toevluchtsoord,retraite
+meditation - meditatie
+instrumental - instrumenteel,belangrijk
+shed - verliezen,afwerpen,ruien
+memo - memo,notitie
+tide - getij, getijden
+invisible - onzichtbaar
+sheer - steil, puur, volkomen
+commodity - grondstof, handelswaar
+bind - binden, vastbinden
+buck - bok, dollar
+acre - acre
+revenge - wraak
+patrol - patrouille, patrouilleren
+consecutive - opeenvolgend, achtereenvolgend
+parliamentary - parlementair
+barrel - vat, ton
+deficit - tekort
+renew - vernieuwen, verlengen
+texture - textuur, structuur
+caution - voorzichtigheid, waarschuwing
+namely - namelijk
+rebel - opstandeling, rebel
+systematic - systematisch, methodisch
+magnitude - grootte, omvang, sterkte
+fundraising - fondsenwerving
+theology - theologie, religiewetenschap
+sake - belang, omwille
+merit - verdienste, waarde
+arbitrary - willekeurig, arbitrair
+prominent - opvallend, prominent
+retrieve - terughalen, ophalen, terugvinden
+occasional - af en toe, incidenteel, sporadisch
+drain - afvoeren, leeglopen, afgieten
+explicitly - uitdrukkelijk, expliciet, duidelijk
+citizenship - burgerschap, staatsburgerschap
+strand - lok, streng, draad
+lawsuit - rechtszaak, proces
+hierarchy - hiërarchie, rangorde
+complement - aanvullen, vervolledigen
+cult - cult, sekte, cultus
+passive - passief, inactief
+lap - schoot
+doctrine - leerstelling, doctrine, leer
+consistency - consistentie, consequentheid
+rage - woede, razernij
+incidence - incidentie, voorkomen
+alike - gelijk, hetzelfde, vergelijkbaar
+interference - interferentie, storing
+parental - ouderlijk, parentaal
+lesser - minder, kleiner, minder belangrijk
+proposition - voorstel,aanbod
+allowance - vergoeding,zakgeld,toelage
+denial - ontkenning,weigering
+tremendous - enorm,geweldig
+ballot - stembiljet,stemformulier,stembrief
+validity - geldigheid,validiteit
+trustee - beheerder,trustee
+realm - rijk,domein,gebied
+ambassador - ambassadeur,gezant
+striking - opvallend,indrukwekkend
+weed - onkruid,woekerplant
+utilize - gebruiken,benutten
+pledge - belofte,toezegging
+merger - fusie,samenvoeging
+hint - hint,aanwijzing,tip
+reasoning - redenering, redenatie
+merge - samenvoegen, fuseren
+privilege - voorrecht, privilege
+breach - schending, inbreuk
+benchmark - benchmark, referentiewaarde, norm
+competent - competent, bekwaam
+momentum - momentum, vaart
+pastor - predikant, pastor
+contributor - bijdrager, donateur
+desirable - gewenst, wenselijk
+dip - dopen, dompelen
+magical - magisch, betoverend
+miracle - wonder, mirakel
+conviction - overtuiging, veroordeling
+apparatus - apparatuur, apparaat
+terrain - terrein, landschap
+nomination - nominatie, voordracht
+empirical - empirisch
+dependence - afhankelijkheid, dependentie
+remainder - rest, overblijfsel
+intimate - intiem, vertrouwelijk
+exclusion - uitsluiting, exclusie
+brutal - wreed, bruut
+selective - selectief, kieskeurig
+sacrifice - opoffering, opofferen
+suburban - voorstedelijk, suburbaan
+humanitarian - humanitair, menslievend
+nest - nest, vogelnest
+tribunal - tribunaal, gerechtshof
+cop - politieagent, agent
+adolescent - adolescent, jongere, puber
+occurrence - voorval, gebeurtenis, incident
+disclose - onthullen, bekendmaken, openbaar maken
+mentor - mentor, begeleider, raadgever
+sphere - bol, bolvorm
+maximize - maximaliseren, vergroten
+workout - workout, training
+likelihood - waarschijnlijkheid, kans
+compromise - compromis, overeenkomst, schikking
+align - uitlijnen, afstemmen, op één lijn brengen
+bless - zegenen, zegen geven
+engaging - aantrekkelijk, boeiend, interessant
+triumph - triomf, zege, overwinning
+electoral - electoraal, kies-
+surge - stijging, golf, piek
+trauma - trauma, psychisch trauma
+defensive - verdedigend, defensief, afwerend
+practitioner - praktijkbeoefenaar, beroepsbeoefenaar, beoefenaar
+dumb - dom, stom, sprakeloos
+revelation - openbaring, onthulling, ontdekking
+delegation - delegatie, afvaardiging, delegering
+backing - steun, ondersteuning, rugdekking
+transparency - transparantie, openheid, duidelijkheid
+endless - eindeloos, zonder einde, oneindig
+spine - wervelkolom, ruggengraat
+feat - prestatie, kunststuk, heldendaad
+endorsement - goedkeuring, steun, aanbeveling
+missile - raket, projectiel
+persistent - volhardend, aanhoudend, persistent
+adaptation - aanpassing, bewerking, adaptatie
+continually - voortdurend, continu
+communist - communistisch
+verbal - mondeling, verbaal
+presently - binnenkort, momenteel
+render - maken, veroorzaken, leveren, weergeven
+thereafter - daarna, vanaf dan
+forge - smeden, vervalsen
+dense - dicht, compact, ingewikkeld
+harassment - pesterij, intimidatie
+aluminium - aluminium
+subtle - subtiel, fijnzinnig
+legendary - legendarisch, beroemd
+wit - geestigheid, scherpzinnigheid
+virtue - deugd, goede eigenschap
+burst - barsten, uitbarsten
+mandate - mandaat, bevel, opdracht
+fibre - vezel, voedingsvezel
+reproduce - kopiëren, voortplanten, reproduceren
+crude - ruw, grof, onbewerkt
+compute - berekenen, uitrekenen
+insertion - invoeging, inbreng, plaatsing
+constraint - beperking, dwang, randvoorwaarde
+asylum - asiel, toevluchtsoord
+stake - inzet, aandeel, belang
+cocktail - cocktail, gemengd drankje
+costly - duur, kostbaar, prijzig
+rifle - geweer, jachtgeweer
+notable - opmerkelijk, opvallend, belangrijk
+warfare - oorlogsvoering, strijd
+forthcoming - binnenkort, open, aankomend
+detention - nablijven, detentie
+gallon - gallon
+psychiatric - psychiatrisch, psychisch
+distinctive - onderscheidend, kenmerkend
+supportive - steunend, ondersteunend
+enforce - handhaven, afdwingen, doen naleven
+landlord - verhuurder, huisbaas
+leak - lek, lekken
+compelling - overtuigend, meeslepend
+turnover - omzet, personeelsverloop
+imagery - beeldspraak, beelden
+competence - bekwaamheid, competentie, vaardigheid
+inadequate - onvoldoende, ontoereikend
+scattered - verspreid, verstrooid
+abundance - overvloed, rijkdom
+insufficient - onvoldoende,tekort
+spark - aanwakkeren,opwekken,veroorzaken
+pathway - pad,route,traject
+stir - roeren,omroeren
+tactical - tactisch,strategisch
+prosecution - strafvervolging,vervolging
+viable - haalbaar,levensvatbaar
+defect - defect,gebrek,fout
+loyalty - loyaliteit,trouw,getrouwheid
+beloved - geliefd,dierbaar
+whatsoever - absoluut,helemaal
+leap - sprong,springen
+manipulation - manipulatie,beïnvloeding
+trophy - trofee,beker
+profitable - winstgevend,rendabel
+prejudice - vooroordeel, vooringenomenheid
+evolutionary - evolutionair
+tenure - dienstverband, aanstelling, ambtsperiode
+regulator - toezichthouder, regelgever
+carriage - rijtuig, wagen
+terminate - beëindigen, stoppen, afbreken
+landmark - oriëntatiepunt, herkenningspunt, monument
+idiot - idioot, domkop, sukkel
+symbolic - symbolisch
+demon - demon, boze geest
+renowned - beroemd, gerenommeerd, vermaard
+philosophical - filosofisch
+justification - rechtvaardiging, verklaring
+manuscript - manuscript, handschrift, handgeschreven tekst
+inherent - inherent, van nature, eigen
+grief - verdriet, rouw
+taxpayer - belastingbetaler, belastingplichtige
+deficiency - tekort, gebrek
+wholly - volledig, geheel
+initiate - beginnen, starten, initiëren
+critique - kritiek, beoordeling, analyse
+prevalence - voorkomen, prevalentie
+authorize - machtigen, autoriseren, toestaan
+bounce - stuiteren, terugkaatsen
+dedication - toewijding, inzet
+marginal - marginaal, gering, minimaal
+collision - botsing, aanrijding, crash
+pirate - piraat, zeerover
+propaganda - propaganda
+melody - melodie, deuntje, wijsje
+burial - begrafenis, begraving
+neglect - verwaarlozing, veronachtzaming, verwaarlozen
+discourse - discours, discussie, betoog
+socialist - socialistisch, socialist
+slavery - slavernij
+credibility - geloofwaardigheid, betrouwbaarheid
+deed - daad, handeling
+sustain - onderhouden, volhouden, in stand houden
+rejection - afwijzing, verwerping
+shareholder - aandeelhouder, aandeelbezitter
+eager - enthousiast, gretig
+counselling - counselling, begeleiding
+profound - diepgaand, ingrijpend
+strive - streven, zich inspannen
+sketch - schets, ontwerp
+harsh - streng, hard, heftig
+substitution - vervanging, wissel, substitutie
+cease - stoppen, ophouden, beëindigen
+overwhelming - overweldigend, enorm, te veel
+dignity - waardigheid, eer
+accumulation - ophoping, accumulatie, stapeling
+activist - activist, actievoerder
+exploitation - uitbuiting, misbruik
+surrender - zich overgeven, opgeven
+dub - benoemen, noemen, dopen
+niche - niche, nichemarkt, specialisatie
+nonetheless - desondanks, niettemin, toch
+liberation - bevrijding
+blessing - zegen, zegening
+presidency - presidentschap, ambt van president
+delicate - fragiel, delicaat, gevoelig
+intact - ongeschonden, intact
+delegate - afgevaardigde, vertegenwoordiger
+refuge - toevlucht, schuilplaats, onderdak
+prestigious - gerenommeerd, prestigieus, vooraanstaand
+deploy - inzetten, implementeren, uitrollen
+drift - drijven, afdrijven, afdwalen
+inability - onvermogen, gebrek aan vermogen
+theatrical - theatraal, dramatisch, toneelachtig
+ritual - ritueel, ritus, ceremonie
+slam - dichtslaan, smijten, hard dichtdoen
+correspond - overeenkomen, corresponderen, overeenstemmen
+straightforward - eenvoudig, duidelijk, direct
+monopoly - monopolie, alleenrecht, marktdominantie
+debris - puin, brokstukken, rommel
+widow - weduwe
+troubled - bezorgd, in de problemen
+vibrant - levendig, kleurrijk
+corrupt - corrupt, omgekocht
+correspondent - correspondent, verslaggever
+ignorance - onwetendheid, gebrek aan kennis
+explosive - explosief, ontplofbaar, springstof
+prosperity - welvaart, voorspoed
+seemingly - schijnbaar, ogenschijnlijk, naar het schijn
+breakthrough - doorbraak
+administer - toedienen, afnemen, beheren
+glorious - glorieus, schitterend, prachtig
+bail - borg, borgtocht
+endorse - steunen, goedkeuren, onderschrijven
+objection - bezwaar, protest
+appoint - benoemen,aanstellen,aanwijzen
+humble - bescheiden,nederig
+hostile - vijandig,onvriendelijk
+diplomatic - diplomatiek,tactvol
+ego - ego,ik-gevoel,zelfbeeld
+conception - opvatting,begrip,concept,idee
+willingness - bereidheid
+terrific - geweldig,fantastisch,enorm
+congregation - gemeente,kerkgemeente,congregatie
+misleading - misleidend,bedrieglijk
+predator - roofdier,predator
+whereby - waarbij,waarmee
+capitalism - kapitalisme
+inequality - ongelijkheid
+educator - docent,onderwijzer,opvoeder
+interfere - zich bemoeien,tussenbeide komen
+guilt - schuldgevoel,schuld
+fade - vervagen,verbleken
+scrutiny - nauwkeurig onderzoek,controle
+nonsense - onzin,lariekoek
+mob - menigte,massa
+monk - monnik
+conscience - geweten
+crush - verpletteren,pletten
+enthusiast - liefhebber,enthousiasteling,fan
+meantime - in de tussentijd,ondertussen
+revival - herleving,wederopleving
+specimen - monster,exemplaar
+councillor - raadslid,gemeenteraadslid
+influential - invloedrijk
+beneficiary - begunstigde, ontvanger
+offspring - nakomeling, kroost
+clash - botsing, conflict, confrontatie
+emergence - opkomst, ontstaan, verschijnen
+feminist - feminist, feministisch
+compassion - mededogen, medeleven
+pronounced - duidelijk, uitgesproken, opvallend
+reign - heerschappij, bewind, regering
+accountable - verantwoordelijk, aanspreekbaar
+appealing - aantrekkelijk, aanlokkelijk
+stark - scherp, duidelijk, schril
+consolidate - samenvoegen, consolideren, versterken
+refusal - weigering, afwijzing
+secular - seculier, niet-religieus, wereldlijk
+distress - angst, nood, ellende, van streek maken
+notably - opmerkelijk, vooral, met name
+presumably - vermoedelijk, waarschijnlijk
+plea - smeekbede, pleidooi
+prey - prooi
+violate - schenden, overtreden
+whip - peitsen, slaan met de zweep
+lifelong - levenslang
+handful - handvol, paar
+expire - verlopen, vervallen
+midst - midden, te midden van
+appetite - eetlust, verlangen
+sensation - sensatie, gevoel
+morality - moraal, zedelijkheid
+successor - opvolger
+prosecutor - aanklager, officier van justitie
+aide - assistent,hulp
+columnist - columnist,opinieschrijver
+elaborate - uitgebreid,gedetailleerd,ingewikkeld
+descent - afdaling,afkomst
+disturbing - verontrustend,ontstellend
+notorious - berucht
+residue - residu,rest,restant
+assert - stellen,beweren
+inspect - inspecteren,onderzoeken,controleren
+casualty - slachtoffer,gewonde,dode
+designate - aanwijzen,benoemen,bestemmen
+grasp - begrip,greep,begrijpen,vastgrijpen
+irrelevant - irrelevant,niet relevant
+shrink - krimpen,inkrimpen
+fairness - eerlijkheid,billijkheid,rechtvaardigheid
+quota - quotum, quota
+unprecedented - ongekend, ongeëvenaard
+frustration - frustratie
+ally - bondgenoot, partner
+solidarity - solidariteit
+frustrated - gefrustreerd
+verdict - vonnis, oordeel
+nominee - genomineerde, kandidaat
+allegedly - naar verluidt, naar het schijnt
+rhetoric - retoriek
+accelerate - versnellen
+hatred - haat
+manifest - tonen, blijken, manifesteren
+smash - verbrijzelen, kapotslaan
+destructive - vernietigend, destructief
+countless - ontelbaar,talloos
+sigh - zucht,zuchten
+frankly - eerlijk gezegd,openlijk,eerlijk
+encouragement - aanmoediging,bemoediging,steun
+cooperate - samenwerken,meewerken
+premise - premisse,veronderstelling,uitgangspunt
+epidemic - epidemie,uitbraak
+realization - inzicht,besef,realisatie
+reportedly - volgens berichten,naar verluidt
+dilemma - dilemma,moeilijke keuze,tweestrijd
+aesthetic - esthetisch,stijlvol,schoonheidsgericht
+outbreak - uitbraak,opflakkering
+vein - ader,nerf
+lethal - dodelijk,fataal,levensgevaarlijk
+succession - opeenvolging,reeks,opvolging
+allocate - toewijzen,toekennen,reserveren
+aftermath - nasleep,gevolgen
+squeeze - knijpen,uitknijpen,persen
+amid - temidden van,te midden van,tussen
+worthwhile - de moeite waard,waardevol
+ideology - ideologie,gedachtegoed
+gut - maag,onderbuikgevoel,ingewanden
+suspicious - achterdochtig,verdacht
+imprisonment - gevangenisstraf,opsluiting
+halt - stop,stoppen,stilstand
+autonomy - autonomie,zelfstandigheid
+slash - snijden,houwen,verminderen
+assertion - bewering,stellige bewering
+dismissal - ontslag,verwerping
+supposedly - vermoedelijk,naar verluidt,zogenaamd
+patron - sponsor, donateur, klant
+induce - veroorzaken, opwekken, aanzetten
+sovereignty - soevereiniteit, zelfbestuur, onafhankelijkheid
+credible - geloofwaardig, betrouwbaar
+crawl - kruipen, schuifelen
+rotate - draaien, roteren, afwisselen, wisselen
+fragile - breekbaar, fragiel, kwetsbaar
+wipe - afvegen, vegen, afnemen
+referendum - referendum, volksstemming
+subsidy - subsidie, steun, bijdrage
+exile - ballingschap, verbanning, balling
+reside - wonen, verblijven
+hail - prijzen, toejuichen
+genocide - genocide, volkerenmoord
+seldom - zelden, bijna nooit
+vague - vaag,onduidelijk
+diagnose - diagnosticeren,vaststellen
+curiosity - nieuwsgierigheid
+thoughtful - attent,doordacht
+damaging - schadelijk
+successive - opeenvolgend,achtereenvolgend
+philosopher - filosoof
+lengthy - lang,uitgebreid
+undoubtedly - ongetwijfeld,zonder twijfel
+reluctant - terughoudend,aarzelend
+inclined - geneigd,hellend
+utterly - volledig,totaal
+solicitor - advocaat,juridisch adviseur
+glimpse - glimp,korte blik
+attain - bereiken,verkrijgen
+riot - oproer,rellen
+adhere - plakken,zich houden aan
+enquire - navragen,informeren,vragen
+toss - gooien,werpen
+aspire - streven naar,ambiëren
+fixture - vaste inrichting,vaste afspraak
+massacre - slachting,bloedbad
+problematic - problematisch,lastig
+assemble - monteren,verzamelen
+predominantly - voornamelijk,hoofdzakelijk
+restraint - zelfbeheersing,beperking
+disruption - verstoring,onderbreking
+manipulate - manipuleren,beïnvloeden
+collaborate - samenwerken,collaboreren
+fierce - fel,hevig
+resignation - ontslag, ontslagname
+sack - in zakken doen, ontslaan
+aggression - agressie
+halfway - halverwege
+compensate - vergoeden, compenseren
+suspicion - vermoeden, achterdocht
+privatization - privatisering
+peculiar - eigenaardig, vreemd
+commence - beginnen, aanvangen
+obsession - obsessie, dwanggedachte
+grind - malen, zwoegen
+albeit - zij het, hoewel
+rebellion - opstand, rebellie
+misery - ellende, leed
+sentiment - gevoel, mening
+frustrating - frustrerend,irriterend
+coup - staatsgreep
+dominance - dominantie,overwicht
+overly - te,overmatig
+chunk - stuk,klomp,brok
+limb - ledemaat,arm,been
+immense - enorm,immens,gigantisch
+capitalist - kapitalistisch
+affection - genegenheid,liefde
+vicious - wreed,gevaarlijk
+stimulus - prikkel,stimulus
+constituency - kiesdistrict,kiezers
+invoke - inroepen,een beroep doen op
+memoir - memoires,levensverhaal
+dispose - wegdoen,verwijderen,ruimen
+intriguing - intrigerend, fascinerend
+flaw - gebrek, fout
+conquer - veroveren, overwinnen
+testify - getuigen, verklaren
+analogy - vergelijking, analogie
+irony - ironie, tegenstrijdigheid
+concession - concessie, toegeving
+nod - knikken
+suppress - onderdrukken, tegenhouden
+precedent - precedent, voorbeeld
+steer - sturen, leiden
+confession - bekentenis
+absurd - absurd, belachelijk
+motive - motief, reden
+infamous - berucht, notoir
+gaze - blik, staren
+assassination - moordaanslag, assassinaat
+lad - jongen, knul
+characterize - karakteriseren, typeren, beschrijven
+hostage - gijzelaar, gegijzelde
+contention - twist, geschil, onenigheid
+cater - cateren, verzorgen
+simulate - simuleren, nabootsen, imiteren
+grin - grijns, grijnzen, glimlach
+contempt - minachting, verachting
+erect - oprichten, bouwen, richten
+confront - confronteren, onder ogen zien, tegemoet treden
+inmate - gevangene, gedetineerde
+thrilled - dolblij, enthousiast, verheugd
+indictment - aanklacht, beschuldiging, dagvaarding
+flawed - gebrekkig, fout, onvolmaakt
+imminent - dreigend, op handen zijnd
+injustice - onrecht, onrechtvaardigheid
+slap - slaan, een klap geven
+prescribe - voorschrijven
+nominate - nomineren, voordragen
+firearm - vuurwapen
+ideological - ideologisch
+bleed - bloeden
+incur - oplopen, veroorzaken
+hopeful - hoopvol, optimistisch
+predecessor - voorganger
+discard - weggooien, wegdoen
+weave - weven, maken, bewegen tussen
+insult - belediging, beledigen
+differentiate - onderscheiden, differentiëren
+instinct - instinct, intuïtie
+empower - in staat stellen, machtigen, versterken
+prevail - overwinnen, zegevieren, de overhand krijgen
+undermine - ondermijnen, verzwakken
+endure - doorstaan, verdragen, uithouden
+inhibit - remmen, tegenhouden, verhinderen
+oversee - toezicht houden op, overzien, toezien
+contradiction - tegenstrijdigheid, tegenspraak
+tolerate - dulden, verdragen, tolereren
+neighbouring - naburig, naastgelegen, aangrenzend
+seize - grijpen, in beslag nemen
+decisive - besluitvaardig, beslissend
+accomplishment - prestatie, verwezenlijking, succes
+cautious - voorzichtig, behoedzaam, terughoudend
+counterpart - tegenhanger, equivalent, collega
+militia - militie, burgerwacht
+formulate - formuleren, uitwerken, opstellen
+arguably - waarschijnlijk, wellicht, je zou kunnen zeggen
+endeavour - inspanning, poging, streven
+thrive - gedijen, floreren, bloeien
+turnout - opkomst, aantal aanwezigen
+persist - aanhouden, volharden, blijven bestaan
+creep - kruipen, sluipen, geleidelijk toenemen
+supervise - toezicht houden op, begeleiden, superviseren
+confrontation - confrontatie, conflict, botsing
+backdrop - achtergrond, decor, toneelachtergrond
+articulate - duidelijk uitdrukken, verwoorden, articuleren
+ironic - ironisch, paradoxaal
+await - afwachten, wachten op
+soar - zweven, omhoog vliegen, stijgen
+flee - vluchten, wegvluchten, ontvluchten
+favourable - gunstig, voordelig, positief
+optimism - optimisme, hoopvolheid
+accumulate - ophopen, verzamelen, accumuleren
+ironically - ironisch genoeg, treffend genoeg
+regain - terugkrijgen, herwinnen, terugwerven
+soak - weken, drenken, doorweken
+infect - infecteren, besmetten, aansteken
+outing - uitstapje, dagje uit, excursie
+instruct - instrueren, aanwijzingen geven, vertellen
+plunge - duiken, kelderen, inzakken
+resemble - lijken op, doen denken aan, lijken
+yell - schreeuwen, roepen, brullen
+intervene - ingrijpen, tussenkomen, bemiddelen
+tactic - tactiek, strategie
+stab - steken, neersteken
+sanction - sanctie, goedkeuring
+magistrate - magistraat, rechter
+faction - factie, groepering
+bureaucracy - bureaucratie, ambtelijke organisatie
+conserve - besparen, behouden
+overlook - over het hoofd zien, negeren
+militant - militant, strijdlustig
+outrage - verontwaardiging, woede
+encompass - omvatten, bevatten, omvatten
+contend - beweren, stellen
+indulge - toegeven aan, zich verwennen, zich laten gaan
+coincide - samenvallen, overeenkomen
+enrich - verrijken, verrijken
+preach - preken, verkondigen
+thankfully - gelukkig
+depict - afbeelden, beschrijven, weergeven
+confer - overleggen, beraadslagen
+dictate - dicteren, bepalen, opleggen
+condemn - veroordelen, afkeuren
+cynical - cynisch
+diminish - verminderen, afnemen, verkleinen
+originate - ontstaan, afkomstig zijn, oorsprong hebben
+peasant - boer, landarbeider, plattelandsbewoner
+spectacle - schouwspel, spektakel, vertoning
+hostility - vijandigheid, vijandschap, tegenzin
+tighten - aandraaien, aanscherpen, strakker maken
+dictator - dictator, alleenheerser
+disrupt - verstoren, ontwrichten, onderbreken
+deem - achten, beschouwen, vinden
+guerrilla - guerrillastrijder, verzetsstrijder, guerrilla
+diplomat - diplomaat, gezant
+loom - opdoemen, dreigen, naderen
+devise - bedenken, uitwerken, ontwerpen
+uphold - handhaven, steunen, in stand houden
+dissolve - oplossen, ontbinden, beëindigen
+allegation - beschuldiging, bewering, aantijging
+conceive - bedenken, zich voorstellen, zwanger raken
+disastrous - verwoestend, rampzalig, desastreus
+presume - aannemen, veronderstellen, ervan uitgaan
+enact - uitvaardigen, aannemen, vaststellen
+revive - herleven, herstellen, reanimeren
+embarrassment - schaamte, gêne, verlegenheid
+boast - opscheppen, pochen, pronken
+embed - inbedden,insluiten,invoegen
+flourish - gedijen,bloeien,floreren
+stabilize - stabiliseren,verstevigen
+inject - injecteren,inspuiten
+widen - verbreden,vergroten,verbreeden
+outsider - buitenstaander,buitenbeentje,outsider
+drown - verdrinken,overspoelen
+aspiration - aspiratie,ambitie,streven
+cultivate - verbouwen,cultiveren,kweken,ontwikkelen
+plead - smeken,pleiten
+vow - zweren,beloven
+commentator - commentator,verslaggever
+conceal - verbergen,verstoppen
+congratulate - feliciteren,gelukwensen
+stumble - struikelen,stamelen,vallen
+exert - uitoefenen,oefenen,aanwenden
+portray - afbeelden,weergeven,portretteren
+prosecute - vervolgen,dagvaarden
+embark - beginnen,aanvatten,inschepen
+descend - afdalen,dalen,naar beneden gaan
+contender - kandidaat,kanshebber,deelnemer
+correlate - samenhangen,correleren,verband houden
+weaken - verzwakken,verminderen
+complication - complicatie,probleem,moeilijkheid
+stun - verbijsteren,verlammen,verbazen
+compel - dwingen,verplichten,noodzaken
+divert - afleiden,omleiden,afwenden
+proclaim - verkondigen,uitroepen,bekendmaken
+haunt - achtervolgen,kwellen,spoken
+circulate - circuleren,rondgaan,verspreiden
+provoke - uitlokken, veroorzaken, provoceren
+carve - snijden, beeldhouwen, beitelen
+cling - zich vastklampen, vasthouden, kleven
+rumour - gerucht, roddel
+foreigner - buitenlander, vreemdeling
+extremist - extremist, radicaal
+contemplate - overwegen, nadenken over, peinzen
+applaud - applaudisseren, klappen
+abolish - afschaffen, opheffen, beëindigen
+counsellor - vertrouwenspersoon, hulpverlener, counsellor
+vanish - verdwijnen, wegvallen
+postpone - uitstellen, verplaatsen, opschorten
+enrol - inschrijven, aanmelden
+mobilize - mobiliseren, in beweging brengen, inzetten
+stereotype - stereotype, vooroordeel
+accusation - beschuldiging,aanklacht
+convict - veroordelen
+recount - navertellen,vertellen
+evoke - oproepen,opwekken,teweegbrengen
+elevate - verheffen,verhogen,opwaarderen
+defy - tarten,negeren,zich verzetten tegen
+unveil - onthullen,presenteren
+concede - toegeven,erkennen
+intensify - intensiveren,versterken,aansterken
+shrug - schouders ophalen,ontevreden reageren
+deprive - ontnemen,beroven
+evacuate - evacueren,ontruimen
+linger - blijven hangen,aanhouden,treuzelen
+distort - vertekenen,vervormen,vervalsen
+inflict - toebrengen,opleggen
+allege - beweren, beschuldigen
+unify - verenigen, samenvoegen
+motorist - automobilist, bestuurder
+overturn - omkeren, kantelen, vernietigen
+reassure - geruststellen, troosten
+embody - belichamen, verpersoonlijken
+confine - beperken, opsluiten
+betray - verraden, bedriegen
+villager - dorpsbewoner, dorpeling
+deteriorate - verslechteren, achteruitgaan
+youngster - jongere, jongeling
+kidnap - ontvoeren, kidnappen
+escalate - escaleren, verergeren, oplopen
+shatter - verbrijzelen, versplinteren
+overwhelm - overweldigen, overstelpen
+preside - voorzitten, leiden
+tempt - verleiden, in verleiding brengen
+displace - verplaatsen, vervangen, verdringen
+detain - vasthouden, aanhouden
+denounce - veroordelen, bekritiseren, aan de kaak stellen
+entitle - recht geven, gerechtigen
+sceptical - sceptisch, wantrouwend, kritisch
+oblige - verplichten, een plezier doen
+heighten - versterken, verhogen, intensiveren
+ensue - voortvloeien, volgen, ontstaan
+atrocity - gruweldaad, wreedheid, afschuwelijke daad
+exaggerate - overdrijven, uitvergroten
+imprison - opsluiten, gevangen zetten
+devastate - verwoesten, vernietigen
+obsess - obsederen, bezighouden (continu denken)
+decision-making - besluitvorming, beslissingsproces
+film-maker - filmmaker, filmregisseur, producent
+high-profile - in de belangstelling, veelbesproken
+large-scale - grootschalig, op grote schaal
+line-up - line-up, samenstelling
+long-standing - langdurig, al lang bestaand
+long-time - langdurig, al lange tijd
+non-profit - non-profit, niet-commercieel
+post-war - naoorlogs, post-oorlogs
+set-up - opstelling, opzet, inrichting
+thought-provoking - tot nadenken stemmend, prikkelend
+well-being - welzijn, welbevinden
+used - tweedehands, gebruikt
+set - set, stel, zetten, plaatsen
+content - inhoud, tevreden
+plus - plus, bovendien
+row - rij, rijtje, reeks
+stick - stok, tak, plakken, vastmaken

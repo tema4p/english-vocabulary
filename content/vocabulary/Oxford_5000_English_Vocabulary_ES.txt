@@ -1,0 +1,5312 @@
+the - el, la, los, las
+of - de
+and - y
+to - a, hacia
+a - un, una
+in - en, dentro
+for - para, por
+on - sobre, en
+that - ese, esa, eso, que
+by - junto a, por
+this - este, esta, esto
+with - con
+I - yo
+you - tú, usted, ustedes, vosotros
+it - eso, él, ella
+not - no
+or - o
+be - ser, estar
+from - de
+at - en, a
+as - como
+your - tu, su
+all - todo, todos
+have - tener
+new - nuevo
+more - más
+an - un, una
+we - nosotros, nosotras
+will - auxiliar (futuro)
+home - hogar, casa
+us - nosotros,nos
+about - sobre,acerca de,aproximadamente,casi
+if - si
+page - página
+my - mi,mío
+free - gratis,libre
+but - pero
+our - nuestro,nuestra
+other - otro,otra
+no - no,ningún,ninguna
+information - información,datos
+time - tiempo,hora
+they - ellos,ellas
+he - él
+up - arriba, hacia arriba, hacia lo alto
+May - mayo
+what - qué
+which - cuál, qué
+their - su, sus, de ellos
+news - noticias
+out - fuera
+use - usar, utilizar
+any - algún, alguno, cualquier
+there - ahí, allí
+see - ver
+only - solo, únicamente, único
+so - tan, así que
+his - su, de él
+when - cuando, cuándo
+here - aquí
+business - negocio, empresa, comercio
+who - quién
+also - también, además
+now - ahora
+help - ayudar, ayuda, auxilio
+get - obtener, recibir, conseguir, comprar
+online - en línea, online
+first - primero, primera
+would - haría, iría, gustaría, quisiera
+how - cómo
+me - me
+some - algo, algunos, unas
+its - su
+than - que
+find - encontrar, hallar, descubrir
+price - precio,coste
+date - fecha,cita
+back - espalda,atrás,de vuelta
+people - gente,personas
+list - lista,enumerar
+name - nombre,llamar
+just - apenas,justo,solo
+over - sobre,por encima de,más de
+year - año
+day - día
+into - dentro de,en
+email - correo electrónico,e-mail
+two - dos
+health - salud
+world - mundo
+next - siguiente, próximo
+go - ir
+work - trabajar
+most - la mayoría, la mayor parte
+music - música
+buy - comprar, adquirir
+make - hacer, crear
+them - los, las, ellos, ellas
+should - deber, debería, deberías
+product - producto, artículo
+post - publicación, publicar, enviar (por correo)
+her - ella, su, la, le
+city - ciudad
+add - añadir, agregar, sumar
+number - número, cifra
+please - por favor
+message - mensaje
+after - después, tras
+best - mejor
+then - entonces, luego
+good - bueno, buena
+video - vídeo, video
+well - bien, sano, bueno
+where - dónde, donde
+high - alto, elevado
+school - escuela, colegio
+through - a través de, por
+each - cada, cada uno
+she - ella
+order - pedido, orden, pedir, ordenar
+very - muy, sumamente
+book - libro
+company - empresa, compañía
+read - leer
+group - grupo
+need - necesitar, hacer falta
+many - muchos, muchas
+under - debajo de, debajo
+university - universidad
+January - enero
+full - lleno
+map - mapa
+life - vida
+know - saber, conocer
+way - camino, manera
+part - parte, pieza
+could - podía, podría
+great - genial, estupendo
+hotel - hotel, alojamiento
+real - real, verdadero
+must - deber, tener que
+travel - viajar, viaje
+report - informe, reporte
+off - apagado, fuera
+member - miembro, integrante
+line - línea, fila
+before - antes, antes de
+send - enviar, mandar
+right - correcto, derecha
+type - tipo, clase
+because - porque, ya que, puesto que
+local - local, del lugar, de la zona
+office - oficina, despacho
+car - coche, auto, automóvil
+design - diseño, diseñar
+take - tomar, llevar, coger
+internet - internet, la red
+address - dirección, domicilio
+area - zona, área, región
+want - querer, desear
+phone - teléfono, llamar
+DVD - DVD, disco
+subject - tema, asignatura
+between - entre, en medio de
+family - familia, familiar
+show - mostrar, espectáculo, programa
+even - incluso, aun, parejo
+black - negro
+check - comprobar, revisar
+special - especial
+website - sitio web, página web
+much - mucho
+open - abierto, abrir
+today - hoy
+south - sur
+project - proyecto
+same - mismo, igual
+section - sección
+own - propio, propia
+house - casa
+both - ambos, ambas
+photo - foto, fotografía
+game - juego, partida
+down - abajo, hacia abajo
+computer - computadora, ordenador
+three - tres
+place - lugar, sitio
+end - final, terminar
+him - lo, le
+without - sin
+think - pensar, creer
+north - norte
+big - grande
+water - agua
+history - historia
+art - arte
+personal - personal
+shop - tienda, comprar
+change - cambiar, cambio
+white - blanco
+text - texto
+small - pequeño, chico
+during - durante
+return - volver, devolver, regreso
+shopping - compras
+form - formulario, formar
+love - amor, amar
+old - viejo, mayor
+main - principal
+call - llamar, llamada
+title - título
+description - descripción
+another - otro, otra, adicional
+why - por qué
+class - clase
+CD - CD, disco compacto
+still - todavía, aún
+money - dinero
+every - cada
+country - país
+little - pequeño, poco
+visit - visitar, visita
+customer - cliente
+December - diciembre
+compare - comparar
+include - incluir
+college - universidad, facultad
+article - artículo
+man - hombre
+card - tarjeta
+food - comida, alimento
+different - diferente
+learn - aprender
+around - alrededor, por aquí
+course - curso
+job - trabajo, empleo
+room - habitación, cuarto, sala
+too - también, demasiado
+point - punto, idea, razón
+join - unirse, juntarse
+science - ciencia,ciencias
+west - oeste,occidente,poniente
+look - mirar,observar
+left - izquierda,izquierdo
+team - equipo,grupo
+box - caja
+week - semana
+note - nota,apunte
+large - grande
+table - mesa
+however - sin embargo,no obstante
+June - junio
+October - octubre
+November - noviembre
+market - mercado
+library - biblioteca
+really - realmente, de verdad
+action - acción, acto
+start - empezar, comenzar, iniciar
+model - modelo, ejemplo, maqueta
+air - aire
+plan - plan, planear, proyecto
+TV - televisión, tele
+yes - sí
+hot - caliente
+cost - costar, costo, precio
+movie - película, filme
+March - marzo
+September - septiembre
+better - mejor
+say - decir, contar
+July - julio
+test - prueba, examen
+friend - amigo, amiga
+come - venir, llegar
+study - estudio, estudiar
+again - otra vez, de nuevo
+play - jugar, tocar, obra
+April - abril
+never - nunca
+complete - completo, completar, terminar
+street - calle
+topic - tema, asunto
+person - persona, individuo
+below - debajo, abajo, por debajo
+blog - blog,bitácora
+party - fiesta,celebración
+student - estudiante,alumno
+let - permitir,dejar
+above - encima de,arriba,sobre
+park - parque,zona verde
+problem - problema,dificultad
+red - rojo,rojizo
+give - dar,regalar
+August - agosto
+language - idioma,lengua
+story - historia,relato
+sell - vender
+create - crear,generar
+key - llave,clave
+body - cuerpo
+young - joven
+important - importante
+few - pocos, pocas, unos pocos
+east - este, oriente
+paper - papel
+age - edad
+club - club, discoteca, asociación
+example - ejemplo
+something - algo
+road - carretera, camino
+question - pregunta
+night - noche
+hard - difícil, duro
+pay - pagar
+four - cuatro
+building - edificio,construcción
+February - febrero
+always - siempre
+result - resultado
+write - escribir,redactar
+blue - azul,celeste
+easy - fácil,sencillo
+event - evento,acontecimiento
+picture - imagen,foto,dibujo
+possible - posible
+month - mes
+star - estrella
+future - futuro
+space - espacio,área
+hand - mano
+sun - sol
+meeting - reunión,junta
+become - convertirse,volverse,llegar a ser
+interest - interés,interesar
+child - niño,niña
+keep - guardar,mantener,conservar
+share - compartir,repartir
+similar - similar,parecido
+garden - jardín
+million - millón
+baby - bebé,recién nacido
+run - correr
+popular - popular
+film - película,filme
+put - poner, colocar, meter
+try - intentar, probar
+welcome - bienvenido, recibir, acoger
+head - cabeza
+radio - radio
+until - hasta
+away - lejos, fuera, ausente
+once - una vez, una vez que
+sure - seguro, cierto, claro
+tell - decir, contar, informar
+fun - diversión, entretenimiento
+green - verde
+common - común, frecuente, habitual
+drive - conducir, manejar
+short - corto, bajo, breve
+lot - mucho,muchos,un montón,muy
+ask - preguntar,pedir
+beach - playa,costa
+past - pasado,antaño,más allá de
+natural - natural,no artificial
+five - cinco
+period - período,lapso,etapa
+weather - tiempo,clima
+land - tierra,terreno
+window - ventana,cristalera
+island - isla,islote
+style - estilo,manera,forma
+front - frente,parte frontal,delantero
+statement - declaración,afirmación,enunciado
+ever - alguna vez,jamás,en la vida
+early - temprano, antes de tiempo
+sound - sonido, ruido
+present - presente, actual, regalo, regalar
+ago - hace, atrás
+word - palabra, término
+bill - factura, cuenta
+talk - hablar, conversar
+final - final, último
+adult - adulto, mayor
+thing - cosa, objeto
+centre - centro
+cheap - barato, económico
+true - verdadero, cierto
+else - más, otro
+third - tercero, tercera
+reading - lectura
+bad - malo,mal
+usually - normalmente,usualmente
+together - juntos,juntas
+fast - rápido,veloz
+fact - hecho,dato
+meet - encontrarse,reunirse,conocer
+far - lejos
+player - jugador,jugadora
+often - a menudo,frecuentemente
+watch - mirar,ver,reloj
+feel - sentir,experimentar
+thanks - gracias,agradecimiento
+everything - todo
+town - pueblo,municipio
+choose - elegir, escoger
+magazine - revista
+camera - cámara
+girl - niña, chica
+half - mitad, medio
+quick - rápido, veloz
+Friday - viernes
+later - más tarde, luego
+practice - práctica, entrenamiento
+fire - fuego, llama
+holiday - vacaciones, día festivo
+enough - suficiente, suficientemente
+writing - escritura
+face - cara, rostro
+remember - recordar, acordarse
+yellow - amarillo
+near - cerca,próximo
+oh - oh
+stay - quedarse,permanecer
+turn - girar,turno
+mean - significar,querer decir
+Monday - lunes
+activity - actividad
+river - río
+stop - parar,parada
+dog - perro
+build - construir
+soon - pronto
+across - a través de,al otro lado
+someone - alguien
+anything - algo, cualquier cosa
+believe - creer
+Sunday - domingo
+menu - menú, carta
+anyone - alguien, cualquiera
+hope - esperar, desear
+nothing - nada
+fine - bien, bueno
+hour - hora
+six - seis
+advice - consejo, recomendación
+career - carrera, profesión
+leave - irse, salir, dejar
+woman - mujer
+move - mover, moverse, trasladar
+Tuesday - martes
+object - objeto
+machine - máquina
+nice - agradable, amable
+OK - vale, bien, de acuerdo
+capital - capital, importante, mayúscula
+follow - seguir
+Saturday - sábado
+culture - cultura
+band - banda, grupo musical
+Thursday - jueves
+hi - hola
+airport - aeropuerto
+artist - artista
+outside - afuera, fuera
+letter - carta, mensaje
+Wednesday - miércoles
+summer - verano
+song - canción
+late - tarde, tardío
+fall - caer
+idea - idea
+win - ganar
+reason - razón, motivo
+spring - primavera
+answer - respuesta, contestar, responder
+friendly - amable, amistoso
+bed - cama
+police - policía, fuerzas de seguridad
+everyone - todos, todo el mundo
+brown - marrón, castaño, café
+glass - vidrio, vaso
+happy - feliz, contento
+thank - agradecer, dar las gracias
+telephone - teléfono, llamar (por teléfono)
+sport - deporte, actividad deportiva
+ready - listo, preparado
+animal - animal, criatura
+station - estación, parada
+understand - entender, comprender
+probably - probablemente, seguramente
+sea - mar, océano
+cut - cortar
+improve - mejorar, perfeccionar
+kitchen - cocina
+strong - fuerte, robusto
+hospital - hospital, clínica
+perfect - perfecto, perfecta
+hair - pelo, cabello
+tree - árbol
+wall - pared, muro
+extra - extra, adicional
+success - éxito, triunfo
+quite - bastante, completamente
+boy - niño, chico
+beautiful - hermoso, bonito
+wine - vino
+horse - caballo
+useful - útil, provechoso
+son - hijo
+rule - regla, norma
+bring - llevar, traer
+mother - madre
+traffic - tráfico
+programme - programa
+modern - moderno
+door - puerta
+cool - guay, fresco
+positive - positivo
+opinion - opinión
+football - fútbol
+vacation - vacaciones
+century - siglo
+mountain - montaña
+behind - detrás de, detrás
+floor - suelo, piso
+morning - mañana
+plant - planta
+pool - piscina
+partner - compañero, socio, pareja
+fish - pez, pescado
+eye - ojo
+born - nacer, nacido
+maybe - tal vez, quizá, quizás
+pretty - bonito, bastante
+yourself - tú mismo, usted mismo
+winter - invierno
+television - televisión, televisor
+interested - interesado, interesada
+break - romper, descanso
+dance - baile, bailar
+reader - lector, lectora
+dark - oscuro
+apple - manzana
+enjoy - disfrutar, gozar
+wrong - incorrecto, equivocado
+beginning - comienzo, inicio, principio
+fat - gordo, grasoso
+father - padre, papá
+driver - conductor, chófer
+restaurant - restaurante
+trip - viaje
+poor - pobre
+teacher - profesor, profesora
+farm - granja, finca
+agree - estar de acuerdo, aceptar
+hear - oír, escuchar
+sometimes - a veces, en ocasiones
+museum - museo
+interesting - interesante
+wife - esposa, mujer
+ten - diez
+cat - gato, gata
+die - morir, fallecer
+flat - piso, apartamento, departamento
+parent - padre, madre, progenitor
+stand - estar de pie, ponerse de pie
+detail - detalle, dato
+begin - empezar, comenzar, iniciar
+clean - limpio, limpiar
+cup - taza,copa,vaso
+diet - dieta,alimentación
+difference - diferencia,distinción
+correct - correcto,corregir,acertado
+piece - pieza,trozo,fragmento
+seven - siete
+ball - pelota,balón
+listen - escuchar,oír
+discuss - discutir,comentar
+situation - situación,estado,circunstancia
+difficult - difícil,complicado
+village - aldea,pueblo
+coffee - café
+ice - hielo
+pink - rosa,rosado
+bus - autobús
+dictionary - diccionario
+cold - frío, resfriado
+chair - silla
+bag - bolsa
+shirt - camisa
+foot - pie
+quickly - rápidamente, deprisa
+miss - extrañar, perder
+doctor - médico, doctor
+exercise - ejercicio, hacer ejercicio
+flight - vuelo
+walk - caminar, paseo
+wait - esperar
+orange - naranja
+rich - rico, adinerado, acomodado
+guitar - guitarra
+quarter - un cuarto, cuarto, moneda de veinticinco centavos, veinticinco centavos
+breakfast - desayuno
+moment - momento, instante
+sorry - lo siento, perdón, arrepentido
+snow - nieve, nevar
+weekend - fin de semana
+dollar - dólar
+fill - llenar
+chart - gráfico, cuadro, diagrama
+yesterday - ayer
+funny - divertido, gracioso
+brother - hermano
+boat - bote, barco, embarcación
+theatre - teatro, cine, sala de espectáculos
+evening - tarde, anochecer
+mouse - ratón, ratón de ordenador
+false - falso, incorrecto, erróneo
+flower - flor
+carry - llevar, cargar, transportar
+hello - hola, buenos días, buenas tardes
+eight - ocho
+interview - entrevista
+desk - escritorio, mesa de estudio
+festival - festival, fiesta, feria
+train - tren
+speak - hablar, decir
+cent - céntimo, centavo
+apartment - apartamento, piso, departamento
+bath - baño, bañera
+negative - negativo, pesimista
+healthy - saludable, sano
+married - casado, casada
+birthday - cumpleaños
+wear - llevar, usar, ponerse
+finish - terminar, finalizar, acabar
+sleep - dormir
+bird - pájaro, ave
+famous - famoso, célebre
+writer - escritor, escritora, autor
+drink - bebida, beber
+eat - comer
+colour - color
+meaning - significado, sentido
+wonderful - maravilloso, estupendo
+ticket - billete, boleto, entrada
+guess - adivinar, suponer, suposición
+fly - volar
+daughter - hija
+hey - hola, oye
+tea - té
+dress - vestido, vestir, ponerse
+happen - suceder, ocurrir
+clothes - ropa, prendas
+newspaper - periódico
+slow - lento, despacio
+nine - nueve
+spend - gastar, pasar
+grow - crecer, cultivar
+amazing - increíble, asombroso
+clock - reloj
+feeling - sentimiento, sensación
+rain - lluvia
+tennis - tenis
+bedroom - dormitorio, habitación
+ride - montar, ir en, viajar en
+pair - par, pareja
+dinner - cena
+cream - nata, crema
+yeah - sí, claro
+fourth - cuarto, cuarta
+euro - euro, euros
+salt - sal
+forget - olvidar
+sister - hermana
+explain - explicar, aclarar
+paragraph - párrafo
+describe - describir
+cook - cocinar
+hat - sombrero, gorro
+bike - bicicleta, bici
+blonde - rubio, rubia
+favourite - favorito, preferido
+lose - perder
+cooking - cocinar, cocina
+arm - brazo
+chocolate - chocolate
+husband - marido, esposo
+concert - concierto
+mouth - boca
+fruit - fruta, fruto
+draw - dibujar
+warm - cálido, tibio
+sugar - azúcar
+mile - milla, mi
+paint - pintar, pintura
+dish - plato, fuente
+painting - pintura, cuadro
+hate - odiar, detestar
+rice - arroz
+twenty - veinte
+prepare - preparar
+tomorrow - mañana
+milk - leche
+decide - decidir
+boot - bota
+lunch - almuerzo
+chicken - pollo
+shower - ducha
+tonight - esta noche
+dear - querido,querida,estimado
+beer - cerveza
+swimming - natación
+classroom - aula,salón de clases
+visitor - visitante
+twice - dos veces
+sit - sentarse
+piano - piano
+journey - viaje,trayecto
+teach - enseñar, instruir
+afternoon - tarde, la tarde
+exam - examen, prueba
+hundred - cien
+grey - gris
+bathroom - baño, cuarto de baño
+lesson - clase, lección
+cinema - cine, sala de cine
+expensive - caro, costoso
+plane - avión
+bottle - botella
+thousand - mil
+meat - carne
+busy - ocupado, ajetreado
+fantastic - fantástico, estupendo
+imagine - imaginar, imaginarse
+leg - pierna
+jacket - chaqueta, cazadora
+dangerous - peligroso
+exciting - emocionante
+nurse - enfermero, enfermera
+quiet - tranquilo, silencioso
+cheese - queso
+cake - pastel, torta
+cafe - café, cafetería
+pen - bolígrafo, pluma
+shoe - zapato
+actor - actor, actriz
+fifth - quinto, quinta
+dirty - sucio
+worker - trabajador, trabajadora, obrero, empleado
+prefer - preferir, gustar más
+sick - enfermo, enferma
+purple - púrpura, morado, violeta
+skill - habilidad, destreza, aptitud
+dad - papá, padre
+tourist - turista
+ear - oreja, oído
+everybody - todos, todo el mundo
+nobody - nadie
+sentence - oración, frase
+tall - alto, alta
+dancing - baile, danza
+wake - despertar, despertarse
+repeat - repetir, volver a decir
+pound - libra,golpe
+bread - pan
+conversation - conversación,charla
+geography - geografía
+phrase - frase,locución
+introduce - presentar,introducir
+sad - triste
+meal - comida
+egg - huevo
+wash - lavar
+routine - rutina
+coat - abrigo,cazadora
+singer - cantante
+thirty - treinta
+opposite - opuesto,contrario
+jeans - vaqueros, jeans, pantalones vaqueros
+arrive - llegar
+dialogue - diálogo, conversación
+midnight - medianoche
+lion - león
+twelve - doce
+tired - cansado, fatigado
+sing - cantar
+somebody - alguien
+photograph - fotografía, foto
+juice - jugo, zumo
+afraid - asustado, con miedo
+mistake - error, equivocación, fallo
+farmer - agricultor, granjero
+soup - sopa, caldo
+nose - nariz
+skirt - falda
+gym - gimnasio
+laugh - reír, reírse, risa
+butter - mantequilla
+pepper - pimiento, pimienta
+autumn - otoño
+toilet - inodoro, retrete, váter
+excited - emocionado, ilusionado
+angry - enojado, enfadado
+passport - pasaporte
+homework - tarea, deberes
+sheep - oveja
+salad - ensalada
+relax - relajarse, descansar
+swim - nadar
+terrible - terrible,horrible
+scientist - científico,investigador
+spell - deletrear,soletrear
+bicycle - bicicleta,bici
+cow - vaca
+hobby - afición,pasatiempo
+fifty - cincuenta
+uncle - tío
+snake - serpiente,culebra
+delicious - delicioso,sabroso
+vegetable - verdura,vegetal
+forty - cuarenta
+spelling - ortografía,deletreo
+taxi - taxi,coche de alquiler
+pig - cerdo, puerco
+actress - actriz
+boring - aburrido, aburrida
+bye - adiós, chao
+potato - patata, papa
+onion - cebolla
+sandwich - sándwich, bocadillo
+girlfriend - novia
+fifteen - quince
+hungry - hambriento
+elephant - elefante
+eleven - once
+climb - subir, trepar
+tomato - tomate
+banana - plátano, banana
+tooth - diente
+pencil - lápiz
+bored - aburrido, aburrida
+sixty - sesenta
+boyfriend - novio, pareja
+goodbye - adiós, hasta luego
+aunt - tía
+cousin - primo, prima
+umbrella - paraguas, sombrilla
+dancer - bailarín, bailarina
+grandfather - abuelo
+trousers - pantalones
+sweater - suéter, jersey
+mum - mamá, madre
+grandmother - abuela
+sixteen - dieciséis
+thirteen - trece
+eighteen - dieciocho
+fourteen - catorce
+teenager - adolescente, joven
+supermarket - supermercado
+seventy - setenta
+ninety - noventa
+upstairs - arriba
+eighty - ochenta
+metre - metro
+seventeen - diecisiete
+carrot - zanahoria
+neighbour - vecino, vecina
+downstairs - abajo
+practise - practicar, ensayar
+nineteen - diecinueve
+waiter - camarero, mesero
+policeman - policía, agente de policía
+thirsty - sediento, con sed
+grandparent - abuelo, abuela
+kilometre - kilómetro, km
+cannot - no poder
+bank - banco
+can - poder
+close - cerrar
+do - hacer
+have to - tener que
+ice cream - helado
+kind - tipo, clase
+last - último,final
+lie - yacer,acostarse,estar tumbado
+light - luz,ligero
+like - como,similar a
+like - gustar,agradar
+live - vivir,residir
+long - largo,prolongado
+match - partido,coincidir,combinar
+minute - minuto,instante
+next to - al lado de,junto a
+no one - nadie
+o’clock - en punto
+one - uno,un,una
+second - segundo
+second - segundo
+T-shirt - camiseta
+as - como, mientras
+all - todo, totalmente, completamente
+have - tener, haber
+home - hogar, doméstico, de casa, local
+search - buscar, búsqueda, registrar
+free - gratis, gratuito
+site - sitio, lugar, emplazamiento
+may - poder
+use - uso, utilización, empleo
+any - algún, cualquiera
+his - su, suyo
+web - telaraña, web, internet
+view - vista, panorama
+first - primero, primera
+service - servicio, atención
+back - de atrás, posterior
+top - cima, parte superior, superior, principal
+state - estado, condición
+data - datos, información
+system - sistema
+number - numerar, contar
+such - tal, semejante
+please - complacer, agradar
+available - disponible, libre
+support - apoyar, apoyo
+after - después, tras
+best - mejor, óptimo, lo mejor
+good - bien, beneficio
+public - público
+high - alto, elevado
+review - reseña, crítica, repasar, revisar
+book - reservar
+need - necesidad
+user - usuario
+general - general
+research - investigación, investigar
+mail - correo, correo postal
+program - programa
+united - unido
+item - artículo, ítem
+international - internacional
+store - tienda, almacén
+report - informar, reportar
+before - antes, antes de
+education - educación
+national - nacional
+community - comunidad
+between - entre
+based - basado
+code - código
+check - revisión, chequeo
+sign - letrero, señal, firmar
+link - enlace, vínculo, conectar
+technology - tecnología
+case - caso, estuche
+own - poseer, tener
+power - poder, energía
+while - mientras
+care - cuidado, atención, importar
+network - red, red de contactos
+following - siguiente, próximo
+download - descargar, descarga
+per - por, cada
+media - medios, prensa
+law - ley, norma
+control - control, dominio
+size - tamaño, talla
+since - desde, ya que
+including - incluyendo, incluso
+guide - guía, guiar
+board - tabla, tablero, pizarra
+text - enviar un mensaje, textear
+rate - tasa, ritmo, frecuencia
+government - gobierno
+level - nivel, altura
+digital - digital, electrónico
+profile - perfil, descripción
+image - imagen, foto
+department - departamento, sección
+shall - shall, deber
+quality - calidad
+little - poco
+save - guardar, ahorrar, salvar
+low - bajo, poco
+reply - responder, contestar, respuesta
+provide - proveer, proporcionar, dar
+source - fuente, origen
+author - autor, autora, escritor
+sale - venta, oferta, rebaja
+print - imprimir, sacar copia
+process - proceso, procedimiento
+training - entrenamiento, formación
+credit - crédito, reconocimiento
+look - mirada, vistazo
+gallery - galería, sala de exposiciones
+start - inicio, comienzo
+series - serie, saga
+industry - industria, sector
+human - humano, persona
+better - mejor
+medical - médico, sanitario
+comment - comentario, observación
+working - trabajando, laboral
+against - contra, en contra de
+mobile - móvil, celular
+less - menos
+equipment - equipo
+recent - reciente
+side - lado
+act - actuar
+memory - memoria, recuerdo
+social - social
+experience - experiencia
+field - campo
+single - solo, soltero, sencillo
+gift - regalo
+question - preguntar, interrogar
+pay - sueldo, pago, salario
+war - guerra
+offer - ofrecer, oferta
+request - solicitud, petición
+might - podría, puede que, quizá
+professional - profesional
+yet - todavía, aún
+major - importante, mayor
+star - protagonizar, actuar
+future - futuro
+enter - entrar
+learning - aprendizaje
+energy - energía
+run - salida a correr, carrera
+term - término, periodo
+film - filmar, grabar
+welcome - bienvenida
+president - presidente, presidenta
+notice - notar, observar, aviso
+god - dios, Dios
+original - original, novedoso
+track - senda, pista, vía
+discussion - discusión, debate
+least - mínimo, menos
+society - sociedad, comunidad
+sure - seguro, claro
+further - más, adicional
+able - capaz
+fun - divertido, entretenido
+already - ya
+drive - conducir, paseo, trayecto
+specific - específico, concreto
+several - varios, varias, unas cuantas
+gold - oro, dorado
+director - director, directora, jefe
+daily - diario, diaria, diariamente
+past - por delante de, junto a
+land - aterrizar, caer
+average - promedio, medio, normal
+region - región, zona
+record - registro, historial, grabar, registrar
+direct - directo, directa
+conference - conferencia, congreso, reunión
+environment - medio ambiente, entorno
+present - entregar, presentar, dar
+either - uno u otro, cualquiera, ninguno, tampoco
+document - documento, papel, archivo
+material - material, tela, tejido
+talk - charla, conversación, plática
+final - final, examen final
+adult - adulto, mayor
+mark - marcar, marca, señal
+third - tercero, tercio
+individual - individuo, individual, persona
+cover - cubrir, tapar
+unit - unidad
+amount - cantidad
+included - incluido, comprendido
+weight - peso
+heart - corazón
+advertising - publicidad
+knowledge - conocimiento, saber
+error - error, fallo, equivocación
+clear - claro, evidente
+golf - golf
+receive - recibir, obtener
+wide - ancho, amplio
+manager - gerente, encargado
+position - posición, lugar
+sort - tipo, clase
+half - medio, mitad
+step - paso
+simple - simple, sencillo
+none - ninguno, nada
+lake - lago
+whole - entero, completo
+later - más tarde, luego
+church - iglesia, templo
+method - método, manera
+active - activo, enérgico
+response - respuesta, contestación
+figure - figura, personaje
+chat - charlar, chatear, charla
+along - a lo largo de, junto a, con
+among - entre
+death - muerte, fallecimiento
+speed - velocidad, rapidez
+oil - aceite, petróleo
+bit - poco, trozo
+increase - aumentar, aumento, incremento
+advertise - publicitar, anunciar
+thought - pensamiento, idea
+stay - quedarse, estancia
+nature - naturaleza, entorno natural
+king - rey, monarca
+copy - copiar, copia, duplicar
+although - aunque
+drug - droga, medicamento
+cash - efectivo, dinero en efectivo
+engine - motor
+bar - bar, barra
+double - doble, duplicar, dos veces
+screen - pantalla
+electronic - electrónico, electrónica
+continue - continuar, seguir
+season - estación, temporada
+apply - solicitar, aplicar, aplicar (poner)
+printer - impresora
+condition - condición,estado
+organization - organización
+effect - efecto,resultado
+mind - mente,importar
+lost - perdido,desorientado
+tour - recorrido,visita
+cross - cruzar,cruz
+hope - esperanza
+silver - plata,plateado
+wish - desear,deseo
+inside - dentro,interior
+solution - solución
+role - papel,función
+rather - más bien,bastante,preferiría
+certain - cierto, seguro, definitivo
+running - correr
+necessary - necesario, imprescindible
+clothing - ropa, vestimenta
+particular - particular, específico, concreto
+gas - gas, gas natural
+decision - decisión, determinación
+huge - enorme, gigantesco, inmenso
+middle - medio, centro, mitad
+actually - en realidad, realmente
+score - marcar, anotar, puntuación
+choice - elección, opción, alternativa
+foreign - extranjero, foráneo
+outside - fuera, exterior, afuera
+furniture - muebles, mobiliario
+structure - estructura, construcción, organización
+allow - permitir, dejar, autorizar
+degree - grado, título
+button - botón, pulsador
+male - masculino, macho, hombre, varón
+matter - asunto, materia, importar
+almost - casi
+cause - causa, causar, provocar
+focus - enfocar, concentrarse, enfoque
+fall - otoño
+female - femenino, mujer, hembra
+tool - herramienta, utensilio
+voice - voz
+schedule - horario, agenda
+purpose - propósito, objetivo
+feature - característica, rasgo, función
+independent - independiente, autónomo
+physical - físico, física, corporal
+hill - colina, cerro
+medicine - medicina, medicamento
+deal - tratar, negociar, ocuparse
+hold - sujetar, sostener, agarrar
+safe - seguro, a salvo
+survey - encuesta, sondeo
+feed - alimentar, dar de comer
+population - población
+regular - regular, frecuente, habitual
+evidence - evidencia, pruebas
+round - redondo, alrededor
+option - opción, alternativa
+valley - valle
+recently - recientemente, últimamente
+blood - sangre
+hall - vestíbulo, sala
+earth - Tierra, tierra, suelo
+introduction - introducción
+wedding - boda
+ground - suelo, tierra
+ship - barco, navío
+disease - enfermedad
+excellent - excelente
+opportunity - oportunidad
+express - expresar
+award - premio
+distance - distancia
+especially - especialmente, sobre todo
+forward - adelante, hacia el futuro
+owner - propietario, dueño
+strategy - estrategia, plan
+bin - contenedor, cubo
+teaching - enseñanza, docencia
+instead - en lugar de, en vez de
+normal - normal, habitual
+metal - metal, material metálico
+likely - probable, posible
+develop - desarrollar, crecer
+alternative - alternativa, opción
+guest - invitado, huésped
+pass - pasar, adelantar, entregar
+van - furgoneta, camioneta
+skin - piel
+pop - estallido, pop
+vehicle - vehículo, coche
+consider - considerar, tener en cuenta
+deep - profundo, hondo
+plant - plantar, sembrar
+hit - golpear, pegar
+fish - pescar
+sense - sentido, sensación
+pack - empacar, hacer la maleta
+stage - etapa, escenario
+background - fondo, antecedentes
+target - objetivo, blanco
+except - excepto, salvo
+character - personaje, carácter
+ability - habilidad,capacidad
+wood - madera
+itself - sí mismo,por sí solo,se
+device - dispositivo,aparato
+dark - oscuridad
+remove - quitar,retirar
+variety - variedad
+repair - reparar,arreglar
+fair - justo,equitativo
+understanding - comprensión,entendimiento
+finally - finalmente,por fin
+fat - grasa
+electric - eléctrico
+officer - oficial,agente
+dead - muerto,descargado
+relationship - relación,vínculo
+farm - cultivar,criar,explotar
+peace - paz,tranquilidad
+traditional - tradicional,clásico
+creative - creativo,imaginativo,original
+coast - costa,litoral
+benefit - beneficio,ventaja
+progress - progreso,avance
+fiction - ficción,relato
+themselves - a sí mismos,para sí mismos
+fan - aficionado,ventilador
+transport - transporte,traslado
+flat - plano,llano
+helpful - útil,servicial
+musical - musical
+secretary - secretaria, secretario, asistente
+employee - empleado, empleada, trabajador
+bottom - fondo, parte inferior, base
+pet - mascota
+guy - tipo, chico, hombre
+connect - conectar, unir, enlazar
+square - cuadrado, plaza
+attention - atención
+army - ejército
+sheet - sábana, hoja
+jump - saltar, salto
+fashion - moda, tendencia
+forest - bosque
+whose - de quién
+couple - pareja, par, un par
+chance - oportunidad,posibilidad
+ending - final,desenlace,término
+accept - aceptar,recibir,admitir
+goal - meta,objetivo,propósito
+successful - exitoso,triunfante,eficaz
+appear - aparecer,parecer
+temperature - temperatura,grado
+patient - paciente
+stone - piedra,roca
+perhaps - quizás,tal vez,posiblemente
+fit - quedar,encajar,caber,en forma
+pain - dolor,sufrimiento
+easily - fácilmente,con facilidad
+poster - póster,cartel,afiche
+closed - cerrado,clausurado
+architecture - arquitectura, diseño arquitectónico
+thinking - pensamiento, reflexión
+recommend - recomendar, aconsejar
+fishing - pesca, pesca deportiva
+professor - profesor, catedrático
+context - contexto, situación
+crime - delito, crimen
+count - contar, numerar
+driving - conducción, manejo
+permission - permiso, autorización
+heat - calor, calentar
+wild - salvaje, silvestre
+task - tarea, trabajo
+reduce - reducir, disminuir
+himself - él mismo, a sí mismo
+leader - líder,jefe,dirigente
+soft - suave,blando
+alone - solo,sola,solitario
+wait - espera,aguardar,esperar
+pocket - bolsillo
+argument - discusión,argumento,debate
+competition - competencia,concurso
+fresh - fresco,nuevo
+factor - factor,elemento,causa
+pick - elegir,escoger,coger
+serious - serio,grave
+quantity - cantidad,número,volumen
+myself - a mí mismo,a mí misma,me
+platform - andén,plataforma
+immediately - inmediatamente,enseguida,ahora mismo
+heavy - pesado
+expert - experto, especialista
+protect - proteger
+drop - dejar caer, soltar, caer
+prevent - prevenir, impedir, evitar
+seem - parecer
+touch - tocar
+towards - hacia, rumbo a
+suggest - sugerir, proponer
+serve - servir, atender
+avoid - evitar
+manage - gestionar, manejar
+corner - esquina, rincón
+birth - nacimiento, parto
+virus - virus
+separate - separado, distinto, aparte
+column - columna, pilar
+identify - identificar, reconocer
+missing - perdido, desaparecido, faltante
+reach - llegar, alcanzar
+attack - atacar, ataque
+lab - laboratorio
+plastic - plástico, de plástico
+produce - producir, cultivar
+camp - campamento, acampar
+bridge - puente
+movement - movimiento
+baseball - béisbol
+adventure - aventura
+assistant - asistente, ayudante
+advertisement - anuncio, publicidad
+expect - esperar, anticipar
+parking - aparcamiento, estacionamiento
+completely - completamente, totalmente
+electrical - eléctrico
+pattern - patrón, diseño
+classical - clásico
+direction - dirección, rumbo
+basketball - baloncesto, básquetbol
+criminal - delincuente, criminal
+brain - cerebro
+dream - sueño, soñar
+advantage - ventaja, beneficio
+tourism - turismo
+straight - recto, directamente
+queen - reina, soberana
+clearly - claramente, con claridad
+fix - arreglar, reparar
+sweet - dulce, caramelo, amable
+truck - camión, vehículo de carga
+ocean - océano
+laptop - ordenador portátil, portátil
+train - entrenar, formar
+exactly - exactamente, precisamente
+dry - seco, secar
+nearly - casi, aproximadamente
+billion - mil millones
+route - ruta, camino
+broken - roto, averiado
+blow - soplar
+expression - expresión, gesto
+speech - discurso, habla
+fight - pelear, luchar, pelea, lucha
+height - altura, estatura
+zero - cero, ninguno
+speaker - orador, altavoz
+designer - diseñador, diseñadora
+secret - secreto, oculto
+perform - realizar, actuar, interpretar
+injury - lesión, herida
+lawyer - abogado, abogada
+fail - fallar, fracasar
+jazz - jazz, música jazz
+finish - final, meta
+physics - física
+extreme - extremo
+cycle - ciclo, periodo
+contain - contener, incluir
+rise - subir, elevarse, levantarse
+sleep - sueño, descanso
+scene - escena, lugar
+lady - señora, dama, mujer
+seat - asiento, plaza
+recording - grabación, registro
+tip - consejo, propina
+ski - esquiar, esquí, de esquí
+soccer - fútbol
+connected - conectado, unido, vinculado
+moon - luna
+fly - mosca
+manner - manera, modo, forma
+fear - miedo, temor
+beat - golpear, batir, vencer
+smoking - fumar, tabaquismo, consumo de tabaco
+achieve - lograr, alcanzar, conseguir
+sky - cielo
+hide - esconder, ocultar, esconderse
+refer - referir, remitir, mencionar
+certainly - ciertamente, por supuesto
+toy - juguete, de juguete
+mostly - principalmente, mayormente, en su mayoría
+factory - fábrica, factoría
+onto - sobre, encima de
+planet - planeta
+recipe - receta
+empty - vacío, desocupado, hueco
+hole - agujero, hueco, hoyo
+ride - paseo, viaje, recorrido
+ideal - ideal, perfecto, idóneo
+stress - estrés, tensión, enfatizar, subrayar
+discover - descubrir, hallar, encontrar
+shape - forma, figura, contorno
+exist - existir, haber, estar
+wheel - rueda, volante
+noise - ruido, sonido, estruendo
+climate - clima
+instruction - instrucción, indicación, mandato
+kill - matar, asesinar, acabar con
+mathematics - matemáticas
+employer - empleador, jefe, empresa
+trouble - problema, dificultad
+coach - entrenador, técnico, instructor
+audience - audiencia, público, espectadores
+cook - cocinar, cocinero, cocinera, chef
+affect - afectar, influir
+plate - plato, bandeja
+extremely - extremadamente, sumamente, muy
+chemistry - química
+anyway - de todos modos, en fin, igual
+circle - círculo, aro, dar vueltas
+anywhere - en cualquier lugar, donde sea, cualquier parte
+wet - mojado, húmedo
+respond - responder, contestar, reaccionar
+wave - ola, onda
+symbol - símbolo, signo, emblema
+celebrity - celebridad, famoso
+pub - pub, bar
+biology - biología
+ancient - antiguo, ancestral
+crazy - loco, chiflado
+comedy - comedia
+gun - arma, pistola
+discovery - descubrimiento
+neither - ninguno, ninguno de los dos
+engineer - ingeniero, ingeniera
+lifestyle - estilo de vida
+replace - reemplazar, sustituir
+exact - exacto, preciso
+formal - formal
+lock - cerrar con llave, cerradura, candado
+hockey - hockey, hockey sobre hielo
+storm - tormenta
+bowl - tazón, cuenco
+kid - niño, niña
+pilot - piloto
+novel - novela
+winner - ganador, ganadora
+mirror - espejo
+salary - salario, sueldo
+raise - levantar, alzar
+drama - drama
+push - empujar
+typical - típico, habitual
+tower - torre
+yours - tuyo, tuya
+attend - asistir
+dear - ay, cielos, vaya
+catch - atrapar, coger
+sir - señor, caballero
+earn - ganar, obtener
+twin - gemelo, mellizo
+drawing - dibujo
+instrument - instrumento
+normally - normalmente, por lo general
+suit - traje
+chip - trozo, patata frita
+wow - guau, vaya
+cartoon - dibujo animado, caricatura
+comfortable - cómodo
+bright - brillante, luminoso
+pull - tirar, jalar
+accident - accidente
+airline - aerolínea, compañía aérea
+narrow - estrecho, angosto
+castle - castillo, fortaleza
+strange - extraño, raro
+mention - mencionar
+blank - en blanco, vacío
+flying - vuelo, volador
+camping - acampar, acampada
+jewellery - joyas, joyería
+bone - hueso
+gate - puerta, portón
+neck - cuello
+taste - gusto, sabor, probar
+gap - hueco, espacio, brecha
+belt - cinturón, faja
+disaster - desastre, catástrofe
+instructor - instructor, profesor, docente
+usual - usual, habitual, normal
+worst - peor
+possibility - posibilidad, probabilidad
+unfortunately - desafortunadamente, por desgracia
+pants - pantalones
+luck - suerte, fortuna
+carefully - cuidadosamente, con cuidado
+underground - subterráneo, bajo tierra
+appearance - apariencia, aspecto
+smoke - humo, fumar
+prize - premio
+lecture - conferencia, clase, lección
+ill - enfermo, indispuesto
+alive - vivo, con vida
+promise - prometer, promesa, compromiso
+thin - delgado, fino, estrecho
+collect - coleccionar, reunir, recoger
+definitely - definitivamente, sin duda, seguro
+prison - prisión, cárcel
+everyday - cotidiano, diario, habitual
+throw - lanzar, tirar, arrojar
+desert - desierto
+worse - peor
+impossible - imposible
+explanation - explicación
+electricity - electricidad, corriente eléctrica
+lift - levantar, elevar, aventón
+motorcycle - moto, motocicleta
+diary - diario, cuaderno
+pollution - contaminación, polución
+abroad - en el extranjero, fuera del país
+tie - atar, corbata
+roof - techo, tejado
+experiment - experimento, prueba
+surprise - sorpresa, sorprender
+lamp - lámpara, foco
+palace - palacio
+ordinary - ordinario, normal, común
+boss - jefe, jefa
+reporter - reportero, periodista
+uniform - uniforme
+somewhere - algún lugar, en algún lugar, en alguna parte
+recognize - reconocer, identificar
+publish - publicar, sacar a la venta
+behaviour - comportamiento, conducta
+charity - caridad, beneficencia, organización benéfica
+intelligent - inteligente, listo
+stupid - tonto, estúpido
+realize - darse cuenta, comprender
+lucky - afortunado, con suerte
+thick - grueso, espeso
+lovely - encantador, bonito, agradable
+smile - sonreír, sonrisa
+tradition - tradición, costumbre
+finger - dedo
+burn - quemar, arder
+ourselves - a nosotros mismos, nosotros mismos, nos
+wooden - de madera
+herself - a sí misma, ella misma, se
+solve - resolver, solucionar
+ah - ah, ¡ah!, ajá
+weak - débil, flojo, frágil
+reception - recepción, mostrador
+correctly - correctamente, de forma correcta
+worry - preocuparse, inquietarse, preocupar
+pleased - contento, satisfecho, complacido
+danger - peligro, riesgo
+slowly - lentamente, despacio
+communicate - comunicar, comunicarse
+hurt - doler, lastimar, herir
+grass - césped, hierba
+passenger - pasajero
+wash - lavado
+illness - enfermedad
+teenage - adolescente
+soap - jabón
+jam - mermelada
+unusual - inusual, raro, poco común
+hero - héroe, heroína
+carpet - alfombra
+app - aplicación, app
+shoulder - hombro
+invite - invitar
+suppose - suponer
+involve - involucrar, implicar
+attractive - atractivo, atractiva, llamativo
+careful - cuidadoso, precavido, con cuidado
+essay - ensayo, redacción
+shut - cerrar, cerrado
+cry - llorar, sollozar
+suddenly - de repente, repentinamente
+arrangement - arreglo, acuerdo, disposición
+beef - carne de vaca, res
+crowd - multitud, muchedumbre
+personality - personalidad, carácter
+skiing - esquí
+cloud - nube
+knife - cuchillo, navaja
+incredible - increíble, asombroso, extraordinario
+everywhere - en todas partes, por todas partes
+photograph - fotografiar, sacar fotos
+sauce - salsa
+railway - ferrocarril,vía férrea
+flu - gripe
+tablet - tableta,pastilla
+anybody - alguien,cualquiera
+singing - canto
+brilliant - brillante,genial
+depend - depender
+surprised - sorprendido,asombrado
+suggestion - sugerencia,propuesta
+soldier - soldado
+brush - cepillo,cepillar
+monkey - mono
+oven - horno
+destroy - destruir,arruinar
+stamp - sello, estampilla
+chef - chef, cocinero
+spider - araña
+sailing - navegación, vela
+compete - competir
+belong - pertenecer, ser de
+possession - posesión, pertenencia
+trainer - entrenador, instructor
+lemon - limón
+joke - broma, chiste, bromear
+celebrate - celebrar
+architect - arquitecto
+bean - frijol, judía
+loud - fuerte, alto
+knee - rodilla
+argue - discutir, debatir
+invention - invención, invento
+washing - lavado
+informal - informal, relajado
+invitation - invitación
+frog - rana
+disagree - disentir, no estar de acuerdo
+nervous - nervioso, intranquilo
+farming - agricultura
+fork - tenedor
+organize - organizar, ordenar
+arrange - organizar, concertar
+succeed - tener éxito, triunfar
+runner - corredor, atleta
+stomach - estómago
+penny - centavo, penique
+cigarette - cigarrillo, cigarro
+enormous - enorme, gigantesco
+shake - sacudir, agitar
+smell - oler, olor
+worried - preocupado, inquieto
+nut - nuez, fruto seco
+steal - robar, hurtar
+predict - predecir, pronosticar
+differently - de forma diferente, de manera distinta
+musician - músico
+researcher - investigador, investigadora
+traveller - viajero
+journalist - periodista
+employ - emplear, contratar
+lazy - perezoso, flojo
+nowhere - en ninguna parte, en ningún lugar
+scary - aterrador, que da miedo
+surprising - sorprendente, inesperado
+fridge - nevera, frigorífico
+detective - detective, investigador
+colleague - colega, compañero de trabajo
+badly - mal, con urgencia, gravemente
+sail - navegar, zarpar
+awful - horrible, terrible
+knock - llamar (a la puerta), golpear
+continent - continente
+scared - asustado, asustada
+athlete - atleta, deportista
+towel - toalla
+habit - hábito, costumbre
+clever - inteligente, listo, ingenioso
+dentist - dentista
+complain - quejarse, protestar
+insect - insecto, bicho
+marry - casarse, contraer matrimonio
+headache - dolor de cabeza, jaqueca
+smartphone - teléfono inteligente, smartphone
+painter - pintor, pintora
+cooker - estufa, cocina, olla arrocera
+ankle - tobillo
+borrow - pedir prestado, tomar prestado
+react - reaccionar, responder
+spoon - cuchara
+fortunately - afortunadamente, por suerte
+asleep - dormido, durmiendo
+shout - gritar, grito
+sadly - tristemente, lamentablemente
+quietly - silenciosamente
+laughter - risa, risas
+sock - calcetín, media
+noisy - ruidoso
+petrol - gasolina
+rude - grosero, descortés
+disappear - desaparecer
+listener - oyente, persona que escucha
+secondly - en segundo lugar
+happily - felizmente, contentamente
+crowded - abarrotado, lleno, concurrido
+maths - matemáticas
+behave - comportarse, portarse
+thief - ladrón
+lend - prestar, prestar (dar prestado)
+unhappy - infeliz, triste, descontento
+recycle - reciclar, reutilizar
+rubbish - basura, desperdicios
+upstairs - arriba, en el piso de arriba
+firstly - primero, en primer lugar
+divorced - divorciado, divorciada
+boil - hervir, cocer
+curly - rizado, con rizos, ondulado
+polite - educado, cortés, amable
+hers - suya
+stair - escalón, peldaño
+greet - saludar, dar la bienvenida
+tidy - ordenado, recogido, ordenar
+businessman - empresario, hombre de negocios
+biscuit - galleta, bollo
+downstairs - abajo, del piso de abajo
+loudly - en voz alta, ruidosamente
+invent - inventar, crear
+cupboard - armario, alacena
+pronounce - pronunciar
+lorry - camión
+according to - según
+all right - bien, está bien, vale, de acuerdo
+any more - ya no
+bear - oso
+can - lata
+close - cerca, cercano
+last - último, final, al final
+last - durar, mantenerse
+lead - dirigir, guiar, liderar
+light - encender, prender, alumbrar
+light - ligero, liviano
+mine - mío, mía
+per cent - por ciento, porcentaje
+race - carrera, competencia, competir
+refuse - rechazar, negarse
+rest - resto, restante
+rest - descanso, descansar
+ring - anillo
+ring - llamar, telefonear
+rock - piedra, roca
+rock - rock, música rock
+second - segundo, en segundo lugar
+used to - solía, acostumbraba a
+wind - viento, brisa
+that - tan, así
+by - junto a, por
+this - tan, esto
+IT - TI, informática
+will - voluntad, deseo, determinación
+contact - contacto, contactar
+now - ahora, pues
+view - ver, mirar, observar
+click - hacer clic, clic
+state - declarar, estable
+next - siguiente, próximo
+go - intento, turno
+policy - política, norma, directriz
+software - software, programa, aplicación
+need - necesitar, hacer falta
+program - programar, codificar
+management - gestión, administración
+store - guardar, almacenar
+development - desarrollo, crecimiento
+type - teclear, escribir
+local - habitante local, lugareño
+within - dentro de, en un plazo de
+file - archivo, expediente
+version - versión, edición
+related - relacionado, vinculado
+security - seguridad, protección
+while - rato, tiempo
+total - total, suma
+place - poner, colocar
+following - seguimiento, seguidores
+access - acceso, entrada
+current - actual, presente
+water - regar, dar de beber
+since - desde
+board - subir, abordar
+location - ubicación, lugar, localización
+account - cuenta, relato, informe
+level - nivelado, estable, sereno
+previous - anterior, previo
+property - propiedad, inmueble
+still - quieto, inmóvil
+private - privado
+value - valor
+press - prensa, presionar
+point - señalar
+advanced - avanzado
+category - categoría
+note - anotar
+market - comercializar, promocionar
+better - mejor
+application - solicitud, aplicación
+staff - personal
+comment - comentar
+financial - financiero
+standard - estándar, norma
+tax - impuesto, gravar
+payment - pago
+legal - legal
+act - acto, acción
+performance - actuación, rendimiento
+quote - citar, cita
+experience - experimentar, vivir
+key - teclear, introducir
+young - joven
+age - envejecer
+latest - más reciente, último
+issue - problema, asunto
+range - gama, rango
+court - tribunal, juzgado
+result - resultar
+release - liberar, lanzar, publicación
+analysis - análisis, estudio
+request - pedir, solicitar
+hand - dar, entregar
+share - parte, porción
+reference - referencia, consulta, fuente
+net - red, malla
+journal - diario, cuaderno
+central - central, céntrico, principal
+original - original, versión original
+head - dirigir, encabezar, liderar
+once - una vez que, una vez
+entertainment - entretenimiento, diversión, espectáculos
+agreement - acuerdo, convenio, pacto
+safety - seguridad, protección
+trade - comercio, comerciar, negociar, intercambio
+marketing - marketing, mercadotecnia, mercadeo
+further - más, más lejos, adicionalmente
+living - vivo, viviente, sustento, modo de vida
+collection - colección, conjunto
+daily - diario, diariamente, cada día
+whether - si, si acaso, ya sea
+due - previsto, debido, a pagar
+upon - sobre, al, tras
+planning - planificación, planeamiento
+official - oficial, autorizado
+average - promediar, sacar un promedio
+technical - técnico, especializado
+direct - dirigir, directo, directamente
+update - actualizar, actualización, puesta al día
+resource - recurso, fuente
+written - escrito, por escrito
+centre - centrar, situar en el centro
+cheap - barato, económico
+cover - funda, cubierta
+function - función, propósito
+global - global, mundial
+far - lejos, distante
+economic - económico
+though - aunque, sin embargo
+risk - riesgo, arriesgar
+various - varios, diversos
+production - producción
+commercial - comercial, anuncio
+treatment - tratamiento, atención
+currently - actualmente, en la actualidad
+clear - claro, despejar, limpiar, recoger
+chapter - capítulo, sección
+beauty - belleza, hermosura
+sort - clasificar, ordenar
+engineering - ingeniería
+whole - todo, entero, totalidad
+basic - básico, elemental, fundamental
+fire - encender, disparar, fuego
+loss - pérdida
+face - enfrentar, afrontar, cara
+brand - marca, etiquetar
+discount - descuento, rebaja
+political - político, gubernamental
+base - base, fundación, basar
+environmental - medioambiental, ambiental, ecológico
+stuff - cosas, material
+entry - entrada, anotación, registro
+summary - resumen, síntesis
+growth - crecimiento, aumento, desarrollo
+western - occidental, del oeste
+force - fuerza, forzar, obligar
+employment - empleo, trabajo
+ad - anuncio, publicidad
+package - paquete, envío
+port - puerto, embarcadero
+album - álbum, disco
+double - doble, duplicado
+exchange - intercambio, cambiar
+effective - efectivo, eficaz
+tour - recorrer, visitar, hacer un recorrido
+addition - adición, añadido
+supply - suministro, provisión, suministrar, proveer
+union - unión, sindicato
+move - mudanza, movimiento, traslado
+length - longitud, extensión
+client - cliente
+sample - muestra, ejemplar
+consumer - consumidor, cliente
+channel - canal, cadena
+custom - costumbre, tradición, hábito
+located - ubicado, situado
+editor - editor, editora
+responsible - responsable, encargado
+win - victoria, triunfo
+primary - principal, primario
+spring - saltar,brincar
+communication - comunicación
+feature - presentar,incluir
+deal - trato,acuerdo,negocio
+therefore - por lo tanto,por eso,por consiguiente
+simply - simplemente,de manera sencilla
+cut - corte,herida
+worldwide - mundial,a nivel mundial,en todo el mundo
+connection - conexión,vínculo
+impact - impacto,efecto,afectar
+accommodation - alojamiento,habitación
+basis - base,fundamento
+award - otorgar,conceder,entregar
+involved - involucrado,implicado
+extra - extra, adicional, suplementario
+operation - operación, intervención, funcionamiento
+warning - advertencia, aviso
+vote - voto, votar
+directly - directamente
+rule - gobernar, regir, mandar
+authority - autoridad, poder
+agent - agente, representante
+charge - cargo, tarifa, cobrar
+cool - enfriar, refrescar
+normal - normalidad, norma
+educational - educativo, formativo, pedagógico
+leading - destacado, líder, principal
+fitness - forma física, condición física
+alternative - alternativo, alternativa, otra opción
+responsibility - responsabilidad, deber, obligación
+pass - pasar, entregar, pase, permiso
+photography - fotografía, foto
+academic - académico, escolar
+expected - esperado, previsto
+grade - nota, grado
+northern - norteño, septentrional, del norte
+require - requerir, necesitar, exigir
+outdoor - al aire libre, exterior
+deep - profundo, profundamente, hondo
+politics - política
+string - cuerda, hilo, cordel
+pack - paquete, lote, manada
+goods - mercancías, productos, bienes
+unless - a menos que, salvo que
+except - excepto, salvo
+southern - meridional,del sur
+battery - batería,pila
+youth - juventud,jóvenes
+pressure - presión,tensión
+medium - mediano,medio
+throughout - por todo,a lo largo
+studio - estudio
+rent - alquiler,alquilar,arrendar
+remote - remoto,lejano
+theory - teoría
+surface - superficie
+host - anfitrión,presentador
+block - bloque,obstáculo,obstruir
+repair - reparación,reparar
+fixed - fijo,estable,invariable
+wrong - mal, equivocado, incorrecto
+respect - respeto, respetar
+worth - valer, valer la pena, tener valor
+campus - campus, recinto universitario
+benefit - beneficiar, beneficiarse
+transport - transportar, trasladar, llevar
+complex - complejo, complicado
+flow - fluir, corriente, flujo
+literature - literatura
+setting - escenario, ambiente, contexto
+economy - economía
+frame - marco, enmarcar
+musical - musical
+definition - definición, significado, explicación
+path - camino, sendero, senda
+royal - real, regio
+switch - cambiar, alternar
+nation - nación, país
+highly - encarecidamente, altamente, muy
+emergency - emergencia, urgencia
+currency - moneda, divisa
+leather - cuero, piel
+determine - determinar, decidir, averiguar
+historical - histórico, de la historia
+scientific - científico
+particularly - particularmente, especialmente
+cultural - cultural
+edge - borde, orilla, extremo
+balance - equilibrio, balance, equilibrar
+graduate - graduado, egresado, graduarse
+label - etiqueta, rótulo, etiquetar, rotular
+waste - desperdicio, basura, desechable, desperdiciar
+effort - esfuerzo
+generally - generalmente, por lo general
+count - contar, conteo, recuento
+religion - religión
+claim - afirmar, alegar, reclamar, afirmación
+generation - generación
+chemical - químico, sustancia química
+nor - ni, tampoco
+diamond - diamante
+fuel - combustible
+eastern - oriental, del este
+limit - límite, limitar
+essential - esencial, necesario
+covered - cubierto, tapado
+drop - gota
+solid - sólido, firme
+presentation - presentación, exposición
+theme - tema, motivo
+campaign - campaña, hacer campaña
+improvement - mejora, mejoramiento
+spirit - espíritu, ánimo
+challenge - desafío, reto
+touch - tocar, toque
+hire - contratar, emplear
+election - elección, comicio
+branch - rama, sucursal
+magic - magia, mágico
+smart - inteligente, listo
+element - elemento
+separate - separar,separo
+define - definir,explicar
+racing - carreras,competición
+religious - religioso,religiosa
+chain - cadena
+approximately - aproximadamente,alrededor de
+comparison - comparación
+mental - mental
+damage - daño,dañar
+truth - verdad
+native - nativo,nativa
+printing - impresión,imprenta
+equal - igual,equivaler
+profit - beneficio,ganancia
+determined - decidido, determinado, resuelto
+nuclear - nuclear
+signal - señal, indicio
+criminal - criminal, delictivo, delincuente
+powerful - poderoso, fuerte, potente
+promote - promover, fomentar, publicitar
+flag - bandera
+iron - hierro, planchar
+script - guion, libreto
+prepared - preparado, listo
+mix - mezclar, mezcla
+frequently - frecuentemente, con frecuencia, a menudo
+measure - medir, medida
+duty - deber, obligación
+laboratory - laboratorio
+lack - falta, carencia, carecer
+whatever - cualquier, cualquiera, lo que sea
+explore - explorar, recorrer, investigar
+reality - realidad, hecho
+destination - destino, meta
+intelligence - inteligencia, capacidad intelectual
+battle - batalla, combate, enfrentamiento
+tape - cinta, cinta adhesiva, cinta de audio
+judge - juez, juzgar, valorar
+remain - permanecer, quedar, seguir
+marriage - matrimonio, casamiento
+roll - rodar, enrollar, bollo, giro
+translation - traducción, versión
+slightly - ligeramente, un poco, levemente
+assist - ayudar, asistir, auxiliar
+rare - raro, poco común
+rise - aumento, subida
+practical - práctico, útil
+originally - originalmente, al principio
+aim - apuntar, pretender, objetivo, meta
+tip - dar propina, dar una propina
+secondary - secundario, secundaria
+import - importación, importar
+ahead - delante, por delante, adelante
+despite - a pesar de, pese a
+strength - fuerza, fortaleza, vigor
+proper - adecuado, correcto, apropiado
+fear - temer, miedo
+previously - anteriormente, previamente
+outdoors - al aire libre, fuera
+luxury - lujo
+indeed - de hecho, en efecto
+layer - capa, estrato
+slow - ralentizar, hacer más lento
+spot - mancha, lugar
+relative - relativo, pariente
+identity - identidad
+influence - influencia, influir
+importance - importancia
+empty - vaciar
+specifically - específicamente, concretamente
+represent - representar
+cream - crema, color crema
+aware - consciente, al tanto
+cap - gorra, tapa
+competitive - competitivo
+poetry - poesía
+bell - campana
+pin - alfiler, sujetar
+alcohol - alcohol, bebida alcohólica
+sharp - afilado, cortante
+export - exportación, exportar
+occur - ocurrir, suceder
+percentage - porcentaje
+immediate - inmediato
+spread - extender, untar
+coach - entrenar
+expand - expandir, ampliar
+participate - participar
+experienced - experimentado, con experiencia
+totally - totalmente,completamente
+indicate - indicar,señalar
+prince - príncipe
+soil - suelo,tierra
+wave - saludar,mover la mano
+cotton - algodón
+border - frontera,límite
+leisure - tiempo libre,ocio
+historic - histórico
+reflect - reflejar,reflexionar
+deliver - entregar,llevar
+wonder - preguntarse,maravilla,asombro
+qualified - cualificado,capacitado
+confirm - confirmar
+warm - calentar,templar
+neither - tampoco, ninguno de los dos, ni...ni
+relation - relación, vínculo, parentesco
+volunteer - voluntario, ofrecerse
+encourage - animar, alentar, fomentar
+continuous - continuo, ininterrumpido, constante
+pan - sartén, cacerola, bandeja
+episode - episodio, capítulo
+candidate - candidato, aspirante
+hate - odio, aversión
+liquid - líquido, fluido
+reservation - reserva, reservación
+guard - guardia, vigilar, proteger
+properly - correctamente, adecuadamente, debidamente
+illegal - ilegal, ilícito, prohibido por la ley
+keyboard - teclado
+suitable - adecuado, apropiado, idóneo
+absolutely - absolutamente, totalmente, completamente
+push - empujón, empuje
+muscle - músculo
+shell - cáscara, concha
+reliable - confiable, fiable
+doubt - duda, dudar
+unable - incapaz
+fighting - lucha, pelea
+suit - convenir, quedar bien
+shift - cambio, turno
+spending - gasto, gastos
+effectively - efectivamente, eficazmente
+treat - tratar, invitar
+poverty - pobreza, indigencia
+mystery - misterio,enigma
+pull - tirón,tracción
+technique - técnica,método
+plot - trama,argumento
+possibly - posiblemente,quizá
+typically - típicamente,normalmente
+smooth - liso,suave
+mention - mención,referencia
+scan - escanear,examinar,revisar
+reaction - reacción,respuesta
+aged - envejecido,curado,mayor
+successfully - con éxito,exitosamente
+tight - apretado,estrecho,ajustado
+contrast - contraste,contrastar,comparar
+recommendation - recomendación,consejo
+organized - organizado, ordenado, estructurado
+seed - semilla, simiente
+eventually - finalmente, al final, con el tiempo
+conclusion - conclusión, cierre, resultado
+valuable - valioso, de valor, precioso
+forever - para siempre, eternamente, por siempre
+captain - capitán, capitana, líder
+heating - calefacción, calentamiento, sistema de calefacción
+wing - ala, alerón
+commit - comprometer(se), cometer
+tiny - diminuto, pequeño, minúsculo
+tube - tubo, tubería, envase
+proud - orgulloso, orgullosa, satisfecho
+giant - gigante, enorme, colosal
+alarm - alarma, aviso, despertador
+worst - peor
+garage - garaje, cochera
+pleasure - placer
+prayer - oración, plegaria
+appointment - cita
+hurricane - huracán
+producer - productor, productora
+apart - separado, aparte
+mad - enojado, enfadado
+strongly - firmemente, fuertemente
+horror - horror
+familiar - familiar, conocido
+till - hasta
+sand - arena
+mainly - principalmente
+substance - sustancia, material
+pipe - tubo, cañería
+lay - poner, colocar
+donate - donar, regalar
+prove - probar, demostrar
+exhibition - exposición
+necessarily - necesariamente
+trend - tendencia
+obviously - obviamente, claramente
+worse - peor
+escape - escapar, fuga, salida
+obvious - obvio, evidente
+folk - gente, pueblo, folclórico
+arrival - llegada
+princess - princesa
+mall - centro comercial, galería
+yard - patio, jardín
+murder - asesinato, asesinar
+pour - verter, echar
+dust - polvo
+seriously - seriamente, en serio
+atmosphere - atmósfera, ambiente
+kiss - besar, beso
+experiment - experimentar, probar
+assignment - tarea, asignación
+glad - contento, feliz
+receipt - recibo, comprobante
+ghost - fantasma, espectro
+champion - campeón, defensor
+personally - personalmente
+plenty - mucho, suficiente, abundancia
+throat - garganta
+ignore - ignorar, hacer caso omiso
+toe - dedo del pie
+whenever - cuando, cuandoquiera, cada vez que
+fairly - bastante, algo, moderadamente
+enemy - enemigo, adversario
+repeat - repetición, volver a hacer
+drum - tambor
+flood - inundación, desbordamiento
+announcement - anuncio, comunicado
+appreciate - agradecer, valorar
+clause - cláusula, proposición
+indoor - interior, bajo techo, cubierta
+regularly - regularmente, con regularidad, frecuentemente
+tend - tender a, soler
+hunt - cazar, buscar
+complaint - queja, reclamación
+locate - localizar, ubicar
+chest - pecho, cofre
+passion - pasión, entusiasmo
+sight - vista, visión
+worry - preocupación, inquietud
+leaf - hoja
+combine - combinar, mezclar, unir
+romantic - romántico
+examine - examinar, revisar
+rugby - rugby
+kick - patear, patada
+unlike - diferente a, distinto de, a diferencia de
+pot - olla, cacerola
+achievement - logro, realización
+convenient - conveniente, práctico
+silent - silencioso, callado
+childhood - infancia, niñez
+talent - talento, aptitud
+shoot - disparar, lanzar, chutar
+robot - robot, autómata
+powder - polvo, talco
+entrance - entrada, acceso
+attitude - actitud, postura
+engaged - ocupado, comprometido, interesado
+difficulty - dificultad, problema
+container - recipiente, contenedor
+departure - salida, partida
+belief - creencia, convicción, fe
+killing - asesinato, matanza, homicidio
+attraction - atracción, atractivo, interés
+ban - prohibir, veto, prohibición
+odd - extraño, raro, inusual
+mood - estado de ánimo, humor, ánimo
+occasion - ocasión, evento, motivo
+victim - víctima, damnificado
+photographer - fotógrafo, fotógrafa
+coal - carbón
+pleasant - agradable, placentero, ameno
+announce - anunciar, comunicar, declarar
+rough - áspero, duro, difícil
+shelf - estante, repisa, anaquel
+decade - década, decenio
+honest - honesto, sincero
+hang - colgar, suspender
+retired - jubilado, retirado
+stadium - estadio
+translate - traducir
+costume - disfraz, vestuario
+perfectly - perfectamente
+tin - estaño, lata
+portrait - retrato
+equally - por igual, igualmente
+guilty - culpable, con remordimiento
+naturally - naturalmente
+tail - cola
+violent - violento, agresivo
+underwear - ropa interior, ropa íntima
+cottage - cabaña, casa de campo
+drunk - borracho
+documentary - documental
+ceiling - techo, cielo raso
+afford - permitirse, costear
+quit - dejar, renunciar
+highlight - resaltar, destacar, punto culminante, lo más destacado
+spoken - hablado, oral
+grain - grano, cereal
+breath - aliento, respiración
+similarly - igualmente, de manera similar
+coin - moneda, ficha
+bomb - bomba, bombardear
+investigate - investigar, indagar
+repeated - repetido, reiterado
+tongue - lengua, idioma
+invest - invertir
+cheat - hacer trampa, engañar, tramposo
+celebration - celebración, festejo
+viewer - televidente, espectador
+cloth - tela, paño
+weapon - arma
+fold - doblar, plegar
+qualify - calificar, reunir requisitos, cumplir
+diagram - diagrama, esquema, gráfico
+attach - adjuntar, fijar, pegar
+bend - doblar, torcer, girar, curva
+unemployment - desempleo
+profession - profesión, oficio
+friendship - amistad
+frozen - congelado,bloqueado
+ceremony - ceremonia,acto
+nail - clavo,uña
+mixture - mezcla,combinación
+impressive - impresionante,notable
+poem - poema,poesía
+hardly - apenas,casi no
+bubble - burbuja
+admit - admitir,confesar
+fancy - apetecer,querer,elegante,lujoso
+relate - relacionarse,identificarse
+swim - nadar,nado
+suffer - sufrir,padecer
+confused - confundido,desconcertado
+bee - abeja
+bride - novia
+surely - seguramente, sin duda
+pray - rezar, suplicar
+injured - herido, lesionado
+unlikely - improbable, poco probable
+rarely - rara vez, raramente
+advise - aconsejar, recomendar
+survive - sobrevivir
+protest - protesta, protestar
+trick - truco, engaño
+dirt - tierra, suciedad
+heavily - fuertemente, mucho
+sink - hundirse, sumergirse
+meanwhile - mientras tanto, entretanto
+innocent - inocente
+intention - intención
+happiness - felicidad
+impression - impresión
+calm - calma, tranquilo, calmar
+lip - labio
+gather - reunir, juntar, recoger
+indirect - indirecto
+wool - lana
+arrest - arrestar, detención
+attract - atraer
+lonely - solo, solitario
+confident - seguro, confiado
+ought - deber, debería
+ugly - feo
+priest - sacerdote, cura
+queue - cola, fila
+sculpture - escultura
+punishment - castigo, pena
+prediction - predicción, pronóstico
+mess - desorden, lío
+sudden - repentino, súbito
+rope - cuerda, soga
+gentle - suave, amable
+headline - titular, encabezado
+narrative - narrativa, relato, narrativo
+consist - consistir, componerse
+shake - sacudida, movimiento
+silly - tonto, ridículo
+mild - suave, leve, moderado, templado
+fur - pelaje, pelo, piel
+fence - valla, cerca
+breathing - respiración
+divide - dividir, repartir, separar
+tent - tienda de campaña, carpa
+qualification - cualificación, titulación
+consequence - consecuencia, resultado
+earthquake - terremoto, temblor
+poet - poeta
+organizer - organizador, planificador, agenda
+reject - rechazar, denegar
+peaceful - pacífico, tranquilo
+conclude - concluir, terminar
+talented - talentoso, dotado
+horrible - horrible, espantoso, terrible
+dressed - vestido, arreglado
+intend - tener la intención, pretender, planear
+bite - morder, mordedura, mordisco, picar
+mud - barro, lodo
+grateful - agradecido, agradecida
+shine - brillar, relucir, resplandecer
+explosion - explosión
+concentrate - concentrarse, enfocarse
+keen - entusiasmado, interesado, aficionado
+needle - aguja, aguja hipodérmica
+generous - generoso, desprendido, dadivoso
+climb - subida, ascenso, escalada
+fascinating - fascinante, apasionante, muy interesante
+educated - educado, instruido, formado
+pale - pálido, claro, descolorido
+stranger - desconocido, persona desconocida, extraño
+painful - doloroso,dolorida,penoso
+remind - recordar,recuérdame
+annoying - molesto,irritante
+upset - molesto,alterado,preocupado
+helicopter - helicóptero
+freeze - congelar,congelarse,helado
+unnecessary - innecesario
+disappointed - decepcionado,decepcionada
+excitement - emoción,entusiasmo
+sail - travesía,paseo en barco
+brave - valiente
+favour - favor
+knock - golpe,toque
+ours - nuestro,nuestra,nuestros,nuestras
+flour - harina
+gentleman - caballero,señor
+prisoner - preso,prisionero
+bother - molestar,fastidiar,preocupar
+poison - veneno,envenenar
+countryside - campo,zona rural
+incredibly - increíblemente,extraordinariamente
+similarity - similitud,parecido
+ingredient - ingrediente,componente
+curtain - cortina,telón
+expedition - expedición,viaje de exploración
+sailor - marinero,marino
+statue - estatua,escultura
+quotation - cita,cita textual
+relaxing - relajante,calmante
+emotion - emoción,sentimiento
+educate - educar, enseñar, instruir
+glove - guante
+slice - rebanada, rodaja, loncha
+relaxed - relajado, tranquilo
+unfair - injusto, desigual
+fry - freír
+servant - sirviente, criado
+clue - pista, indicio
+shy - tímido, vergonzoso
+cruel - cruel, despiadado
+warn - advertir, avisar
+convince - convencer, persuadir
+alcoholic - alcohólico, con alcohol
+breathe - respirar
+coloured - de colores, colorido, coloreado
+bake - hornear, cocer
+symptom - síntoma, indicio
+unemployed - desempleado, sin trabajo
+definite - definido, claro, cierto
+immigrant - inmigrante, recién llegado
+neighbourhood - barrio, vecindario
+weigh - pesar, medir
+hurry - prisa, apresurarse, darse prisa
+retire - jubilarse, retirarse
+sensible - sensato, razonable, prudente
+revise - revisar, corregir, repasar
+backwards - hacia atrás, al revés
+competitor - competidor, rival
+analyse - analizar, examinar
+ambitious - ambicioso, con aspiraciones
+pretend - fingir, simular
+shiny - brillante, reluciente
+spicy - picante, especiado
+consume - consumir, gastar
+amazed - asombrado, maravillado
+uncomfortable - incómodo, molesto
+bury - enterrar, sepultar
+entertain - entretener, divertir
+supporter - partidario, seguidor, aficionado
+ambition - ambición, aspiración
+apologize - pedir perdón, disculparse
+politician - político, política
+disadvantage - desventaja, inconveniente
+indoors - en el interior, adentro
+disappointing - decepcionante, desalentador
+statistic - estadística, dato
+imaginary - imaginario, ficticio
+fashionable - de moda, elegante
+admire - admirar, respetar
+summarize - resumir, sintetizar
+theirs - suyo, suya, suyos, suyas
+decorate - decorar, adornar
+dislike - no gustar, disgustar, desagrado, antipatía
+punish - castigar, penar
+persuade - persuadir, convencer
+tyre - neumático, cubierta
+explode - explotar, estallar
+unpleasant - desagradable, incómodo
+cheerful - alegre, animado
+embarrassing - vergonzoso, embarazoso
+annoyed - molesto,irritado,fastidiado
+confuse - confundir,desconcertar
+frightened - asustado,atemorizado
+embarrassed - avergonzado,apenado
+frightening - aterrador,alarmante,espantoso
+annoy - molestar,fastidiar,irritar
+poisonous - venenoso,tóxico
+careless - descuidado,despreocupado,negligente
+injure - herir,lesionar,lastimar
+fasten - abrochar,asegurar,sujetar
+frighten - asustar,atemorizar
+bank - orilla,ribera
+close - cerca,próximo
+content - contenido,material
+kind - amable,considerado,tierno
+lead - plomo
+lie - mentir, mentira
+like - gusto, agrado
+live - en vivo, en directo
+mine - mina
+old-fashioned - anticuado, pasado de moda
+plus - más
+race - raza
+ring - anillo
+row - fila, hilera
+set - poner, colocar
+set - conjunto, juego
+stick - pegar, clavar
+stick - palo, rama
+used - acostumbrado, habituado
+used - acostumbrado, habituado
+free - liberar, poner en libertad
+but - excepto, salvo
+time - programar, cronometrar
+price - fijar, poner precio
+date - salir con, tener una cita con
+back - apoyar, respaldar
+make - marca
+high - pico, punto alto, subidón
+very - exactamente, mismo
+privacy - privacidad
+map - trazar, cartografiar
+way - mucho, muy
+line - alinear, hacer fila, bordear
+national - nacional, ciudadano
+address - dirigirse a, abordar, tratar
+subject - sujeto a, propenso a
+even - nivelado, parejo, igual
+being - ser, ser vivo, ente, criatura
+file - archivar, guardar
+project - proyectar, planear
+found - fundar, crear, establecer
+house - albergar, alojar, dar alojamiento
+county - condado, comarca
+power - alimentar, dar energía, abastecer
+following - tras, después de, siguiente
+current - corriente, flujo
+rate - calificar, valorar, puntuar
+account - explicar, justificar
+level - nivelar, allanar, igualar
+title - título, titular, poner por título
+insurance - seguro, póliza
+low - bajo, bajón, mínimo
+value - valorar, apreciar, estimar
+print - impresión, copia
+process - procesar, tramitar
+stock - existencias, stock, inventario
+credit - acreditar, atribuir, dar crédito
+estate - finca, propiedad, patrimonio
+select - seleccionar, escoger, elegir
+register - registrar, inscribirse, registro, lista
+model - modelar, ejemplificar, servir de modelo
+feedback - retroalimentación, comentarios, opinión
+additional - adicional, extra, suplementario
+latest - lo último, últimas noticias, novedad
+status - estado, posición, situación
+issue - emitir, publicar, anunciar
+range - variar, oscilar, abarcar
+picture - describir, imaginar, representar
+professional - profesional, experto
+yet - sin embargo, pero, aun así
+committee - comité, comisión
+delivery - entrega, reparto
+term - llamar, denominar, nombrar
+try - intento, prueba
+cell - celda, célula
+self - yo, identidad, sí mismo
+council - consejo, ayuntamiento, junta
+track - seguir, rastrear, controlar
+edition - edición, versión, tirada
+association - asociación,vínculo,relación
+display - mostrar,exhibir,pantalla,exposición
+limited - limitado,escaso
+means - medio,recurso,medios
+official - funcionario,autoridad,oficial
+district - distrito,barrio,zona
+document - documentar,registrar
+material - material,físico,tangible
+bill - facturar,cobrar
+via - vía,por medio de,mediante
+finance - finanzas,financiar,financiación
+edit - editar,corregir,revise
+function - funcionar,operar,desempeñar
+submit - presentar,entregar,someter
+amount - ascender a,totalizar,equivaler a
+feel - sensación, sentimiento
+construction - construcción, obra
+protection - protección, resguardo
+loan - préstamo, crédito
+position - colocar, situar, ubicar
+step - pisar, dar un paso, avanzar
+annual - anual, anualmente
+corporate - corporativo, empresarial
+purchase - comprar, compra, adquisición
+figure - calcular, averiguar, pensar
+speed - acelerar, ir rápido
+discount - rebajar, descontar, aplicar descuento
+stuff - meter, rellenar, atiborrar
+agency - agencia, organismo, oficina
+income - ingresos, renta, sueldo
+overall - en general, general, global
+commission - comisión, encargar
+package - empaquetar, embalar
+regional - regional
+administration - administración, gestión
+bar - prohibir, impedir, vetar
+institute - instituto
+screen - revisar, evaluar, examinar
+selection - selección, elección
+volume - volumen
+executive - ejecutivo, directivo
+lower - bajar, reducir
+bush - arbusto, matorral
+military - militar, fuerzas armadas
+leave - permiso, licencia
+cable - cable
+division - división, reparto, sección
+object - objetar, oponerse
+appropriate - apropiado, adecuado, correcto
+sample - probar, muestrear, degustar
+investment - inversión
+flash - destello, parpadear, mostrar
+structure - estructurar, organizar
+fund - fondo, financiar
+contract - contrato, contratar
+multiple - múltiple, varios, más de uno
+distribution - distribución, reparto
+industrial - industrial
+potential - potencial, posibilidad
+associated - asociado, relacionado
+cancer - cáncer
+schedule - programar, planificar, agendar
+approach - enfoque, acercarse, aproximarse
+hold - agarre, sujeción
+unique - único, singular, especial
+survey - encuestar, sondear
+feed - pienso, alimento para animales
+secure - asegurar, proteger, seguro
+round - ronda, vuelta, serie
+master - maestro, experto, dominar
+transfer - transferir, mover, traslado
+ship - enviar, despachar, transportar
+classic - clásico, clásico (obra famosa)
+command - orden, dar orden, mandar
+assessment - evaluación, valoración, prueba
+ensure - asegurar, asegurarse de
+thus - así, por tanto, por consiguiente
+budget - presupuesto
+maximum - máximo, tope
+forward - hacia adelante, adelante
+significant - significativo, importante
+housing - vivienda, viviendas
+senior - mayor, superior
+grand - grandioso, imponente
+trial - prueba, juicio
+entire - entero, completo
+positive - positivo, ventaja
+publication - publicación
+trust - confianza, confiar
+session - sesión, reunión
+academic - académico, docente universitario
+grade - calificar, evaluar
+panel - panel, tablero, comité
+otherwise - de lo contrario, si no, de otra manera
+mission - misión, tarea
+sense - percibir, sentir, intuir, notar
+stage - poner en escena, montar, organizar
+internal - interno, interior
+detailed - detallado, minucioso
+target - apuntar a, dirigir a, focalizar en
+debt - deuda
+medium - medio, intermedio, medio de comunicación
+core - núcleo, centro, esencial
+fee - tarifa, cuota, tasa
+virtual - virtual
+external - externo, exterior
+aid - ayuda, asistencia
+minimum - mínimo
+visual - visual
+host - organizar, acoger, presentar
+civil - civil, cortés
+steel - acero
+wrong - injusticia, error
+sector - sector, área
+capacity - capacidad
+fully - completamente, totalmente
+unknown - desconocido
+trip - tropezar
+worth - valor
+progress - progresar, avanzar
+funding - financiación, fondos
+lord - señor, Señor (Dios)
+grant - conceder, otorgar, subvención
+beyond - más allá de, fuera de
+former - anterior, antiguo
+zone - zona, área
+complex - complejo, conjunto
+scale - escala, medida
+stand - puesto, mostrador
+critical - crítico, crucial
+chief - principal, jefe
+detail - detalle, detallar
+switch - interruptor, cambiar
+relevant - relevante, pertinente
+justice - justicia
+demand - demanda, exigir
+advance - avance, adelanto, anticipado, adelantar
+firm - firma, empresa
+species - especie
+resort - complejo turístico, último recurso
+facility - instalación, servicio
+minister - ministro, ministra
+monitor - monitor, pantalla, vigilar
+vision - visión
+patient - paciente
+actual - real, verdadero
+satellite - satélite
+root - raíz
+shot - disparo, chupito
+initial - inicial
+league - liga, unión, alianza
+chair - presidir, dirigir
+phase - fase, etapa
+motor - motor, motorizado
+install - instalar, colocar
+mass - masa, multitud, masivo
+breast - pecho, pechuga
+surgery - cirugía, operación
+component - componente, parte, elemento
+enable - habilitar, permitir
+guarantee - garantizar, garantía
+fuel - combustible, alimentar, impulsar
+freedom - libertad, independencia
+stream - arroyo, corriente, flujo
+pick - elección, selección, opción
+hearing - audición,audiencia,oído
+therapy - terapia,tratamiento
+upper - superior,de arriba
+prime - de primera,principal,óptimo
+urban - urbano,citadino
+load - carga,poner,cargar
+finding - hallazgo,descubrimiento
+challenge - desafiar,retar,poner en duda
+intended - destinado,previsto,pensado
+hire - alquiler,contratación
+mount - montar,subir,aumentar
+rank - rango,clasificar,ocupar
+procedure - procedimiento,proceso
+leadership - liderazgo,dirección
+faith - fe,confianza
+chain - encadenar, cadena
+domestic - doméstico, nacional
+reach - alcance
+sequence - secuencia, orden
+inch - pulgada
+opening - apertura, vacante, comienzo
+reserve - reservar, reserva
+produce - productos, productos agrícolas
+failure - fracaso, falla
+approval - aprobación, consentimiento
+draft - borrador, redactar
+chart - gráfico, graficar
+equal - igual
+matching - a juego, combinante
+disc - disco
+sponsor - patrocinar, patrocinador
+cast - lanzar, reparto
+soul - alma
+maintain - mantener, conservar
+priority - prioridad
+brief - breve, corto
+fix - arreglo, reparación, solución
+handle - manejar, manipular, mango
+associate - asociar, relacionar, asociarse
+gain - ganar, obtener, aumentar
+depth - profundidad
+concept - concepto, idea
+origin - origen, procedencia
+battle - luchar, combatir, batallar
+wire - alambre, cable
+rural - rural
+obtain - obtener, conseguir, lograr
+negative - negativo, respuesta negativa
+proposal - propuesta, proposición, oferta
+conduct - dirigir, realizar, conducta, comportamiento
+representative - representante, representativo, típico
+frequency - frecuencia
+minor - menor, leve
+extreme - extremo
+creation - creación, obra
+chairman - presidente, presidente del comité
+violence - violencia, agresión
+permanent - permanente, fijo, duradero
+seat - sentar, acomodar
+philosophy - filosofía
+regulation - reglamento, norma, regulación
+reduction - reducción, disminución
+junior - junior, de menor rango, menos experimentado
+whom - a quién, en quien
+presence - presencia, asistencia
+majority - mayoría
+scheme - plan, esquema
+combination - combinación, mezcla
+comfort - comodidad, consuelo, consolar
+appeal - apelación, apelar, atraer
+beat - ritmo, compás
+household - hogar, familia, unidad familiar
+arms - armas
+contemporary - contemporáneo, moderno
+spot - ver, detectar, notar
+reasonable - razonable, sensato
+relief - alivio, consuelo
+permit - permitir, permiso
+proof - prueba, evidencia
+instance - ejemplo, caso
+ideal - ideal
+evil - malvado, maldad, malo
+shape - dar forma, moldear, forma
+concerned - preocupado, inquieto
+mixed - mixto, mezclado
+preparation - preparación, preparativos
+attempt - intento, intentar
+accurate - exacto, preciso, correcto
+raw - crudo, sin cocinar, sin procesar
+establish - establecer, fundar, crear
+extent - grado, extensión, alcance
+aircraft - aeronave, avión, aparato
+conflict - conflicto, choque, disputa
+concern - preocupación, preocupar, afectar
+trouble - causar problemas, molestar, preocupar
+spread - propagación, extensión, difusión
+specialist - especialista, experto, especializado
+investigation - investigación, pesquisa, indagación
+institution - institución, organismo, entidad
+seek - buscar, intentar conseguir, solicitar
+agenda - orden del día, agenda, programa
+psychology - psicología, estudio de la mente
+wildlife - vida silvestre, fauna, vida salvaje
+plain - simple, sencillo, sin adornos
+launch - lanzar, iniciar, lanzamiento, puesta en marcha
+holy - sagrado, santo
+bond - vínculo, lazo
+requirement - requisito, exigencia
+border - limitar, bordear
+debate - debate, discusión
+efficient - eficiente, eficaz
+commitment - compromiso, dedicación
+constant - constante, continuo
+pure - puro, limpio
+hell - infierno, desastre
+assume - suponer, asumir
+confidence - confianza, seguridad
+consistent - constante, coherente
+objective - objetivo, meta
+crew - tripulación, equipo
+genre - género, estilo
+slide - deslizar(se), deslizamiento
+enhance - mejorar, realzar
+contribute - contribuir, aportar
+tank - tanque, depósito
+estimate - estimar, estimación, cálculo
+cancel - cancelar, anular
+delay - retrasar, retraso, demorar
+initiative - iniciativa
+examination - examen, revisión
+modify - modificar, ajustar
+truly - realmente, verdaderamente
+universe - universo
+perspective - perspectiva, punto de vista
+consideration - consideración, reflexión
+broad - amplio, extenso, ancho
+labour - trabajo, mano de obra, labor
+saving - ahorro, ahorros
+vary - variar, cambiar
+contest - concurso, competir, disputar
+sum - suma, total
+significantly - significativamente, notablemente
+temporary - temporal, provisional
+contribution - contribución, aporte
+measurement - medida, medición
+solar - solar
+catch - captura, atrapar
+transition - transición, cambio
+split - dividir, división, separación
+heaven - cielo, paraíso
+pregnant - embarazada, encinta
+spiritual - espiritual, religioso
+hunting - caza, cacería
+shift - cambiar, desplazar, mover
+flexible - flexible, adaptable
+numerous - numeroso, abundante
+relatively - relativamente, comparativamente
+crisis - crisis, situación crítica
+massive - masivo, enorme
+revolution - revolución, levantamiento
+landscape - paisaje, panorama
+rapid - rápido, veloz
+sensitive - sensible, delicado
+calculate - calcular, estimar
+broadcast - emitir, transmisión, difundir
+anniversary - aniversario
+resident - residente, habitante
+plot - tramar, planear, trazar
+regard - considerar, consideración, respeto
+strike - golpear, hacer huelga, huelga
+narrow - estrechar, reducir
+threat - amenaza
+willing - dispuesto, con ganas
+operate - operar, funcionar, manejar
+stable - estable, firme
+severe - grave, severo, intenso
+generate - generar, producir, crear
+capture - capturar, atrapar, captar
+desire - deseo, desear, ansia
+rubber - caucho, goma
+inner - interior, interno
+tone - tono
+alarm - alarmar, preocupar, asustar
+angle - ángulo, punto de vista
+worst - peor, lo peor
+convert - convertir, transformar, cambiar
+principle - principio, norma
+gang - pandilla, banda
+fellow - compañero, colega
+blind - ciego, invidente
+capable - capaz, competente
+victory - victoria, triunfo
+joy - alegría, gozo
+parliament - parlamento
+citizen - ciudadano, habitante
+absolute - absoluto, total
+concentration - concentración, atención
+evaluate - evaluar, valorar
+tropical - tropical
+bet - apostar, apuesta
+existence - existencia
+apparently - aparentemente, al parecer
+surrounding - circundante, alrededor
+popularity - popularidad, fama
+desert - abandonar, desertar
+worse - peor, lo peor
+fundamental - fundamental, básico, esencial
+somewhat - algo, en cierta medida, un poco
+emphasis - énfasis, importancia
+aspect - aspecto, faceta
+crash - choque, estrellarse, accidente
+shadow - sombra
+infection - infección
+expense - gasto, costo
+extend - extender, prolongar, ampliar
+entirely - completamente, totalmente, enteramente
+rescue - rescatar, salvar, rescate
+closely - de cerca, atentamente
+shooting - tiroteo, disparo, rodaje
+elsewhere - en otro lugar, en otra parte
+conservative - conservador, tradicional
+shock - susto, conmoción, sorprender
+demonstrate - demostrar, mostrar, explicar
+rush - apresurarse, prisa, subidón
+whereas - mientras que, en cambio
+acceptable - aceptable, admisible
+satisfied - satisfecho, contento
+sentence - condenar, sentenciar
+wealth - riqueza, fortuna
+venue - lugar, recinto, sede
+vital - vital, esencial, indispensable
+obligation - obligación, deber
+insight - perspectiva, comprensión, visión
+outcome - resultado, desenlace
+armed - armado, provisto de armas
+partly - parcialmente, en parte
+hunt - caza, cacería
+moral - moral, ético, moraleja, enseñanza
+burn - quemadura
+tough - duro, resistente, difícil
+incident - incidente,suceso,acontecimiento
+decrease - disminuir,reducir,bajar
+minority - minoría,grupo minoritario
+defence - defensa,protección
+wise - sabio,sensato,prudente
+vitamin - vitamina
+widely - ampliamente,extensamente
+emotional - emocional,sentimental
+fault - culpa,falla,falta
+silk - seda
+hurt - dolor,herida
+slip - resbalar,deslizar,poner a escondidas
+witness - testigo,presenciar
+assess - evaluar,valorar,calcular
+loose - flojo,suelto,holgado
+increasingly - cada vez más, progresivamente
+routine - de rutina, rutinario
+basically - básicamente, esencialmente
+pace - ritmo, paso, velocidad
+wage - salario, sueldo, paga
+observation - observación, comentario
+opposition - oposición, resistencia, rechazo
+recall - recordar, evocar, rememorar
+rapidly - rápidamente, velozmente
+vast - vasto, enorme, inmenso, extenso
+outline - esquema, bosquejo, resumen
+wrap - envolver, cubrir
+licence - licencia, permiso, carné
+discipline - disciplina, autocontrol
+commonly - comúnmente, habitualmente, frecuentemente
+inform - informar, avisar, comunicar
+cry - grito, llanto
+largely - en gran parte, mayormente, principalmente
+stretch - estirar, extender, tramo
+furthermore - además, asimismo
+decline - rechazar, disminuir, decaer
+adopt - adoptar, acoger, tomar
+outer - exterior, externo
+crop - cultivo, cosecha
+reputation - reputación, fama
+curve - curva, curvar, doblar
+passage - pasaje, pasillo, tramo
+logical - lógico, razonable
+criticism - crítica, críticas
+initially - inicialmente, al principio, primero
+pointed - afilado,puntiagudo
+mistake - confundir,equivocar(se)
+mineral - mineral,sustancia mineral
+fortune - fortuna,suerte,riqueza
+exploration - exploración,investigación
+tune - melodía,canción
+slave - esclavo,esclava
+ethical - ético,moral
+struggle - luchar,esforzarse,batallar
+ultimately - finalmente,al final,en última instancia
+artificial - artificial,falso
+constantly - constantemente,continuamente
+resolve - resolver,decidir
+bunch - racimo,manojo,grupo
+lung - pulmón,pulmones
+tale - cuento, historia
+opposed - en contra, opuesto
+cure - curar, cura, remedio, tratamiento
+harm - dañar, daño, perjudicar
+engage - participar, involucrarse, comprometerse
+suspect - sospechar, sospechoso
+crucial - crucial, decisivo, fundamental
+pitch - lanzar, tono, altura
+offensive - ofensivo, insultante
+dozen - docena
+occasionally - ocasionalmente, de vez en cuando, a veces
+apparent - aparente, evidente
+recover - recuperarse, recuperar, restablecerse
+fold - pliegue, doblar
+approve - aprobar, aceptar
+desperate - desesperado, desesperada
+participant - participante
+drag - arrastrar, tirar
+rely - confiar, depender
+silence - silencio
+organ - órgano
+satisfy - satisfacer, complacer
+shelter - refugio, abrigo, proteger
+preserve - preservar, conservar
+praise - elogio, alabar
+realistic - realista
+float - flotar
+acquire - adquirir, obtener
+retain - retener, conservar
+tunnel - túnel
+distribute - repartir, distribuir
+dramatic - dramático, emocionante
+nevertheless - sin embargo, no obstante, aun así
+flame - llama
+elderly - mayor, anciano
+extraordinary - extraordinario, excepcional
+illustration - ilustración, imagen, ejemplo
+construct - construir, crear
+detect - detectar, descubrir, notar
+complicated - complicado, complejo, difícil
+collapse - colapsar, derrumbarse, colapso, derrumbe
+barrier - barrera, obstáculo
+arise - surgir, aparecer
+reveal - revelar, mostrar
+strict - estricto, severo, riguroso
+enquiry - consulta,pregunta
+intense - intenso,fuerte
+steady - estable,constante
+blame - culpar,culpa,echar la culpa
+decent - decente,aceptable
+anger - ira,enojo,rabia
+rid - quitar,deshacerse,liberar
+alter - alterar,cambiar,modificar
+reward - recompensa,premio,premiar
+artistic - artístico,creativo
+slight - ligero,leve,pequeño
+deeply - profundamente,intensamente
+pursue - perseguir,seguir,buscar
+grab - agarrar,coger,tomar
+observe - observar,notar,vigilar
+bacteria - bacteria, bacterias
+transform - transformar, convertir
+bullet - bala, proyectil
+encounter - encontrar, encontrarse con, toparse con, encuentro
+notion - idea, noción, concepto
+defend - defender, proteger
+aggressive - agresivo, agresiva
+dig - cavar, excavar
+deny - negar, rechazar
+folding - plegable
+prospect - perspectiva, posibilidad, expectativa
+cite - citar, mencionar
+imagination - imaginación, fantasía
+shade - sombra
+rhythm - ritmo
+unexpected - inesperado, imprevisto
+characteristic - característica, característico, rasgo
+defeat - derrotar, derrota, vencer
+shame - vergüenza, deshonra
+wherever - dondequiera que, donde sea
+surround - rodear
+divide - división, brecha
+deserve - merecer
+nerve - nervio, valor, coraje
+acknowledge - reconocer, admitir
+impressed - impresionado, impresionada
+slope - pendiente, ladera, inclinación
+lean - inclinarse, apoyarse, inclinar
+excuse - excusa, disculpa, perdonar
+courage - coraje, valentía, valor
+settle - calmar, resolver, decidir
+propose - proponer, sugerir
+criterion - criterio, norma
+phenomenon - fenómeno
+conscious - consciente, despierto
+remark - comentario, comentar, notar
+convinced - convencido, seguro
+gradually - gradualmente, poco a poco
+afterwards - después, posteriormente
+opponent - oponente, rival
+wound - herida, herir, lastimar
+elect - elegir, votar
+sticky - pegajoso, adhesivo
+delight - deleitar, deleite, encantar
+declare - declarar, anunciar
+affair - asunto,aventura,romance
+heel - talón,tacón
+justify - justificar
+possess - poseer,tener
+hollow - hueco,vacío
+harmful - dañino,nocivo,perjudicial
+mysterious - misterioso,enigmático
+pose - colocar,plantear,posar
+nightmare - pesadilla,calvario
+impose - imponer
+favour - favorecer,preferir
+urge - instar,animar
+creature - criatura,ser
+sympathy - compasión,empatía
+resist - resistir,resistirse
+bent - torcido, doblado, curvado
+interpret - interpretar, explicar
+bitter - amargo, amargado
+honour - honor, honra, honrar
+illustrate - ilustrar, ejemplificar, mostrar
+shallow - poco profundo, superficial
+pile - montón, pila, amontonar
+humour - sentido del humor, humor
+offence - ofensa, agravio, delito
+decoration - decoración, adorno
+adapt - adaptar, ajustarse, acomodar
+neat - ordenado, limpio, genial
+imply - sugerir, implicar
+critic - crítico, reseñador
+enthusiasm - entusiasmo, ilusión
+confusing - confuso, poco claro
+weakness - debilidad, punto débil
+scream - gritar, chillar, grito
+emerge - surgir, aparecer, emerger
+pupil - alumno, pupila
+expectation - expectativa, esperanza
+interrupt - interrumpir
+shocked - sorprendido, conmocionado, impactado
+delighted - encantado, muy contento
+judgement - juicio, criterio, decisión
+regret - arrepentirse, lamentar, arrepentimiento
+oppose - oponerse, estar en contra
+lively - animado, vivaz, vivo
+sweep - barrer, limpiar
+expose - exponer, revelar, descubrir
+inspire - inspirar, motivar, estimular
+stiff - rígido, tieso, duro
+accompany - acompañar, ir con
+hesitate - dudar, vacilar, titubear
+rub - frotar, restregar
+emphasize - enfatizar, subrayar, recalcar
+steep - empinado, escarpado, pronunciado
+forgive - perdonar, disculpar
+depressed - deprimido, triste, abatido
+wealthy - rico, adinerado, acomodado
+govern - gobernar, regir, dirigir
+feather - pluma, penacho
+owe - deber, adeudar
+melt - derretir, fundir
+curved - curvado, curvo, arqueado
+swear - jurar, maldecir
+threaten - amenazar
+enthusiastic - entusiasmado, entusiasta
+anxious - ansioso, preocupado
+insist - insistir, empeñarse
+deliberately - deliberadamente, intencionalmente
+obey - obedecer, acatar
+multiply - multiplicar, aumentar
+humorous - humorístico, gracioso
+dominate - dominar, controlar
+abandon - abandonar, dejar
+psychologist - psicólogo, psicóloga
+beg - rogar, suplicar
+sincere - sincero, sincera
+dismiss - despedir, descartar
+deliberate - deliberado,intencional,premeditado
+impress - impresionar,deslumbrar
+circumstance - circunstancia,situación,condición
+whisper - susurrar,susurro
+unconscious - inconsciente
+ashamed - avergonzado,apenado
+stare - mirar fijamente,quedarse mirando
+upwards - hacia arriba
+depressing - deprimente,desalentador
+offend - ofender,molestar
+criticize - criticar
+accuse - acusar
+dishonest - deshonesto,poco honesto
+impatient - impaciente
+downwards - hacia abajo
+bear - soportar,tolerar
+close - cierre,final,término
+long-term - a largo plazo,duradero,prolongado
+pension - pensión,jubilación
+plus - más,además,extra,acompañante
+tear - rasgar, desgarrar, desgarro, rotura
+tear - lágrima
+wind - serpentea,enreda,rodear
+can - lata,poder
+one - uno,una
+do - hacer,realizar
+like - gustar,como,parecer
+last - último,pasado,final
+long - largo,extenso,prolongado
+live - vivir, en vivo, en directo
+second - segundo
+light - ligero, luz
+close - cerca, cerrar
+bank - banco
+kind - amable, tipo
+match - partido, combinar, coincidir
+minute - mínimo, minuto
+lie - mentira, mentir
+o'clock - en punto
+info - info, información
+terms - términos, condiciones
+forum - foro
+index - índice
+rating - calificación, valoración
+password - contraseña, clave
+audio - audio, sonido
+making - creación, realización
+id - ello
+format - formato
+electronics - electrónica, aparatos electrónicos
+database - base de datos
+federal - federal
+mortgage - hipoteca
+corporation - corporación, empresa
+teens - adolescencia
+bid - oferta, pujar
+logo - logotipo, logo
+registration - inscripción, registro
+mode - modo
+super - súper, excelente
+foundation - cimentación,base,fundamento,fundación
+prior - previo,anterior
+navigation - navegación,orientación
+kit - kit,botiquín,equipo,conjunto
+retail - venta al por menor,comercio minorista,retail
+input - entrada,aporte,entrada de datos
+valid - válido,válida,aceptable
+testing - pruebas,test,ensayo
+abstract - abstracto,teórico
+output - producción,salida,resultados
+resolution - resolución,decisión,determinación
+assistance - asistencia,ayuda,auxilio
+graphics - gráficos,imágenes,ilustraciones
+protein - proteína,proteínas
+transportation - transporte,transportación,movilidad
+membership - membresía, afiliación
+moving - conmovedor, emotivo
+programming - programación, codificación
+evaluation - evaluación, valoración
+monthly - mensual
+basket - cesta, canasta
+weekly - semanal
+installation - instalación, montaje
+auction - subasta, remate
+random - aleatorio, al azar
+certificate - certificado, diploma
+motion - movimiento, moción
+trading - comercio, negociación
+coverage - cobertura, alcance
+naked - desnudo, sin ropa
+publishing - editorial,publicación,edición
+palm - palma,palma de la mano
+manufacturing - fabricación,manufactura
+fantasy - fantasía,ficción fantástica
+bug - insecto,error,fallo,bicho
+rose - rosa
+joint - conjunto,común,articulación
+reporting - reportaje,informe,periodismo
+nursing - enfermería,cuidado de pacientes
+recovery - recuperación
+comprehensive - completo,exhaustivo,amplio
+universal - universal,general
+counter - mostrador,contador,contrarrestar
+automatically - automáticamente
+workshop - taller,curso práctico
+extension - extensión, prórroga, ampliación
+golden - dorado, de oro, valioso
+lighting - iluminación, alumbrado
+gene - gen
+icon - icono, símbolo, figura emblemática
+delete - eliminar, borrar, suprimir
+aids - ayudas, recursos, apoyos
+graphic - gráfico, explícito
+tag - etiqueta, marcar
+framework - marco, estructura, marco de trabajo
+disk - disco, disco duro
+revenue - ingresos, recaudación
+gaming - juego, videojuegos, entretenimiento de videojuegos
+clip - clip, pinza, sujetapapeles
+partnership - colaboración, asociación, sociedad
+editorial - editorial, de opinión
+economics - economía
+acid - ácido
+failed - fallido, fracasado
+ultimate - definitivo, último
+forecast - pronóstico, previsión, pronosticar
+accuracy - precisión, exactitud
+dynamic - dinámico, activo
+gender - género, identidad de género
+agriculture - agricultura
+infrastructure - infraestructura
+nutrition - nutrición
+instant - instantáneo, inmediato
+automatic - automático
+healthcare - atención médica, asistencia sanitaria
+participation - participación
+convention - convención,congreso
+principal - principal, director, directora
+cruise - crucero, navegar
+dealer - vendedor,concesionario,traficante
+nearby - cercano, próximo, cerca
+exposure - exposición
+signature - firma
+circuit - circuito
+hip - cadera
+promotion - promoción,ascenso
+dot - punto
+hidden - oculto,escondido
+revision - revisión
+conservation - conservación
+evolution - evolución, desarrollo
+operator - operador, empresa operadora
+usage - uso, utilización
+ink - tinta
+lane - carril, vía
+sporting - deportivo, caballeroso
+organic - orgánico, natural
+equivalent - equivalente, similar
+curriculum - currículo, plan de estudios
+investor - inversor, inversionista
+elementary - elemental, básico
+exit - salida, salir
+highway - autopista, carretera
+booking - reserva
+portion - porción, parte
+notebook - cuaderno,libreta
+disabled - discapacitado,inhabilitado,desactivado
+retirement - jubilación,retiro
+visa - visado,visa
+lens - lente,objetivo
+democratic - democrático
+bound - atado,ligado,obligado
+recognition - reconocimiento,identificación
+territory - territorio,zona
+disability - discapacidad
+extensive - extenso,amplio
+affordable - asequible,barato
+outstanding - sobresaliente,destacado,excelente
+tournament - torneo
+terminal - terminal
+empire - imperio
+newly - recién, recientemente
+expansion - expansión, crecimiento
+downtown - centro (de la ciudad), centro urbano
+implement - implementar, poner en práctica
+sufficient - suficiente
+awareness - conciencia, conocimiento
+governor - gobernador
+democracy - democracia
+insert - insertar, introducir
+biological - biológico
+romance - romance, historia de amor
+bargain - ganga, oferta, buen precio
+satisfaction - satisfacción
+intellectual - intelectual
+carbon - carbono
+interaction - interacción
+dependent - dependiente
+mechanical - mecánico
+applicant - solicitante, candidato
+diversity - diversidad
+deposit - depósito, depositar
+seminar - seminario
+specify - especificar, indicar
+concrete - concreto, hormigón
+completion - finalización, terminación
+voting - votación, voto
+consumption - consumo
+consultant - consultor, consultora
+ownership - propiedad, posesión
+sustainable - sostenible, sustentable
+innovation - innovación, novedad
+parallel - paralelo
+bold - audaz, valiente, atrevido
+opera - ópera
+asset - activo, bien, ventaja
+exception - excepción
+duration - duración
+fabric - tela, tejido, estructura
+primarily - principalmente, sobre todo
+recruitment - reclutamiento, contratación
+cute - lindo, adorable, mono
+expertise - experiencia, pericia, conocimientos
+mechanism - mecanismo, sistema, proceso
+welfare - bienestar, asistencia, protección
+peer - compañero,igual,colega
+innovative - innovador,novedoso,creativo
+legend - leyenda,figura legendaria,mito
+monster - monstruo,criatura,bestia
+formation - formación,estructura,disposición
+rail - riel,barandilla,pasamanos
+determination - determinación,perseverancia,decisión
+animation - animación,dibujo animado,película animada
+rob - robar,atracar
+ongoing - en curso,continuo,en marcha
+era - era,época,periodo
+analyst - analista,experto
+attachment - archivo adjunto,adjunto,apego
+comic - cómico,cómico (adj),cómic,historieta
+jet - jet,avión a reacción
+crack - grieta,fisura,agrietar,romper
+craft - artesanía,oficio,elaborar,crear con habilidad
+terrorism - terrorismo
+ethnic - étnico
+vertical - vertical
+interpretation - interpretación
+deck - cubierta,terraza,plataforma
+temple - templo,sien
+genetic - genético
+immigration - inmigración
+inquiry - consulta,pregunta,investigación
+exhibit - exposición,exhibir,mostrar
+visible - visible
+receiver - receptor,destinatario
+progressive - progresista,progresivo
+championship - campeonato
+depression - depresión
+tissue - pañuelo de papel,tisú
+fraud - fraude,estafa
+workplace - lugar de trabajo
+clinic - clínica
+packet - paquete,sobre
+placement - colocación,asignación,ubicación
+subsequent - posterior,subsecuente
+mayor - alcalde
+adequate - adecuado,suficiente
+hence - por lo tanto,por tanto
+occupation - ocupación,profesión
+radiation - radiación
+overseas - en el extranjero, ultramar, al extranjero
+globe - globo, planeta
+medication - medicamento, medicación
+pride - orgullo, satisfacción
+independence - independencia
+survival - supervivencia, subsistencia
+screening - cribado, revisión, control
+lifetime - vida, vida útil, duración
+puzzle - rompecabezas, acertijo
+penalty - multa, penalización, sanción
+casual - informal, relajado
+divorce - divorcio, divorciarse
+boost - impulso, aumento, potenciar
+scholarship - beca
+pension - pensión, jubilación
+diverse - diverso, variado
+genuine - genuino, auténtico, sincero, verdadero
+overnight - durante la noche, de la noche a la mañana, nocturno
+exceed - exceder, sobrepasar, superar
+probability - probabilidad, posibilidad
+literary - literario, de literatura
+pill - pastilla, píldora, tableta, cápsula
+theft - robo, hurto
+seeker - buscador, solicitante, persona que busca
+wisdom - sabiduría, sensatez, juicio
+deadline - fecha límite, plazo, fecha tope
+shore - orilla, costa, ribera
+destruction - destrucción, devastación
+disorder - trastorno, desorden, afección
+conventional - convencional, tradicional, habitual
+habitat - hábitat, entorno natural
+punk - punk, punkero, estilo punk
+besides - además, aparte
+collector - coleccionista
+convenience - comodidad, conveniencia
+terror - terror, pavor
+clerk - empleado, dependiente
+orchestra - orquesta
+moreover - además, es más
+lottery - lotería, sorteo
+aside - a un lado, aparte
+trace - rastro, rastrear, vestigio
+voluntary - voluntario, voluntaria
+consult - consultar
+greatly - en gran medida, mucho
+arrow - flecha
+weird - raro, extraño
+oxygen - oxígeno
+stroke - golpe, accidente cerebrovascular
+headquarters - sede, cuartel general
+hook - gancho, anzuelo, enganchar
+proceed - proceder, continuar
+timing - sincronización, momento
+donation - donación, aporte
+workforce - plantilla, fuerza de trabajo, mano de obra
+founder - fundador, fundadora, creador
+steam - vapor
+restore - restaurar, recuperar, reparar
+variation - variación, cambio, diferencia
+chase - persecución, perseguir, caza
+fame - fama, renombre
+extract - extraer, sacar, extracto
+eliminate - eliminar, erradicar
+preference - preferencia, gusto
+shaped - formado, con forma
+instantly - instantáneamente, inmediatamente, al instante
+artwork - obra de arte, obra
+terrorist - terrorista
+suffering - sufrimiento, dolor
+neutral - neutral, imparcial
+rat - rata
+spectacular - espectacular, impresionante
+jury - jurado
+potentially - potencialmente, posiblemente
+considerable - considerable, importante
+alien - extranjero, alienígena
+thesis - tesis
+frequent - frecuente
+distinct - distinto, diferente, claro
+hopefully - ojalá, con suerte
+differ - diferir, ser diferente
+candle - vela
+formerly - anteriormente, antes, antiguamente
+comparative - comparativo, relativo
+strictly - estrictamente, rigurosamente
+psychological - psicológico
+elegant - elegante
+margin - margen, borde, diferencia
+fake - falso, falsificado, imitación
+commander - comandante, jefe, capitán
+interval - intervalo, lapso, espacio
+spare - extra, de repuesto, ahorrar
+proportion - proporción, porcentaje
+significance - importancia, significado
+scenario - escenario, posibilidad
+exotic - exótico, extraño
+mate - compañero, amigo, aparearse
+grocery - tienda de comestibles, supermercado
+emission - emisión, salida
+balanced - equilibrado, balanceado
+exclude - excluir, dejar fuera
+anxiety - ansiedad, preocupación
+prompt - animar, inducir, impulsar, recordar
+precious - precioso, valioso
+annually - anualmente, cada año
+essentially - esencialmente, en esencia, fundamentalmente
+isolated - aislado, separado
+compound - compuesto, mezcla
+technological - tecnológico, técnico
+demonstration - manifestación, protesta
+addiction - adicción, dependencia
+identical - idéntico, igual
+observer - observador, espectador
+somehow - de alguna manera, de algún modo
+adjust - ajustar, adaptar, regular
+sophisticated - sofisticado, avanzado, refinado
+darkness - oscuridad, tinieblas
+manufacture - fabricar, manufacturar, producir
+challenging - desafiante, difícil, retador
+landing - aterrizaje, llegada, rellano
+composer - compositor
+bias - sesgo, prejuicio
+dairy - lácteo, productos lácteos
+tap - grifo, llave, tocar
+additionally - además, adicionalmente
+martial - marcial, militar
+wheat - trigo
+unity - unidad
+parade - desfile
+trigger - disparador, desencadenante, provocar, desencadenar
+fever - fiebre
+inflation - inflación
+reasonably - razonablemente
+treasure - tesoro
+limitation - limitación, límite, restricción
+curious - curioso, intrigado
+stunning - impresionante, deslumbrante, precioso
+ton - tonelada, ton
+immune - inmune, protegido
+incorrect - incorrecto, equivocado, erróneo
+perception - percepción, visión, idea
+canal - canal, acequia, conducto
+dive - zambullida, inmersión, bucear, zambullirse
+assumption - suposición, presunción
+incentive - incentivo, estímulo, motivación
+assure - asegurar, garantizar
+brick - ladrillo, bloque
+shortly - pronto, en breve, dentro de poco
+cabin - cabaña, cabina, choza
+journalism - periodismo
+interact - interactuar, relacionarse, comunicarse
+gorgeous - hermoso, precioso, magnífico
+tribe - tribu, clan
+skilled - habilidoso, competente, experto
+confusion - confusión, desconcierto
+medal - medalla
+harbour - puerto, bahía
+bat - murciélago, bate
+precise - preciso, exacto
+cave - cueva, caverna
+creativity - creatividad, ingenio
+overcome - superar, vencer
+inspector - inspector, inspectora
+trap - trampa, emboscada
+fool - tonto, necio
+racial - racial, de raza
+integrate - integrar, incorporar, fusionar
+jail - cárcel, prisión
+scratch - rasguño, arañazo, rascar
+rocket - cohete, cohete espacial
+nasty - desagradable, repugnante
+invasion - invasión
+strengthen - fortalecer, reforzar
+motivation - motivación, estímulo
+consistently - constantemente, de forma constante
+subsequently - posteriormente, luego
+thumb - pulgar
+restriction - restricción, límite
+incorporate - incorporar, incluir
+dominant - dominante, principal
+sponsorship - patrocinio, auspicio
+fraction - fracción, parte
+uncertainty - incertidumbre, duda
+marker - rotulador, marcador, plumón
+beneficial - beneficioso, útil, provechoso
+fabulous - fabuloso, estupendo, increíble
+literally - literalmente, en sentido literal
+spice - especia, condimento
+tension - tensión, estrés
+envelope - sobre
+remarkable - notable, extraordinario, sorprendente
+assign - asignar, encargar
+accommodate - alojar, acomodar, satisfacer
+lyric - letra (de canción), letra
+dump - tirar, abandonar, verter
+warming - calentamiento, calentado
+entrepreneur - emprendedor, empresario
+excessive - excesivo, desmesurado
+consequently - en consecuencia, por consiguiente
+freely - libremente, sin restricciones
+briefly - brevemente, en breve
+genius - genio, prodigio
+barely - apenas, casi no
+balloon - globo
+urgent - urgente, apremiante
+indication - indicación, señal
+roughly - aproximadamente, más o menos
+accurately - con precisión, exactamente
+thoroughly - a fondo, minuciosamente
+questionnaire - cuestionario, formulario
+dare - atreverse, desafiar
+conspiracy - conspiración,complot
+evident - evidente,claro
+tackle - placaje,entrada,abordar,afrontar
+panic - pánico
+basement - sótano,semisótano
+efficiently - eficientemente,de manera eficiente
+textbook - libro de texto,manual
+entertaining - entretenido,divertido
+hypothesis - hipótesis,suposición
+precisely - precisamente,exactamente
+widespread - generalizado,extendido
+homeless - sin hogar,desamparado
+publicity - publicidad,exposición
+marathon - maratón,carrera de larga distancia
+badge - insignia,placa,distintivo
+wrist - muñeca
+civilization - civilización
+helmet - casco
+tsunami - tsunami, maremoto
+scholar - erudito, académico, estudioso
+accomplish - lograr, conseguir, cumplir
+myth - mito, leyenda
+gig - actuación, concierto, trabajo
+accent - acento
+fare - tarifa, pasaje
+herb - hierba, planta aromática
+cliff - acantilado, risco
+ballet - ballet, danza clásica
+distant - distante, lejano
+worm - gusano, lombriz
+deadly - letal,mortal,peligroso
+necessity - necesidad,indispensable
+obesity - obesidad,exceso de peso
+survivor - superviviente,sobreviviente
+undertake - emprender,asumir,encargarse de
+tear - lágrima,rasgar,romper
+tragedy - tragedia,desastre
+lately - últimamente,recientemente
+likewise - igualmente,del mismo modo,también
+charming - encantador,agradable,atractivo
+restrict - restringir,limitar
+beside - al lado de,junto a,cerca de
+ladder - escalera,escalera de mano
+dramatically - dramáticamente,de forma notable
+negotiation - negociación,trato
+controversial - controvertido, polémico
+blanket - manta, cobija
+pursuit - persecución, búsqueda, intento
+greenhouse - invernadero
+colony - colonia, asentamiento
+temporarily - temporalmente, por poco tiempo
+transmit - transmitir, enviar, mandar
+hunger - hambre
+surgeon - cirujano
+magnificent - magnífico, magnífica, espléndido
+norm - norma, estándar, norma social
+fossil - fósil
+therapist - terapeuta, psicoterapeuta
+promising - prometedor, prometedora
+thorough - minucioso, exhaustivo, completo
+cope - sobrellevar, afrontar, lidiar
+controversy - controversia, polémica, debate
+choir - coro, agrupación coral
+spokesman - portavoz, representante
+sufficiently - suficientemente, bastante
+racism - racismo
+modest - modesto, humilde
+clarify - aclarar, clarificar, explicar
+activate - activar, poner en funcionamiento
+depart - partir, salir, irse
+considerably - considerablemente, mucho, notablemente
+useless - inútil, sin utilidad
+enjoyable - agradable, entretenido, placentero
+negotiate - negociar, pactar, tratar
+exploit - explotar, aprovechar
+permanently - permanentemente, para siempre
+distinguish - distinguir, diferenciar
+patience - paciencia
+sometime - en algún momento, alguna vez
+alongside - junto a, al lado de, junto con
+probable - probable, verosímil
+appropriately - apropiadamente, adecuadamente
+withdraw - retirar, sacar, retirarse
+pause - pausa, descanso
+globalization - globalización
+corridor - pasillo, corredor
+rebuild - reconstruir, volver a construir
+memorable - memorable, inolvidable
+monument - monumento, memorial
+loyal - leal, fiel
+spite - rencor, despecho
+guideline - directriz, pauta, guía
+tendency - tendencia, inclinación
+embrace - aceptar, abrazar
+purely - puramente, únicamente
+skull - cráneo, calavera
+adequately - adecuadamente, suficientemente
+fragment - fragmento, trozo
+recruit - reclutar, contratar, recluta
+ambulance - ambulancia
+scandal - escándalo, polémica
+rival - rival, competidor
+accountant - contable, contador
+offender - delincuente, infractor
+refugee - refugiado, persona refugiada
+mechanic - mecánico, técnico
+firmly - firmemente, con firmeza
+outfit - conjunto, atuendo, ropa
+altogether - por completo, totalmente, en total
+equip - equipar, proveer, dotar
+compulsory - obligatorio, forzoso
+severely - gravemente, severamente
+whoever - quienquiera que, quien sea, cualquiera que
+regulate - regular, controlar, reglamentar
+shortage - escasez, falta, carencia
+spill - derramar, volcar, verter
+goodness - bondad, bien, ¡santo cielo!
+bombing - bombardeo, ataque con bombas
+inevitable - inevitable, ineludible
+swallow - tragar, deglutir
+cue - señal, indicio
+drought - sequía, periodo seco
+heal - curar, sanar
+passionate - apasionado, entusiasta
+economist - economista
+litter - basura, desechos
+viewpoint - punto de vista, perspectiva
+cheer - vítores, animar
+extensively - ampliamente, extensamente
+ridiculous - ridículo, absurdo
+elbow - codo
+specialize - especializarse, especializar
+stimulate - estimular, activar
+hilarious - hilarante, muy divertido
+unfortunate - desafortunado, desgraciado
+defender - defensor, protector
+racist - racista
+convey - comunicar, transmitir, expresar
+fond - apegado, cariñoso
+prohibit - prohibir, impedir
+suspend - suspender, colgar, detener temporalmente
+illusion - ilusión, engaño
+tragic - trágico, lamentable
+stance - postura, posición, actitud
+derive - derivar, provenir, obtener
+dull - aburrido, sin brillo, sin filo
+critically - críticamente, de forma crítica
+fortunate - afortunado, con suerte
+unacceptable - inaceptable, intolerable
+honesty - honestidad, sinceridad, integridad
+suburb - suburbio, las afueras, barrio residencial
+relieve - aliviar, mitigar
+evolve - evolucionar, desarrollarse
+scare - susto, asustar, miedo
+historian - historiador, historiadora
+comprise - constar de, componerse de, incluir
+referee - árbitro, referí
+broadly - en general, ampliamente
+speculation - especulación, conjetura, suposición
+shocking - impactante, sorprendente
+anticipate - anticipar, prever, esperar
+unite - unir, unir(se), juntar
+ruin - arruinar, ruina
+openly - abiertamente, públicamente
+convincing - convincente, persuasivo
+optimistic - optimista
+certainty - certeza, seguridad
+cheek - mejilla, nalga
+predictable - predecible, previsible
+pity - lástima, pena, compasión
+accidentally - accidentalmente, por accidente, sin querer
+steadily - constantemente, de forma constante
+undergo - sufrir, experimentar, someterse a
+troop - tropa, grupo
+inevitably - inevitablemente, forzosamente
+nowadays - hoy en día, actualmente
+perceive - percibir, notar
+disappointment - decepción, desilusión
+robbery - robo, atraco
+amusing - divertido, entretenido
+risky - arriesgado,peligroso
+desperately - desesperadamente,urgentemente
+reinforce - reforzar,fortalecer
+emotionally - emocionalmente
+absorb - absorber,asimilar
+occupy - ocupar,tomar
+chop - cortar,picar,trocear
+compose - componer,crear,redactar
+miner - minero
+spectator - espectador,observador
+obstacle - obstáculo,impedimento,barrera
+gesture - gesto,movimiento
+litre - litro
+fundamentally - fundamentalmente,básicamente
+metaphor - metáfora,figura metafórica
+furious - furioso, enfadado, rabioso
+sympathetic - comprensivo, compasivo
+isolate - aislar, separar
+remarkably - notablemente, sorprendentemente
+stall - puesto, estancamiento
+miserable - miserable, muy infeliz
+trillion - billón, un billón
+apology - disculpa, excusa
+awkward - incómodo, embarazoso, torpe
+wander - vagar, deambular, pasear
+relieved - aliviado, aliviada
+ancestor - antepasado, ancestro
+mosque - mezquita
+terribly - terriblemente, muy
+implication - implicación, consecuencia
+sibling - hermano, hermana
+genuinely - sinceramente, realmente
+flavour - sabor, gusto
+motivate - motivar, estimular
+coincidence - coincidencia
+confess - confesar, admitir
+fulfil - cumplir, realizar
+disagreement - desacuerdo, discrepancia
+firefighter - bombero, bombera
+slogan - eslogan, lema
+classify - clasificar
+leaflet - folleto, panfleto
+trait - rasgo, característica
+spokesperson - portavoz
+resign - renunciar, dimitir
+recession - recesión, crisis económica
+astonishing - asombroso, sorprendente
+devote - dedicar, consagrar
+discourage - desanimar, desalentar
+colourful - colorido, llamativo, vivo
+novelist - novelista, escritor de novelas
+inherit - heredar, recibir (por herencia)
+spoil - estropear, arruinar, malcriar
+invade - invadir, entrar (por la fuerza)
+ethic - ética, principios morales
+spokeswoman - portavoz (femenino), vocera
+broadcaster - emisora, radiodifusora, cadena
+disturb - molestar, perturbar, interrumpir
+forbid - prohibir, vetar, impedir
+reckon - pensar, creer, suponer
+infer - inferir, deducir
+unfold - desplegar, abrir, desarrollarse
+speculate - especular, suponer, conjeturar
+tonne - tonelada
+distract - distraer, desviar la atención
+disappoint - decepcionar, defraudar
+precede - preceder, ir antes
+settler - colono, poblador
+starve - morir de hambre, pasar hambre
+firework - fuego artificial, fuegos artificiales
+erupt - entrar en erupción, estallar
+inhabitant - habitante, residente
+protester - manifestante, protestante
+terrify - aterrorizar, asustar mucho
+full-time - a tiempo completo, jornada completa
+make-up - maquillaje, cosméticos
+part-time - a tiempo parcial, parcial
+short-term - a corto plazo, de corta duración
+so-called - llamado, supuesto
+rock - roca, piedra, mecer, balancear
+lead - liderazgo, delantera, dirigir, guiar
+ring - anillo, sortija, sonar, timbrar
+rest - descanso, reposo, descansar
+race - carrera, competición, competir, correr
+wind - viento, enrollar, enroscar
+bear - oso, soportar, aguantar
+mine - mina, mío, mía
+refuse - negarse, rechazar, rehusar
+copyright - derechos de autor, copyright
+shipping - envío, transporte, envío de mercancías
+directory - directorio,carpeta,fichero
+listing - lista,anuncio,listado
+thread - hilo,conversación,tema
+archive - archivo,archivo histórico
+log - registro, registrar, anotar
+auto - auto,coche,automático
+newsletter - boletín,boletín informativo
+domain - dominio,área,campo
+license - licenciar,autorizar,permitir
+hardware - hardware,componentes,material
+kingdom - reino
+storage - almacenamiento,espacio de almacenamiento
+availability - disponibilidad
+bay - bahía,ensenada
+casino - casino
+mature - maduro, madurar
+rental - alquiler, renta
+browser - navegador
+interface - interfaz
+enterprise - empresa, proyecto
+processing - procesamiento, tramitación
+republic - república
+filter - filtro, filtrar
+default - predeterminado, por defecto
+faculty - profesorado, facultad
+maintenance - mantenimiento
+desktop - escritorio, pantalla principal
+implementation - implementación, ejecución
+respective - respectivo, respectiva
+suite - suite, conjunto
+skip - saltar, omitir, faltar
+gear - engranaje, equipo, marcha
+documentation - documentación, instrucciones
+clinical - clínico, médico
+commerce - comercio, negocio
+amateur - aficionado, amateur
+oral - oral, hablado
+functional - funcional, operativo
+patch - parche, remiendo, mancha
+saint - santo, santa
+premium - recargo, prima, premium
+attorney - abogado, letrado
+upgrade - mejorar, actualizar, actualización
+administrative - administrativo, de administración
+integrated - integrado, unificado
+configuration - configuración, disposición
+merchant - comerciante, mercader, vendedor
+compliance - cumplimiento, conformidad
+marine - marino, marítimo
+acceptance - aceptación, aprobación
+abuse - abuso, maltrato
+interactive - interactivo, participativo
+offering - oferta, ofrenda, ofrecimiento
+variable - variable, cambiante
+applicable - aplicable, pertinente
+laser - láser, rayo láser
+dedicated - dedicado, comprometido
+assembly - asamblea, montaje, reunión
+personnel - personal, plantilla
+anonymous - anónimo, sin nombre
+alert - alerta, avisar, alertar, atento
+integration - integración, incorporación
+vice - vicio, defecto
+ray - rayo
+eligible - elegible, apto
+handling - manejo, trato
+residential - residencial
+protocol - protocolo, norma
+query - consulta, pregunta
+replacement - reemplazo, sustituto
+strategic - estratégico
+spam - spam, correo no deseado
+ministry - ministerio
+legislation - legislación, leyes
+administrator - administrador, gestor
+dual - dual, doble
+crystal - cristal, cristalino
+academy - academia, escuela
+portfolio - portafolio, carpeta
+exclusive - exclusivo, reservado
+toll - peaje, tarifa
+prevention - prevención, evitación
+utility - utilidad, servicios públicos
+amendment - enmienda, modificación, reforma
+standing - de pie, en pie
+bonus - bono, extra, premio
+subscription - suscripción, abono
+gambling - apuestas, juego, juego de azar
+provision - provisión, provisiones, suministro
+removal - remoción, eliminación, retirada
+trademark - marca registrada,marca,distintivo
+interior - interior,parte interior
+optical - óptico,visual
+conversion - conversión,cambio,transformación
+serial - serial,en serie
+broadband - banda ancha,internet de alta velocidad
+ratio - proporción,relación
+bass - bajo,sonido grave,róbalo
+prescription - receta médica,prescripción
+marketplace - mercado,mercado en línea
+remains - restos,vestigios
+generic - genérico,común,no específico
+peak - pico,cima,punto máximo
+transit - tránsito,transporte público
+angel - ángel,persona bondadosa
+accordance - conformidad
+width - anchura, ancho
+array - arreglo, matriz, lista
+compensation - compensación, indemnización, remuneración
+backup - copia de seguridad, respaldo
+heritage - patrimonio, herencia
+agricultural - agrícola
+plug - tapón, enchufe, enchufar, taponar
+transmission - transmisión, envío
+logic - lógica, razonamiento
+identification - identificación, documento de identidad
+guidance - orientación, guía
+trail - sendero, rastro
+enforcement - aplicación, cumplimiento
+buddy - amigo, compañero
+poll - encuesta, sondeo
+notify - notificar, avisar, informar
+scope - alcance, ámbito, extensión
+pregnancy - embarazo
+biography - biografía
+upcoming - próximo, venidero
+efficiency - eficiencia
+linear - lineal, rectilíneo
+reform - reforma, reformar
+alliance - alianza, pacto
+suck - chupar, sorber, apestar (coloquial)
+rear - trasero, posterior, parte trasera
+parameter - parámetro, criterio
+processor - procesador, CPU
+supreme - supremo, máximo
+submission - presentación, envío, entrega
+regulatory - regulatorio, normativo
+inspection - inspección, revisión, examen
+transaction - transacción, operación
+outlet - medio, punto de venta, salida, vía
+execution - ejecución, cumplimiento, pena de muerte
+contractor - contratista, empresa contratista
+patent - patente, derecho de invención
+slot - ranura, hueco, espacio, turno
+catalogue - catálogo, lista
+behalf - nombre, representación
+loop - bucle, lazo, ciclo, circuito
+resume - reanudar, continuar
+premier - principal, destacado, primero
+consent - consentimiento, permiso, aprobación
+audit - auditoría, examen, revisión
+chamber - cámara, sala, recinto
+province - provincia, región, distrito
+formula - fórmula, método, receta
+constitution - constitución, carta magna
+consultation - consulta, asesoramiento, reunión
+resistance - resistencia, oposición, rechazo
+memorial - monumento, memorial, recuerdo
+forth - adelante, hacia fuera, a partir de ahora
+spy - espía, agente secreto, espiar
+classification - clasificación, categorización, ordenación
+physician - médico, doctor
+cutting - corte, recorte, trozo
+superior - superior, mejor, más alto
+magnetic - magnético, imantado
+outlook - perspectiva, actitud, panorama
+echo - eco, hacer eco
+grid - cuadrícula, rejilla
+experimental - experimental
+earnings - ganancias, ingresos, beneficios
+banner - pancarta, banderola
+charter - estatuto, carta
+acquisition - adquisición, compra, obtención
+reverse - contrario, reverso, marcha atrás, dar marcha atrás
+pulse - pulso, latido
+strip - tira, franja, quitar, desnudar
+specification - especificación, requisito
+accessible - accesible, disponible, alcanzable
+representation - representación, imagen
+pump - bomba, bombear
+legislative - legislativo, legislativa
+trailer - remolque, tráiler
+residence - residencia, domicilio, vivienda
+density - densidad
+statistical - estadístico, estadística
+bulk - la mayor parte, gran cantidad, al por mayor
+sin - pecado
+adoption - adopción
+grace - gracia
+collaboration - colaboración
+detection - detección
+entity - entidad
+settlement - acuerdo, asentamiento
+operational - operativo, en funcionamiento
+liberal - liberal, progresista, tolerante
+corresponding - correspondiente, equivalente, relacionado
+excess - exceso, sobrante, excedente
+mining - minería
+liberty - libertad
+commissioner - comisionado, comisionada
+reliability - confiabilidad, fiabilidad
+respectively - respectivamente, en ese orden
+productivity - productividad
+crown - corona, tiara
+diagnosis - diagnóstico
+gross - asqueroso, bruto
+admission - admisión, entrada, aceptación
+seal - foca, sellar, sello
+structural - estructural, de la estructura
+municipal - municipal
+simulation - simulación
+layout - diseño, distribución, esquema
+cabinet - armario, gabinete
+dose - dosis
+composition - composición
+nationwide - nacional, a nivel nacional
+buffer - amortiguador, colchón
+commentary - comentario, análisis
+mutual - mutuo, recíproco
+pipeline - canalización, tubería, gasoducto
+attribute - atributo, cualidad, atribuir
+coordinator - coordinador, organizador
+summit - cima, cumbre, reunión
+substantial - sustancial, considerable, importante
+glance - vistazo, mirada, ojeada
+foster - fomentar, promover, acoger, cuidar
+passing - paso, tránsito
+spectrum - espectro, gama, rango
+venture - empresa, aventura, arriesgarse, emprender
+involvement - participación, implicación, intervención
+disclosure - revelación, divulgación, desvelamiento
+establishment - establecimiento, institución, empresa
+senator - senador, senadora
+yield - rendimiento, producción, ceder, producir
+radar - radar
+undergraduate - estudiante de grado, estudiante universitario, alumno universitario
+combat - combate, luchar, combatir, pelea
+effectiveness - eficacia, efectividad
+ward - sala, pabellón, distrito
+beast - bestia,animal salvaje,animal feroz
+absence - ausencia
+cluster - grupo,racimo,conjunto
+partial - parcial,incompleto
+ranking - clasificación,rango,puesto
+verify - verificar,comprobar,cotejar
+copper - cobre
+warehouse - almacén,depósito,bodega
+violation - violación,infracción
+stability - estabilidad
+institutional - institucional
+solo - solo,en solitario,único
+excellence - excelencia
+vacuum - aspiradora,aspirador
+quest - búsqueda,misión
+pioneer - pionero, precursor
+coastal - costero, litoral
+segment - segmento, parte
+regardless - sin importar, independientemente
+latter - último, el segundo
+syndrome - síndrome
+attendance - asistencia, concurrencia
+ease - facilidad, alivio, comodidad
+arena - arena, estadio
+deputy - adjunto, suplente
+governance - gobernanza, administración
+mill - molino, fábrica
+chronic - crónico, persistente
+tobacco - tabaco
+worship - adoración, culto, venerar
+capability - capacidad, aptitud, facultad
+precision - precisión, exactitud
+reproduction - reproducción, réplica, copia
+sole - único, exclusivo
+franchise - franquicia, concesión
+rehabilitation - rehabilitación, recuperación
+odds - probabilidades, posibilidades
+insider - empleado interno, persona interna, informante
+integrity - integridad, honradez
+discrimination - discriminación, trato injusto
+legacy - legado, herencia
+intermediate - intermedio, medio
+pad - almohadilla, cojín, soporte
+glory - gloria, esplendor, fama
+versus - contra, frente a, versus
+rod - vara, barra, caña
+preliminary - preliminar, preparatorio
+suspension - suspensión, interrupción
+correction - corrección, enmienda
+supplement - suplemento, complemento, añadir
+infant - bebé, lactante, infante
+fluid - fluido, líquido
+machinery - maquinaria, máquinas
+equation - ecuación
+dimension - dimensión, medida, tamaño
+devil - diablo, demonio
+comply - cumplir, obedecer, acatar
+funeral - funeral, entierro, ceremonia fúnebre
+orientation - orientación, introducción
+swing - columpio, balancear, oscilar
+flexibility - flexibilidad, elasticidad
+boundary - límite, frontera
+elite - élite, grupo selecto
+spin - giro, rotación, girar, dar vueltas
+jurisdiction - jurisdicción, competencia
+declaration - declaración, anuncio
+noble - noble, aristocrático
+recipient - receptor, destinatario, beneficiario
+migration - migración, desplazamiento
+judicial - judicial
+adjustment - ajuste, modificación
+collective - colectivo, conjunto
+coalition - coalición, alianza
+dawn - amanecer, alba
+torture - tortura, tormento
+restoration - restauración, reparación, rehabilitación
+confirmation - confirmación, comprobación, certeza
+supervisor - supervisor, encargado, jefe
+liver - hígado
+liable - responsable, probable
+petition - petición, solicitud
+literacy - alfabetización, lectoescritura
+intervention - intervención, acción, medida
+modification - modificación, cambio, ajuste
+moderate - moderado, templado
+assurance - seguridad, garantía, certeza
+beam - viga, rayo, haz de luz
+minimal - mínimo, escaso
+allocation - asignación, distribución, reparto
+disposal - eliminación, desecho, disposición
+mask - máscara, mascarilla, antifaz
+intent - intención, propósito, objetivo
+engagement - compromiso, acuerdo, participación
+blade - hoja, cuchilla, filo
+merely - meramente, solo, simplemente
+cooperative - cooperativo, colaborador
+transformation - transformación, cambio
+facilitate - facilitar, favorecer, hacer más fácil
+subscriber - suscriptor, abonado
+organizational - organizacional, organizativo
+dispute - disputa, desacuerdo, pleito
+adverse - adverso, perjudicial, negativo
+discharge - dar de alta, liberar, descargar
+acute - agudo, intenso, severo
+methodology - metodología, método
+sue - demandar, entablar juicio
+creator - creador, autor
+underlying - subyacente, fundamental
+suicide - suicidio
+gathering - reunión, encuentro
+projection - proyección, estimación, previsión
+mathematical - matemático, matemáticas
+specialized - especializado, específico
+courtesy - cortesía, amabilidad
+injection - inyección, pinchazo
+protective - protector, de protección
+indicator - indicador, señal
+canvas - lienzo, lona, tela
+threshold - umbral, límite, punto de inicio
+parish - parroquia
+cemetery - cementerio, panteón
+stem - tallo, tronco, frenar, detener
+opt - optar, elegir
+bishop - obispo, prelado
+constitutional - constitucional
+mobility - movilidad
+prospective - potencial, posible, futuro
+coordination - coordinación
+activation - activación, puesta en marcha
+charm - encanto, atractivo
+lawn - césped, pradera
+complexity - complejidad, complicación
+presidential - presidencial
+legislature - legislatura, parlamento, asamblea legislativa
+fleet - flota
+theoretical - teórico, teórica
+surveillance - vigilancia, supervisión
+substitute - sustituto, reemplazo, sustituir
+inclusion - inclusión, integración
+civic - cívico, municipal
+authentic - auténtico, genuino, verdadero
+regime - régimen, gobierno
+architectural - arquitectónico, de arquitectura
+situated - situado, ubicado, localizado
+expenditure - gasto, desembolso
+solely - solamente, únicamente
+spotlight - foco, reflector
+assault - asalto, agresión, agredir
+junction - cruce, intersección, unión
+intensive - intensivo, intenso
+noon - mediodía
+correspondence - correspondencia, cartas, comunicaciones
+supervision - supervisión, vigilancia
+separation - separación, división, distanciamiento
+testimony - testimonio, declaración
+mandatory - obligatorio, mandatorio
+adjacent - adyacente, contiguo, junto
+tuition - matrícula, colegiatura
+spouse - cónyuge, esposo, esposa
+surgical - quirúrgico, operatorio
+deployment - despliegue, implementación, puesta en marcha
+cargo - carga, mercancía
+burden - carga, peso, carga difícil
+blend - mezcla, mezclar
+bow - lazo, arco, inclinarse, reverencia
+probe - investigación, sondeo, examen
+timely - oportuno, puntual, a tiempo
+explicit - explícito, claro, evidente
+calculation - cálculo, cuenta, cálculo matemático
+exceptional - excepcional, extraordinario, notable
+whilst - mientras, mientras que
+sensitivity - sensibilidad, susceptibilidad
+preservation - preservación, conservación
+interim - provisional, interino, temporal
+divine - divino, celestial, sagrado
+intensity - intensidad, fuerza, vigor
+abortion - aborto, interrupción del embarazo
+blast - explosión, ráfaga, estruendo
+pole - poste, pértiga, asta
+harvest - cosecha, recoger, siega
+constitute - constituir, formar, componer
+sacred - sagrado, santo
+synthesis - síntesis, combinación
+pond - estanque, charca
+dam - presa, dique
+warrant - orden, justificación
+rally - mitin, reunir(se), reagruparse
+strain - tensión, presión, esfuerzo
+provincial - provincial, provinciano, regional
+treaty - tratado, pacto, convenio
+vocal - vocal, expresivo
+toxic - tóxico, venenoso, perjudicial
+span - duración, extensión, abarcar
+vulnerability - vulnerabilidad, debilidad, susceptibilidad
+accountability - responsabilidad, rendición de cuentas
+bench - banco, banco de trabajo
+accordingly - en consecuencia, por consiguiente
+nursery - guardería, sala cuna
+ash - ceniza, cenizas
+tender - tierno, delicado, cariñoso
+discretion - discreción
+veteran - veterano, veterana, exsoldado
+integral - integral, esencial, imprescindible
+congressional - congresional, del congreso
+sword - espada, sable
+absent - ausente
+contrary - contrario, opuesto
+vessel - buque, embarcación, recipiente
+equality - igualdad
+companion - compañero, acompañante, compañero de viaje
+squad - escuadrón,equipo,pelotón,brigada
+execute - ejecutar,llevar a cabo,realizar,cumplir
+chaos - caos,desorden
+accused - acusado,imputado
+indigenous - indígena,autóctono,nativo
+anchor - ancla,sujeción,soporte
+corruption - corrupción,soborno
+transcript - transcripción,acta
+bare - desnudo,descalzo,escaso,desprovisto
+cattle - ganado,ganado bovino
+radical - radical,drástico
+pit - hoyo,pozo,foso
+coordinate - coordinar,organizar
+exclusively - exclusivamente,sólo,únicamente
+compile - compilar,recopilar,reunir
+inspiration - inspiración,musa
+tribal - tribal,de la tribu
+tribute - tributo,homenaje
+thereby - por tanto,con ello,así
+circulation - circulación,movimiento
+cognitive - cognitivo,mental
+closure - cierre,clausura
+raid - incursión,redada,asalto
+timber - madera,madera para construcción
+ruling - fallo,decisión,dictamen
+withdrawal - retiro,retirada,extracción
+screw - tornillo,atornillar
+intake - ingesta,consumo
+relevance - relevancia,importancia
+reflection - reflexión,reflejo
+grip - agarre, apretón, sujeción
+naval - naval
+medieval - medieval
+warrior - guerrero, combatiente, soldado
+consensus - consenso, acuerdo general
+horn - cuerno, bocina
+hazard - peligro, riesgo
+mainland - continente, tierra firme
+snap - romperse, chascar, cerrar de golpe
+substantially - sustancialmente, considerablemente
+bizarre - extraño, raro, insólito
+handy - útil, práctico, a mano
+correlation - correlación, relación
+superb - excelente, magnífico, estupendo
+transparent - transparente, claro, diáfano
+boom - estallido, auge, estruendo
+inappropriate - inapropiado, impropio
+harmony - armonía, concordia
+rip - rasgar, desgarrar, romper
+amend - enmendar, modificar, corregir
+hydrogen - hidrógeno
+comparable - comparable, similar, parecido
+advocate - defensor, partidario, abogar
+vulnerable - vulnerable, indefenso, frágil
+breed - raza, cría, reproducir
+mainstream - convencional, corriente principal, dominante
+colonial - colonial
+embassy - embajada
+proceeds - ingresos, ganancias, beneficios
+horizon - horizonte, panorama
+tolerance - tolerancia, paciencia
+reminder - recordatorio, aviso
+simultaneously - simultáneamente, a la vez
+kidney - riñón
+verse - verso, estrofa
+custody - custodia, tutela
+alignment - alineación, ajuste
+consciousness - conciencia
+beneath - debajo de, bajo
+mere - mero, simple
+surplus - excedente, sobrante
+appreciation - aprecio, agradecimiento
+gravity - gravedad
+essence - esencia, naturaleza
+humanity - humanidad, compasión
+twist - torcer, girar, torsión, giro
+partially - parcialmente, en parte
+minimize - minimizar, reducir al mínimo
+debut - debut, estreno, primera aparición
+trio - trío, grupo de tres
+proceeding - procedimiento, trámite, actuación
+breakdown - avería, fallo, desglose
+reconstruction - reconstrucción, restauración
+clarity - claridad, nitidez, transparencia
+encouraging - alentador, esperanzador, motivador
+fate - destino, fatalidad, sino
+robust - robusto, resistente, fuerte
+battlefield - campo de batalla
+ecological - ecológico, ambiental
+donor - donante, donador, benefactor
+homeland - patria, país natal, tierra natal
+eternal - eterno, perpetuo
+rotation - rotación, giro
+productive - productivo, eficaz
+varied - variado, diverso
+isolation - aislamiento, soledad
+rational - racional, sensato
+grave - grave, serio, tumba
+legitimate - legítimo, legal
+investigator - investigador, detective
+footage - metraje, grabación
+worthy - digno, merecedor
+duo - dúo, pareja
+lobby - vestíbulo, presionar
+punch - puñetazo, golpear
+distinction - distinción, diferencia
+tenant - inquilino,arrendatario
+mercy - misericordia,clemencia,piedad
+readily - fácilmente,rápidamente,con disposición
+revolutionary - revolucionario,innovador
+civilian - civil,no militar,persona civil
+fatal - fatal,letal
+remedy - remedio,solución,trátamiento
+meaningful - significativo,con sentido,importante
+flesh - carne,pulpa,tejido
+retreat - retirada,retiro
+meditation - meditación,contemplación
+instrumental - instrumental,clave,decisivo
+shed - perder,soltar,dejar caer
+memo - nota,memo,memorando
+tide - marea,flujo
+invisible - invisible
+sheer - empinado, puro, absoluto
+commodity - mercancía, producto, materia prima
+bind - atar, obligar, unir
+buck - ciervo, dólar
+acre - acre
+revenge - venganza, revancha
+patrol - patrulla, patrullar
+consecutive - consecutivo, seguido
+parliamentary - parlamentario, parlamentaria
+barrel - barril, tonel
+deficit - déficit
+renew - renovar, prorrogar
+texture - textura, tacto
+caution - precaución, cuidado, advertencia
+namely - es decir, a saber
+rebel - rebelde
+systematic - sistemático, ordenado
+magnitude - magnitud, tamaño, importancia
+fundraising - recaudación de fondos, recaudación
+theology - teología
+sake - bien, propósito, causa
+merit - mérito, valor
+arbitrary - arbitrario, aleatorio, caprichoso
+prominent - destacado, prominente, visible
+retrieve - recuperar, recuperar (obtener)
+occasional - ocasional, esporádico
+drain - vaciar, escurrir, drenar
+explicitly - explícitamente, de forma explícita
+citizenship - ciudadanía
+strand - mechón, hebra, hilo, filamento
+lawsuit - demanda, pleito
+hierarchy - jerarquía, orden jerárquico
+complement - complementar, completar
+cult - secta, culto, grupo sectario
+passive - pasivo
+lap - regazo
+doctrine - doctrina
+consistency - consistencia, constancia
+rage - ira, rabia, furia
+incidence - incidencia, frecuencia
+alike - similar, parecido, de la misma manera
+interference - interferencia
+parental - parental
+lesser - menor
+proposition - propuesta, proposición
+allowance - mesada, asignación, subsidio
+denial - negación, rechazo
+tremendous - tremendo, enorme, formidable
+ballot - boleta, papeleta, voto
+validity - validez, vigencia
+trustee - fideicomisario, administrador, representante
+realm - reino, ámbito, esfera
+ambassador - embajador, representante
+striking - llamativo, sorprendente, notable
+weed - maleza, hierba mala, maleza
+utilize - utilizar, emplear, usar
+pledge - promesa, compromiso, juramento
+merger - fusión, unión
+hint - pista, indicio, sugerencia
+reasoning - razonamiento, raciocinio
+merge - fusionar, unir
+privilege - privilegio
+breach - incumplimiento, violación, violar, incumplir
+benchmark - punto de referencia, referencia, estándar
+competent - competente, capaz
+momentum - impulso, inercia, fuerza
+pastor - pastor, párroco, ministro
+contributor - colaborador, donante, contribuyente
+desirable - deseable, deseado
+dip - sumergir, mojar, zambullir
+magical - mágico, maravilloso
+miracle - milagro
+conviction - convicción, condena
+apparatus - aparato, equipo, maquinaria
+terrain - terreno, relieve
+nomination - nominación, candidatura
+empirical - empírico, empírica
+dependence - dependencia
+remainder - resto, residuo, sobrante
+intimate - íntimo, íntima, cercano, privado
+exclusion - exclusión, rechazo
+brutal - brutal, despiadado, cruel
+selective - selectivo, selectiva, exigente
+sacrifice - sacrificio, sacrificar
+suburban - suburbano, suburbana, periférico
+humanitarian - humanitario, de ayuda humanitaria
+nest - nido
+tribunal - tribunal, corte
+cop - policía, agente
+adolescent - adolescente, joven
+occurrence - suceso, acontecimiento
+disclose - revelar, divulgar, dar a conocer
+mentor - mentor, guía, consejero
+sphere - esfera, globo
+maximize - maximizar, aumentar al máximo
+workout - entrenamiento, sesión de ejercicio
+likelihood - probabilidad, posibilidad
+compromise - compromiso, acuerdo, ceder
+align - alinear, ajustar
+bless - bendecir, dar la bendición
+engaging - atractivo, interesante, cautivador
+triumph - triunfo, victoria, éxito
+electoral - electoral, de elecciones
+surge - aumento, oleada, subida
+trauma - trauma, traumatismo
+defensive - defensivo, a la defensiva
+practitioner - profesional, practicante
+dumb - tonto, mudo
+revelation - revelación, descubrimiento
+delegation - delegación, comisión
+backing - apoyo, respaldo
+transparency - transparencia, claridad
+endless - interminable, sin fin, inagotable
+spine - columna vertebral, espina dorsal
+feat - hazaña, proeza, logro
+endorsement - apoyo, respaldo, aval
+missile - misil, cohete
+persistent - persistente, tenaz, insistente
+adaptation - adaptación, ajuste
+continually - continuamente, una y otra vez, sin parar
+communist - comunista
+verbal - verbal, hablado
+presently - pronto, actualmente
+render - hacer, causar, prestar
+thereafter - a partir de entonces, después de eso, desde entonces
+forge - forjar, falsificar, crear
+dense - denso, espeso, tupido
+harassment - acoso, hostigamiento
+aluminium - aluminio
+subtle - sutil, tenue, delicado
+legendary - legendario, legendaria, famoso
+wit - ingenio, agudeza
+virtue - virtud
+burst - estallar, reventar, romperse
+mandate - mandato, orden
+fibre - fibra
+reproduce - reproducir, reproducirse, copiar
+crude - crudo, tosco, grosero
+compute - calcular, computar
+insertion - inserción, introducción
+constraint - restricción, límite
+asylum - asilo, refugio
+stake - apuesta, participación, interés
+cocktail - cóctel
+costly - costoso, caro
+rifle - fusil, rifle
+notable - notable, destacado
+warfare - guerra, combate, hostilidades
+forthcoming - próximo, inminente, disponible, abierto
+detention - detención, castigo
+gallon - galón
+psychiatric - psiquiátrico
+distinctive - distintivo, característico, singular
+supportive - solidario, comprensivo, de apoyo
+enforce - hacer cumplir, aplicar
+landlord - propietario, casero, arrendador
+leak - fuga, filtración, escape
+compelling - convincente, fascinante
+turnover - facturación, rotación, volumen
+imagery - imágenes, imaginería
+competence - competencia, capacidad, aptitud
+inadequate - inadecuado, insuficiente, deficiente
+scattered - disperso, esparcido, repartido
+abundance - abundancia, profusión, gran cantidad
+insufficient - insuficiente, escaso
+spark - provocar, desencadenar, suscitar
+pathway - sendero, camino, vía, ruta
+stir - remover, mezclar, agitar
+tactical - táctico, estratégico
+prosecution - enjuiciamiento, acusación, fiscalía
+viable - viable, factible, realizable
+defect - defecto, fallo, imperfección
+loyalty - lealtad, fidelidad
+beloved - querido, amado, entrañable
+whatsoever - en absoluto, de ninguna manera
+leap - salto, brinco, brincar, saltar
+manipulation - manipulación, control, manejo
+trophy - trofeo, copa, galardón
+profitable - rentable, lucrativo, provechoso
+prejudice - prejuicio, sesgo
+evolutionary - evolutivo, evolutiva
+tenure - permanencia, duración en el cargo
+regulator - regulador, organismo regulador
+carriage - carruaje, carro, carroza
+terminate - terminar, finalizar, poner fin a
+landmark - hito, punto de referencia, lugar emblemático
+idiot - idiota, tonto, estúpido
+symbolic - simbólico, representativo
+demon - demonio, ente maligno
+renowned - renombrado, famoso, reconocido
+philosophical - filosófico, reflexivo
+justification - justificación, motivo, razón
+manuscript - manuscrito, borrador
+inherent - inherente, intrínseco
+grief - dolor,pena,aflicción
+taxpayer - contribuyente,pagador de impuestos
+deficiency - deficiencia,carencia,falta
+wholly - completamente,totalmente,por completo
+initiate - iniciar,empezar,poner en marcha
+critique - crítica,reseña,comentario crítico
+prevalence - prevalencia,frecuencia
+authorize - autorizar,permitir,aprobar
+bounce - rebotar,saltar,mecer
+dedication - dedicación,entrega,compromiso
+marginal - marginal,mínimo,insignificante
+collision - colisión,choque,impacto
+pirate - pirata
+propaganda - propaganda
+melody - melodía,tón,canción
+burial - entierro, sepultura, funeral, enterramiento
+neglect - negligencia, abandono, descuidar
+discourse - discurso, charla, tratado
+socialist - socialista
+slavery - esclavitud
+credibility - credibilidad, confianza, fiabilidad
+deed - acto, acción, buena acción, hecho
+sustain - mantener, sostener, sustentar
+rejection - rechazo, negación, desestimación
+shareholder - accionista, titular de acciones
+eager - ansioso, entusiasmado, deseoso
+counselling - asesoramiento, consejería, terapia
+profound - profundo, hondo, intenso
+strive - esforzarse, luchar, procurar
+sketch - boceto, esbozo, croquis
+harsh - duro,severo,áspero
+substitution - sustitución,reemplazo,cambio
+cease - cesar,parar,detenerse
+overwhelming - abrumador,apabullante,desbordante
+dignity - dignidad,decoro
+accumulation - acumulación,acumulado
+activist - activista,militante,defensor
+exploitation - explotación,aprovechamiento
+surrender - rendirse,entregarse,abandonar
+dub - llamar,apodar,nombrar
+niche - nicho,sector,espacio
+nonetheless - no obstante,sin embargo,aun así
+liberation - liberación,emancipación
+blessing - bendición,favor,ayuda
+presidency - presidencia,mandato
+delicate - delicado, frágil
+intact - intacto, entero
+delegate - delegado, representante
+refuge - refugio, asilo
+prestigious - prestigioso, renombrado
+deploy - desplegar, emplear, poner en marcha
+drift - desplazarse a la deriva, ir a la deriva, divagar
+inability - incapacidad, imposibilidad
+theatrical - teatral, dramático
+ritual - ritual, ceremonia
+slam - dar un portazo, cerrar de golpe, tirar con fuerza
+correspond - corresponder, coincidir, comunicarse
+straightforward - sencillo, directo, claro
+monopoly - monopolio
+debris - escombros, restos
+widow - viuda
+troubled - preocupado, angustiado, con problemas
+vibrant - vibrante, vivo, animado
+corrupt - corrupto, deshonesto
+correspondent - corresponsal, periodista
+ignorance - ignorancia, desconocimiento
+explosive - explosivo, que puede explotar
+prosperity - prosperidad, bienestar
+seemingly - aparentemente, al parecer
+breakthrough - avance, descubrimiento
+administer - administrar, dar, gestionar
+glorious - glorioso, magnífico, espléndido
+bail - fianza, libertad bajo fianza
+endorse - respaldar, apoyar, avalar
+objection - objeción, reparo, protesta
+appoint - nombrar, designar
+humble - humilde
+hostile - hostil, agresivo
+diplomatic - diplomático, con tacto
+ego - ego, amor propio
+conception - concepción, idea
+willingness - disposición, voluntad
+terrific - estupendo, magnífico, fantástico
+congregation - congregación, asamblea
+misleading - engañoso, confuso
+predator - depredador, cazador
+whereby - por el cual, mediante el cual
+capitalism - capitalismo
+inequality - desigualdad, inequidad
+educator - educador, docente
+interfere - entrometer(se), interferir
+guilt - culpa, remordimiento
+fade - desvanecerse, perder intensidad
+scrutiny - escrutinio, examen minucioso
+nonsense - tontería, disparate
+mob - turba, multitud
+monk - monje
+conscience - conciencia, sentido moral
+crush - aplastar, machacar, derrotar
+enthusiast - entusiasta, aficionado
+meantime - mientras tanto, entre tanto
+revival - resurgimiento, renacimiento
+specimen - muestra, espécimen, ejemplar
+councillor - concejal, edil
+influential - influyente, poderoso
+beneficiary - beneficiario, destinatario, receptor
+offspring - cría, descendencia, prole
+clash - conflicto, choque, enfrentamiento
+emergence - aparición, surgimiento
+feminist - feminista
+compassion - compasión, piedad, misericordia
+pronounced - pronunciado, marcado, notable
+reign - reinado, reinar
+accountable - responsable, obligado a rendir cuentas
+appealing - atractivo, interesante, apetecible
+stark - marcado, extremo, contundente
+consolidate - consolidar, unir, fusionar
+refusal - rechazo, negativa
+secular - secular, laico, no religioso
+distress - angustia, aflicción, sufrimiento
+notably - notablemente, especialmente
+presumably - probablemente, presumiblemente
+plea - súplica, petición
+prey - presa
+violate - violar, infringir, quebrantar
+whip - azotar, golpear (con látigo)
+lifelong - de toda la vida, permanente
+handful - puñado, poca cantidad
+expire - vencer, expirar, caducar
+midst - en medio, medio, centro
+appetite - apetito, deseo
+sensation - sensación, impresión
+morality - moralidad, ética
+successor - sucesor, reemplazo
+prosecutor - fiscal, acusador
+aide - ayudante, asistente
+columnist - columnista
+elaborate - elaborado, detallado
+descent - descenso, ascendencia
+disturbing - perturbador, inquietante
+notorious - notorio, infame
+residue - residuo, resto
+assert - afirmar, sostener
+inspect - inspeccionar, examinar
+casualty - víctima, baja
+designate - designar, nombrar
+grasp - comprensión, agarre, comprender, agarrar
+irrelevant - irrelevante, ajeno
+shrink - encoger, reducir
+fairness - justicia, equidad, imparcialidad
+quota - cuota, cupo
+unprecedented - sin precedentes, inédito
+frustration - frustración
+ally - aliado, aliada
+solidarity - solidaridad
+frustrated - frustrado, frustrada
+verdict - veredicto, fallo
+nominee - nominado, nominada
+allegedly - supuestamente, presuntamente
+rhetoric - retórica
+accelerate - acelerar, aumentar la velocidad
+hatred - odio, rencor
+manifest - manifestar, mostrarse
+smash - romper, destrozar
+destructive - destructivo, dañino
+countless - innumerable, incontable
+sigh - suspiro
+frankly - francamente, sinceramente
+encouragement - ánimo, estímulo, apoyo
+cooperate - colaborar, cooperar
+premise - premisa, supuesto
+epidemic - epidemia, brote
+realization - realización, comprensión
+reportedly - según se informa, supuestamente
+dilemma - dilema
+aesthetic - estético, de estética
+outbreak - brote, estallido
+vein - vena, veta
+lethal - letal, mortal
+succession - sucesión, serie
+allocate - asignar, destinar, repartir
+aftermath - secuelas, consecuencias
+squeeze - apretar, exprimir, encajar
+amid - en medio de, entre
+worthwhile - que vale la pena, provechoso, útil
+ideology - ideología, doctrina
+gut - intestino, tripa, instinto
+suspicious - sospechoso, dudoso, receloso
+imprisonment - encarcelamiento, prisión, reclusión
+halt - parada, alto, detener, detenerse
+autonomy - autonomía, independencia
+slash - cortar, tajar, reducir drásticamente
+assertion - afirmación, aseveración, declaración
+dismissal - despido, archivo, rechazo
+supposedly - supuestamente, presuntamente, según se dice
+patron - mecenas, patrocinador, cliente
+induce - inducir, causar
+sovereignty - soberanía
+credible - creíble, fiable, verosímil
+crawl - gatear, arrastrarse, avanzar lentamente
+rotate - girar, rotar
+fragile - frágil, delicado, quebradizo
+wipe - limpiar, secar, limpiar frotando
+referendum - referéndum, plebiscito
+subsidy - subvención, subsidio, ayuda
+exile - exilio
+reside - residir, vivir
+hail - aclamar, elogiar
+genocide - genocidio
+seldom - rara vez, raramente, pocas veces
+vague - vago, impreciso, poco claro
+diagnose - diagnosticar
+curiosity - curiosidad
+thoughtful - considerado, atento, reflexivo
+damaging - perjudicial, dañino, nocivo
+successive - sucesivo, consecutivo
+philosopher - filósofo, pensador
+lengthy - largo, extenso, prolongado
+undoubtedly - sin duda, indudablemente, ciertamente
+reluctant - reacio, renuente, reticente
+inclined - inclinado, propenso, dispuesto
+utterly - completamente, totalmente, absolutamente
+solicitor - abogado, asesor legal
+glimpse - vistazo, atisbo, mirada rápida
+attain - alcanzar, lograr, conseguir
+riot - disturbio, motín
+adhere - adherirse, pegarse, seguir
+enquire - preguntar, solicitar información, averiguar
+toss - lanzar, tirar, arrojar
+aspire - aspirar (a), pretender, desear
+fixture - elemento fijo, instalación, cita habitual
+massacre - masacre, matanza
+problematic - problemático, conflictivo, difícil
+assemble - montar, reunir, ensamblar
+predominantly - principalmente, predominantemente, mayormente
+restraint - contención, moderación, restricción
+disruption - interrupción, trastorno, desorden
+manipulate - manipular, controlar, influenciar
+collaborate - colaborar, cooperar, trabajar juntos
+fierce - feroz, intenso, salvaje
+resignation - renuncia, dimisión
+sack - embolsar, despedir
+aggression - agresión, hostilidad
+halfway - a mitad de camino, a medias
+compensate - compensar, indemnizar, remunerar
+suspicion - sospecha
+privatization - privatización
+peculiar - peculiar, extraño, raro
+commence - comenzar, empezar, iniciarse
+obsession - obsesión
+grind - moler, triturar, trabajar duro
+albeit - aunque, si bien
+rebellion - rebelión, levantamiento
+misery - miseria, sufrimiento, aflicción
+sentiment - sentimiento, opinión
+frustrating - frustrante, exasperante
+coup - golpe de estado
+dominance - dominancia, dominio
+overly - excesivamente, demasiado
+chunk - trozo, pedazo, bloque
+limb - extremidad, miembro
+immense - inmenso, enorme
+capitalist - capitalista
+affection - afecto, cariño
+vicious - feroz, cruel, salvaje
+stimulus - estímulo
+constituency - circunscripción, electorado, distrito electoral
+invoke - invocar, recurrir a
+memoir - memorias, autobiografía
+dispose - desechar, eliminar, deshacerse de
+intriguing - intrigante,fascinante
+flaw - falla,defecto,imperfección
+conquer - conquistar,vencer,dominar
+testify - testificar,declarar,dar testimonio
+analogy - analogía,comparación
+irony - ironía
+concession - concesión
+nod - asentir,inclinar la cabeza
+suppress - suprimir,reprimir,contener
+precedent - precedente,antecedente
+steer - dirigir,guiar,manejar
+confession - confesión,declaración
+absurd - absurdo,ridículo
+motive - motivo,razón,móvil
+infamous - infame,notorio
+gaze - mirada, contemplar, mirar fijamente
+assassination - asesinato, magnicidio
+lad - muchacho, chico, joven
+characterize - caracterizar, describir
+hostage - rehén
+contention - controversia, disputa, desacuerdo
+cater - atender, proveer catering, servir comida
+simulate - simular, imitar
+grin - sonrisa amplia, sonreír ampliamente
+contempt - desprecio, desdén
+erect - erigir, levantar, construir
+confront - confrontar, enfrentar, encarar
+inmate - recluso, preso, interno
+thrilled - entusiasmado, emocionado, encantado
+indictment - acusación formal, imputación, acusación
+flawed - defectuoso, con fallos, imperfecto
+imminent - inminente, próximo, cercano
+injustice - injusticia
+slap - abofetear, dar una bofetada
+prescribe - recetar, prescribir
+nominate - nominar, proponer, postular
+firearm - arma de fuego, arma
+ideological - ideológico, de ideología
+bleed - sangrar, perder sangre
+incur - incurrir, contraer, asumir
+hopeful - esperanzado, optimista
+predecessor - predecesor, antecesor
+discard - descartar, desechar, tirar
+weave - tejer, entrelazar, zigzaguear
+insult - insulto, ofender, insultar
+differentiate - distinguir,diferenciar
+instinct - instinto
+empower - empoderar,capacitar,facultar
+prevail - prevalecer,triunfar,ganar
+undermine - socavar,minar
+endure - soportar,aguantar,perseverar
+inhibit - inhibir,impedir,frenar
+oversee - supervisar,dirigir,vigilar
+contradiction - contradicción
+tolerate - tolerar,soportar,aceptar
+neighbouring - vecino,adyacente,colindante
+seize - incautar,confiscar,asir
+decisive - decisivo,resuelto
+accomplishment - logro,realización,éxito
+cautious - cauteloso,cauto,precavido
+counterpart - contraparte, equivalente, homólogo
+militia - milicia, fuerza paramilitar
+formulate - formular, elaborar, planear
+arguably - posiblemente, probablemente, se puede argumentar
+endeavour - esfuerzo, intento, empeño
+thrive - prosperar, florecer, crecer
+turnout - participación, afluencia, asistencia
+persist - persistir, perdurar, mantenerse
+creep - arrastrarse, deslizarse, infiltrarse
+supervise - supervisar, vigilar, dirigir
+confrontation - confrontación, enfrentamiento
+backdrop - fondo, telón de fondo, trasfondo
+articulate - expresar, articular, explicar
+ironic - irónico, sarcástico
+await - esperar, aguardar
+soar - elevarse,dispararse
+flee - huir,escapar
+favourable - favorable,propicio
+optimism - optimismo
+accumulate - acumular,amontonar
+ironically - irónicamente,curiosamente
+regain - recuperar,recobrar
+soak - remojar,empapar
+infect - infectar,contagiar
+outing - excursión,paseo
+instruct - instruir,indicar
+plunge - zambullirse,sumergirse,caer
+resemble - parecerse,asemejarse
+yell - gritar,chillar
+intervene - intervenir,mediar
+tactic - táctica, estrategia
+stab - apuñalar, punzar
+sanction - sanción, autorización
+magistrate - magistrado, juez
+faction - facción, grupo
+bureaucracy - burocracia
+conserve - conservar, ahorrar
+overlook - pasar por alto, no notar, ignorar
+militant - militante, combativo
+outrage - indignación, ira
+encompass - abarcar, incluir, comprender
+contend - sostener, afirmar, argumentar
+indulge - darse el gusto, permitir(se), complacer
+coincide - coincidir, simultanear
+enrich - enriquecer, mejorar
+preach - predicar, sermonear
+thankfully - afortunadamente, por suerte
+depict - representar, describir, mostrar
+confer - consultar, deliberar, conferenciar
+dictate - dictar, imponer, ordenar
+condemn - condenar, reprobar, denunciar
+cynical - cínico, descreído
+diminish - disminuir, reducir, aminorar
+originate - originar, provenir, surgir
+peasant - campesino, agricultor pobre
+spectacle - espectáculo, vista impresionante
+hostility - hostilidad, enemistad, antagonismo
+tighten - apretar, ajustar, endurecer
+dictator - dictador, tirano
+disrupt - interrumpir, perturbar, trastornar
+deem - considerar, juzgar, estimar
+guerrilla - guerrillero, miembro de una guerrilla
+diplomat - diplomático, representante (de un país)
+loom - cernirse, aparecer, vislumbrarse
+devise - idear, elaborar, diseñar
+uphold - mantener, sostener, defender
+dissolve - disolver, disolverse, diluir
+allegation - alegación, acusación
+conceive - concebir, imaginar, quedar embarazada
+disastrous - desastroso, catastrófico, nefasto
+presume - suponer, presumir
+enact - promulgar, aprobar, establecer
+revive - revivir, reanimar, reactivar
+embarrassment - vergüenza, bochorno, incomodidad
+boast - jactarse, presumir, alardear
+embed - incrustar, insertar, incorporar
+flourish - florecer, prosperar
+stabilize - estabilizar
+inject - inyectar, introducir
+widen - ensanchar, ampliar
+outsider - forastero, ajeno, extraño
+drown - ahogar, inundar
+aspiration - aspiración, meta, anhelo
+cultivate - cultivar, desarrollar, fomentar
+plead - suplicar, rogar, implorar
+vow - jurar, prometer
+commentator - comentarista, analista, cronista
+conceal - ocultar, esconder
+congratulate - felicitar, congratular
+stumble - tropezar, tambalearse, fallar
+exert - ejercer, aplicar, poner
+portray - representar, retratar, describir
+prosecute - procesar, enjuiciar, llevar a juicio
+embark - embarcar, emprender, iniciar
+descend - descender, bajar, bajar(se)
+contender - contendiente, aspirante, candidato
+correlate - correlacionar, relacionar, corresponder
+weaken - debilitar, disminuir, debilitarse
+complication - complicación, inconveniente, problema adicional
+stun - aturdir, dejar atónito, sorprender
+compel - obligar, forzar, imponer
+divert - desviar, distraer, apartar
+proclaim - proclamar, anunciar, declarar
+haunt - perseguir, rondar, atormentar
+circulate - circular, difundirse, distribuir
+provoke - provocar, incitar, causar
+carve - tallar, esculpir, cortar
+cling - agarrarse, aferrarse, pegarse
+rumour - rumor, chisme, noticia
+foreigner - extranjero, foráneo
+extremist - extremista, fanático
+contemplate - contemplar, meditar, reflexionar
+applaud - aplaudir, ovacionar
+abolish - abolir, eliminar, suprimir
+counsellor - consejero, orientador, terapeuta
+vanish - desaparecer, esfumarse, extinguirse
+postpone - posponer, aplazar, retrasar
+enrol - inscribirse, matricularse, registrarse
+mobilize - movilizar, reunir, activar
+stereotype - estereotipo, prejuicio, cliché
+accusation - acusación, cargo, imputación
+convict - condenar, declarar culpable
+recount - contar, relatar, narrar
+evoke - evocar, provocar, suscitar
+elevate - elevar, enaltecer, subir
+defy - desobedecer, desafiar
+unveil - presentar, revelar, destapar
+concede - admitir, reconocer, ceder
+intensify - intensificar, aumentar, reforzar
+shrug - encogerse de hombros, mostrar indiferencia
+deprive - privar, despojar
+evacuate - evacuar, desalojar
+linger - permanecer, quedarse, demorarse
+distort - distorsionar, deformar, tergiversar
+inflict - infligir, causar, imponer
+allege - alegar, afirmar
+unify - unir, unificar
+motorist - automovilista, conductor
+overturn - volcar, anular
+reassure - tranquilizar, asegurar
+embody - encarnar, representar
+confine - confinar, limitar, encerrar
+betray - traicionar, revelar
+villager - aldeano, poblador
+deteriorate - deteriorarse, empeorar
+youngster - joven, muchacho
+kidnap - secuestrar, raptar
+escalate - escalar, intensificar, aumentar
+shatter - hacer añicos, destrozar, romper
+overwhelm - abrumar, agobiar, sobrepasar
+preside - presidir, dirigir
+tempt - tentar, inducir
+displace - desplazar, sustituir
+detain - detener, retener
+denounce - denunciar, condenar
+entitle - dar derecho a, autorizar
+sceptical - escéptico, incrédulo
+oblige - obligar, complacer, hacer un favor
+heighten - aumentar, intensificar, realzar
+ensue - seguir, producirse, derivar
+atrocity - atrocidad
+exaggerate - exagerar, sobredimensionar
+imprison - encarcelar, aprisionar
+devastate - devastar, arrasar, destruir
+obsess - obsesionar, obsesionarse
+decision-making - toma de decisiones
+film-maker - cineasta, director, productor
+high-profile - de alto perfil, destacado, muy conocido
+large-scale - a gran escala, de gran envergadura, a gran tamaño
+line-up - alineación, cartel, lista
+long-standing - de larga data, de larga trayectoria, duradero
+long-time - de mucho tiempo, de larga duración, antiguo
+non-profit - sin fines de lucro, no lucrativo, benéfico
+post-war - de posguerra, posbélico
+set-up - configuración, montaje, puesta en marcha
+thought-provoking - provocador/provocadora, que invita a la reflexión, estimulante
+well-being - bienestar
+used - usado, de segunda mano
+set - conjunto, juego, poner, colocar
+content - contenido, contento, satisfecho
+plus - más, además, signo más, junto con
+row - fila, hilera, renglón
+stick - palo, rama, pegar, adherir

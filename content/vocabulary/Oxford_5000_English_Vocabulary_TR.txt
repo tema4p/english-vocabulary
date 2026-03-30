@@ -1,0 +1,5312 @@
+the - belirli tanımlık
+of - –in/–ın (aitlik), ait
+and - ve
+to - –e/–a, için, mastar edatı
+a - bir
+in - içinde, -de/-da
+for - için
+on - üzerinde, üstünde, açık, devam
+that - o, şu, ki
+by - tarafından, yanında
+this - bu
+with - ile, birlikte
+I - ben
+you - sen, siz
+it - o, onu, bu
+not - değil
+or - veya, ya da
+be - olmak, bulunmak
+from - -den, -dan
+at - -de, -da
+as - olarak, gibi
+your - senin, sizin
+all - tüm, hepsi, bütün
+have - sahip olmak, var
+new - yeni
+more - daha fazla, daha
+an - bir
+we - biz
+will - -ecek/–acak
+home - ev, yurt, memleket, eve
+us - bizi, bize
+about - hakkında, yaklaşık
+if - eğer
+page - sayfa
+my - benim
+free - ücretsiz, serbest, müsait
+but - ama, fakat
+our - bizim
+other - diğer, başka
+no - hayır, hiç
+information - bilgi
+time - zaman, saat
+they - onlar
+he - o (erkek)
+up - yukarı
+May - Mayıs
+what - ne, hangi
+which - hangi
+their - onların
+news - haber, haberler
+out - dışarı, dışarıda
+use - kullanmak
+any - herhangi, hiç
+there - orada, oraya
+see - görmek
+only - sadece, tek
+so - çok, bu yüzden
+his - onun
+when - ne zaman, ne vakit
+here - burada, buraya
+business - iş, işletme, şirket
+who - kim
+also - ayrıca, de
+now - şimdi, şu anda
+help - yardım etmek, yardım, destek
+get - almak, elde etmek, olmak
+online - çevrimiçi, online
+first - ilk, birinci, önce
+would - would (kibar/varsayımsal)
+how - nasıl
+me - beni, bana
+some - bazı, biraz, birkaç
+its - onun
+than - daha, -den
+find - bulmak, keşfetmek
+price - fiyat, ücret
+date - tarih, randevu
+back - sırt, arka
+people - insanlar, halk
+list - liste
+name - isim, ad
+just - az önce, sadece, tam olarak
+over - üstünde, fazla, bitmiş
+year - yıl
+day - gün
+into - içine, -e doğru
+email - e-posta, mail
+two - iki
+health - sağlık
+world - dünya, gezegen
+next - sonraki,bir sonraki
+go - gitmek
+work - çalışmak,iş
+most - çoğu,en çok
+music - müzik
+buy - satın almak,almak
+make - yapmak,üretmek
+them - onları,onlara,onlarla
+should - meli/malı,gerekmeli
+product - ürün,mamul
+post - gönderi,posta,göndermek
+her - onu,ona,onun
+city - şehir,kent
+add - eklemek,ilave etmek
+number - sayı,numara
+please - lütfen
+message - mesaj
+after - sonra
+best - en iyi
+then - sonra, o zaman
+good - iyi
+video - video
+well - iyi, sağlıklı, peki
+where - nerede, nereye
+high - yüksek
+school - okul
+through - içinden, boyunca
+each - her, her biri
+she - o (kız/dişi)
+order - sipariş, emir, ısmarlamak
+very - çok
+book - kitap
+company - şirket,firma
+read - okumak
+group - grup,topluluk
+need - ihtiyaç duymak
+many - birçok,çok
+under - altında
+university - üniversite
+January - Ocak
+full - dolu
+map - harita
+life - hayat,yaşam
+know - bilmek,tanımak
+way - yol,yöntem
+part - parça,kısım
+could - ebilirdi,edebilir misiniz
+great - harika,çok iyi,büyük
+hotel - otel,konaklama yeri
+real - gerçek
+must - zorunda olmak,gerekli
+travel - seyahat etmek,gezinmek,seyahat
+report - rapor
+off - kapalı,uzakta
+member - üye
+line - çizgi,sıra
+before - önce
+send - göndermek,yollamak
+right - doğru,sağ
+type - tür,çeşit
+because - çünkü
+local - yerel,yakındaki
+office - ofis,büro
+car - araba,otomobil
+design - tasarım,tasarlamak
+take - almak,götürmek
+internet - internet,ağ
+address - adres
+area - bölge,alan
+want - istemek, arzu etmek
+phone - telefon, telefon etmek, aramak
+DVD - DVD, disk
+subject - konu, ders
+between - arasında
+family - aile, akraba
+show - göstermek,gösteri
+even - hatta,eşit
+black - siyah
+check - kontrol etmek,incelemek
+special - özel
+website - web sitesi,site
+much - çok
+open - açık,açmak
+today - bugün
+south - güney
+project - proje,çalışma
+same - aynı
+section - bölüm,kısım
+own - kendi
+house - ev
+both - her iki, her ikisi
+photo - fotoğraf, foto
+game - oyun
+down - aşağı, aşağıya
+computer - bilgisayar
+three - üç
+place - yer, mekan
+end - son, bitiş
+him - onu, ona
+without - olmadan, -sız
+think - düşünmek, sanmak
+north - kuzey
+big - büyük
+water - su
+history - tarih, geçmiş olaylar
+art - sanat
+personal - kişisel, şahsi
+shop - dükkan, mağaza, alışveriş yapmak
+change - değiştirmek, değişim
+white - beyaz
+text - metin, yazı, kısa mesaj
+small - küçük
+during - boyunca, sırasında
+return - geri dönmek, iade etmek, dönüş
+shopping - alışveriş
+form - form, şekil, doldurmak, oluşturmak
+love - sevgi, sevmek
+old - yaşlı, eski
+main - ana, başlıca, esas
+call - aramak, çağrı, seslenmek
+title - başlık, ünvan
+description - tanım, betimleme, açıklama
+another - başka, bir tane daha
+why - neden, niçin
+class - sınıf, ders
+CD - CD, kompakt disk
+still - hala, yine de
+money - para
+every - her, her bir
+country - ülke, memleket
+little - küçük, az
+visit - ziyaret etmek, ziyaret, uğramak
+customer - müşteri, alıcı
+December - Aralık
+compare - karşılaştırmak, kıyaslamak
+include - içermek, dahil etmek
+college - üniversite, yüksekokul
+article - makale, yazı
+man - adam, erkek
+card - kart
+food - yemek, gıda
+different - farklı, başka
+learn - öğrenmek
+around - etrafında, çevresinde, etrafta
+course - ders, kurs
+job - iş, meslek
+room - oda, mekân
+too - çok, ayrıca
+point - nokta, fikir, puan
+join - katılmak, birleşmek
+science - bilim,fen
+west - batı,batıya,batılı
+look - bakmak,görmek
+left - sol,sola
+team - takım,ekip
+box - kutu
+week - hafta
+note - not
+large - büyük,geniş
+table - masa
+however - ancak,fakat
+June - Haziran
+October - Ekim
+November - Kasım
+market - pazar,pazar yeri,market
+library - kütüphane
+really - gerçekten,sahiden
+action - eylem,hareket
+start - başlamak,başlatmak
+model - model,örnek
+air - hava
+plan - plan,tasarı
+TV - televizyon,TV
+yes - evet
+hot - sıcak
+cost - maliyet,ücret,fiyat
+movie - film,sinema
+March - Mart
+September - Eylül
+better - daha iyi
+say - söylemek, demek
+July - Temmuz
+test - sınav,test,deneme
+friend - arkadaş,dost
+come - gelmek,varmak
+study - çalışmak,ders çalışmak,incelemek
+again - tekrar,yine
+play - oynamak,oyun,çalmak
+April - Nisan
+never - asla,hiçbir zaman
+complete - tamamlamak,eksiksiz,tamam
+street - sokak,cadde
+topic - konu,mevzu
+person - kişi,insan
+below - aşağıda,altında,aşağı
+blog - blog
+party - parti,eğlence
+student - öğrenci
+let - izin vermek
+above - üstünde,yukarıda,üzerinde
+park - park,park etmek
+problem - problem,sorun
+red - kırmızı
+give - vermek
+August - Ağustos
+language - dil,lisan
+story - hikâye,öykü
+sell - satmak
+create - oluşturmak,yaratmak
+key - anahtar,önemli
+body - vücut,gövde
+young - genç
+important - önemli,mühim
+few - az,birkaç
+east - doğu
+paper - kağıt
+age - yaş
+club - kulüp,gece kulübü
+example - örnek,misal
+something - bir şey,herhangi bir şey
+road - yol,cadde
+question - soru
+night - gece
+hard - zor,sert
+pay - ödemek,para ödemek
+four - dört
+building - bina,yapı
+February - Şubat
+always - her zaman
+result - sonuç
+write - yazmak
+blue - mavi
+easy - kolay
+event - etkinlik,olay
+picture - resim,fotoğraf
+possible - mümkün,olası
+month - ay
+star - yıldız
+future - gelecek
+space - alan,boşluk
+hand - el
+sun - güneş
+meeting - toplantı,görüşme
+become - olmak,haline gelmek
+interest - ilgi,faiz
+child - çocuk
+keep - tutmak,saklamak,muhafaza etmek
+share - paylaşmak,bölüşmek
+similar - benzer
+garden - bahçe
+million - milyon
+baby - bebek,yenidoğan
+run - koşmak,koşu
+popular - popüler,tanınmış
+film - film,sinema filmi
+put - koymak, yerleştirmek
+try - denemek, teşebbüs etmek
+welcome - hoş geldiniz, karşılama, karşılamak, hoş
+head - baş, kafa
+radio - radyo
+until - kadar
+away - uzakta, uzak, uzakta
+once - bir zamanlar, bir kez
+sure - emin, kesin
+tell - söylemek, anlatmak, bildirmek
+fun - eğlence, zevk, hoşça vakit
+green - yeşil
+common - yaygın, ortak, sıradan
+drive - sürmek, araba kullanmak
+short - kısa, kısa süreli
+lot - çok, birçok, çok miktarda
+ask - sormak, istemek
+beach - sahil, plaj
+past - geçmiş, geçen
+natural - doğal
+five - beş
+period - dönem, süre
+weather - hava
+land - kara, toprak
+window - pencere
+island - ada
+style - stil, tarz
+front - ön
+statement - açıklama, beyan
+ever - hiç
+early - erken
+sound - ses, çalmak
+present - hediye, mevcut
+ago - önce
+word - kelime
+bill - hesap, fatura
+talk - konuşmak
+final - son, final
+adult - yetişkin
+thing - şey, nesne
+centre - merkez
+cheap - ucuz
+true - doğru, gerçek
+else - başka
+third - üçüncü
+reading - okuma
+bad - kötü
+usually - genellikle
+together - birlikte
+fast - hızlı,çabuk
+fact - gerçek,olgu
+meet - buluşmak,tanışmak
+far - uzak,uzakta
+player - oyuncu
+often - sık
+watch - izlemek,saat
+feel - hissetmek
+thanks - teşekkürler,sağ ol
+everything - her şey
+town - kasaba
+choose - seçmek, tercih etmek
+magazine - dergi
+camera - kamera, fotoğraf makinesi
+girl - kız
+half - yarım, yarı
+quick - hızlı, çabuk
+Friday - cuma
+later - daha sonra, sonra
+practice - alıştırma, pratik, uygulama
+fire - ateş, yangın
+holiday - tatil, bayram
+enough - yeterli, kafi
+writing - yazı, yazma
+face - yüz
+remember - hatırlamak
+yellow - sarı
+near - yakın
+oh - ah, oh
+stay - kalmak
+turn - dönmek, sıra
+mean - anlamına gelmek, kastetmek
+Monday - Pazartesi
+activity - etkinlik, faaliyet
+river - ırmak, nehir
+stop - durmak, durak
+dog - köpek
+build - inşa etmek, yapmak
+soon - yakında, kısa süre içinde
+across - karşısında, karşıya
+someone - birisi, biri
+anything - herhangi bir şey
+believe - inanmak, sanmak
+Sunday - Pazar
+menu - menü, yemek listesi
+anyone - herhangi biri, kimse
+hope - ummak, ümit etmek
+nothing - hiçbir şey
+fine - iyi, tamam
+hour - saat
+six - altı
+advice - tavsiye, öğüt
+career - kariyer, meslek
+leave - ayrılmak, terk etmek, çıkmak
+woman - kadın
+move - hareket etmek, taşımak, taşınmak
+Tuesday - Salı
+object - nesne, cisim, obje
+machine - makine, cihaz
+nice - güzel, hoş, nazik
+OK - tamam, iyi, idare eder
+capital - başkent, sermaye
+follow - takip etmek, izlemek, uymak
+Saturday - Cumartesi
+culture - kültür
+band - müzik grubu, grup
+Thursday - Perşembe
+hi - merhaba, selam
+airport - havaalanı
+artist - sanatçı
+outside - dışarı, dışarıda
+letter - mektup
+Wednesday - çarşamba
+summer - yaz
+song - şarkı
+late - geç
+fall - düşmek
+idea - fikir
+win - kazanmak
+reason - sebep,neden
+spring - ilkbahar
+answer - cevap
+friendly - dost canlısı,arkadaş canlısı
+bed - yatak
+police - polis
+everyone - herkes
+brown - kahverengi
+glass - cam, bardak
+happy - mutlu
+thank - teşekkür etmek
+telephone - telefon, telefon etmek
+sport - spor
+ready - hazır
+animal - hayvan
+station - istasyon, durak
+understand - anlamak
+probably - muhtemelen
+sea - deniz
+cut - kesmek
+improve - geliştirmek, iyileştirmek
+kitchen - mutfak
+strong - güçlü, sert
+hospital - hastane
+perfect - mükemmel, kusursuz
+hair - saç, kıl
+tree - ağaç
+wall - duvar
+extra - fazladan, ekstra
+success - başarı
+quite - oldukça, bayağı
+boy - oğlan, erkek çocuk
+beautiful - güzel, hoş
+wine - şarap
+horse - at
+useful - faydalı, yararlı
+son - oğul, evlat
+rule - kural
+bring - getir
+mother - anne
+traffic - trafik
+programme - program
+modern - modern
+door - kapı
+cool - havalı,serin
+positive - pozitif,olumlu
+opinion - fikir,görüş
+football - futbol
+vacation - tatil,izin
+century - yüzyıl
+mountain - dağ
+behind - arka, arkasında, geride
+floor - zemin, taban
+morning - sabah
+plant - bitki
+pool - havuz
+partner - ortak, partner
+fish - balık
+eye - göz
+born - doğmak
+maybe - belki
+pretty - güzel, oldukça
+yourself - kendin
+winter - kış
+television - televizyon
+interested - ilgili, ilgi duyan
+break - kırmak, mola
+dance - dans
+reader - okuyucu
+dark - karanlık
+apple - elma
+enjoy - zevk almak, hoşlanmak
+wrong - yanlış
+beginning - başlangıç, baş
+fat - şişman, yağlı
+father - baba
+driver - şoför, sürücü
+restaurant - restoran
+trip - gezi, yolculuk
+poor - fakir, kötü
+teacher - öğretmen
+farm - çiftlik
+agree - katılmak, aynı fikirde olmak, kabul etmek, anlaşmak
+hear - duymak
+sometimes - bazen
+museum - müze
+interesting - ilginç
+wife - eş
+ten - on
+cat - kedi
+die - ölmek
+flat - daire
+parent - ebeveyn, anne veya baba
+stand - ayakta durmak, dikilmek
+detail - detay
+begin - başlamak
+clean - temiz, temizlemek
+cup - fincan,kupa
+diet - beslenme,rejim
+difference - fark,farklılık
+correct - doğru,düzeltmek
+piece - parça
+seven - yedi
+ball - top
+listen - dinlemek
+discuss - tartışmak,görüşmek
+situation - durum,hal
+difficult - zor,güç
+village - köy
+coffee - kahve
+ice - buz
+pink - pembe
+bus - otobüs
+dictionary - sözlük
+cold - soğuk,nezle,soğuk algınlığı
+chair - sandalye
+bag - çanta,torba
+shirt - gömlek
+foot - ayak
+quickly - hızlıca,çabucak
+miss - özlemek,kaçırmak
+doctor - doktor,hekim
+exercise - egzersiz,alıştırma
+flight - uçuş,sefer
+walk - yürümek,yürüyüş
+wait - beklemek
+orange - portakal,turuncu
+rich - zengin,varlıklı
+guitar - gitar
+quarter - çeyrek,çeyrek dolar
+breakfast - kahvaltı
+moment - an
+sorry - üzgün,özür dilerim
+snow - kar,kar yağmak
+weekend - hafta sonu
+dollar - dolar
+fill - doldurmak
+chart - grafik,tablo
+yesterday - dün
+funny - komik,eğlenceli
+brother - erkek kardeş,abi
+boat - tekne
+theatre - tiyatro
+evening - akşam
+mouse - fare, bilgisayar faresi
+false - yanlış, sahte
+flower - çiçek
+carry - taşımak, götürmek
+hello - merhaba, selam
+eight - sekiz
+interview - mülakat, röportaj
+desk - çalışma masası, yazı masası
+festival - festival, şenlik
+train - tren
+speak - konuşmak, söylemek
+cent - sent
+apartment - daire, apartman dairesi
+bath - banyo,küvet
+negative - negatif,olumsuz
+healthy - sağlıklı
+married - evli
+birthday - doğum günü
+wear - giymek,takmak
+finish - bitirmek,tamamlamak
+sleep - uyumak
+bird - kuş
+famous - ünlü,meşhur
+writer - yazar
+drink - içmek,içecek
+eat - yemek
+colour - renk
+meaning - anlam,mana
+wonderful - harika,muhteşem,çok güzel
+ticket - bilet,giriş bileti
+guess - tahmin etmek,tahmin
+fly - uçmak
+daughter - kız evlat,kız çocuk
+hey - hey,ey
+tea - çay
+dress - elbise,giydirmek,giyinmek
+happen - olmak,gerçekleşmek
+clothes - giysiler,kıyafetler
+newspaper - gazete
+slow - yavaş
+nine - dokuz
+spend - harcamak,zaman geçirmek
+grow - büyümek,büyütmek
+amazing - harika, şaşırtıcı
+clock - saat
+feeling - duygu, his
+rain - yağmur
+tennis - tenis
+bedroom - yatak odası
+ride - binmek, sürmek
+pair - çift, ikili
+dinner - akşam yemeği
+cream - krema
+yeah - evet, aynen
+fourth - dördüncü
+euro - euro
+salt - tuz
+forget - unutmak
+sister - kız kardeş, abla
+explain - açıklamak, izah etmek
+paragraph - paragraf
+describe - tanımlamak, tasvir etmek
+cook - pişirmek, yemek pişirmek
+hat - şapka
+bike - bisiklet
+blonde - sarışın, açık sarı saçlı
+favourite - favori, en sevilen
+lose - kaybetmek
+cooking - yemek pişirme, yemek yapma
+arm - kol
+chocolate - çikolata
+husband - koca, eş
+concert - konser
+mouth - ağız
+fruit - meyve
+draw - çizmek
+warm - ılık, sıcak
+sugar - şeker
+mile - mil
+paint - boyamak, boya
+dish - tabak, kase
+painting - tablo, resim
+hate - nefret etmek, sevmemek
+rice - pirinç
+twenty - yirmi
+prepare - hazırlamak
+tomorrow - yarın
+milk - süt
+decide - karar vermek
+boot - bot, çizme
+lunch - öğle yemeği
+chicken - tavuk, tavuk eti
+shower - duş
+tonight - bu gece
+dear - sevgili, değerli
+beer - bira
+swimming - yüzme
+classroom - sınıf, derslik
+visitor - ziyaretçi
+twice - iki kez, iki defa
+sit - oturmak
+piano - piyano
+journey - yolculuk
+teach - öğretmek, ders vermek
+afternoon - öğleden sonra, ikindi
+exam - sınav, imtihan
+hundred - yüz
+grey - gri, boz
+bathroom - banyo, tuvalet
+lesson - ders, ders saati
+cinema - sinema, sinema salonu
+expensive - pahalı, masraflı
+plane - uçak
+bottle - şişe
+thousand - bin
+meat - et
+busy - meşgul, yoğun
+fantastic - muhteşem, harika
+imagine - hayal etmek,düşünmek
+leg - bacak
+jacket - ceket,mont
+dangerous - tehlikeli
+exciting - heyecan verici
+nurse - hemşire
+quiet - sessiz,sakin
+cheese - peynir
+cake - kek,pasta
+cafe - kafe,kafeterya
+pen - kalem,tükenmez kalem
+shoe - ayakkabı,kundura
+actor - oyuncu,aktör
+fifth - beşinci
+dirty - kirli
+worker - işçi, çalışan
+prefer - tercih etmek, daha çok sevmek
+sick - hasta, rahatsız
+purple - mor, eflatun
+skill - beceri, yetenek
+dad - baba
+tourist - turist, gezgin
+ear - kulak
+everybody - herkes
+nobody - hiç kimse, kimse
+sentence - cümle, tümce
+tall - uzun, uzun boylu
+dancing - dans, dans etme
+wake - uyanmak, uyandırmak
+repeat - tekrar etmek, yinelemek
+pound - paund, sterlin, darbe
+bread - ekmek, somun
+conversation - konuşma, sohbet
+geography - coğrafya
+phrase - ifade, söz öbeği
+introduce - tanıtmak, tanıştırmak
+sad - üzgün, mutsuz
+meal - öğün, yemek
+egg - yumurta
+wash - yıkamak, yıkanmak
+routine - rutin, düzen
+coat - palto, mont, kaban
+singer - şarkıcı
+thirty - otuz
+opposite - zıt, karşı, aksi
+jeans - kot pantolon,kot
+arrive - varmak,ulaşmak
+dialogue - diyalog,konuşma
+midnight - gece yarısı
+lion - aslan
+twelve - on iki,12
+tired - yorgun,bitkin
+sing - şarkı söylemek
+somebody - biri,birisi
+photograph - fotoğraf,foto
+juice - meyve suyu
+afraid - korkmuş,korkan
+mistake - hata,yanlış
+farmer - çiftçi
+soup - çorba
+nose - burun
+skirt - etek
+gym - spor salonu
+laugh - gülmek, kahkaha
+butter - tereyağı
+pepper - biber
+autumn - sonbahar
+toilet - tuvalet
+excited - heyecanlı
+angry - kızgın
+passport - pasaport
+homework - ödev
+sheep - koyun
+salad - salata
+relax - rahatlamak, dinlenmek
+swim - yüzmek,kulaç atmak
+terrible - korkunç,berbat
+scientist - bilim insanı,bilimci
+spell - hecelemek,harflerini söylemek
+bicycle - bisiklet
+cow - inek
+hobby - hobi
+fifty - elli
+uncle - amca,dayı
+snake - yılan
+delicious - lezzetli,nefis
+vegetable - sebze
+forty - kırk
+spelling - yazılış,heceleme
+taxi - taksi
+pig - domuz
+actress - aktris, kadın oyuncu
+boring - sıkıcı
+bye - hoşça kal, güle güle
+potato - patates
+onion - soğan
+sandwich - sandviç, ekmek arası
+girlfriend - kız arkadaş, sevgili
+fifteen - on beş
+hungry - aç
+elephant - fil
+eleven - on bir
+climb - tırmanmak
+tomato - domates
+banana - muz
+tooth - diş
+pencil - kurşun kalem, kalem
+bored - sıkılmış, canı sıkılmış
+sixty - altmış
+boyfriend - erkek arkadaş, sevgili
+goodbye - hoşça kal, güle güle, veda
+aunt - teyze, hala
+cousin - kuzen
+umbrella - şemsiye
+dancer - dansçı
+grandfather - dede, büyükbaba
+trousers - pantolon
+sweater - kazak
+mum - anne
+grandmother - büyükanne, anneanne, babaanne
+sixteen - on altı
+thirteen - on üç
+eighteen - on sekiz
+fourteen - on dört
+teenager - ergen, genç
+supermarket - süpermarket, market
+seventy - yetmiş
+ninety - doksan
+upstairs - üst katta, yukarı
+eighty - seksen
+metre - metre
+seventeen - on yedi
+carrot - havuç
+neighbour - komşu
+downstairs - alt katta, aşağı
+practise - pratik yapmak, çalışmak
+nineteen - ondokuz
+waiter - garson, servis elemanı
+policeman - polis, polis memuru
+thirsty - susamış
+grandparent - büyük ebeveyn, dede veya nine
+kilometre - kilometre, km
+cannot - yapamamak, -emez
+bank - banka
+can - yapabilmek, -ebilir
+close - kapatmak, örtmek
+do - yapmak, etmek
+have to - zorunda olmak, mecbur olmak
+ice cream - dondurma
+kind - tür, çeşit
+last - son, sonuncu
+lie - uzanmak, yatmak
+light - ışık, hafif
+like - gibi
+like - sevmek, hoşlanmak
+live - yaşamak, ikamet etmek
+long - uzun
+match - maç, uymak
+minute - dakika
+next to - yanında, bitişiğinde
+no one - hiç kimse
+o’clock - saat
+one - bir
+second - ikinci
+second - saniye
+T-shirt - tişört,t-shirt
+as - kadar,olarak,iken
+all - tamamen,bütün,hep
+have - sahip olmak,var olmak
+home - ev,evle ilgili,ev sahibi
+search - arama,aramak
+free - ücretsiz,serbest
+site - yer,alan,site
+may - olabilir,müsaade edebilir
+use - kullanım,kullanmak
+any - herhangi,hiç
+his - onun (erkek için),onun
+web - örümcek ağı,ağ,web
+view - manzara,görünüm
+first - ilk,birinci
+service - hizmet,servis
+back - arka,geri
+top - tepe,üst,zirve,en iyi
+state - durum,eyalet
+data - veri,bilgi
+system - sistem,düzen
+number - numaralandırmak,sayılamak
+such - böyle,bu tür
+please - memnun etmek,hoşnut etmek
+available - mevcut,kullanılabilir
+support - desteklemek,destek
+after - sonra,ardından
+best - en iyi,üstün
+good - yarar,iyilik
+public - halka açık, kamusal, halk, kamu
+high - yüksek
+review - gözden geçirmek, inceleme
+book - ayırtmak, rezerve etmek
+need - ihtiyaç
+user - kullanıcı
+general - genel
+research - araştırma, araştırmak
+mail - posta, göndermek
+program - program, uygulama
+united - birleşik
+item - öğe, madde
+international - uluslararası
+store - mağaza, dükkan
+report - bildirmek, rapor etmek
+before - önce, -den önce
+education - eğitim, öğretim
+national - ulusal, milli
+community - topluluk, toplum
+between - arasında, ortasında
+based - dayalı, -e dayanan
+code - kod, şifre
+check - kontrol, denetleme
+sign - işaret, tabela, imza, imzalamak
+link - bağlantı, bağlamak, ilişki
+technology - teknoloji
+case - durum, vaka, kutu, kılıf
+own - sahip olmak, ait olmak
+power - güç, kuvvet, enerji
+while - iken, sırasında
+care - bakım, ilgi, önem, özen
+network - ağ, şebeke
+following - sonraki, izleyen
+download - indirmek, indirme
+per - her, başına
+media - medya, basın
+law - kanun, yasa
+control - kontrol, denetim
+size - boyut, beden
+since - -den beri, çünkü
+including - dahil, dahil olmak üzere
+guide - rehber, kılavuz
+board - tahta, pano, levha
+text - mesaj atmak, SMS göndermek
+rate - oran, hız
+government - hükümet, devlet yönetimi
+level - seviye,düzey
+digital - dijital,sayısal
+profile - profil,tanıtım
+image - resim,görüntü,imaj
+department - bölüm,departman
+shall - olacak,gereklidir
+quality - kalite,nitelik
+little - az,küçük,biraz
+save - kaydetmek,biriktirmek,korumak
+low - alçak,düşük
+reply - yanıt,cevap
+provide - sağlamak,temin etmek,vermek
+source - kaynak
+author - yazar,müellif
+sale - indirim,alış satış
+print - yazdırmak, basmak
+process - süreç, işlem
+training - eğitim, antrenman
+credit - kredi, takdir
+look - bakış, bakma
+gallery - galeri, sergi salonu
+start - başlangıç, başlangıç noktası
+series - dizi, seri
+industry - sanayi, endüstri
+human - insan
+better - daha iyi
+medical - tıbbi, medikal
+comment - yorum, açıklama
+working - çalışan, çalışan (faal)
+against - karşı, -e karşı
+mobile - hareketli, taşınabilir, gezici, cep telefonu
+less - daha az
+equipment - ekipman, donanım
+recent - son, yakın, yeni
+side - yan, taraf
+act - hareket etmek, davranmak, rol almak
+memory - hafıza, anı
+social - sosyal, toplumsal
+experience - deneyim, tecrübe
+field - tarla, saha, alan
+single - tek, bekar, tekli
+gift - hediye
+question - soru sormak, sorgulamak
+pay - ücret, maaş
+war - savaş
+offer - teklif etmek, sunmak, önermek
+request - rica, istek, talep
+might - belki, olabilir
+professional - profesyonel, uzman
+yet - henüz, daha
+major - önemli, büyük
+star - başrol oynamak, yıldız olmak
+future - gelecek, ileriki
+enter - girmek, içeri girmek
+learning - öğrenme, eğitim
+energy - enerji, güç
+run - koşu, koşma
+term - terim, dönem
+film - film çekmek, kaydetmek
+welcome - karşılama, hoş geldin
+president - başkan,cumhurbaşkanı,lider
+notice - fark etmek,farkına varmak,duyuru,bildiri
+god - tanrı,ilah
+original - orijinal,özgün,asıl
+track - patika,iz,ray,yol
+discussion - tartışma,söyleşi,görüşme
+least - en az,en küçük
+society - toplum,cemiyet
+sure - emin,kesin,tabii
+further - daha fazla,daha ileri,ileri
+able - yapabilen,yetenekli,kabiliyetli
+fun - eğlenceli,zevkli,keyifli
+already - zaten,çoktan,önce
+drive - sürmek,araba kullanmak,gezinti
+specific - belirli,özgül,özel
+several - birkaç
+gold - altın, altın rengi
+director - yönetici,yönetmen,müdür
+daily - günlük
+past - geçmişte, yanından
+land - inmek, konmak
+average - ortalama
+region - bölge,yöre
+record - kayıt, belge
+direct - doğrudan, direkt
+conference - konferans, toplantı
+environment - çevre, doğa
+present - vermek,sunmak
+either - iki seçenekten biri, her...
+document - belge,doküman,evrak
+material - malzeme,kumaş,madde
+talk - konuşma,sohbet,söyleşi
+final - final,son sınav
+adult - yetişkin,erişkin
+mark - işaretlemek,işaret,iz,leke
+third - üçüncü,üçte biri
+individual - birey,kişi,bireysel,ferdî
+cover - örtmek,kapatmak
+unit - birim,ünite,parça
+amount - miktar,nicelik
+included - dahil,eklenmiş
+weight - ağırlık,kilo
+heart - kalp,yürek
+advertising - reklam,reklamcılık,tanıtım
+knowledge - bilgi,malumat
+error - hata, yanlışlık
+clear - berrak, açık
+golf - golf
+receive - almak, teslim almak
+wide - geniş
+manager - müdür, yönetici
+position - konum, pozisyon
+sort - tür, çeşit
+half - yarı, yarım
+step - adım, basamak
+simple - basit, kolay
+none - hiç, hiçbiri
+lake - göl
+whole - bütün, tüm
+later - sonraki, daha sonra
+church - kilise
+method - yöntem,usul,metot
+active - aktif,hareketli,etkin
+response - cevap,yanıt,tepki
+figure - şekil,figür,kişi
+chat - sohbet etmek,sohbet
+along - boyunca,beraber,birlikte
+among - arasında,ortasında
+death - ölüm
+speed - hız
+oil - yağ,petrol
+bit - parça,biraz
+increase - artmak,arttırmak,artış
+advertise - ilan etmek,reklam yapmak,duyurmak
+thought - düşünce,fikir
+stay - kalmak, konaklama
+nature - doğa, tabiat
+king - kral
+copy - kopya, kopyalamak
+although - olmasına rağmen, gerçi
+drug - ilaç, uyuşturucu
+cash - nakit, peşin para
+engine - motor
+bar - bar, çubuk
+double - çift, iki kat
+screen - ekran, perde
+electronic - elektronik
+continue - devam etmek, sürdürmek
+season - mevsim, sezon
+apply - başvurmak, uygulamak, sürmek
+printer - yazıcı, baskı makinesi
+condition - durum, koşul
+organization - örgüt, kuruluş, organizasyon
+effect - etki, sonuç
+mind - zihin, akıl
+lost - kaybolmuş, kayıp
+tour - tur, gezi
+cross - karşıya geçmek, geçmek, haç, çarpı
+hope - umut, ümit
+silver - gümüş, gümüş rengi
+wish - dilemek, arzu, temenni
+inside - içinde, iç, iç taraf
+solution - çözüm, yanıt
+role - rol, görev
+rather - oldukça, daha ziyade, tercihen
+certain - emin,kesin
+running - koşu,koşma
+necessary - gerekli,zorunlu
+clothing - giysi,kıyafet
+particular - belirli,özel
+gas - gaz,doğalgaz
+decision - karar,tercih
+huge - devasa,çok büyük
+middle - orta,ortası
+actually - aslında,gerçekte
+score - puan,skor
+choice - seçim,tercih
+foreign - yabancı,dış ülkeye ait
+outside - dışarı,dışında,dış
+furniture - mobilya,ev eşyası
+structure - yapı, düzen
+allow - izin vermek, müsaade etmek, bırakmak
+degree - derece, diploma, seviye
+button - düğme, buton
+male - erkek, eril
+matter - mesele, konu, önem
+almost - neredeyse, hemen hemen
+cause - sebep, neden, yol açmak
+focus - odaklanmak, odak, yoğunlaşmak
+fall - sonbahar, güz
+female - dişi, kadın
+tool - alet, araç, alet edevat
+voice - ses, vokal
+schedule - program, takvim, çizelge
+purpose - amaç, gaye, maksat
+feature - özellik, nitelik
+independent - bağımsız, kendi başına
+physical - fiziksel, bedensel
+hill - tepe, yokuş
+medicine - ilaç, tedavi
+deal - uğraşmak, ilgilenmek
+hold - tutmak, kavramak
+safe - güvenli, emniyetli
+survey - anket, araştırma
+feed - beslemek, yedirmek
+population - nüfus
+regular - düzenli, rutin
+evidence - kanıt, delil
+round - yuvarlak, etrafında, çevresinde
+option - seçenek, tercih
+valley - vadi
+recently - son zamanlarda,yakın zamanda
+blood - kan
+hall - hol,salon,koridor
+earth - dünya,toprak
+introduction - giriş,tanıtım
+wedding - düğün,nikah
+ground - zemin,yer,toprak
+ship - gemi,vapur
+disease - hastalık,rahatsızlık
+excellent - mükemmel,harika,çok iyi
+opportunity - fırsat,olanak,imkan
+express - ifade etmek,söylemek
+award - ödül,mükafat
+distance - mesafe,uzaklık
+especially - özellikle
+forward - ileri
+owner - sahip, mal sahibi
+strategy - strateji, plan
+bin - çöp kutusu, kap
+teaching - öğretme, öğretim
+instead - yerine
+normal - normal, olağan
+metal - metal
+likely - muhtemel, olası
+develop - gelişmek, geliştirmek
+alternative - alternatif, seçenek
+guest - misafir
+pass - geçmek, uzatmak
+van - panelvan, minibüs
+skin - deri, cilt
+pop - pat, pop (müzik)
+vehicle - araç, vasıta
+consider - düşünmek, göz önünde tutmak
+deep - derin
+plant - dikmek, ekmek
+hit - vurmak, çarpmak, darbe
+fish - balık tutmak, avlamak
+sense - duyu, anlayış, his
+pack - paketlemek, toplamak
+stage - aşama, sahne
+background - arka plan, geçmiş
+target - hedef
+except - hariç, dışında
+character - karakter, kişilik
+ability - yetenek, beceri
+wood - odun, ahşap
+itself - kendi, kendisi
+device - cihaz, aygıt
+dark - karanlık
+remove - çıkarmak, kaldırmak, sökmek
+variety - çeşit, çeşitlilik
+repair - tamir etmek, onarmak
+fair - adil, makul
+understanding - anlama, anlayış
+finally - nihayet, sonunda
+fat - yağ, yağlı doku
+electric - elektrikli
+officer - memur, subay
+dead - ölü, şarjsız
+relationship - ilişki,münasebet
+farm - çiftçilik yapmak,tarım yapmak,yetiştirmek
+peace - barış,huzur
+traditional - geleneksel
+creative - yaratıcı,üretken
+coast - kıyı,sahil
+benefit - fayda,yarar,avantaj
+progress - ilerleme,gelişme
+fiction - kurgu,kurgusal
+themselves - kendileri,kendilerini,kendilerine
+fan - taraftar,hayran,vantilatör
+transport - taşıma,ulaşım
+flat - düz
+helpful - yardımsever,faydalı,yardımcı
+musical - müzikal,müzikle ilgili
+secretary - sekreter, katip
+employee - çalışan, işçi
+bottom - alt, dip, aşağı kısım
+pet - evcil hayvan
+guy - adam, kişi
+connect - bağlamak, birleştirmek
+square - kare
+attention - dikkat
+army - ordu
+sheet - çarşaf, sayfa, yaprak
+jump - zıplamak, atlamak
+fashion - moda
+forest - orman
+whose - kimin
+couple - çift, iki, birkaç
+chance - şans, fırsat, ihtimal
+ending - son, bitiş
+accept - kabul etmek, onaylamak
+goal - hedef, amaç
+successful - başarılı
+appear - görünmek, belirmek
+temperature - sıcaklık, ısı
+patient - hasta
+stone - taş
+perhaps - belki, muhtemelen
+fit - uymak, uygun, formda
+pain - ağrı, sızı
+easily - kolayca, rahatça
+poster - afiş, poster
+closed - kapalı
+architecture - mimarlık,mimari
+thinking - düşünme,fikir yürütme
+recommend - tavsiye etmek,önermek
+fishing - balık tutma,balıkçılık
+professor - profesör,öğretim görevlisi
+context - bağlam,kontekst
+crime - suç,kabahat
+count - saymak
+driving - araç kullanma,sürüş
+permission - izin,müsaade
+heat - sıcaklık,ısı
+wild - vahşi,yabani
+task - görev,iş
+reduce - azaltmak,düşürmek
+himself - kendisi,kendi
+leader - lider,önder
+soft - yumuşak,nazik
+alone - yalnız,tek başına
+wait - bekleme,bekleyiş
+pocket - cep
+argument - tartışma,argüman
+competition - yarışma,yarış
+fresh - taze,yeni,ferah
+factor - etken,faktör
+pick - seçmek,toplamak
+serious - ciddi,önemli
+quantity - miktar,adet
+myself - kendim
+platform - peron,platform
+immediately - hemen,derhal
+heavy - ağır
+expert - uzman, usta
+protect - korumak
+drop - düşürmek, bırakmak
+prevent - önlemek, engellemek
+seem - görünmek
+touch - dokunmak
+towards - doğru, yönünde
+suggest - önermek, teklif etmek
+serve - servis etmek, sunmak, hizmet etmek
+avoid - kaçınmak, sakınmak
+manage - yönetmek, idare etmek
+corner - köşe
+birth - doğum
+virus - virüs
+separate - ayrı,farklı
+column - sütun,kolon
+identify - tanımlamak,belirlemek,teşhis etmek
+missing - eksik,kayıp
+reach - ulaşmak,yetişmek,uzanmak
+attack - saldırı,saldırmak,hücum
+lab - laboratuvar,lab
+plastic - plastik
+produce - üretmek,yetiştirmek,sağlamak
+camp - kamp,kamp yapmak
+bridge - köprü
+movement - hareket,kıpırdama
+baseball - beyzbol
+adventure - macera,serüven
+assistant - asistan,yardımcı
+advertisement - reklam, ilan
+expect - beklemek, ummak
+parking - otopark, park yeri
+completely - tamamen, bütünüyle
+electrical - elektriksel, elektrikle ilgili
+pattern - desen, model
+classical - klasik, geleneksel
+direction - yön, istikamet
+basketball - basketbol
+criminal - suçlu
+brain - beyin
+dream - rüya, hayal
+advantage - avantaj, yarar
+tourism - turizm
+straight - düz, doğru
+queen - kraliçe
+clearly - açıkça, net olarak
+fix - tamir etmek, onarmak, düzeltmek
+sweet - tatlı, şekerleme
+truck - kamyon
+ocean - okyanus
+laptop - dizüstü bilgisayar, laptop
+train - eğitmek, antreman yaptırmak
+exactly - tam olarak, kesinlikle
+dry - kuru, kurutmak
+nearly - neredeyse, hemen hemen
+billion - milyar
+route - rota, güzergâh
+broken - kırık, bozuk
+blow - üflemek, esmek
+expression - ifade,yüz ifadesi,mimik
+speech - konuşma,söylev,hitabet
+fight - kavga,kavga etmek,dövüşmek
+height - boy,yükseklik
+zero - sıfır,yok
+speaker - konuşmacı,hoparlör
+designer - tasarımcı
+secret - gizli,sır
+perform - sergilemek,icra etmek,yerine getirmek
+injury - yaralanma,hasar
+lawyer - avukat,hukukçu
+fail - başarısız olmak,başarısızlık
+jazz - caz
+finish - bitiş,son,bitim
+physics - fizik
+extreme - aşırı,uç
+cycle - döngü,çevrim,devir
+contain - içermek,kapsamak,barındırmak
+rise - yükselmek,artmak,doğmak
+sleep - uyku
+scene - sahne,mekan,olay yeri
+lady - hanım,bayan,hanımefendi
+seat - koltuk,oturak,yer
+recording - kayıt
+tip - ipuçu,bahşiş,tavsiye
+ski - kayak,kayakla kaymak,kayak takımı
+soccer - futbol
+connected - bağlı,bağlantılı
+moon - ay
+fly - sinek
+manner - tavır, tarz, şekil
+fear - korku, endişe
+beat - vurmak, yenmek, çırpmak
+smoking - sigara içme, tütün içimi
+achieve - başarmak, elde etmek
+sky - gökyüzü
+hide - saklamak, gizlemek, saklanmak
+refer - bahsetmek, yönlendirmek
+certainly - kesinlikle, elbette
+toy - oyuncak
+mostly - çoğunlukla, genellikle
+factory - fabrika
+onto - üstüne, üzerine
+planet - gezegen
+recipe - tarif, yemek tarifi
+empty - boş, içi boş
+hole - delik, çukur, oyuk
+ride - yolculuk, binme
+ideal - ideal, mükemmel, en uygun
+stress - stres, baskı, vurgulamak
+discover - keşfetmek, bulmak
+shape - şekil, biçim
+exist - var olmak, bulunmak
+wheel - tekerlek, çark
+noise - gürültü, ses
+climate - iklim
+instruction - talimat, yönerge
+kill - öldürmek, katletmek
+mathematics - matematik
+employer - işveren, patron
+trouble - sorun, sıkıntı
+coach - antrenör, koç
+audience - izleyici, seyirci
+cook - aşçı, yemek yapan kişi
+affect - etkilemek, etki etmek
+plate - tabak
+extremely - son derece, aşırı
+chemistry - kimya
+anyway - neyse, yine de
+circle - daire, çember, çevrelemek
+anywhere - herhangi bir yere, hiçbir yerde
+wet - ıslak, nemli
+respond - cevap vermek, yanıtlamak
+wave - dalga
+symbol - sembol, işaret
+celebrity - ünlü, meşhur kişi
+pub - pub, meyhane, bar
+biology - biyoloji, yaşam bilimi
+ancient - antik, eski, çok eski
+crazy - çılgın, deli, tuhaf
+comedy - komedi, güldürü
+gun - silah, tabanca, tüfek
+discovery - keşif, buluş
+neither - hiçbiri, hiçbirisi
+engineer - mühendis, teknik eleman
+lifestyle - yaşam tarzı, yaşam şekli, hayat biçimi
+replace - değiştirmek, yerine koymak, yenilemek
+exact - tam, kesin, doğru
+formal - resmi, ciddi
+lock - kilitlemek, kilit
+hockey - hokey, buz hokeyi
+storm - fırtına
+bowl - kase, çanak
+kid - çocuk
+pilot - pilot
+novel - roman
+winner - kazanan, galip
+mirror - ayna
+salary - maaş, ücret
+raise - kaldırmak, yükseltmek
+drama - drama
+push - itmek
+typical - tipik, olağan
+tower - kule
+yours - seninki, sizin
+attend - katılmak, gitmek
+dear - ah, eyvah
+catch - yakalamak, tutmak
+sir - beyefendi, efendim
+earn - kazanmak, elde etmek
+twin - ikiz, ikiz kardeş
+drawing - resim, çizim
+instrument - alet, enstrüman
+normally - normalde, genellikle
+suit - takım elbise, takım
+chip - parça, cips
+wow - vay, vay canına
+cartoon - çizgi film, karikatür
+comfortable - rahat, konforlu
+bright - parlak, canlı, aydınlık
+pull - çekmek,sürüklemek
+accident - kaza
+airline - havayolu,hava yolu şirketi
+narrow - dar
+castle - kale,şato
+strange - garip,tuhaf
+mention - bahsetmek,değinmek
+blank - boş,boşluk
+flying - uçuş,uçan
+camping - kamp yapma,kamp
+jewellery - mücevher,takı
+bone - kemik
+gate - kapı,giriş kapısı
+neck - boyun
+taste - tat,lezzet,tatmak
+gap - boşluk, aralık
+belt - kemer, kayış
+disaster - felaket, facia
+instructor - eğitmen, öğretmen, eğitici
+usual - alışılmış, olağan, her zamanki
+worst - en kötü, en berbat
+possibility - olasılık, ihtimal
+unfortunately - maalesef, ne yazık ki
+pants - pantolon
+luck - şans, talih
+carefully - dikkatle, özenle
+underground - yeraltı, metro, yeraltında
+appearance - görünüş, dış görünüş
+smoke - duman, sigara içmek, tüttürmek
+prize - ödül, ikramiye, kupa
+lecture - ders,konferans
+ill - hasta
+alive - canlı,hayatta
+promise - söz,vaat
+thin - ince
+collect - toplamak,biriktirmek,koleksiyon yapmak
+definitely - kesinlikle,mutlaka
+prison - hapishane,cezaevi
+everyday - günlük,sıradan
+throw - fırlatmak,atmak
+desert - çöl
+worse - daha kötü
+impossible - imkansız
+explanation - açıklama,izahat
+electricity - elektrik
+lift - kaldırmak,asansör,arabayla götürme
+motorcycle - motosiklet
+diary - günlük
+pollution - kirlilik,çevre kirliliği
+abroad - yurt dışında,yurtdışı
+tie - bağlamak,kravat
+roof - çatı,dam
+experiment - deney
+surprise - sürpriz,şaşırtmak
+lamp - lamba
+palace - saray
+ordinary - sıradan,normal,olağan
+boss - patron
+reporter - muhabir
+uniform - üniforma
+somewhere - bir yerde, bir yere
+recognize - tanımak, fark etmek
+publish - yayımlamak, basmak
+behaviour - davranış, tavır
+charity - hayır kurumu, yardım
+intelligent - zeki, akıllı
+stupid - aptal, ahmak
+realize - fark etmek, anlamak
+lucky - şanslı, talihli
+thick - kalın, yoğun
+lovely - şirin, hoş, güzel
+smile - gülümsemek, gülümseme
+tradition - gelenek, adet
+finger - parmak
+burn - yanmak, yakmak
+ourselves - kendimiz, yalnızca biz
+wooden - ahşap, tahta
+herself - kendisi, kendi başına
+solve - çözmek, halletmek
+ah - ah, ah!
+weak - zayıf, güçsüz
+reception - resepsiyon, karşılama
+correctly - doğru olarak, doğru
+worry - endişelenmek, kaygılanmak
+pleased - memnun, hoşnut
+danger - tehlike
+slowly - yavaşça, yavaş
+communicate - iletişim kurmak, haberleşmek
+hurt - incinmek, zarar vermek, acıtmak
+grass - çim, ot
+passenger - yolcu
+wash - yıkama
+illness - hastalık
+teenage - ergenlik çağındaki,ergen
+soap - sabun
+jam - reçel,marmelat
+unusual - alışılmadık,sıra dışı
+hero - kahraman
+carpet - halı,kilim
+app - uygulama,program
+shoulder - omuz
+invite - davet etmek,çağırmak
+suppose - varsaymak,sanmak
+involve - içermek,dahil etmek
+attractive - çekici,cazip
+careful - dikkatli,özenli
+essay - kompozisyon,deneme
+shut - kapatmak,kapalı
+cry - ağlamak
+suddenly - aniden,birdenbire
+arrangement - düzenleme,düzen
+beef - sığır eti,dana eti
+crowd - kalabalık,topluluk
+personality - kişilik,karakter
+skiing - kayak,kayak yapma
+cloud - bulut
+knife - bıçak
+incredible - inanılmaz,olağanüstü
+everywhere - her yerde,her tarafta
+photograph - fotoğraf çekmek,fotoğraflamak
+sauce - sos
+railway - demiryolu, tren yolu
+flu - grip
+tablet - tablet, tablet bilgisayar, hap
+anybody - herhangi biri
+singing - şarkı söyleme
+brilliant - parlak, müthiş, çok zeki
+depend - bağlı olmak, güvenmek
+surprised - şaşırmış
+suggestion - öneri, tavsiye
+soldier - asker
+brush - fırça, fırçalamak
+monkey - maymun
+oven - fırın
+destroy - yok etmek, tahrip etmek
+stamp - pul, posta pulu
+chef - şef, baş aşçı, aşçı
+spider - örümcek
+sailing - yelken, yelkencilik
+compete - yarışmak, rekabet etmek
+belong - ait olmak, -e ait olmak
+possession - mülkiyet, eşya, sahip olunan şey
+trainer - eğitmen, antrenör
+lemon - limon
+joke - şaka, fıkra, espri
+celebrate - kutlamak
+architect - mimar
+bean - fasulye
+loud - gürültülü, yüksek sesli
+knee - diz
+argue - tartışmak, münakaşa etmek
+invention - icat, buluş
+washing - yıkama, çamaşır yıkama
+informal - resmi olmayan, samimi, rahat
+invitation - davetiye, davet
+frog - kurbağa
+disagree - katılmamak, aynı fikirde olmamak
+nervous - gergin, endişeli
+farming - çiftçilik, tarım
+fork - çatal
+organize - düzenlemek, organize etmek
+arrange - ayarlamak, düzenlemek
+succeed - başarmak, muvaffak olmak
+runner - koşucu
+stomach - mide
+penny - sent
+cigarette - sigara
+enormous - kocaman,çok büyük
+shake - sallamak,çalkalamak,el sıkmak
+smell - koklamak,koku
+worried - endişeli,kaygılı
+nut - kuruyemiş,kabuklu yemiş
+steal - çalmak,hırsızlık yapmak
+predict - tahmin etmek,öngörmek
+differently - farklı,farklı şekilde
+musician - müzisyen
+researcher - araştırmacı
+traveller - gezgin,seyyah
+journalist - gazeteci
+employ - işe almak,çalıştırmak
+lazy - tembel, aylak
+nowhere - hiçbir yerde, hiçbir yere
+scary - korkutucu, ürkütücü
+surprising - şaşırtıcı, beklenmedik
+fridge - buzdolabı, soğutucu
+detective - dedektif, soruşturmacı
+colleague - iş arkadaşı, meslektaş
+badly - kötü, kötü bir şekilde, fena
+sail - yelken açmak, denize açılmak
+awful - berbat, korkunç
+knock - vurmak, kapıyı çalmak
+continent - kıta
+scared - korkmuş, ürkmüş
+athlete - atlet, sporcu
+towel - havlu, kurulama bezi
+habit - alışkanlık, huy
+clever - zeki, akıllı
+dentist - dişçi
+complain - şikayet etmek, yakınmak
+insect - böcek, haşere
+marry - evlenmek
+headache - baş ağrısı
+smartphone - akıllı telefon
+painter - ressam, boyacı
+cooker - ocak, pişirici
+ankle - ayak bileği
+borrow - ödünç almak, borç almak
+react - tepki göstermek, reaksiyon göstermek
+spoon - kaşık
+fortunately - neyse ki
+asleep - uykuda, uyuyan
+shout - bağırmak, bağırış, haykırmak
+sadly - üzgünce, ne yazık ki
+quietly - sessizce, sessiz bir şekilde
+laughter - kahkaha, gülüş
+sock - çorap
+noisy - gürültülü, sesli
+petrol - benzin, yakıt
+rude - kaba, saygısız
+disappear - kaybolmak, ortadan kaybolmak
+listener - dinleyici, dinleyen
+secondly - ikincisi, ikinci olarak
+happily - mutlu bir şekilde, sevinçle
+crowded - kalabalık, dolu
+maths - matematik
+behave - davranmak, tutum sergilemek
+thief - hırsız, soyguncu
+lend - ödünç vermek, borç vermek
+unhappy - mutsuz, memnun olmayan
+recycle - geri dönüştürmek, yeniden değerlendirmek
+rubbish - çöp, saçmalık
+upstairs - üst katta, yukarıda
+firstly - öncelikle, ilk olarak
+divorced - boşanmış
+boil - kaynatmak, kaynamak
+curly - kıvırcık, dalgalı
+polite - nazik, kibar
+hers - onunki
+stair - basamak, merdiven basamağı
+greet - selamlamak, karşılamak
+tidy - düzenli, derli toplu
+businessman - işadamı
+biscuit - bisküvi, kurabiye
+downstairs - alt katta, aşağıda
+loudly - yüksek sesle, yüksek sesli
+invent - icat etmek, bulmak
+cupboard - dolap, mutfak dolabı, kiler
+pronounce - telaffuz etmek, söylemek
+lorry - kamyon, tır
+according to - ... göre, ...ya göre
+all right - tamam, iyi, sorun değil
+any more - artık, bundan sonra
+bear - ayı
+can - konserve, kutu
+close - yakın
+last - son, sonuncu, en son
+last - sürmek, dayanmak
+lead - önderlik etmek, yönetmek, liderlik etmek
+light - yakmak, aydınlatmak
+light - hafif
+mine - benimki, benim
+per cent - yüzde, %
+race - yarış
+refuse - reddetmek, geri çevirmek
+rest - kalan, artan, geriye kalan
+rest - dinlenmek, dinlenme
+ring - yüzük
+ring - aramak, telefon etmek
+rock - taş, kaya
+rock - rock, rock müziği
+second - ikinci, sonra, ikinci olarak
+used to - eskiden
+wind - rüzgâr, yel
+that - o kadar, öyle
+by - yanında, tarafından, ile
+this - bu, böyle
+IT - BT, bilgi teknolojileri, bilgi işlem
+will - irade, istek, kararlılık
+contact - iletişim, bağlantı, irtibat
+now - şimdi, şimdi ise
+view - görmek, bakmak, izlemek
+click - tıklamak, tık
+state - durum, belirtmek, sabit
+next - sonraki, bir sonraki
+go - deneme, sıra, hamle
+policy - politika, ilke, uygulama
+software - yazılım, program, uygulama
+need - gerek, ihtiyaç duymak, gerekmek
+program - programlamak, kodlamak
+management - yönetim, idare
+store - saklamak, depolamak, stoklamak
+development - gelişim, geliştirme, gelişme
+type - yazmak, tuşlamak, daktilo etmek
+local - yerli, yerel kişi, bölge sakini
+within - içinde, dahilinde
+file - dosya, evrak
+version - sürüm, versiyon
+related - ilgili, bağlantılı
+security - güvenlik, emniyet
+while - süre, bir süre
+total - toplam, tüm, bütün
+place - koymak, yerleştirmek
+following - taraftar kitlesi, takipçiler
+access - erişim, erişmek
+current - şu anki, mevcut
+water - sulamak, su vermek
+since - den beri
+board - binmek
+location - konum, yer
+account - hesap, rapor
+level - düz, dengeli, sakin
+previous - önceki, evvelki
+property - mülk, emlak, taşınmaz
+still - durgun, hareketsiz
+private - özel, kişisel
+value - değer, kıymet
+press - basın, basmak, ütülemek
+point - işaret etmek, göstermek
+advanced - ileri, gelişmiş
+category - kategori, sınıf
+note - not almak, yazmak
+market - pazarlamak, satışa sunmak
+better - daha iyi, daha iyisi
+application - başvuru, uygulama
+staff - personel, kadro
+comment - yorum yapmak, görüş bildirmek
+financial - mali, finansal
+standard - standart, norm
+tax - vergi, vergilendirmek
+payment - ödeme
+legal - yasal, hukuki
+act - eylem, hareket
+performance - performans, gösteri
+quote - alıntılamak, alıntı
+experience - yaşamak, deneyimlemek
+key - tuşlamak, girmek
+young - genç, gençler
+age - yaşlanmak
+latest - en son, en yeni
+issue - sorun, konu, mesele
+range - aralık, çeşit, menzil
+court - mahkeme
+result - sonuçlanmak, neden olmak
+release - serbest bırakmak, yayımlamak, çıkarma
+analysis - analiz, çözümleme
+request - rica etmek, talep etmek, istemek
+hand - vermek, uzatmak
+share - pay, hisse
+reference - kaynak, başvuru, referans
+net - ağ, file
+journal - günlük
+central - merkezi, ana
+original - orijinal, asıl
+head - yönetmek, başında olmak, liderlik etmek
+once - -dikten sonra, bir kez
+entertainment - eğlence
+agreement - anlaşma, mutabakat
+safety - güvenlik, emniyet
+trade - ticaret, alım-satım, takas
+marketing - pazarlama,tanıtım,satış
+further - daha ileri,daha uzağa,daha fazla
+living - yaşayan,canlı,geçim
+collection - koleksiyon,derleme
+daily - günlük,her gün
+whether - olup olmadığını,mi... mı
+due - vadesi gelmiş,beklenen
+upon - üzerine,hemen sonra
+planning - planlama,plan yapma
+official - resmi,yetkili
+average - ortalama,ortalama olmak
+technical - teknik,tekniksel
+direct - yönlendirmek,yönetmek,doğrudan
+update - güncellemek,güncelleme,yenileme
+resource - kaynak,olanak
+written - yazılı,yazılmış
+centre - ortaya koymak,merkeze koymak,odaklamak
+cheap - ucuz
+cover - örtü,kapak
+function - işlev,görev
+global - küresel,global
+far - uzak,uzakta
+economic - ekonomik,iktisadi
+though - rağmen,ama,yine de
+risk - risk,tehlike,riske atmak,göze almak
+various - çeşitli,birçok farklı
+production - üretim,yapım
+commercial - ticari,reklam
+treatment - tedavi,muamele
+currently - şu anda,halen
+clear - temizlemek, toplamak, temiz, açık, net
+chapter - bölüm, kısım
+beauty - güzellik
+sort - sıralamak, ayırmak, sınıflandırmak
+engineering - mühendislik
+whole - bütün, tüm, tamamı
+basic - temel, basit
+fire - ateşlemek, ateş etmek, yakmak
+loss - kayıp, zarar
+face - karşılaşmak, yüzleşmek
+brand - marka, markalamak, markalaştırmak, damgalamak
+discount - indirim, iskonto
+political - siyasal, politik
+base - temel, taban, merkez
+environmental - çevresel, çevre ile ilgili
+stuff - eşya, şey
+entry - kayıt, girdi
+summary - özet
+growth - büyüme, gelişme
+western - batı, batılı
+force - güç, kuvvet, zorlamak
+employment - istihdam, iş
+ad - reklam, ilan
+package - paket, koli
+port - liman
+album - albüm
+double - iki kat, çift
+exchange - değiş tokuş, değişim, değiştirmek
+effective - etkili
+tour - gezmek, tur atmak
+addition - ek, ilave
+supply - tedarik, sağlamak, arz
+union - birlik, sendika
+move - hareket, taşınma, hamle
+length - uzunluk, boy
+client - müşteri, müvekkil
+sample - örnek, numune
+consumer - tüketici, alıcı
+channel - kanal, yayın kanalı
+custom - gelenek, âdet
+located - bulunan, yer alan
+editor - editör, düzeltmen
+responsible - sorumlu, mesul
+win - kazanmak, galibiyet, zafer
+primary - birincil, temel, başlıca
+spring - sıçramak,fırlamak
+communication - iletişim,haberleşme
+feature - özellik göstermek,içermek
+deal - anlaşma,iş anlaşması
+therefore - bu yüzden,bu nedenle
+simply - basitçe,sadece
+cut - kesik,yara
+worldwide - küresel,dünya çapında
+connection - bağlantı,ilişki
+impact - etki,etkilemek
+accommodation - konaklama,kalacak yer
+basis - temel,dayanak
+award - ödül vermek,takdim etmek
+involved - dahil,ilgili,katılan
+extra - ek,ekstra
+operation - operasyon, ameliyat, işlem
+warning - uyarı, ikaz
+vote - oy, oy kullanmak
+directly - doğrudan, direkt
+rule - yönetmek, hükmetmek
+authority - otorite, yetki
+agent - ajan, temsilci, acente
+charge - ücret, ücretlendirmek
+cool - soğutmak, serinletmek, soğumak
+normal - normal, olağan
+educational - eğitici, öğretici
+leading - önde gelen, başlıca
+fitness - form, kondisyon, zindelik
+alternative - alternatif, başka seçenek
+responsibility - sorumluluk, görev
+pass - geçiş kartı,giriş kartı
+photography - fotoğrafçılık
+academic - akademik,eğitimle ilgili
+expected - beklenen,umulan
+grade - not,derece
+northern - kuzey,kuzeydeki
+require - gerektirmek,ihtiyaç duymak
+outdoor - açık hava,dışarıda
+deep - derin,derinlemesine
+politics - siyaset,politika
+string - ip,sicim
+pack - paket,sürü
+goods - mal,ürünler
+unless - olmadıkça,...medikçe
+except - hariç,dışında
+southern - güney, güneydeki
+battery - pil, akü
+youth - gençlik, gençler
+pressure - basınç, baskı
+medium - orta, orta boy
+throughout - boyunca, her yerde
+studio - stüdyo, atölye
+rent - kira, kiralamak
+remote - uzak, erişilmesi zor
+theory - teori, kuram
+surface - yüzey, dış kısım
+host - evsahibi, sunucu
+block - blok, engellemek
+repair - tamir, onarım
+fixed - sabit, değişmeyen
+wrong - yanlış, hatalı
+respect - saygı, hürmet
+worth - değer, değerli
+campus - kampüs, üniversite kampüsü
+benefit - fayda, yarar
+transport - taşımak, nakletmek
+complex - karmaşık, kompleks
+flow - akmak, akış
+literature - edebiyat
+setting - mekan, ortam
+economy - ekonomi
+frame - çerçeve, çerçevelemek
+musical - müzikal, müzikal oyun
+definition - tanım, tarif
+path - patika, yol
+royal - kraliyet, kraliyetle ilgili
+switch - değiştirmek, geçiş yapmak
+nation - ulus, millet
+highly - son derece, çok
+emergency - acil durum
+currency - para birimi, döviz
+leather - deri
+determine - belirlemek, saptamak
+historical - tarihi
+scientific - bilimsel
+particularly - özellikle, bilhassa
+cultural - kültürel
+edge - kenar, uç
+balance - denge, dengelemek
+graduate - mezun, mezun olmak
+label - etiket, etiketlemek
+waste - israf, atık, boşa harcamak
+effort - çaba, gayret
+generally - genellikle, çoğunlukla
+count - saymak, sayı
+religion - din
+claim - iddia etmek, iddia, talep
+generation - kuşak, nesil
+chemical - kimyasal, kimyasal madde
+nor - ne de, ...de değil
+diamond - elmas, pırlanta
+fuel - yakıt
+eastern - doğu, doğudaki
+limit - sınır, limit, sınırlamak
+essential - gerekli, temel, vazgeçilmez
+covered - örtülü, kaplı
+drop - damla
+solid - katı, sağlam
+presentation - sunum
+theme - tema, konu
+campaign - kampanya
+improvement - iyileşme, gelişme
+spirit - ruh, moral
+challenge - zorluk, meydan okuma
+touch - dokunuş, temas
+hire - işe almak
+election - seçim
+branch - dal, şube
+magic - sihir, sihirli, büyülü
+smart - akıllı, zeki
+element - unsur, eleman, öğe
+separate - ayırmak, ayrı tutmak
+define - tanımlamak, tarif etmek
+racing - yarış, yarışma, yarışçılık
+religious - dindar, dini
+chain - zincir, halka, seri
+approximately - yaklaşık, tahminen
+comparison - karşılaştırma, mukayese
+mental - zihinsel, akli
+damage - hasar, zarar, zarar vermek, hasar vermek
+truth - hakikat, gerçek
+native - yerli, memleket, ana dili
+printing - matbaacılık, baskı, basım
+equal - eşit, eşdeğer, eşit olmak
+profit - kâr, kar, kazanç
+determined - kararlı, azimli
+nuclear - nükleer, atomla ilgili
+signal - işaret, sinyal
+criminal - suçla ilgili, cezai
+powerful - güçlü, etkili
+promote - teşvik etmek, tanıtmak, desteklemek
+flag - bayrak, flama
+iron - demir, ütülemek
+script - senaryo, metin
+prepared - hazır, hazırlanmış
+mix - karıştırmak, karışım
+frequently - sık sık, sıklıkla
+measure - ölçmek, ölçü
+duty - görev, vazife
+laboratory - laboratuvar
+lack - yetersizlik,yokluk
+whatever - her ne olursa olsun,herhangi
+explore - keşfetmek,araştırmak
+reality - gerçeklik,gerçek
+destination - hedef,varış yeri,varış noktası
+intelligence - zeka,akıl
+battle - savaş,mücadele,çarpışma
+tape - bant,kaset,teyp
+judge - hakim,yargıç,yargılamak
+remain - kalmak,kalan
+marriage - evlilik,nikah
+roll - yuvarlanmak,rulo,ekmekçik
+translation - çeviri,tercüme
+slightly - hafifçe,azıcık
+assist - yardım etmek,yardımcı olmak
+rare - nadir, seyrek
+rise - yükseliş, artış
+practical - pratik, kullanışlı
+originally - ilk başta, başlangıçta, aslında
+aim - amaç, hedef, niyet
+tip - bahşiş vermek, bahşiş
+secondary - ikincil, tali
+import - ithal etmek, ithalat
+ahead - ileride, önde
+despite - rağmen, ...e rağmen
+strength - güç, kuvvet
+proper - uygun, doğru
+fear - korkmak, endişe duymak
+previously - daha önce, önceden
+outdoors - dışarıda, açık havada
+luxury - lüks, lüks yaşam
+indeed - gerçekten, doğrusu
+layer - tabaka, katman, kat
+slow - yavaşlatmak
+spot - leke, nokta, yer
+relative - göreli, akraba
+identity - kimlik, kimlik bilgileri
+influence - etki, etkilemek
+importance - önem
+empty - boşaltmak
+specifically - özellikle, özel olarak
+represent - temsil etmek, göstermek
+cream - krem rengi, krem
+aware - farkında, haberdar
+cap - şapka, kapak
+competitive - rekabetçi
+poetry - şiir
+bell - çan
+pin - iğne, tutturmak
+alcohol - alkol
+sharp - keskin
+export - ihracat, ihraç etmek
+occur - olmak, meydana gelmek
+percentage - yüzde, oran
+immediate - hemen, acil
+spread - yaymak, yayılmak
+coach - koçluk yapmak, eğitmek
+expand - genişletmek, genleşmek
+participate - katılmak
+experienced - deneyimli
+totally - tamamen,bütünüyle
+indicate - göstermek,işaret etmek,belirtmek
+prince - prens
+soil - toprak,toprak tabakası
+wave - el sallamak,sallamak
+cotton - pamuk
+border - sınır,hudut
+leisure - boş zaman,serbest zaman
+historic - tarihi,tarihsel
+reflect - yansıtmak,düşünmek
+deliver - teslim etmek,dağıtmak
+wonder - merak etmek,şaşırmak,şaşkınlık
+qualified - nitelikli,yeterli,kalifiye
+confirm - doğrulamak,teyit etmek
+warm - ısıtmak,ısı vermek
+neither - hiçbiri, ikisi de değil
+relation - ilişki, bağlantı
+volunteer - gönüllü, gönüllü olmak
+encourage - cesaretlendirmek, teşvik etmek, desteklemek
+continuous - sürekli, aralıksız, kesintisiz
+pan - tava, kap
+episode - bölüm, epizod
+candidate - aday
+hate - nefret, nefret etmek
+liquid - sıvı, akışkan
+reservation - rezervasyon, rezerv
+guard - bekçi, korumak
+properly - doğru şekilde, düzgünce, uygun şekilde
+illegal - yasadışı, kanunsuz
+keyboard - klavye
+suitable - uygun
+absolutely - kesinlikle,tamamen
+push - itme,itiş
+muscle - kas
+shell - kabuk
+reliable - güvenilir,sağlam
+doubt - şüphe,kuşku
+unable - gelemez,yapamayan
+fighting - kavga,çatışma
+suit - uygun olmak,uymak
+shift - değişim,vardiya
+spending - harcama,gider
+effectively - etkili bir şekilde,etkili
+treat - davranmak,ikram etmek
+poverty - yoksulluk
+mystery - gizem, muamma
+pull - çekme, çekiş
+technique - teknik, yöntem
+plot - olay örgüsü, konu
+possibly - muhtemelen, belki
+typically - genellikle, tipik olarak
+smooth - pürüzsüz, düz, sorunsuz
+mention - bahsetme, anma
+scan - taramak, göz gezdirmek
+reaction - tepki, reaksiyon
+aged - yaşlı, olgunlaşmış
+successfully - başarıyla, başarılı şekilde
+tight - sıkı, dar
+contrast - karşıtlık, zıtlık, karşılaştırmak
+recommendation - tavsiye, öneri
+organized - düzenli, planlı
+seed - tohum, çekirdek
+eventually - sonunda, nihayet
+conclusion - sonuç, çıkarım
+valuable - değerli, kıymetli
+forever - sonsuz, ebediyen
+captain - kaptan, takım kaptanı
+heating - ısınma, kalorifer
+wing - kanat
+commit - taahhüt etmek, işlemek
+tiny - minik, çok küçük
+tube - tüp, boru
+proud - gururlu
+giant - dev, devasa
+alarm - alarm, ikaz
+worst - en kötü, en fena
+garage - garaj, tamirhane
+pleasure - zevk, haz, memnuniyet
+prayer - dua
+appointment - randevu, görüşme
+hurricane - kasırga
+producer - yapımcı, üretici
+apart - ayrı, uzakta
+mad - kızgın, sinirli
+strongly - kuvvetle, güçlü bir şekilde
+horror - dehşet, korku
+familiar - tanıdık, aşina
+till - kadar
+sand - kum
+mainly - çoğunlukla, genellikle, esasen
+substance - madde, cisim
+pipe - boru
+lay - koymak, serpmek
+donate - bağışlamak, vermek
+prove - kanıtlamak, ispat etmek
+exhibition - sergi, teşhir
+necessarily - mutlaka, zorunlu olarak
+trend - eğilim, trend, moda
+obviously - açıkça, belli ki, bariz olarak
+worse - daha kötü
+escape - kaçmak, kaçış
+obvious - açık, belli, bariz
+folk - halk, insanlar, folklorik
+arrival - varış, geliş
+princess - prenses
+mall - alışveriş merkezi
+yard - bahçe, avlu
+murder - cinayet, öldürmek
+pour - dökmek
+dust - toz
+seriously - cidden, ciddi şekilde
+atmosphere - atmosfer, ortam
+kiss - öpücük, öpmek
+experiment - deney, denemek
+assignment - ödev, görev
+glad - memnun, sevinçli
+receipt - makbuz, fiş
+ghost - hayalet, ruh
+champion - şampiyon, savunucu
+personally - kişisel olarak, şahsen
+plenty - bol, çok, yeterli
+throat - boğaz
+ignore - görmezden gelmek, umursamamak
+toe - ayak parmağı, parmak
+whenever - her ne zaman, ne zaman ki
+fairly - oldukça, kısmen
+enemy - düşman, hasım
+repeat - tekrar, yineleme
+drum - davul
+flood - sel, su baskını
+announcement - duyuru, ilan, anons
+appreciate - takdir etmek, minnettar olmak, değerini bilmek
+clause - cümlecik, madde, hüküm
+indoor - kapalı, iç mekan
+regularly - düzenli olarak, düzenli şekilde
+tend - eğilimli olmak,meyletmek
+hunt - avlanmak,aramak
+complaint - şikayet,yakınma
+locate - bulmak,yerini saptamak
+chest - göğüs,sandık
+passion - tutku,şevk
+sight - görme,manzara
+worry - endişe,kaygı
+leaf - yaprak
+combine - birleştirmek,karıştırmak
+romantic - romantik,duygusal
+examine - muayene etmek,incelemek
+rugby - ragbi
+kick - tekmelemek,tekme
+unlike - farklı olarak,-den farklı
+pot - tencere, kap
+achievement - başarı, kazanım
+convenient - uygun, elverişli, kullanışlı
+silent - sessiz, suskun
+childhood - çocukluk, çocukluk dönemi
+talent - yetenek, kabiliyet
+shoot - ateş etmek, vurmak, şut çekmek
+robot - robot, makine
+powder - toz, pudra
+entrance - giriş, kapı
+attitude - tavır, tutum, davranış
+engaged - meşgul, ilgili
+difficulty - zorluk, güçlük
+container - kap, kutu, konteyner
+departure - kalkış, ayrılış
+belief - inanç, inanış, görüş
+killing - öldürme, cinayet
+attraction - çekim, cazibe, ilgi
+ban - yasaklamak, yasak
+odd - garip, tuhaf, acayip
+mood - ruh hali, mizaç
+occasion - vesile, özel durum, fırsat
+victim - kurban, mağdur
+photographer - fotoğrafçı
+coal - kömür
+pleasant - hoş, keyifli
+announce - duyurmak, ilan etmek, açıklamak
+rough - pürüzlü, zorlu
+shelf - raf
+decade - on yıl, on yıllık dönem
+honest - dürüst,samimi
+hang - asmak,sallamak
+retired - emekli
+stadium - stadyum
+translate - çe çevirmek,tercüme etmek
+costume - kostüm,kıyafet
+perfectly - tamamen,kusursuzca,mükemmelce
+tin - kalay,teneke
+portrait - portre,resim
+equally - eşitçe,eşit olarak,aynı derecede
+guilty - suçlu,kabahatli
+naturally - doğal olarak,natürel
+tail - kuyruk
+violent - şiddetli,şiddet içeren
+underwear - iç çamaşırı
+cottage - kır evi, kulübe
+drunk - sarhoş, alkollü
+documentary - belgesel
+ceiling - tavan
+afford - karşılayabilmek, parası yetmek
+quit - bırakmak, istifa etmek
+highlight - vurgulamak, öne çıkan nokta
+spoken - sözlü, konuşulan
+grain - tahıl, tane
+breath - nefes
+similarly - benzer şekilde, aynı şekilde
+coin - madeni para, bozuk para
+bomb - bomba, bombalamak
+investigate - araştırmak, incelemek
+repeated - tekrarlanan, tekrar eden
+tongue - dil
+invest - yatırım yapmak, yatırım etmek, zaman ayırmak
+cheat - kopya çekmek, aldatmak, hile yapmak
+celebration - kutlama, şenlik
+viewer - izleyici, seyirci
+cloth - kumaş, bez
+weapon - silah
+fold - katlamak, kıvırmak
+qualify - nitelikli olmak, hak kazanmak, yeterli olmak
+diagram - şema, diyagram
+attach - eklemek, iliştirmek, bağlamak
+bend - eğmek, bükmek, dönmek, viraj
+unemployment - işsizlik
+profession - meslek, uzmanlık
+friendship - dostluk, arkadaşlık
+frozen - donmuş, buz tutmuş
+ceremony - tören, seremoni
+nail - çivi, tırnak
+mixture - karışım, bileşim
+impressive - etkileyici, hayranlık uyandıran
+poem - şiir
+hardly - neredeyse hiç, zar zor
+bubble - kabarcık
+admit - itiraf etmek, kabul etmek
+fancy - istemek, beğenmek, gösterişli, süslü
+relate - bağ kurmak, empati kurmak, ilişkilendirmek
+swim - yüzme
+suffer - acı çekmek, çekmek
+confused - kafası karışık, şaşkın
+bee - arı
+bride - gelin
+surely - kesinlikle, elbette
+pray - dua etmek, yalvarmak
+injured - yaralı, incinmiş
+unlikely - olasılıksız, muhtemel olmayan
+rarely - nadiren, seyrek
+advise - tavsiye etmek, öğüt vermek
+survive - hayatta kalmak, kurtulmak
+protest - protesto, gösteri, itiraz
+trick - hile, numara, taktik, aldatmak
+dirt - kir, toprak
+heavily - şiddetle, yoğun şekilde, büyük ölçüde
+sink - batmak, dibe batmak
+meanwhile - bu arada, aynı zamanda
+innocent - suçsuz, masum
+intention - niyet, amaç
+happiness - mutluluk
+impression - izlenim, etki
+calm - sakin, sakinleştirmek, sakinlik, huzur
+lip - dudak
+gather - toplamak, bir araya getirmek
+indirect - dolaylı, dolaysız olmayan
+wool - yün
+arrest - tutuklamak, tutuklama
+attract - çekmek, cezbetmek
+lonely - yalnız, kimsesiz
+confident - kendinden emin, emin
+ought - meli/malı
+ugly - çirkin
+priest - rahip, papaz
+queue - kuyruk,sıra
+sculpture - heykel
+punishment - ceza
+prediction - tahmin,öngörü
+mess - dağınıklık,karışıklık
+sudden - ani,beklenmedik
+rope - halat,ip
+gentle - nazik,yumuşak
+headline - başlık,manşet
+narrative - anlatı,hikâye,anlatımsal
+consist - oluşmak,...den oluşmak
+shake - sarsıntı,sallama
+silly - aptalca,saçma,çocukça
+mild - hafif,yumuşak,ılımlı
+fur - kürk,tüy
+fence - çit, parmaklık, tel örgü
+breathing - nefes alma, solunum
+divide - bölmek, ayırmak, paylaşmak
+tent - çadır
+qualification - nitelik, yeterlilik, vasıf
+consequence - sonuç, netice, etki
+earthquake - deprem, yer sarsıntısı
+poet - şair, ozan
+organizer - organizatör, düzenleyici, planlayıcı
+reject - reddetmek, kabul etmemek
+peaceful - sakin, huzurlu, barışçıl
+conclude - sonuçlandırmak, bitirmek, sonuca varmak
+talented - yetenekli, kabiliyetli
+horrible - korkunç, berbat, iğrenç
+dressed - giyinmiş, kıyafetli
+intend - niyet etmek, tasarlamak, planlamak
+bite - ısırmak, ısırık
+mud - çamur
+grateful - minnettar, müteşekkir
+shine - parlamak, parıldamak, parlatmak
+explosion - patlama, infilak
+concentrate - odaklanmak, konsantre olmak, yoğunlaşmak
+keen - hevesli, ilgili, istekli
+needle - iğne
+generous - cömert, eli açık
+climb - tırmanış, çıkış
+fascinating - büyüleyici, ilgi çekici
+educated - eğitimli, bilgili
+pale - soluk, açık renkli
+stranger - yabancı, tanımadığın kişi
+painful - acı verici,ağrılı
+remind - hatırlatmak
+annoying - sinir bozucu,rahatsız edici
+upset - üzgün,üzmek
+helicopter - helikopter
+freeze - donmak,dondurmak
+unnecessary - gereksiz,lüzumsuz
+disappointed - hayal kırıklığına uğramış,hayal kırıklığı
+excitement - heyecan
+sail - yelken gezisi,deniz yolculuğu
+brave - cesur,yürekli
+favour - iyilik,yardım
+knock - tıkırtı,vuruş
+ours - bizimki,bize ait
+flour - un
+gentleman - centilmen,beyefendi
+prisoner - mahkûm,tutuklu,hükümlü
+bother - rahatsız etmek,canını sıkmak
+poison - zehir,zehirlemek
+countryside - kırsal,kırsal bölge,taşra
+incredibly - son derece,inanılmaz derecede
+similarity - benzerlik,ortak yön
+ingredient - malzeme,içerik,bileşen
+curtain - perde
+expedition - sefer,keşif gezisi
+sailor - denizci,gemici
+statue - heykel
+quotation - alıntı,söz
+relaxing - rahatlatıcı,dinlendirici
+emotion - duygu
+educate - eğitmek, öğretmek
+glove - eldiven
+slice - dilim, dilimlemek
+relaxed - rahat, gevşemiş
+unfair - haksız, adil olmayan
+fry - kızartmak
+servant - hizmetçi, uşak
+clue - ipucu, iz
+shy - utangaç, çekingen
+cruel - zalim, gaddar
+warn - uyarmak
+convince - ikna etmek
+alcoholic - alkollü, alkolik
+breathe - nefes almak
+coloured - renkli, boyalı
+bake - fırında pişirmek, pişirmek
+symptom - belirti, semptom
+unemployed - işsiz
+definite - kesin, belirli
+immigrant - göçmen
+neighbourhood - mahalle, semt
+weigh - tartmak, ağırlığını ölçmek
+hurry - acele, acele etmek, telaş
+retire - emekli olmak
+sensible - mantıklı, makul
+revise - gözden geçirmek, düzeltmek
+backwards - geriye doğru, tersine, geri
+competitor - rakip, yarışmacı
+analyse - analiz etmek, çözümlemek
+ambitious - iddialı, hırslı
+pretend - mış gibi davranmak,rol yapmak,numara yapmak
+shiny - parlak,cilalı,parlak yüzeyli
+spicy - baharatlı,acılı
+consume - tüketmek,kullanmak,harcamak
+amazed - şaşkın,hayran,çok etkilenmiş
+uncomfortable - rahatsız,huzursuz,konforsuz
+bury - gömmek,toprağa gömmek
+entertain - eğlendirmek,oyalamak
+supporter - destekçi,taraftar,yandaş
+ambition - hırs,amaç,hedef
+apologize - özür dilemek,af dilemek
+politician - siyasetçi,politikacı
+disadvantage - dezavantaj,olumsuz yön,sakınca
+indoors - içeride,içeri,kapalı mekânda
+disappointing - hayal kırıklığı yaratan,beklentileri karşılamayan
+statistic - istatistik,istatistiki veri
+imaginary - hayali,gerçek olmayan
+fashionable - modaya uygun,şık
+admire - hayran olmak,saygı duymak
+summarize - özetlemek,özetini vermek
+theirs - onlarınki,onlara ait
+decorate - süslemek,dekore etmek
+dislike - sevmemek,hoşlanmamak
+punish - cezalandırmak,ceza vermek
+persuade - ikna etmek,inandırmak
+tyre - lastik,tekerlek lastiği
+explode - patlamak,patlatmak
+unpleasant - hoş olmayan,sevimsiz
+cheerful - neşeli,şen
+embarrassing - utandırıcı,mahcup edici
+annoyed - sinirli, rahatsız
+confuse - kafasını karıştırmak, şaşırtmak
+frightened - korkmuş, ürkmüş
+embarrassed - utanmış, mahcup
+frightening - korkutucu, ürkütücü
+annoy - rahatsız etmek, kızdırmak
+poisonous - zehirli
+careless - dikkatsiz, özensiz
+injure - yaralamak, incitmek
+fasten - bağlamak, iliklemek, tutturmak
+frighten - korkutmak, ürkütmek
+bank - kıyı, nehir kıyısı
+close - yakın, yakınlarda
+content - içerik, muhteva
+kind - nazik, kibar
+lead - kurşun
+lie - yalan söylemek, yalan
+like - hoşlanma, beğeni
+live - canlı, gerçek zamanlı
+mine - maden, maden ocağı
+old-fashioned - eski moda, modası geçmiş
+plus - artı, ve ayrıca
+race - ırk
+ring - yüzük
+row - sıra, sıra halinde
+set - koymak, yerleştirmek
+set - takım, set
+stick - yapıştırmak, saplamak, sokmak
+stick - çubuk, sopa
+used - alışkın, alışık
+used - alışkın, alışık
+free - serbest bırakmak, özgür bırakmak, salıvermek
+but - hariç, dışında
+time - zamanlamak, zamanını ayarlamak
+price - fiyatlandırmak, fiyat belirlemek, fiyat koymak
+date - randevulaşmak, çıkmak, flört etmek
+back - desteklemek, arkasında olmak, arka çıkmak
+make - marka, model
+high - yüksek seviye, zirve
+very - tam, çok, kesin
+privacy - mahremiyet, gizlilik
+map - haritalamak, planlamak
+way - çok, epey, oldukça
+line - sıralamak, dizmek, sıraya koymak
+national - vatandaş
+address - hitap etmek, ele almak, adreslemek
+subject - bağlı, tâbi, maruz
+even - düz, eşit, pürüzsüz
+being - varlık, canlı, oluş
+file - dosyalamak, arşivlemek, kaydetmek
+project - planlamak, projelendirmek, tahmin etmek
+found - kurmak, tesis etmek
+house - barındırmak, konaklatmak, ev sağlamak
+county - ilçe, bölge
+power - işletmek, enerji sağlamak, güç vermek
+following - sonrasında, ardından
+current - akım, akıntı, akış
+rate - değerlendirmek, puanlamak
+account - açıklamak, izah etmek
+level - düzleştirmek, eşitlemek, düzlemek
+title - başlık, isim
+insurance - sigorta
+low - dip, en düşük nokta
+value - değer vermek, kıymet vermek
+print - baskı, kopya
+process - işlemek, süreçten geçirmek
+stock - stok, mal
+credit - inanmak, hak vermek
+estate - mülk, emlak
+select - seçmek, tercih etmek
+register - kayıt olmak, kaydetmek, kayıt
+model - örnek olmak, model olmak
+feedback - geri bildirim, yorum
+additional - ek, ilave
+latest - son gelişmeler, en son haberler
+status - statü,durum
+issue - vermek,yayınlamak,açıklamak
+range - değişmek,uzanmak
+picture - tasvir etmek,hayal etmek,resimlemek
+professional - profesyonel,uzman
+yet - ancak,yine de
+committee - komite,kurul
+delivery - teslimat,dağıtım
+term - adlandırmak,isimlendirmek,nitelemek
+try - deneme,girişim,çaba
+cell - hücre
+self - öz,benlik
+council - konsey,meclis,kurul
+track - izlemek,takip etmek
+edition - baskı,sürüm,edisyon
+association - dernek, birlik, ilişki
+display - göstermek, sergilemek, ekran
+limited - sınırlı, kısıtlı, az
+means - araç, yol, olanak, kaynak
+official - görevli, yetkili, memur
+district - bölge, ilçe, semt
+document - belgelemek, kaydetmek, doküman
+material - maddi, fiziksel, materyal
+bill - fatura çıkarmak, faturalandırmak, hesap
+via - yoluyla, vasıtasıyla, aracılığıyla
+finance - finans, maliye, finanse etmek, finansman
+edit - düzeltmek, düzenlemek, editlemek
+function - işlev görmek, fonksiyon, çalışmak
+submit - sunmak, teslim etmek, göndermek
+amount - tutmak, etmek, toplam olmak
+feel - hissetme,duygu,izlenim
+construction - inşaat,yapım
+protection - koruma,korunma
+loan - kredi,ödünç para,borç
+position - yerleştirmek,konumlandırmak
+step - adım atmak,basmak
+annual - yıllık,senelik
+corporate - kurumsal,şirketle ilgili
+purchase - satın almak,satın alma,alım
+figure - anlamak,çözmek
+speed - hız yapmak,hızla gitmek
+discount - indirim yapmak,fiyatı düşürmek
+stuff - tıkmak,doldurmak,tıkıştırmak
+agency - ajans,acente,etki,özerklik
+income - gelir,kazanç
+overall - genel, toplam, bütünsel
+commission - komisyon, görev, komisyon ücreti
+package - paketlemek, ambalajlamak
+regional - bölgesel, yöresel
+administration - yönetim, idare
+bar - engellemek, yasaklamak, men etmek
+institute - enstitü, kurum, kuruluş
+screen - taramak, incelemek, elemek
+selection - seçim, seçenek
+volume - hacim, ses düzeyi, miktar
+executive - yönetici, idari
+lower - düşürmek, indirmek, azaltmak
+bush - çalı, çalılık
+military - askeri, ordu
+leave - izin, ayrılma
+cable - kablo,kablo demeti
+division - bölüm,paylaştırma
+object - itiraz etmek,karşı çıkmak
+appropriate - uygun,yerinde
+sample - tadına bakmak,örneklemek,denemek
+investment - yatırım
+flash - flaş,ani an
+structure - yapılandırmak,düzenlemek
+fund - fon,kaynak
+contract - sözleşme,kontrat
+multiple - çoklu,birden çok,birkaç
+distribution - dağıtım,dağılım
+industrial - endüstriyel,sanayiyle ilgili
+potential - potansiyel,olası
+associated - ilişkili,bağlantılı
+cancer - kanser
+schedule - planlamak, programlamak
+approach - yaklaşım, yaklaşmak
+hold - tutma, kavrama, tutuş
+unique - eşsiz, benzersiz
+survey - anket yapmak, yoklamak
+feed - yem, hayvan yemi
+secure - güvence altına almak, güvenli
+round - tur, raund
+master - usta, sahip, ustalaşmak
+transfer - aktarmak, transfer etmek
+ship - göndermek, sevk etmek
+classic - klasik, başyapıt
+command - emir, komut, emretmek
+assessment - değerlendirme, test
+ensure - sağlamak,garanti etmek,emin olmak
+thus - böylece,bu nedenle
+budget - bütçe,harcama planı
+maximum - azami,en yüksek,maksimum
+forward - ileri,öne doğru
+significant - önemli,kayda değer
+housing - konut,barınma,konut sağlama
+senior - kıdemli,üst,daha deneyimli
+grand - görkemli,çok büyük,muazzam
+trial - deneme,mahkeme
+entire - tüm,bütün
+positive - olumlu şey,avantaj
+publication - yayın,yayınlama
+trust - güven,inanma,güvenmek
+session - oturum,seans
+academic - akademik, akademisyen
+grade - not vermek, puanlamak, derecelendirmek
+panel - pano, panel, kurul
+otherwise - aksi takdirde, başka türlü
+mission - görev, misyon
+sense - sezmek, hissetmek, anlamak
+stage - sahnelemek, düzenlemek, organize etmek
+internal - iç, dahili, içsel
+detailed - detaylı, ayrıntılı
+target - hedeflemek, hedef almak
+debt - borç
+medium - orta, araç, malzeme, ortam
+core - öz, çekirdek, temel
+fee - ücret, harç
+virtual - sanal
+external - dış, harici, dışsal
+aid - yardım, destek
+minimum - asgari, minimum, en az
+visual - görsel, görmeye ilişkin
+host - ağırlamak, ev sahipliği yapmak, düzenlemek
+civil - kibar, medeni, sivil
+steel - çelik
+wrong - haksızlık, yanlış
+sector - sektör, bölüm, alan
+capacity - kapasite, hacim, yetenek
+fully - tamamen, bütünüyle
+unknown - bilinmeyen, tanımsız
+trip - takılmak, tökezlemek, düşmek
+worth - değer, kıymet
+progress - ilerlemek, gelişmek
+funding - fon, finansman, para desteği
+lord - efendi, lord, Rab
+grant - vermek, hibe, bağış
+beyond - ötesinde, dışında
+former - eski, önceki
+zone - bölge, alan
+complex - kompleks, tesis
+scale - ölçek, derecelendirme
+stand - tezgah, stand, stant
+critical - kritik, eleştirel, çok önemli
+chief - başlıca, şef, lider
+detail - ayrıntılandırmak, detaylandırmak
+switch - düğme, anahtar, şalter
+relevant - ilgili, alakalı
+justice - adalet, hukuk
+demand - talep, talep etmek, gerektirmek
+advance - ilerleme, avans, ilerlemek, önceden
+firm - firma, şirket
+species - tür
+resort - tatil beldesi, çare
+facility - tesis, olanak, imkan
+minister - bakan
+monitor - monitör, izlemek, takip etmek
+vision - görme, vizyon
+patient - sabırlı
+actual - gerçek
+satellite - uydu
+root - kök
+shot - atış, tek yudum
+initial - ilk, başlangıç
+league - lig, birlik, konfederasyon
+chair - başkanlık etmek, yönetmek, oturuma başkanlık etmek
+phase - aşama, dönem, evre
+motor - motor, motorlu, motora ait
+install - kurmak, yüklemek, takmak, montaj yapmak
+mass - kitle, kütle, kitlesel
+breast - göğüs, tavuk göğsü, göğüs bölgesi
+surgery - ameliyat, cerrahi
+component - bileşen, parça, eleman
+enable - olanak sağlamak, mümkün kılmak, etkinleştirmek
+guarantee - garanti, teminat, garanti etmek
+fuel - yakıt, beslemek, güç vermek, çalıştırmak
+freedom - özgürlük, serbestlik
+stream - dere, akış, akım
+pick - seçmek, tercih etmek, seçim, tercih
+hearing - işitme,duruşma
+therapy - terapi,tedavi
+upper - üst,yukarıdaki
+prime - birinci,önemli,en iyi
+urban - kentsel,şehirsel
+load - yüklemek,yük,yükleme
+finding - bulgu,sonuç
+challenge - meydan okumak,sorgulamak
+intended - tasarlanan,amaçlanan,kasdedilen
+hire - kiralama,işe alım
+mount - binmek,artmak,monte etmek
+rank - rütbe,sıra,sınıflandırmak
+procedure - prosedür,yöntem,işlem
+leadership - liderlik,yönetim
+faith - inanç,iman,güven
+chain - zincirlemek, birbirine bağlamak
+domestic - evle ilgili, yerli, iç
+reach - erişim, menzil, ulaşma
+sequence - dizi, sıra, ardışık düzen
+inch - inç (2.54 cm)
+opening - açılış, başlangıç, boş pozisyon
+reserve - rezerv, yedek, ayırmak, rezerve etmek
+produce - tarım ürünleri, sebze ve meyve, ürün
+failure - başarısızlık, başarısız olma
+approval - onay, tasdik
+draft - taslak, taslağını hazırlamak
+chart - grafik çizmek, tabloya dökmek
+equal - eşit, denk
+matching - uyumlu, eşleşen, aynı
+disc - disk, plak, disket
+sponsor - desteklemek, sponsor olmak, destekçi
+cast - atmak, fırlatmak, oyuncu kadrosu, rol vermek
+soul - ruh
+maintain - sürdürmek, korumak, bakım yapmak
+priority - öncelik, öncelikli görev
+brief - kısa, kısa süreli, öz
+fix - tamir, çözüm, onarım
+handle - ele almak, idare etmek, sap
+associate - ilişkilendirmek, ilişki kurmak, ortak olmak
+gain - kazanmak, elde etmek, artış
+depth - derinlik, yoğunluk
+concept - kavram, fikir, anlayış
+origin - köken, menşei, kaynak
+battle - mücadele etmek, savaşmak, çarpışmak
+wire - tel, kablo
+rural - kırsal, taşra
+obtain - elde etmek, edinmek, almak
+negative - olumsuz, negatif
+proposal - öneri, teklif
+conduct - yürütmek, yönetmek, davranış
+representative - temsilci, tipik, temsil eden
+frequency - sıklık, frekans
+minor - küçük, önemsiz, tali
+extreme - aşırı, uç, ekstrem
+creation - yaratma, oluşum, eser
+chairman - başkan, toplantı başkanı
+violence - şiddet, zorbalık
+permanent - kalıcı, sürekli, daimi
+seat - oturtmak, yer vermek
+philosophy - felsefe, düşünce sistemi
+regulation - düzenleme,yönetmelik,kural
+reduction - azalma,düşüş
+junior - daha genç,daha az deneyimli,alt rütbeli
+whom - kimi,kime
+presence - varlık,mevcudiyet,bulunma
+majority - çoğunluk,büyük çoğunluk
+scheme - tasarı,plan,şema
+combination - kombinasyon,birleşim,karışım
+comfort - rahatlık,teselli,konfor
+appeal - temyiz,çağrı,çekicilik
+beat - ritim,vuruş,darbe
+household - hane,hanehalkı,ev halkı
+arms - silahlar,cephane
+contemporary - çağdaş,modern,aynı dönemden
+spot - farketmek,görmek,tespit etmek
+reasonable - makul,mantıklı,ölçülü
+relief - rahatlama,ferahlama
+permit - izin vermek,ruhsat,izin belgesi
+proof - kanıt,delil
+instance - örnek,vaka,durum
+ideal - ideal,mükemmel,en iyi
+evil - kötü,şeytani,fena
+shape - şekillendirmek,biçim vermek,form
+concerned - endişeli,ilgili,kaygılı
+mixed - karışık,karışım
+preparation - hazırlık,hazırlama
+attempt - çaba,deneme,teşebbüs,girişim
+accurate - doğru,kesin,isabetli
+raw - çiğ,işlenmemiş,ham
+establish - kurmak,oluşturmak,tesis etmek
+extent - kapsam,derece,ölçü
+aircraft - uçak,hava aracı
+conflict - çatışma,anlaşmazlık,uyumsuzluk
+concern - endişe,kaygı,ilgi
+trouble - sıkıntı vermek,rahatsız etmek
+spread - yayılma,yaygınlık,dağılım
+specialist - uzman,uzman kişi,uzmanlaşmış
+investigation - soruşturma,araştırma,inceleme
+institution - kurum,kuruluş
+seek - aramak,çabalamak,istemek
+agenda - gündem,ajanda
+psychology - psikoloji
+wildlife - vahşi yaşam,yaban hayatı
+plain - sade,basit,düz
+launch - başlatmak,fırlatmak,piyasaya sürmek
+holy - kutsal, mukaddes
+bond - bağ, ilişki
+requirement - gereklilik, gereksinim, şart
+border - sınır komşusu olmak, bitişmek
+debate - tartışma, münazara
+efficient - verimli, etkili
+commitment - taahhüt, bağlılık, kararlılık
+constant - sürekli, sabit, daimi
+pure - saf, arı, temiz
+hell - cehennem, azap yeri
+assume - varsaymak, farz etmek
+confidence - özgüven, güven
+consistent - tutarlı, istikrarlı, sabit
+objective - amaç, hedef, nesnel
+crew - mürettebat, ekip, kadro
+genre - tür, tarz
+slide - kaymak,kaydırmak,kayma,kaydırak
+enhance - geliştirmek,iyileştirmek,artırmak
+contribute - katkıda bulunmak,bağışta bulunmak,yardım etmek
+tank - tank,depo,zırhlı araç
+estimate - tahmin etmek,kestirmek,tahmin
+cancel - iptal etmek,iptal
+delay - geciktirmek,ertelemek,gecikme
+initiative - inisiyatif,girişim,girişkenlik
+examination - muayene,sınav,inceleme
+modify - değiştirmek,uyarlamak,tadil etmek
+truly - gerçekten,hakikaten,içtenlikle
+universe - evren,kainat
+perspective - bakış açısı,görüş,perspektif
+consideration - dikkate alma,düşünme,değerlendirme
+broad - geniş, kapsamlı
+labour - emek, işgücü
+saving - tasarruf, birikim
+vary - değişmek, farklılık göstermek
+contest - yarışma, müsabaka, mücadele etmek
+sum - toplam, tutar, toplamak
+significantly - önemli ölçüde, önemli derecede
+temporary - geçici
+contribution - katkı, bağış
+measurement - ölçüm, ölçü
+solar - güneşle ilgili, güneş enerjili
+catch - yakalamak, kapmak
+transition - geçiş, değişim
+split - bölmek, ayrılmak, bölünme
+heaven - cennet, mutluluk
+pregnant - hamile
+spiritual - ruhsal,manevi
+hunting - avlanma,avcılık
+shift - değiştirmek,kaydırmak
+flexible - esnek,uyumlu
+numerous - çok sayıda,sayısız
+relatively - nispeten,göreceli olarak
+crisis - kriz,bunalım
+massive - devasa,muazzam
+revolution - devrim,köklü değişim
+landscape - manzara,peyzaj
+rapid - hızlı,ani
+sensitive - hassas,duyarlı
+calculate - hesaplamak,hesap etmek
+broadcast - yayınlamak, yayın
+anniversary - yıldönümü
+resident - sakin,ikamet eden
+plot - planlamak,entrika kurmak,kurgulamak
+regard - saygı,değerlendirmek,saymak
+strike - vurmak,grev yapmak
+narrow - daraltmak,daralmak,sınırlamak
+threat - tehdit,tehlike
+willing - istekli, hazır
+operate - işletmek,çalıştırmak
+stable - istikrarlı,sabit
+severe - ciddi,şiddetli,ağır
+generate - oluşturmak,üretmek
+capture - yakalamak,ele geçirmek,kaydetmek
+desire - arzu,istek,istemek
+rubber - kauçuk,lastik
+inner - iç, içsel, dahili
+tone - ton, üslup, tını
+alarm - endişelendirmek, korkutmak, alarma geçirmek
+angle - açı, bakış açısı
+worst - en kötü, en fena
+convert - dönüştürmek, çevirmek, değiştirmek
+principle - ilke, prensip, esas
+gang - çete, grup
+fellow - arkadaş, meslektaş, yoldaş
+blind - kör
+capable - yetenekli, kabiliyetli
+victory - zafer, galibiyet
+joy - sevinç, neşe, mutluluk
+parliament - parlamento, meclis
+citizen - vatandaş
+absolute - tam, kesin, mutlak
+concentration - konsantrasyon, yoğunlaşma, dikkat
+evaluate - değerlendirmek, ölçmek
+tropical - tropikal, ekvatoral, sıcak nemli
+bet - bahse girmek, iddia etmek, bahis
+existence - varlık, mevcudiyet
+apparently - görünüşe göre, anlaşılan, belli ki
+surrounding - çevresindeki, etrafındaki, çevre
+popularity - popülerlik, rağbet
+desert - terk etmek, bırakmak
+worse - daha kötü, daha kötüsü
+fundamental - temel, esas
+somewhat - biraz, kısmen
+emphasis - vurgulama, önem
+aspect - yön, unsur, taraf
+crash - kaza, çarpışma, çarpma
+shadow - gölge
+infection - enfeksiyon, bulaşma
+expense - masraf, gider, harcama
+extend - uzatmak, genişletmek, uzamak
+entirely - tamamen, bütünüyle
+rescue - kurtarmak, kurtarma
+closely - yakından, dikkatle
+shooting - çekim, ateş etme, atış
+elsewhere - başka yerde, başka bir yerde
+conservative - muhafazakar, tutucu
+shock - şok, sarsıntı, şaşkınlık
+demonstrate - göstermek, kanıtlamak
+rush - acele etmek, telaş, koşmak
+whereas - oysa, halbuki
+acceptable - kabul edilebilir,uygun
+satisfied - memnun,tatmin olmuş
+sentence - cezalandırmak,mahkum etmek
+wealth - servet,zenginlik
+venue - mekan,etkinlik yeri
+vital - hayati,çok önemli
+obligation - yükümlülük,zorunluluk
+insight - kavrayış,içgörü
+outcome - sonuç,netice
+armed - silahlı,donanımlı
+partly - kısmen,bir dereceye kadar
+hunt - av,avlanma,arama
+moral - ahlaki,ahlak dersi
+burn - yanık
+tough - sert,zorlu,dayanıklı
+incident - vaka, olay, hadise
+decrease - azalmak, azaltmak, düşüş
+minority - azınlık
+defence - savunma, müdafaa
+wise - bilge, akıllı
+vitamin - vitamin
+widely - geniş ölçüde, yaygın olarak
+emotional - duygusal, hassas
+fault - suç, kusur, hata
+silk - ipek
+hurt - acı, incinme, yaralanma
+slip - kaymak, gizlice koymak, kayma
+witness - tanık, şahit
+assess - değerlendirmek, saptamak
+loose - gevşek, bol
+increasingly - giderek,gittikçe,artan
+routine - rutin,alışılmış,alışılagelmiş
+basically - temelde,esasen,özünde
+pace - tempo,hız
+wage - ücret,maaş
+observation - gözlem,izleme
+opposition - muhalefet,karşı çıkma,itiraz
+recall - hatırlamak,anımsamak
+rapidly - hızla,çabucak
+vast - uçsuz bucaksız,çok büyük
+outline - taslak,ana hat,özet
+wrap - sarmak,sarmalamak,örtmek
+licence - ruhsat,izin,ehliyet,lisans
+discipline - disiplin,terbiye,uyum
+commonly - yaygın olarak,sıkça,genellikle
+inform - bilgilendirmek, haber vermek
+cry - ağlama, çığlık
+largely - büyük ölçüde, büyük oranda, çoğunlukla
+stretch - gerçekleştirmek/germek, esnemek, uzatmak, bölüm/süre
+furthermore - ayrıca, üstelik, dahası
+decline - reddetmek, azalmak, düşüş
+adopt - evlat edinmek, benimsemek, kabul etmek
+outer - dış, dıştaki, dışarıdaki
+crop - mahsul, ürün, ürün hasadı
+reputation - itibar, ün, şöhret
+curve - eğri, kavis, viraj
+passage - bölüm, geçit, pasaj
+logical - mantıklı, mantıksal, akılcı
+criticism - eleştiri, tenkit
+initially - ilk başta, başlangıçta, başlangıç olarak
+pointed - sivri, sivri uçlu
+mistake - yanlış yapmak, yanlış anlamak
+mineral - mineral, maden
+fortune - kader, şans, servet
+exploration - keşif, araştırma
+tune - melodi, ezgi
+slave - köle
+ethical - etik, ahlaki
+struggle - çabalamak, uğraşmak, mücadele
+ultimately - nihayetinde, eninde sonunda
+artificial - yapay, suni
+constantly - sürekli, daima
+resolve - çözmek, karara varmak, halletmek
+bunch - demet, grup, topluluk
+lung - akciğer
+tale - hikaye, öykü, masal
+opposed - karşı, muhalif
+cure - iyileştirmek, çare, tedavi
+harm - zarar, zarar vermek
+engage - katılmak, ilgilenmek, dahil olmak
+suspect - şüphelenmek, zanlı
+crucial - çok önemli, kritik, hayati
+pitch - perde, ses yüksekliği
+offensive - kırıcı, kaba, saldırgan
+dozen - düzine, on iki
+occasionally - ara sıra, bazen
+apparent - açık, belli, görünürde
+recover - iyileşmek, toparlanmak
+fold - kıvrım, kat
+approve - onaylamak, kabul etmek
+desperate - çaresiz, umutsuz
+participant - katılımcı, iştirakçi
+drag - sürüklemek, çekmek
+rely - güvenmek, dayanmak
+silence - sessizlik, sükunet
+organ - organ, iç organ
+satisfy - tatmin etmek, memnun etmek
+shelter - barınak, sığınak, korumak
+preserve - korumak, muhafaza etmek
+praise - övmek, övgü, takdir
+realistic - gerçekçi, gerçeklere dayalı
+float - yüzmek, süzülmek
+acquire - edinmek, satın almak, kazanmak
+retain - saklamak, korumak, muhafaza etmek
+tunnel - tünel, geçit
+distribute - dağıtmak, paylaştırmak
+dramatic - dramatik, çarpıcı
+nevertheless - yine de, buna rağmen
+flame - alev
+elderly - yaşlı, ileri yaşta
+extraordinary - olağanüstü, sıradışı
+illustration - resim, örnek, illüstrasyon
+construct - inşa etmek, kurmak, yapmak
+detect - tespit etmek, algılamak, saptamak
+complicated - karmaşık, zor, karışık
+collapse - çökmek, yıkılmak, çöküş
+barrier - engel, bariyer
+arise - ortaya çıkmak, meydana gelmek
+reveal - ortaya çıkarmak, açığa çıkarmak, göstermek
+strict - katı, sıkı, disiplinli
+enquiry - soru, bilgi talebi
+intense - yoğun, şiddetli
+steady - istikrarlı, sabit, düzenli
+blame - suçlamak, suç, sorumluluk
+decent - iyi, makul, uygun
+anger - öfke, kızgınlık
+rid - kurtulmak, temizlemek
+alter - değiştirmek, değişiklik yapmak
+reward - ödül, ödüllendirmek
+artistic - sanatsal, artistik
+slight - hafif, az, küçük
+deeply - derinden, çok
+pursue - peşinden gitmek, sürdürmek, takip etmek
+grab - kapmak, tutmak, yakalamak
+observe - gözlemlemek, izlemek, fark etmek
+bacteria - bakteri
+transform - dönüştürmek, değiştirmek
+bullet - mermi
+encounter - karşılaşmak, rastlamak
+notion - fikir, düşünce
+defend - savunmak, korumak
+aggressive - agresif, saldırgan
+dig - kazmak
+deny - inkâr etmek, reddetmek
+folding - katlanabilir, katlanır
+prospect - olasılık, beklenti
+cite - atıfta bulunmak, alıntı yapmak
+imagination - hayal gücü, tahayyül
+shade - gölge
+rhythm - ritim
+unexpected - beklenmedik, sürpriz
+characteristic - özellik, özgü, karakteristik
+defeat - yenmek, mağlup etmek, yenilgi
+shame - utanç, ayıp
+wherever - nerede olursa olsun, herhangi bir yerde, nereye olursa olsun
+surround - çevrelemek, sarmak, kuşatmak
+divide - bölünme, ayrım, fark
+deserve - hak etmek, layık olmak
+nerve - sinir, cesaret
+acknowledge - kabul etmek, onaylamak, fark etmek
+impressed - etkilenmiş, hayran kalmış
+slope - eğim, yamaç, meyil
+lean - eğilmek, yaslanmak, dayanmak
+excuse - bahane, mazeret, affetmek, mazur görmek
+courage - cesaret, yürek
+settle - sakinleştirmek,çözmek,yerleşmek
+propose - önermek,teklif etmek
+criterion - kriter,ölçüt
+phenomenon - olay,olgu,fenomen
+conscious - uyanık,bilinçli,farkında
+remark - söylemek,yorum,söz,belirtmek
+convinced - ikna olmuş,emin
+gradually - yavaş yavaş,kademeli olarak
+afterwards - sonradan,daha sonra
+opponent - rakip,karşı taraf
+wound - yaralanma,yara,yaralamak
+elect - seçmek,oyla seçmek
+sticky - yapışkan,yapışıcı
+delight - sevinç,memnun etmek
+declare - ilan etmek,bildirmek,açıklamak
+affair - ilişki, olay, iş
+heel - topuk
+justify - haklı çıkarmak, gerekçelendirmek
+possess - sahip olmak, elinde bulundurmak
+hollow - oyuk, içten boş, boş
+harmful - zararlı, zarar verici
+mysterious - gizemli, esrarengiz, anlaşılması güç
+pose - yerleştirmek, oluşturmak, ortaya koymak
+nightmare - kabus, çok kötü durum
+impose - dayatmak, koymak, uygulamak
+favour - tercih etmek, desteklemek
+urge - teşvik etmek, ısrar etmek
+creature - yaratık, canlı, varlık
+sympathy - sempati, başsağlığı, anlayış
+resist - direnmek, karşı koymak, dayanmak
+bent - eğri, bükülmüş
+interpret - yorumlamak
+bitter - acı, kırgın
+honour - onur, onurlandırmak, yerine getirmek
+illustrate - örneklemek, açıklamak
+shallow - sığ
+pile - yığın, yığmak
+humour - mizah, espri anlayışı
+offence - suç, gücenme
+decoration - süs, süsleme
+adapt - uyarlamak, uyum sağlamak
+neat - düzenli, temiz, hoş
+imply - ima etmek, düşündürmek
+critic - eleştirmen
+enthusiasm - coşku, heyecan
+confusing - kafa karıştırıcı,şaşırtıcı
+weakness - zayıf nokta,zaaf
+scream - çığlık,bağırmak
+emerge - ortaya çıkmak,belirmek
+pupil - öğrenci,göz bebeği
+expectation - beklenti,öngörü
+interrupt - sözünü kesmek,araya girmek
+shocked - şoke olmuş,şaşkın
+delighted - memnun,çok mutlu,sevinçli
+judgement - yargı,karar,kanı
+regret - pişman olmak,pişmanlık
+oppose - karşı çıkmak,muhalefet etmek
+lively - canlı,enerjik
+sweep - süpürmek,temizlemek
+expose - maruz bırakmak,ortaya çıkarmak
+inspire - ilham vermek,esinlendirmek
+stiff - sert,katı
+accompany - eşlik etmek,birlikte gitmek
+hesitate - tereddüt etmek,çekinmek
+rub - ovmak,sürtmek
+emphasize - vurgulamak,önemle belirtmek
+steep - dik,sarp
+forgive - affetmek,bağışlamak
+depressed - mutsuz,umutsuz,depresif
+wealthy - zengin,varlıklı
+govern - yönetmek,idare etmek
+feather - tüy
+owe - borçlu olmak,borçlu
+melt - erimek,eritmek
+curved - kavisli,eğri
+swear - yemin etmek, küfretmek
+threaten - tehdit etmek
+enthusiastic - hevesli, coşkulu
+anxious - endişeli, kaygılı
+insist - ısrar etmek
+deliberately - kasıtlı olarak, bilerek
+obey - itaat etmek, uymak
+multiply - çarpmak, çoğalmak, çoğaltmak
+humorous - esprili, mizahi
+dominate - hakim olmak, egemen olmak, baskın olmak
+abandon - terk etmek, vazgeçmek
+psychologist - psikolog
+beg - yalvarmak, dilenmek
+sincere - samimi, içten
+dismiss - serbest bırakmak, reddetmek, önemsememek
+deliberate - kasıtlı, planlı, bilinçli
+impress - etkilemek, hayran bırakmak
+circumstance - durum, koşul, şart
+whisper - fısıldamak, fısıltı
+unconscious - baygın, bilinçsiz
+ashamed - utanmış, mahcup
+stare - dik dik bakmak, bakakalmak
+upwards - yukarı doğru, yukarı
+depressing - moral bozucu, bunaltıcı
+offend - gücendirmek, kırmak
+criticize - eleştirmek, tenkit etmek
+accuse - suçlamak, itham etmek
+dishonest - dürüst olmayan, sahtekâr
+impatient - sabırsız, tahammülsüz
+downwards - aşağı doğru, aşağıya
+bear - katlanmak, dayanmak, tahammül etmek
+close - son, bitiş
+long-term - uzun vadeli, uzun süreli
+pension - emekli maaşı, emekli aylığı
+plus - artı, ayrıca, üstelik, ekstra
+tear - yırtmak, yırtılmak, koparmak
+tear - gözyaşı
+wind - sarmak, dolamak, dolaşmak
+can - konserve kutusu, kutu, -ebilmek, yapabilmek
+one - bir, 1
+do - yapmak, etmek
+like - sevmek, hoşlanmak, gibi
+last - son, geçen, en son
+long - uzun, uzun süreli
+live - yaşamak, ikamet etmek, canlı
+second - ikinci, saniye
+light - hafif, ışık
+close - yakın, kapatmak
+bank - banka
+kind - nazik, tür
+match - maç, uymak
+minute - çok küçük, dakika
+lie - yalan, yalan söylemek
+o'clock - saat
+info - bilgi
+terms - şartlar, terimler
+forum - forum
+index - dizin, indeks
+rating - puanlama, değerlendirme
+password - şifre
+audio - ses, sesli
+making - yapım, yapma
+id - id
+format - format, biçim
+electronics - elektronik, elektronik cihazlar
+database - veritabanı
+federal - federal, merkezi
+mortgage - ipotek, mortgage
+corporation - şirket, anonim şirket
+teens - ergenlik, onlu yaşlar
+bid - teklif, fiyat teklifi
+logo - logo, amblem
+registration - kayıt, kaydolma
+mode - mod, biçim
+super - süper, mükemmel
+foundation - temel,vakıf
+prior - önceki,önceden
+navigation - yön bulma,navigasyon,seyrüsefer
+kit - set,kit,malzeme seti
+retail - perakende,perakende satış
+input - girdi,katkı,görüş
+valid - geçerli,kanıtlı
+testing - test,sınama,deneme
+abstract - soyut
+output - çıktı,üretim
+resolution - karar,çözüm
+assistance - yardım,destek
+graphics - grafikler,görseller
+protein - protein
+transportation - ulaşım,taşımacılık,toplu taşıma
+membership - üyelik, üyelik hakkı
+moving - dokunaklı, duygulandırıcı
+programming - programlama, yazılım yazma
+evaluation - değerlendirme, kıymetlendirme
+monthly - aylık
+basket - sepet
+weekly - haftalık
+installation - kurulum, montaj
+auction - müzayede, açık arttırma
+random - rastgele, gelişigüzel
+certificate - sertifika, belge
+motion - hareket, önerge
+trading - ticaret, alıp satma
+coverage - kapsam, teminat
+naked - çıplak, korumasız
+publishing - yayıncılık, basım
+palm - avuç, avuç içi
+manufacturing - imalat, üretim
+fantasy - fantazi, fantezi
+bug - böcek, hata
+rose - gül
+joint - ortak, eklem
+reporting - habercilik, raporlama
+nursing - hemşirelik, bakım
+recovery - iyileşme, toparlanma
+comprehensive - kapsamlı, ayrıntılı
+universal - evrensel, genel
+counter - tezgah, sayaç
+automatically - otomatik olarak
+workshop - atölye, çalıştay
+extension - uzatma, ek parça
+golden - altın rengi, değerli
+lighting - aydınlatma, ışıklandırma
+gene - gen
+icon - ikon, simge
+delete - silmek, kaldırmak
+aids - yardım, yardımcı araçlar
+graphic - ayrıntılı, çarpıcı, rahatsız edici
+tag - etiket, etiketlemek, işaretlemek
+framework - yapı, çerçeve, sistem
+disk - disk, plaka
+revenue - gelir, hasılat
+gaming - video oyun oynama, oyun oynama
+clip - klips, ataç, toka
+partnership - ortaklık, işbirliği
+editorial - başyazı,görüş yazısı,editoryal
+economics - iktisat,ekonomi
+acid - asit,asidik
+failed - başarısız,başarısız olmuş
+ultimate - nihai,en önemli,son
+forecast - tahmin,öngörü,tahmin etmek
+accuracy - doğruluk,kesinlik
+dynamic - dinamik,hareketli,enerjik
+gender - cinsiyet,toplumsal cinsiyet
+agriculture - tarım,ziraat
+infrastructure - altyapı
+nutrition - beslenme,nütrisyon
+instant - anlık,hemen,ani
+automatic - otomatik,kendiliğinden
+healthcare - sağlık hizmetleri,sağlık bakımı
+participation - katılım, iştirak
+convention - kongre, toplantı
+principal - başlıca, en önemli, müdür
+cruise - kruvaziyer, gemi yolculuğu, dolaşmak
+dealer - satıcı, bayi
+nearby - yakın, yakınlarda
+exposure - maruz kalma, pozlama
+signature - imza
+circuit - devre, tur
+hip - kalça
+promotion - terfi, promosyon, tanıtım
+dot - nokta, benek
+hidden - gizli, saklı, gizlenmiş
+revision - revizyon, düzeltme, gözden geçirme
+conservation - koruma, tasarruf, muhafaza
+evolution - evrim,gelişme
+operator - operatör,işletmeci
+usage - kullanım,kullanım sıklığı
+ink - mürekkep
+lane - şerit,yol
+sporting - sportif,centilmence
+organic - organik,doğal
+equivalent - eşdeğer,denk
+curriculum - müfredat,program
+investor - yatırımcı
+elementary - temel,basit
+exit - çıkış,çıkmak,ayrılmak
+highway - otoyol,ana yol
+booking - rezervasyon,yer ayırtma
+portion - kısım,porsiyon,bölüm
+notebook - defter, yazı defteri
+disabled - engelli, devre dışı
+retirement - emeklilik
+visa - vize, giriş izni
+lens - mercek, lens
+democratic - demokratik
+bound - bağlı, sınırlandırılmış
+recognition - tanıma, tanınma
+territory - bölge, toprak, alan
+disability - engellilik, sakatlık
+extensive - geniş, kapsamlı
+affordable - uygun fiyatlı, hesaplı
+outstanding - olağanüstü, seçkin
+tournament - turnuva, yarışma
+terminal - ölümcül, terminal
+empire - imparatorluk
+newly - yeni,yeni olarak
+expansion - genişleme,büyüme
+downtown - şehir merkezi,kent merkezi
+implement - uygulamak,yürürlüğe koymak
+sufficient - yeterli,kâfi
+awareness - farkındalık,bilinç
+governor - vali,yönetici
+democracy - demokrasi
+insert - eklemek,sokmak,yerleştirmek
+biological - biyolojik
+romance - aşk hikâyesi,romantizm
+bargain - pazarlık,fırsat
+satisfaction - tatmin,memnuniyet
+intellectual - entelektüel,düşünsel
+carbon - karbon
+interaction - etkileşim, iletişim
+dependent - bağımlı, muhtaç
+mechanical - mekanik, otomatik
+applicant - aday, başvuru sahibi
+diversity - çeşitlilik, farklılık
+deposit - depozito, yatırmak
+seminar - seminer, çalıştay
+specify - belirtmek, açıklamak
+concrete - somut, beton
+completion - tamamlama, bitirme
+voting - oy verme, oylama
+consumption - tüketim
+consultant - danışman, müşavir
+ownership - mülkiyet, sahiplik
+sustainable - sürdürülebilir
+innovation - yenilik, inovasyon
+parallel - paralel, benzer
+bold - cesur, atılgan
+opera - opera
+asset - varlık, değerli varlık
+exception - istisna
+duration - süre, müddet
+fabric - kumaş, yapı
+primarily - başlıca, esasen, öncelikle
+recruitment - işe alım, personel alımı
+cute - sevimli, şirin, tatlı
+expertise - uzmanlık, uzmanlık bilgisi
+mechanism - mekanizma, düzenek
+welfare - refah, yardım, sosyal yardım
+peer - akran,eşit
+innovative - yenilikçi,yenilik getiren
+legend - efsane,efsanevi
+monster - canavar,devasa yaratık
+formation - diziliş,oluşum,yapı
+rail - ray,korkuluk
+determination - azim,kararlılık
+animation - animasyon,canlandırma
+rob - soymak,gasp etmek
+ongoing - süregelen,devam eden
+era - çağ,devir
+analyst - analist,çözümleyici
+attachment - ek,ek dosya,bağlılık
+comic - komik,çizgi roman
+jet - jet,uçak
+crack - çatlak, çatlamak, çatlatmak
+craft - zanaat, el sanatı, ustalık
+terrorism - terörizm, terör
+ethnic - etnik
+vertical - dikey, düşey
+interpretation - yorum, yorumlama, izah
+deck - güverte, teras, döşeme
+temple - tapınak, şakak
+genetic - genetik
+immigration - göç, göçmenlik, göç etme
+inquiry - soru, araştırma, soruşturma
+exhibit - sergi, eser, teşhir
+visible - görünür, görülebilir
+receiver - alıcı, alıcı cihaz
+progressive - ilerici, gelişmeci, progresif
+championship - şampiyona, şampiyonluk
+depression - depresyon, durgunluk
+tissue - mendil, kağıt mendil
+fraud - dolandırıcılık, sahtekârlık
+workplace - işyeri, çalışma yeri, çalışma alanı
+clinic - klinik, sağlık merkezi
+packet - paket, küçük paket
+placement - yerleştirme, konumlandırma, atama
+subsequent - sonraki, ardından gelen
+mayor - belediye başkanı, başkan
+adequate - yeterli, kâfi, uygun
+hence - bu yüzden, bundan dolayı, bundan sonra
+occupation - meslek, uğraşı, iş
+radiation - radyasyon, ışıma
+overseas - yurtdışı, denizaşırı, yabancı
+globe - küre,dünya
+medication - ilaç,tedavi
+pride - gurur,onur
+independence - bağımsızlık,özgürlük
+survival - hayatta kalma,yaşama
+screening - tarama,inceleme
+lifetime - ömür,hayat süresi
+puzzle - bulmaca,gizem
+penalty - ceza,para cezası
+casual - rahat,gündelik
+divorce - boşanma,ayrılık
+boost - artış,destek,artırmak
+scholarship - burs,öğrenim bursu
+pension - emekli maaşı,emekli aylığı
+diverse - çeşitli,farklı
+genuine - gerçek,samimi,hakiki
+overnight - gece boyunca,geceleyin,ertesi güne kadar
+exceed - aşmak,geçmek,sınırı aşmak
+probability - olasılık,ihtimal
+literary - edebi,yazınsal
+pill - hap,tablet,kapsül
+theft - hırsızlık,çalma
+seeker - arayışçı,arayan kişi,iş arayan
+wisdom - bilgelik,akıl,sağduyu
+deadline - son teslim tarihi,süre sonu,son tarih
+shore - kıyı,sahil,kıyı şeridi
+destruction - yıkım,tahrip,yok etme
+disorder - bozukluk,rahatsızlık,hastalık
+conventional - geleneksel,sıradan
+habitat - yaşam alanı,habitat,yaşam yeri
+punk - punk,punkçı
+besides - ayrıca,bunun yanı sıra,hariç
+collector - koleksiyoncu,toplayıcı
+convenience - kolaylık,uygunluk,rahatlık
+terror - dehşet,korku
+clerk - tezgahtar,memur,görevli
+orchestra - orkestra,senfoni orkestrası
+moreover - ayrıca,dahası
+lottery - piyango,çekiliş
+aside - yan, bir kenara,kenara
+trace - iz,izlemek,izini sürmek
+voluntary - gönüllü,isteğe bağlı
+consult - danışmak,başvurmak
+greatly - çok,büyük ölçüde,fazlasıyla
+arrow - ok,ok işareti
+weird - tuhaf, garip, acayip
+oxygen - oksijen
+stroke - vuruş, hareket, inme
+headquarters - merkez, genel merkez, karargâh
+hook - kanca, çengel, kancalamak
+proceed - ilerlemek, devam etmek
+timing - zamanlama, zaman seçimi
+donation - bağış, yardım
+workforce - iş gücü, çalışanlar, personel
+founder - kurucu, kuran kişi
+steam - buhar
+restore - eski haline getirmek, onarmak
+variation - varyasyon, değişiklik, farklılık
+chase - kovalamak, kovalama, takip
+fame - şöhret, ün
+extract - alıntı, parça, çıkarmak
+eliminate - elemek, ortadan kaldırmak, yok etmek
+preference - tercih, öncelik
+shaped - biçimli, şekilli, biçimlendirilmiş
+instantly - anında, hemen, derhal
+artwork - eser, sanat eseri, tablo
+terrorist - terörist, saldırgan
+suffering - acı, ızdırap, çektiği acı
+neutral - tarafsız, nötr, orta
+rat - sıçan, büyük fare
+spectacular - görkemli, muhteşem, etkileyici
+jury - jüri, mahkeme kurulu
+potentially - potansiyel olarak, olası, muhtemelen
+considerable - dikkate değer, önemli, kayda değer
+alien - yabancı, uzaylı, yabancı uyruklu
+thesis - tez, araştırma tezi
+frequent - sık, sık sık
+distinct - belirgin, farklı, ayrı
+hopefully - umarım, umuyoruz
+differ - farklı olmak
+candle - mum
+formerly - eskiden, daha önce
+comparative - karşılaştırmalı, göreceli
+strictly - kesinlikle, katı şekilde
+psychological - psikolojik
+elegant - zarif, şık
+margin - kenar, marj, fark
+fake - sahte, taklit
+commander - komutan
+interval - aralık, ara, süre
+spare - yedek, fazla, boş, ayırmak
+proportion - oran, pay
+significance - önem, anlam
+scenario - senaryo, durum, olası durum
+exotic - egzotik, yabancı, ilginç
+mate - arkadaş, eş, partner, eşleşmek
+grocery - bakkal, market, yiyecek mağazası
+emission - emisyon, salınım, yayılma
+balanced - dengeli, ölçülü
+exclude - hariç tutmak, dışlamak
+anxiety - anksiyete, kaygı, endişe
+prompt - teşvik etmek, uyarmak, harekete geçirmek
+precious - değerli, kıymetli
+annually - yılda bir, her yıl
+essentially - özünde, temelde, esasen
+isolated - izole, yalnız
+compound - bileşik
+technological - teknolojik
+demonstration - gösteri, protesto
+addiction - bağımlılık
+identical - aynı, özdeş
+observer - gözlemci, izleyici
+somehow - bir şekilde, nasıl olduysa
+adjust - ayarlamak, uyarlamak
+sophisticated - sofistike, gelişmiş
+darkness - karanlık
+manufacture - üretmek, imal etmek
+challenging - zorlu, meydan okuyan
+landing - iniş, sahanlık
+composer - besteci
+bias - önyargı, tarafgirlik
+dairy - süt ürünleri, sütle ilgili, sütlü
+tap - musluk, hafifçe dokunmak, tıklamak
+additionally - ek olarak, ayrıca, buna ek olarak
+martial - askeri, savaşla ilgili
+wheat - buğday
+unity - birlik, bütünlük
+parade - geçit töreni, kortej
+trigger - tetik, tetiklemek, başlatmak
+fever - ateş, yüksek vücut ısısı
+inflation - enflasyon, fiyat artışı
+reasonably - makul ölçüde, oldukça, mantıklı biçimde
+treasure - hazine, kıymetli eşya
+limitation - sınırlama, kısıtlama, limit
+curious - meraklı, merak eden
+stunning - nefes kesici,göz alıcı,şaşırtıcı
+ton - ton
+immune - bağışık,korunmuş
+incorrect - yanlış,hatalı
+perception - algı,anlayış,farkındalık
+canal - kanal,su kanalı
+dive - dalmak,dalış,atlayış
+assumption - varsayım
+incentive - teşvik,ödül
+assure - temin etmek,garanti etmek
+brick - tuğla
+shortly - kısa süre sonra,az sonra
+cabin - kulübe,kabin
+journalism - gazetecilik
+interact - etkileşimde bulunmak,iletişim kurmak,etkileşmek
+gorgeous - muhteşem, göz alıcı, harika
+tribe - kabile, aşiret
+skilled - yetenekli, usta, becerikli
+confusion - kafa karışıklığı, karışıklık
+medal - madalya
+harbour - liman, sığınak
+bat - yarasa, sopa, beyzbol sopası
+precise - kesin, tam, hassas
+cave - mağara, in
+creativity - yaratıcılık, üretkenlik
+overcome - üstesinden gelmek, yenmek
+inspector - müfettiş, denetçi
+trap - tuzak, kapan
+fool - aptal, ahmak, budala
+racial - ırksal, ırkla ilgili
+integrate - bütünleştirmek, entegre etmek
+jail - hapishane, cezaevi
+scratch - çizik, tırmalama
+rocket - roket
+nasty - iğrenç, nahoş, kaba
+invasion - istila, işgal
+strengthen - güçlendirmek, sağlamlaştırmak
+motivation - motivasyon, güdü
+consistently - tutarlı bir şekilde, sürekli olarak
+subsequently - daha sonra, sonrasında
+thumb - başparmak
+restriction - kısıtlama, sınırlama
+incorporate - dahil etmek, kapsamına almak
+dominant - baskın, egemen, üstün
+sponsorship - sponsorluk, destek
+fraction - kesir,kısım,parça
+uncertainty - belirsizlik,kuşku
+marker - keçeli kalem,işaretleyici
+beneficial - faydalı,yararlı,iyi
+fabulous - muhteşem,harika,şahane
+literally - kelimenin tam anlamıyla,harfi harfine
+spice - baharat,çeşni
+tension - gerilim,g erginlik,tansiyon
+envelope - zarf,mektup zarfı
+remarkable - dikkate değer,olağanüstü,etkileyici
+assign - görevlendirmek,atamak,vermek
+accommodate - barındırmak,sağlamak,uyum sağlamak
+lyric - şarkı sözü,lirik
+dump - atmak,boşaltmak,terk etmek
+warming - ısınma,ısınma işlemi
+entrepreneur - girişimci, girişim sahibi
+excessive - aşırı, fazla
+consequently - dolayısıyla, sonuç olarak
+freely - özgürce, serbestçe
+briefly - kısaca, kısa süreli
+genius - dahi, deha
+barely - zar zor, neredeyse hiç
+balloon - balon
+urgent - acil, ivedi
+indication - belirti, işaret
+roughly - yaklaşık, tahmini
+accurately - doğru şekilde, doğru olarak
+thoroughly - tamamen, iyice
+questionnaire - anket, soru formu
+dare - cesaret etmek, cüret etmek
+conspiracy - komplo
+evident - açık, belli
+tackle - ele almak, mücadele etmek
+panic - panik, telaş
+basement - bodrum
+efficiently - verimli bir şekilde, etkin şekilde
+textbook - ders kitabı, eğitim kitabı
+entertaining - eğlenceli, keyifli
+hypothesis - hipotez, varsayım
+precisely - tam olarak, kesinlikle
+widespread - yaygın, geniş çaplı
+homeless - evsiz
+publicity - tanıtım, kamuoyu ilgisi
+marathon - maraton, uzun yarış
+badge - rozet, kimlik rozeti
+wrist - bilek
+civilization - medeniyet, uygarlık
+helmet - kask
+tsunami - tsunami, dev dalga
+scholar - bilgin, akademisyen
+accomplish - başarmak, gerçekleştirmek
+myth - mit, efsane
+gig - konser, kısa iş
+accent - aksan, şive
+fare - ücret, bilet ücreti
+herb - ot, şifalı bitki
+cliff - uçurum, falez
+ballet - bale
+distant - uzak
+worm - solucan
+deadly - ölümcül,öldürücü
+necessity - gereklilik,ihtiyaç,zorunluluk
+obesity - obezite,aşırı şişmanlık
+survivor - hayatta kalan,kurtulan
+undertake - üstlenmek,girişmek,yapmak
+tear - gözyaşı,yırtmak,koparmak
+tragedy - trajedi,felaket,acı olay
+lately - son zamanlarda,yakın zamanda
+likewise - aynı şekilde,benzer şekilde,ben de
+charming - çekici,hoş,büyüleyici
+restrict - kısıtlamak,sınırlamak,engellemek
+beside - yanında,kenarında
+ladder - merdiven,basamaklı merdiven
+dramatically - dramatik biçimde,ani olarak,önemli ölçüde
+negotiation - müzakere,görüşme,pazarlık
+controversial - tartışmalı, çekişmeli
+blanket - battaniye, örtü
+pursuit - takip, çaba, peşinde olma
+greenhouse - sera
+colony - koloni, sömürge
+temporarily - geçici olarak, kısa süreliğine
+transmit - iletmek, aktarmak, göndermek
+hunger - açlık
+surgeon - cerrah
+magnificent - muhteşem, görkemli
+norm - norm, standart
+fossil - fosil
+therapist - terapist
+promising - umut verici, ümit vadeden
+thorough - titiz, detaylı, eksiksiz
+cope - başa çıkmak,üstesinden gelmek
+controversy - tartışma,çekişme
+choir - koro
+spokesman - sözcü,basın sözcüsü
+sufficiently - yeterince,yeterli şekilde
+racism - ırkçılık,ırk ayrımcılığı
+modest - mütevazı,gösterişsiz,sade
+clarify - açıklamak,netleştirmek
+activate - etkinleştirmek,çalıştırmak,açmak
+depart - ayrılmak,kalkmak,yola çıkmak
+considerably - önemli ölçüde,epeyce
+useless - yararsız,işe yaramaz
+enjoyable - zevkli,eğlenceli,keyifli
+negotiate - müzakere etmek,pazarlık yapmak,görüşmek
+exploit - sömürmek,istismar etmek,faydalanmak
+permanently - kalıcı, sürekli
+distinguish - ayırt etmek, fark etmek
+patience - sabır
+sometime - bir ara, bir zaman
+alongside - yanında, birlikte
+probable - olası, muhtemel
+appropriately - uygun şekilde, uygun olarak
+withdraw - geri çekilmek, para çekmek
+pause - ara, duraklama
+globalization - küreselleşme
+corridor - koridor, geçit
+rebuild - yeniden inşa etmek
+memorable - unutulmaz, akılda kalıcı
+monument - anıt, anıt yapı
+loyal - sadık, vefalı
+spite - kin, hınç
+guideline - kılavuz, yönerge, rehber
+tendency - eğilim, meyil, yatkınlık
+embrace - benimsemek, sarılmak, kucaklamak
+purely - sadece, tamamen, yalnızca
+skull - kafatası
+adequately - yeterince, yeterli şekilde, yeterli olarak
+fragment - parça, kırıntı, parçaçık
+recruit - işe almak, yeni üye almak, acemi
+ambulance - ambulans
+scandal - skandal, rezalet
+rival - rakip, muhalif
+accountant - muhasebeci, hesap uzmanı
+offender - suçlu, fail
+refugee - mülteci, sığınmacı
+mechanic - tamirci, mekanikçi
+firmly - sıkıca, kararlı bir şekilde
+outfit - kıyafet, kıyafet takımı
+altogether - tamamen, toplamda
+equip - donatmak, hazırlamak, sağlamak
+compulsory - zorunlu, mecburi
+severely - şiddetli bir şekilde, ciddi şekilde
+whoever - kim olursa, her kim
+regulate - düzenlemek, denetlemek, kontrol etmek
+shortage - kıtlık, eksiklik
+spill - dökmek, dökülmek
+goodness - iyilik, iyilikseverlik, Aman Tanrım
+bombing - bombardıman, bombalama
+inevitable - kaçınılmaz, önlenemez
+swallow - yutmak, yutkunmak
+cue - işaret, sinyal
+drought - kuraklık
+heal - iyileşmek, iyileştirmek
+passionate - tutkulu, coşkulu
+economist - iktisatçı, ekonomist
+litter - çöp, atık
+viewpoint - bakış açısı, görüş
+cheer - tezahürat, alkış, neşelendirmek
+extensively - kapsamlıca, ayrıntılı olarak, genişçe
+ridiculous - gülünç, saçma
+elbow - dirsek
+specialize - uzmanlaşmak, uzmanlaştırmak
+stimulate - uyarmak, canlandırmak, teşvik etmek
+hilarious - çok komik, çok eğlenceli
+unfortunate - talihsiz, şanssız
+defender - savunucu,koruyucu
+racist - ırkçı
+convey - iletmek,aktarmak
+fond - hoşlanan,düşkün
+prohibit - yasaklamak,engellemek
+suspend - askıya almak,asmak
+illusion - yanılsama,illüzyon
+tragic - trajik
+stance - duruş,tutum
+derive - türemek,elde etmek
+dull - sıkıcı,donuk,küt
+critically - eleştirel olarak,kritik şekilde
+fortunate - şanslı,talihli
+unacceptable - kabul edilemez,uygunsuz
+honesty - dürüstlük,doğruluk
+suburb - banliyö, varoş
+relieve - hafifletmek, azaltmak, rahatlatmak
+evolve - gelişmek, evrimleşmek
+scare - korku, korkutmak, ürkütmek
+historian - tarihçi
+comprise - içermek, kapsamak, oluşmak
+referee - hakem
+broadly - genel olarak, kabaca, geniş anlamda
+speculation - tahmin, varsayım, spekülasyon
+shocking - şok edici, sarsıcı, şaşırtıcı
+anticipate - beklemek, öngörmek, hazırlıklı olmak
+unite - birleştirmek, birleşmek, bir araya getirmek
+ruin - mahvetmek, harap etmek, yıkım, harabe
+openly - açıkça, alenen, açık olarak
+convincing - inandırıcı, ikna edici
+optimistic - iyimser, umutlu
+certainty - kesinlik, emin olma
+cheek - yanak, popo
+predictable - öngörülebilir, tahmin edilebilir
+pity - acıma, yazık
+accidentally - yanlışlıkla, kazara
+steadily - istikrarlı, düzenli olarak, sürekli
+undergo - geçirmek, maruz kalmak, yaşamak
+troop - birlik, asker birliği, grup
+inevitably - kaçınılmaz olarak, muhakkak
+nowadays - günümüzde, bugünlerde
+perceive - algılamak, fark etmek
+disappointment - hayal kırıklığı, üzüntü
+robbery - soygun, gasp
+amusing - eğlenceli, komik
+risky - riskli,tehlikeli
+desperately - çaresizce,umutsuzca
+reinforce - güçlendirmek,pekiştirmek
+emotionally - duygusal olarak
+absorb - emmek,soğurmak,özümsemek
+occupy - işgal etmek,kaplamak,meşgul etmek
+chop - doğramak,kesmek
+compose - oluşturmak,yazmak,bestelemek
+miner - madenci,maden işçisi
+spectator - seyirci,izleyici
+obstacle - engel,mani
+gesture - jest,el hareketi
+litre - litre
+fundamentally - temelde,esasen
+metaphor - metafor,benzetme
+furious - öfkeli, çok kızgın
+sympathetic - anlayışlı, şefkatli
+isolate - izole etmek, ayırmak, tecrit etmek
+remarkably - olağanüstü şekilde, dikkate değer biçimde
+stall - tezgah, stant, duraklama
+miserable - perişan, mutsuz
+trillion - trilyon
+apology - özür, özür dileme
+awkward - rahatsız edici, garip, mahcup edici
+wander - dolaşmak, gezinmek, amaçsız dolaşmak
+relieved - rahatlamış, içi rahat
+ancestor - ata, atalar, ecdat
+mosque - cami
+terribly - aşırı derecede, son derece, çok
+implication - ima, sonuç, çıkarım
+sibling - kardeş
+genuinely - gerçekten,içtenlikle
+flavour - tat,lezzet
+motivate - motive etmek,teşvik etmek
+coincidence - tesadüf,rastlantı
+confess - itiraf etmek
+fulfil - yerine getirmek,karşılamak
+disagreement - anlaşmazlık,fikir ayrılığı
+firefighter - itfaiyeci
+slogan - slogan,kısa söz
+classify - sınıflandırmak,tasnif etmek
+leaflet - broşür,el ilanı
+trait - özellik,karakter özelliği
+spokesperson - sözcü,basın sözcüsü
+resign - istifa etmek,görevi bırakmak
+recession - durgunluk,resesyon
+astonishing - şaşırtıcı,şaşılacak,hayret verici
+devote - adamak,ayırmak
+discourage - cesaretini kırmak,vazgeçirmek
+colourful - renkli,canlı
+novelist - romancı,roman yazarı
+inherit - miras almak,devralmak
+spoil - bozmak,şımartmak
+invade - istila etmek,saldırmak
+ethic - etik,ahlaki ilke
+spokeswoman - kadın sözcü,sözcü
+broadcaster - yayıncı
+disturb - rahatsız etmek,rahatsızlık vermek
+forbid - yasaklamak,men etmek
+reckon - sanmak,zannetmek,hesaplamak
+infer - sonuç çıkarmak, anlam çıkarmak, tahmin etmek
+unfold - açmak, açılmak, gelişmek
+speculate - tahmin etmek, spekülasyon yapmak
+tonne - ton (1000 kg)
+distract - dikkatini dağıtmak, oyalamak
+disappoint - hayal kırıklığına uğratmak, üzmek
+precede - önce gelmek, önce olmak
+settler - yerleşimci, kolonist
+starve - aç kalmak, açlıktan ölmek
+firework - havai fişek
+erupt - patlamak, püskürmek
+inhabitant - sakin, yerli
+protester - protestocu, eylemci
+terrify - korkutmak, dehşete düşürmek
+full-time - tam zamanlı
+make-up - makyaj
+part-time - yarı zamanlı, kısmi zamanlı
+short-term - kısa süreli, geçici
+so-called - sözde, adıyla anılan
+rock - kaya, taş
+lead - önderlik etmek, liderlik, öncülük
+ring - yüzük, çalmak, zil sesi
+rest - dinlenme, mola, dinlenmek
+race - yarış, koşu
+wind - rüzgâr, dolamak, sarmak
+bear - ayı, taşımak, katlanmak
+mine - maden, benimki
+refuse - reddetmek, kabul etmemek
+copyright - telif hakkı, telif
+shipping - gönderim, kargo, sevkiyat
+directory - rehber,dizin
+listing - ilan,liste
+thread - ip,ileti dizisi
+archive - arşiv
+log - kayıt,günlük
+auto - otomobil,otomatik
+newsletter - bülten,haber bülteni
+domain - alan,etki alanı
+license - lisans vermek,ruhsat vermek
+hardware - donanım
+kingdom - krallık
+storage - depolama,saklama,hafıza
+availability - mevcudiyet,kullanılabilirlik
+bay - körfez,koy
+casino - kumarhane
+mature - olgun,olgunlaşmak,erişkin
+rental - kiralama,kira
+browser - tarayıcı,web tarayıcısı
+interface - arayüz,arabirim
+enterprise - girişim,şirket,işletme
+processing - işleme,işlem
+republic - cumhuriyet
+filter - filtre,süzgeç
+default - varsayılan,ön tanımlı
+faculty - fakülte,öğretim kadrosu
+maintenance - bakım,onarım
+desktop - masaüstü,masaüstü ekranı
+implementation - uygulama,uygulamaya koyma,hayata geçirme
+respective - sırasıyla,ilgili
+suite - süit,oda takımı,yazılım paketi
+skip - atlamak, es geçmek
+gear - dişli, ekipman, donanım
+documentation - dokümantasyon, belge, kılavuz
+clinical - klinik, tıbbi
+commerce - ticaret, alışveriş
+amateur - amatör, profesyonel olmayan
+oral - sözlü
+functional - işlevsel, fonksiyonel
+patch - yama, parça, leke
+saint - aziz
+premium - ekstra ücret, prim
+attorney - avukat, vekil
+upgrade - yükseltme, güncelleme, iyileştirme
+administrative - idari, yönetimle ilgili
+integrated - entegre, bütünleşik
+configuration - yapı, yapılandırma, konfigürasyon, düzen
+merchant - tüccar, satıcı, tacir
+compliance - uyum, riayet
+marine - deniz, denizle ilgili
+acceptance - kabul, onay
+abuse - istismar, kötü muamele, suistimal
+interactive - etkileşimli, interaktif
+offering - teklif, sunulan şey, bağış
+variable - değişken, değişebilir
+applicable - uygulanabilir, geçerli, uygun
+laser - lazer, lazer ışını
+dedicated - kendini adamış, adanmış, özverili
+assembly - toplantı, montaj, birleşme
+personnel - personel, çalışanlar, kadro
+anonymous - anonim, isimsiz, adı bilinmeyen
+alert - uyanık,uyarı,uyarmak
+integration - bütünleşme,entegrasyon
+vice - kötü alışkanlık,ahlaksızlık
+ray - ışın,ışık demeti
+eligible - uygun,hak sahibi
+handling - ele alma,idare,sürüş özellikleri
+residential - konut,yerleşim
+protocol - protokol,yönerge,kurallar
+query - soru,sorgu
+replacement - yedek,yerine geçen
+strategic - stratejik,planlı
+spam - istenmeyen posta,spam
+ministry - bakanlık
+legislation - yasa,yasama
+administrator - yönetici,idareci,admin
+dual - ikili, çift
+crystal - kristal
+academy - akademi, enstitü, okul
+portfolio - portföy,dosya
+exclusive - özel, ayrıcalıklı
+toll - geçiş ücreti, ücret
+prevention - önleme, korunma
+utility - kullanışlılık,fayda,kamu hizmeti
+amendment - değişiklik,ek,tadil
+standing - ayakta,ayakta duran
+bonus - ikramiye,prim,bonus
+subscription - abonelik,üyelik
+gambling - kumar,bahis
+provision - tedarik,sağlama,imkan
+removal - çıkartma,kaldırma,sökme
+trademark - ticari marka,marka
+interior - iç,iç kısım,iç mekân
+optical - optik
+conversion - dönüşüm,dönüşme,çevirme
+serial - seri,ardışık,bölümler halinde
+broadband - geniş bant,yüksek hızlı internet
+ratio - oran,nispet,oranlama
+bass - bas,bas balığı,levrek
+prescription - reçete,reçete yazısı
+marketplace - pazar yeri,pazar,online pazar
+remains - kalıntılar,artıkları,geriye kalanlar
+generic - genel,marka dışı,jenerik
+peak - zirve,doruk,tepe
+transit - geçiş,transit,toplu taşıma
+angel - melek,yardımsever kişi
+accordance - uyum, uygunluk
+width - genişlik
+array - dizi, sıra
+compensation - tazminat, ücret
+backup - yedek, yedek kopya
+heritage - miras, kültürel miras
+agricultural - tarımsal, tarım
+plug - fiş, tıpa, takmak, tıkamak
+transmission - iletim, bulaşma, gönderme
+logic - mantık, akıl yürütme
+identification - kimlik tespiti, kimlik
+guidance - rehberlik, yönlendirme
+trail - patika, iz, takip etmek, geride kalmak
+enforcement - uygulama, yaptırım
+buddy - dost, arkadaş, kanka
+poll - anket,oy yoklaması
+notify - bildirmek,haber vermek
+scope - kapsam,alan
+pregnancy - hamilelik
+biography - biyografi,yaşam öyküsü
+upcoming - yaklaşan,önümüzdeki
+efficiency - verimlilik,etkinlik
+linear - doğrusal,düz
+reform - reform, ıslahat, yenileme, yeniden düzenleme
+alliance - ittifak,işbirliği
+suck - emmek,kötü olmak
+rear - arka, arka kısım, arka taraf
+parameter - parametre,sınır,ölçüt
+processor - işlemci,prosesör
+supreme - en yüce,yüce,azami
+submission - teslim, sunma, başvuru
+regulatory - düzenleyici, düzenlemeyle ilgili
+inspection - teftiş, denetim, kontrol
+transaction - işlem, alım-satım
+outlet - satış noktası, çıkış yolu, haber kuruluşu
+execution - uygulama, icra, idam
+contractor - müteahhit, yüklenici
+patent - patent, patent hakkı
+slot - yuva, boşluk, zaman aralığı
+catalogue - katalog, ürün listesi
+behalf - adına, yararına
+loop - döngü, halka, ilmek
+resume - devam etmek, yeniden başlamak
+premier - başlıca, birinci, en iyi
+consent - rıza, izin, onay
+audit - denetim, hesap incelemesi
+chamber - oda, meclis, komisyon
+province - il, eyalet, vilayet
+formula - formül, yöntem, reçete
+constitution - anayasa, tüzük, yasa
+consultation - danışma, görüşme, konsültasyon
+resistance - direniş, direnç
+memorial - anıt, hatıra
+forth - ileri, dışarı, itibaren
+spy - casus, ajan
+classification - sınıflandırma, tasnif
+physician - doktor, hekim
+cutting - kesme, kesit, parça
+superior - üstün, daha üstün, üstün
+magnetic - manyetik,mıknatıslı
+outlook - bakış açısı,görüş,beklenti
+echo - yankı,eko,yansıma
+grid - ızgara,şebeke,kareli düzen
+experimental - deneysel
+earnings - kazanç,gelir
+banner - pankart,afiş
+charter - tüzük,yetki belgesi
+acquisition - edinme,satın alma
+reverse - ters,geri,tersine
+pulse - nabız,atış,darbe
+strip - şerit,soymak
+specification - şartname,spesifikasyon,özellikler
+accessible - erişilebilir,ulaşılabilir
+representation - temsil,betimleme,temsilcilik
+pump - pompa, pompalamak
+legislative - yasama, yasama ile ilgili
+trailer - römork, fragman
+residence - ikametgah, konut
+density - yoğunluk
+statistical - istatistiksel, sayısal
+bulk - çoğunluk, toptan, hacim
+sin - günah
+adoption - evlat edinme
+grace - zarafet, nezaket
+collaboration - işbirliği, ortak çalışma
+detection - tespit, saptama
+entity - varlık, tüzel kişilik
+settlement - anlaşma, yerleşim yeri
+operational - faal, çalışır durumda
+liberal - liberal, özgür düşünceli
+corresponding - karşılık gelen, ilgili
+excess - aşırı, fazla
+mining - madencilik, maden çıkarma
+liberty - özgürlük, hürriyet
+commissioner - komisyon üyesi, komiser, yetkili
+reliability - güvenilirlik, güven
+respectively - sırasıyla, teker teker
+productivity - verimlilik, üretkenlik
+crown - taç, tepe
+diagnosis - teşhis, tanı
+gross - iğrenç, brüt, toplam
+admission - giriş, kabul, itiraf
+seal - mühürlemek, kapamak, fok
+structural - yapısal, konstrüktif
+municipal - belediyeye ait, belediyesel, yerel
+simulation - simülasyon, benzetim
+layout - düzen, yerleşim, tasarım
+cabinet - dolap, vitrin
+dose - doz, ilaç dozu
+composition - bileşim, kompozisyon, eser, yazı
+nationwide - ülke çapında, tüm ülkede
+buffer - tampon, ara katman, koruyucu
+commentary - yorum, değerlendirme, açıklama
+mutual - karşılıklı, ortak
+pipeline - boru hattı, süreç, aktarma hattı
+attribute - özellik, nitelik, atfetmek
+coordinator - koordinatör, düzenleyici
+summit - zirve, tepe, zirve toplantısı
+substantial - büyük, önemli, kayda değer
+glance - bakış, göz atma, göz atmak
+foster - teşvik etmek,geliştirmek,geçici olarak bakmak
+passing - geçiş,geçme
+spectrum - spektrum,yelpaze,çeşitlilik aralığı
+venture - girişim, teşebbüs, cesaret etmek
+involvement - katılım,dahil olma,ilişki
+disclosure - açığa çıkarma,ifşa,açıklama
+establishment - kurum,kuruluş,ișletme
+senator - senatör,senato üyesi
+yield - verim,getiri,ürün vermek,yol vermek
+radar - radar
+undergraduate - lisans öğrencisi,üniversite öğrencisi
+combat - mücadele, çatışma, savaşmak
+effectiveness - etkililik,etkinlik,verim
+ward - koğuş,servis,bölge
+beast - canavar,hayvan,vahşi hayvan
+absence - yokluk, bulunmama
+cluster - küme, grup
+partial - kısmi, kısmen
+ranking - sıralama, derece
+verify - doğrulamak, onaylamak
+copper - bakır
+warehouse - depo, antrepo
+violation - ihlal, çiğneme
+stability - istikrar, denge
+institutional - kurumsal, kuruma ait
+solo - tek başına, solo
+excellence - mükemmelik, üstünlük
+vacuum - elektrikli süpürge, vakum
+quest - arama, görev
+pioneer - öncü, öncülük etmek
+coastal - kıyısal,kıyı
+segment - parça,bölüm,segment
+regardless - bakılmaksızın,ne olursa olsun
+latter - ikincisi,sonuncu
+syndrome - sendrom,belirti topluluğu
+attendance - katılım,devam
+ease - rahatlık,kolaylık,hafifletmek
+arena - arena,stadyum
+deputy - vekil,yardımcı
+governance - yönetişim,yönetim
+mill - değirmen,fabrika
+chronic - kronik,sürekli
+tobacco - tütün
+worship - ibadet,tapınma,hayranlık
+capability - yetenek,kabiliyet
+precision - kesinlik, doğruluk
+reproduction - üreme, kopya, yeniden üretme
+sole - tek, münhasır, yalnız
+franchise - franchise, bayilik
+rehabilitation - rehabilitasyon, iyileşme, yeniden kazandırma
+odds - olasılık, şans, ihtimal
+insider - içeriden kişi, içeriden bilgi sahibi
+integrity - dürüstlük, bütünlük, erdem
+discrimination - ayrımcılık, ayrım yapma
+legacy - miras, geride kalan, kalan
+intermediate - orta, ara, orta seviye
+pad - ped, yastık, altlık
+glory - şan, ihtişam, görkem
+versus - karşı, -e karşı
+rod - çubuk, direk, sopa
+preliminary - ön, ilk, başlangıç
+suspension - askıya alma, geçici durdurma
+correction - düzeltme, ıslah
+supplement - ek, takviye, ilave
+infant - yenidoğan, bebek
+fluid - akışkan, sıvı
+machinery - makine, makineler, makine parkı
+equation - denklem, eşitlik
+dimension - boyut, ebat, yön
+devil - şeytan, kötü ruh
+comply - uymak, itaat etmek, riayet etmek
+funeral - cenaze, defin
+orientation - uyum, oryantasyon, tanıtım
+swing - sallanmak, salıncak, sallanış
+flexibility - esneklik, uyum yeteneği
+boundary - sınır,hudut,çizgi
+elite - seçkin,elit,üst tabaka
+spin - dönmek,dönüş,tur
+jurisdiction - yargı yetkisi,yetki,hukuki yetki
+declaration - ilan,beyan,açıklama
+noble - soylu,asil,yüce
+recipient - alıcı,alan kişi,muqbul
+migration - göç,taşınma,göç hareketi
+judicial - yargısal,adli,hukuki
+adjustment - ayarlama,düzeltme,uyarlama
+collective - ortak,toplu,kolektif
+coalition - koalisyon,ittifak,birlik
+dawn - şafak,tan,gün doğumu
+torture - işkence,azap,eziyet
+restoration - onarım,restorasyon,eski haline getirme
+confirmation - onay, teyit
+supervisor - amir, denetleyici, şef
+liver - karaciğer
+liable - sorumlu, muhtemel
+petition - dilekçe, imza kampanyası
+literacy - okuryazarlık
+intervention - müdahale, araya girme
+modification - değişiklik, tadilat
+moderate - ılımlı, orta
+assurance - güvence, teminat
+beam - kiriş, ışın
+minimal - asgari, en az
+allocation - tahsis, pay
+disposal - bertaraf, imha
+mask - maske, yüz örtüsü
+intent - niyet, amaç
+engagement - randevu, katılım, taahhüt
+blade - bıçak, bıçak ucu
+merely - sadece, yalnızca
+cooperative - işbirlikçi, uyumlu
+transformation - dönüşüm, değişim
+facilitate - kolaylaştırmak, olanak sağlamak
+subscriber - abone, abonelik sahibi
+organizational - örgütsel, organizasyonel
+dispute - anlaşmazlık, uyuşmazlık, tartışma
+adverse - olumsuz, zararlı, ters
+discharge - taburcu etmek, boşaltmak, salmak
+acute - şiddetli, keskin, ağır
+methodology - yöntem, metodoloji
+sue - dava açmak, dava etmek
+creator - yaratıcı, üretici, yaratan
+underlying - temel, altında yatan, asıl
+suicide - intihar, kendi canına kıyma
+gathering - toplantı, buluşma, toplanma
+projection - öngörü, tahmin, projeksiyon
+mathematical - matematiksel, sayısal
+specialized - uzmanlaşmış, özel
+courtesy - nezaket, kibarlık, görgü
+injection - enjeksiyon, iğne
+protective - koruyucu, korumaya yönelik
+indicator - gösterge, işaret, belirteç
+canvas - tuval, kanvas, keten kumaş
+threshold - eşik, sınır, başlangıç noktası
+parish - kilise bölgesi, cemaat, pariş
+cemetery - mezarlık, kabristan
+stem - sap,gövde,köken
+opt - seçmek,tercih etmek
+bishop - piskopos
+constitutional - anayasal,anayasa ile ilgili
+mobility - hareketlilik,sosyal hareketlilik
+prospective - muhtemel,olası,gelecek
+coordination - koordinasyon,eşgüdüm,uyum
+activation - etkinleştirme,aktive etme,devreye alma
+charm - çekicilik,cazibe,hoşluk
+lawn - çim,çimenlik,çim alan
+complexity - karmaşıklık,zorluk
+presidential - başkanlıkla ilgili,başkana ait
+legislature - yasama organı,meclis,parlamento
+fleet - filo,donanma,araç filosu
+theoretical - kuramsal,teorik
+surveillance - gözetim, izleme
+substitute - vekil, yedek, ikame
+inclusion - dahil etme, kapsama, katılım
+civic - kentsel, vatandaşlıkla ilgili
+authentic - gerçek, orijinal, sahici
+regime - rejim, yönetim, düzen
+architectural - mimari, yapı tasarımıyla ilgili
+situated - konumlanmış, bulunan, yerleşik
+expenditure - harcama, gider
+solely - yalnızca, sadece, tek başına
+spotlight - spot ışığı, ilgi odağı
+assault - saldırı, saldırmak, hücum
+junction - kavşak, bağlantı, birleşim noktası
+intensive - yoğun, yoğunlaştırılmış
+noon - öğle, öğle vakti, öğlen
+correspondence - mektuplaşma,yazışma,haberleşme
+supervision - denetim,gözetim,nezaret
+separation - ayırma,ayrılık,bölünme
+testimony - tanıklık,ifade,şahitlik
+mandatory - zorunlu,mecburi
+adjacent - bitişik,yanındaki,komşu
+tuition - öğrenim ücreti,öğretim ücreti,harç
+spouse - eş,partner
+surgical - cerrahi,ameliyatla ilgili
+deployment - konuşlandırma,dağıtım,sevk
+cargo - yük,kargo,taşıma malı
+burden - yük,sorumluluk,külfet
+blend - karışım,karıştırmak,harman,harmanlamak
+bow - fiyonk,yay,eğilme,eğilmek
+probe - soruşturma,araştırma,prob,sondaj
+timely - zamanında,vaktiyle
+explicit - açık,belirgin
+calculation - hesaplama,hesap
+exceptional - olağanüstü,istisnai
+whilst - sırasında,iken
+sensitivity - duyarlılık,hassasiyet
+preservation - koruma,muhafaza
+interim - geçici,ara
+divine - ilahi,kutsal,muhteşem
+intensity - yoğunluk,şiddet
+abortion - kürtaj,düşük
+blast - patlama, infilak, patlatmak, ani hava akımı
+pole - direk,çubuk
+harvest - hasat, hasat etmek, ürün toplamak, rekolte
+constitute - oluşturmak,teşkil etmek
+sacred - kutsal
+synthesis - sentez,birleştirme
+pond - göl,su birikintisi
+dam - baraj
+warrant - yetki belgesi,emir
+rally - miting,toplantı,toparlanmak
+strain - baskı,yük
+provincial - taşra,il
+treaty - antlaşma,anlaşma
+vocal - sözlü,açık sözlü
+toxic - toksik,zehirli
+span - aralık,süre,kapsamak
+vulnerability - savunmasızlık,kırılganlık
+accountability - hesap verebilirlik,sorumluluk
+bench - bank,tezgah,oturak
+accordingly - buna göre, dolayısıyla, öyle
+nursery - kreş, çocuk yuvası, bebek bakım evi
+ash - kül
+tender - nazik, hassas, yumuşak
+discretion - ihtiyat, takdir yetkisi, sağduyu
+veteran - gazi, deneyimli kişi
+integral - ayrılmaz, gerekli, vazgeçilmez
+congressional - kongreye ait, kongreyle ilgili, kongresel
+sword - kılıç
+absent - yok, bulunmayan, devamsız
+contrary - zıt, aksi, ters
+vessel - gemi, tekne, kap
+equality - eşitlik, eşit haklar
+companion - yoldaş, arkadaş, refakatçi
+squad - takım, tim, ekip
+execute - uygulamak,gerçekleştirmek,icra etmek
+chaos - kaos,karmaşa
+accused - sanık,suçlanan
+indigenous - yerli,bölgeye özgü
+anchor - çapa,dayanak
+corruption - yolsuzluk,rüşvet
+transcript - transkript,yazılı kayıt
+bare - çıplak,sade
+cattle - sığır,büyükbaş hayvan
+radical - radikal,köklü
+pit - çukur,oyuk
+coordinate - koordine etmek,eşgüdüm sağlamak
+exclusively - sadece,yalnızca
+compile - derlemek,toplamak
+inspiration - ilham,esin
+tribal - kabileyle ilgili, kabileye ait, kabilevi
+tribute - övgü, takdir, saygı gösterisi
+thereby - böylece, böylelikle
+circulation - dolaşım, sirkülasyon
+cognitive - bilişsel, zihinsel
+closure - kapanış, sona erme, duygusal kapanış
+raid - baskın, baskın yapmak
+timber - kereste, tomruk
+ruling - karar, hüküm, yargı kararı
+withdrawal - çekilme, para çekme, geri çekilme
+screw - vida, vidalamak, vida ile sabitlemek
+intake - alım, alım miktarı, tüketim
+relevance - alaka, ilişki, önem
+reflection - düşünce, yansıma
+grip - tutuş, kavrama, tutmak, kavramak
+naval - donanma, deniz
+medieval - ortaçağ, orta çağ
+warrior - savaşçı, savaş erke
+consensus - uzlaşma, fikir birliği
+horn - boynuz, korna
+hazard - tehlike, risk
+mainland - anakara, kıta
+snap - çatlamak, kırılmak, şak diye kapatmak
+substantially - önemli ölçüde, büyük ölçüde
+bizarre - tuhaf, garip, acayip
+handy - pratik, kullanışlı, elinizin altında
+correlation - ilişki, korelasyon, bağlantı
+superb - mükemmel, harika, şahane
+transparent - şeffaf, açık, saydam
+boom - patlama, ani artış, gürleme
+inappropriate - uygunsuz, yakışıksız
+harmony - uyum, ahenk
+rip - yırtmak, koparmak
+amend - düzeltmek, değiştirmek, tadil etmek
+hydrogen - hidrojen
+comparable - karşılaştırılabilir, benzer
+advocate - savunucu, desteklemek
+vulnerable - savunmasız, hassas
+breed - ırk, cins, yetiştirmek
+mainstream - ana akım, yaygın
+colonial - sömürgeyle ilgili, sömürgeci
+embassy - elçilik
+proceeds - gelir, elde edilen gelir
+horizon - ufuk, vizyon
+tolerance - hoşgörü, tahammül
+reminder - hatırlatıcı, hatırlatma
+simultaneously - aynı anda, eşzamanlı olarak
+kidney - böbrek
+verse - kıta, bent
+custody - velayet, gözetim
+alignment - hizalama, uyum
+consciousness - bilinç, farkındalık
+beneath - altında, aşağıda
+mere - sadece, yalnızca
+surplus - fazla, artan
+appreciation - takdir, minnettarlık
+gravity - yerçekimi, çekim gücü
+essence - öz, esas
+humanity - insanlık, merhamet
+twist - dönüş, bükme, beklenmedik değişiklik
+partially - kısmen,bir ölçüde
+minimize - en aza indirmek,azaltmak
+debut - ilk çıkış,ilk performans
+trio - üçlü,üç kişilik grup
+proceeding - resmi işlem,duruşma
+breakdown - arıza,döküm
+reconstruction - yeniden inşa,yeniden yapılandırma
+clarity - netlik,açıklık
+encouraging - cesaret verici,teşvik edici
+fate - kader,alın yazısı
+robust - sağlam,güçlü
+battlefield - savaş alanı
+ecological - ekolojik,çevresel
+donor - bağışçı,donör
+homeland - vatan,memleket
+eternal - ebedi, sonsuz
+rotation - dönüş, rotasyon
+productive - verimli, üretken
+varied - çeşitli, değişken
+isolation - izolasyon, yalnızlık
+rational - rasyonel, mantıklı
+grave - ciddi, mezar
+legitimate - meşru, yasal
+investigator - soruşturmacı, araştırmacı
+footage - görüntü, kayıt
+worthy - layık, değerli, değer
+duo - ikili, duo
+lobby - lobi, giriş holü
+punch - yumruk, yumruk atmak
+distinction - ayrım, fark
+tenant - kiracı
+mercy - merhamet, bağışlama
+readily - kolayca, isteyerek, çabucak
+revolutionary - devrimci, devrimsel, yenilikçi
+civilian - sivil, sivil kişi
+fatal - ölümcül, ölümle sonuçlanan
+remedy - çare, tedavi, çözüm
+meaningful - anlamlı, anlamı olan
+flesh - et, et dokusu
+retreat - geri çekilmek, inziva, sığınak
+meditation - meditasyon, tefekkür
+instrumental - etkili, yardımcı, araçsal
+shed - dökmek, bırakmak, kaybetmek
+memo - not, iç yazı, memo
+tide - gelgit, med-cezir
+invisible - görünmez, gözle görülmez
+sheer - dik, tamamen, saf
+commodity - emtia, ürün, mal
+bind - bağlamak, zorunlu kılmak
+buck - erkek geyik, dolar
+acre - acre, dönüm
+revenge - intikam, öç
+patrol - devriye, devriye gezmek
+consecutive - ardışık, peş peşe
+parliamentary - parlamento ile ilgili, parlamenter
+barrel - fıçı, varil
+deficit - açık, eksiklik
+renew - yenilemek, uzatmak
+texture - doku, yüzey dokusu
+caution - dikkat, ihtiyat, uyarı
+namely - yani, şöyle ki
+rebel - asi, isyancı
+systematic - sistematik, düzenli
+magnitude - büyüklük, önem
+fundraising - bağış toplama, yardım toplama
+theology - teoloji, ilahiyat
+sake - uğruna, için
+merit - değer, hak
+arbitrary - keyfi, rastgele
+prominent - belirgin, tanınmış
+retrieve - geri almak, geri getirmek
+occasional - ara sıra, zaman zaman
+drain - süzmek, boşaltmak
+explicitly - açıkça, kesin olarak
+citizenship - vatandaşlık
+strand - tutam, tel, iplik, unsur
+lawsuit - dava, hukuk davası
+hierarchy - hiyerarşi, kademe, hiyerarşik yapı
+complement - tamamlamak, tamamlayıcı olmak, uyum sağlamak
+cult - tarikat, kült
+passive - pasif, etkisiz, hareketsiz
+lap - kucak, dizüstü, diz
+doctrine - doktrin, öğreti, ilke
+consistency - tutarlılık, istikrar
+rage - öfke, hiddet, kızgınlık
+incidence - sıklık, görülme sıklığı, oran
+alike - benzer, aynı, aynı şekilde
+interference - parazit, müdahale, girişim
+parental - ebeveynsel, ebeveynlik, anne-babaya ilişkin
+lesser - daha az önemli, daha küçük, alt
+proposition - öneri, teklif
+allowance - harçlık, ödenek, izin
+denial - inkâr, reddetme
+tremendous - muazzam, müthiş
+ballot - oy pusulası, oy zarfı
+validity - geçerlilik, geçerlik
+trustee - mütevelli, emanetçi
+realm - krallık, alan
+ambassador - büyükelçi, temsilci
+striking - çarpıcı, dikkat çekici
+weed - yabani ot, yabancı ot
+utilize - kullanmak, faydalanmak
+pledge - taahhüt, söz, vaat
+merger - birleşme, şirket birleşmesi
+hint - ipucu, ima, öneri
+reasoning - akıl yürütme,mantık yürütme
+merge - birleşmek,birleştirmek
+privilege - ayrıcalık,imtiyaz
+breach - ihlal,ihlal etmek
+benchmark - ölçüt,kıstas,referans
+competent - yeterli,ehil
+momentum - ivme,hız
+pastor - papaz,pastor
+contributor - katkıda bulunan,bağışçı
+desirable - arzu edilen,çekici
+dip - batırmak,dalmak
+magical - büyülü,sihrli
+miracle - mucize
+conviction - inanç,mahkumiyet
+apparatus - alet,cihaz,donanım
+terrain - arazi, arazi yapısı, topoğrafya
+nomination - aday gösterme, adaylık
+empirical - ampirik, deneysel, gözleme dayalı
+dependence - bağımlılık, muhtaçlık
+remainder - kalan, artık, artakalan
+intimate - samimi, yakın, özel
+exclusion - dışlama, hariç tutma
+brutal - acımasız, gaddar, sert
+selective - seçici, seçmeci, titiz
+sacrifice - fedakarlık, kurban, vazgeçme
+suburban - banliyö, şehir dışı
+humanitarian - insani, insancıl, yardımsever
+nest - yuva, kuş yuvası
+tribunal - mahkeme, kurul, heyet
+cop - polis, polis memuru
+adolescent - ergen, genç
+occurrence - olay, vaka
+disclose - açığa çıkarmak, açıklamak, ifşa etmek
+mentor - mentor, akıl hocası, rehber
+sphere - küre, küre şeklinde cisim
+maximize - maksimize etmek, en üst düzeye çıkarmak
+workout - antrenman, egzersiz, idman
+likelihood - olasılık, ihtimal
+compromise - uzlaşma, anlaşma, taviz
+align - hizalamak, uyumlaştırmak, sıralamak
+bless - kutsamak, bereketlemek
+engaging - ilgi çekici, sürükleyici, etkileyici
+triumph - zafer, başarı
+electoral - seçimle ilgili, seçimsel
+surge - ani artış, dalgalanma, sıçrama
+trauma - travma, ruhsal yara
+defensive - savunmacı, koruyucu
+practitioner - pratisyen, uygulayıcı, uzman
+dumb - dilsiz, aptal
+revelation - ifşa, ortaya çıkış, açıklama
+delegation - heyet, delegasyon, görev devri
+backing - destek, arka çıkma
+transparency - şeffaflık, açıklık
+endless - sonsuz, bitmek bilmeyen
+spine - omurga, sırt kemiği
+feat - başarı, kahramanlık
+endorsement - onay, destek, tavsiye
+missile - füze, roket
+persistent - ısrarcı, sürekli, kalıcı
+adaptation - uyarlama, adaptasyon, dönüşüm
+continually - sürekli, aralıksız, devamlı
+communist - komünist
+verbal - sözlü, sözel
+presently - yakında, şu anda
+render - hâle getirmek, sağlamak, vermek
+thereafter - bundan sonra, o zamandan itibaren
+forge - oluşturmak, sahtesini yapmak
+dense - sık, yoğun, kalın
+harassment - taciz, rahatsız etme
+aluminium - alüminyum
+subtle - ince, belli belirsiz
+legendary - efsanevi, efsane
+wit - hazırcevaplık, zeka
+virtue - erdem, fazilet
+burst - patlamak, aniden başlamak
+mandate - yetki, emir, zorunluluk, talimat
+fibre - lif, fiber
+reproduce - çoğaltmak, kopyalamak, ürer
+crude - ham, kaba, basit
+compute - hesaplamak, hesap etmek
+insertion - ekleme, yerleştirme
+constraint - kısıtlama, sınırlama
+asylum - iltica, sığınak, sığınma
+stake - risk, pay, hisse
+cocktail - kokteyl, karışık içki
+costly - pahalı, maliyetli
+rifle - tüfek
+notable - dikkate değer, önemli, kayda değer
+warfare - savaş, harp, muharebe
+forthcoming - yakında, gelecek, açık sözlü
+detention - alıkoyma,gözaltı,okul cezası
+gallon - galon
+psychiatric - psikiyatrik,ruh sağlığıyla ilgili
+distinctive - ayırt edici,kendine has,belirgin
+supportive - destekleyici,yardımcı
+enforce - uygulamak,zorla uygulatmak
+landlord - ev sahibi,kiraya veren
+leak - sızıntı,sızdırmak,sızmak
+compelling - etkileyici,inandırıcı,ilgi çekici
+turnover - ciro,personel devri,iş hacmi
+imagery - imgelem,betimleme,imgeler
+competence - yeterlik,yetkinlik,kabiliyet
+inadequate - yetersiz,uygun olmayan
+scattered - dağılmış,yayılmış,dağınık
+abundance - bolluk,çokluk,bereket
+insufficient - yetersiz, eksik
+spark - tetiklemek, kıvılcım oluşturmak
+pathway - patika, yol
+stir - karıştırmak
+tactical - taktiksel, taktik
+prosecution - kovuşturma, dava açma
+viable - uygulanabilir, mümkün
+defect - kusur, arıza, eksiklik
+loyalty - sadakat, bağlılık
+beloved - sevgili, çok sevilen
+whatsoever - hiç, hiçbir şekilde
+leap - sıçrama, atlama, zıplamak
+manipulation - manipülasyon, hileli yönlendirme
+trophy - kupa, ödül
+profitable - kârlı, karlı
+prejudice - önyargı, peşin hüküm
+evolutionary - evrimsel, gelişimsel
+tenure - görev süresi, kadroluk
+regulator - düzenleyici, denetleyici
+carriage - vagon, at arabası, taşıyıcı
+terminate - sonlandırmak, bitirmek, sona erdirmek
+landmark - simge, önemli yapı
+idiot - aptal, salak, ahmak
+symbolic - sembolik, simgesel
+demon - şeytan, kötü ruh, cin
+renowned - ünlü, tanınmış, şöhretli
+philosophical - felsefi, felsefeyle ilgili
+justification - gerekçe, haklı gösterme
+manuscript - el yazması, taslak
+inherent - doğasında olan, içsel, doğuştan gelen
+grief - keder,acı
+taxpayer - vergi mükellefi,vergi ödeyen
+deficiency - eksiklik,yetersizlik,noksanlık
+wholly - tamamen,bütünüyle
+initiate - başlatmak,girişmek
+critique - eleştiri,değerlendirme
+prevalence - yaygınlık
+authorize - yetkilendirmek,izin vermek,onaylamak
+bounce - zıplamak,sıçramak
+dedication - adanmışlık,özveri,bağlılık
+marginal - marjinal,önemsiz,sınırlı
+collision - çarpışma,kaza
+pirate - korsan
+propaganda - propaganda
+melody - melodi,ezgi
+burial - defin, cenaze töreni, gömme
+neglect - ihmal, bakımsızlık
+discourse - söylem, söyleşi, konuşma
+socialist - sosyalist
+slavery - kölelik, köle ticareti
+credibility - güvenilirlik, itimat
+deed - eylem, davranış, iyi iş
+sustain - sürdürmek, devam ettirmek, desteklemek
+rejection - reddetme, ret, reddedilme
+shareholder - hissedar, paydaş
+eager - hevesli, istekli, sabırsız
+counselling - danışmanlık, terapi
+profound - derin, etkileyici, köklü
+strive - çabalamak, gayret etmek
+sketch - eskiz, taslak, kroki
+harsh - sert, acımasız, kaba
+substitution - yerine koyma, ikame, yerine geçirme
+cease - durmak, sona ermek, kesilmek
+overwhelming - ezici, bunaltıcı, çok güçlü
+dignity - itibar, onur, saygınlık
+accumulation - birikme, yığılma, birikinti
+activist - aktivist, eylemci, savunucu
+exploitation - sömürü, istismar
+surrender - teslim olmak, vazgeçmek, bırakmak
+dub - adlandırmak, lakap takmak, isim vermek
+niche - niş, küçük pazar, uzman alanı
+nonetheless - yine de, buna rağmen
+liberation - kurtuluş, özgürleştirme, serbest bırakma
+blessing - nimet, lütuf, şükür nedeni
+presidency - başkanlık, cumhurbaşkanlığı, başkanlık dönemi
+delicate - hassas, kırılgan, narin
+intact - sağlam, bozulmamış, zarar görmemiş
+delegate - delege, temsilci, vekil
+refuge - sığınak, barınak, korunma yeri
+prestigious - saygın, prestijli, itibarlı
+deploy - konuşlandırmak, devreye almak, göndermek
+drift - sürüklenmek, yavaşça hareket etmek
+inability - yetersizlik, yapamama
+theatrical - tiyatral, gösterişli, abartılı
+ritual - ritüel, tören, adet
+slam - çarparak kapamak, şiddetle vurmak, fırlatmak
+correspond - eşleşmek, karşılık gelmek, yazışmak
+straightforward - açık, anlaşılması kolay, basit
+monopoly - tekel, monopol
+debris - enkaz, döküntü, moloz
+widow - dul, dul kadın
+troubled - endişeli, sıkıntılı, sorunlu
+vibrant - canlı, hareketli, parlak
+corrupt - yolsuz, yozlaşmış, rüşvetçi
+correspondent - muhabir
+ignorance - cahillik, bilgisizlik
+explosive - patlayıcı, patlayıcı madde
+prosperity - refah, bolluk, zenginlik
+seemingly - görünüşe göre, gibi görünür
+breakthrough - atılım, buluş, önemli keşif
+administer - uygulamak, vermek, yönetmek
+glorious - görkemli, muhteşem
+bail - kefalet, teminat
+endorse - desteklemek, onaylamak, tavsiye etmek
+objection - itiraz, karşı çıkma
+appoint - atamak,tayin etmek
+humble - alçakgönüllü,mütevazı
+hostile - düşmanca,saldırgan
+diplomatic - diplomatik,nazik
+ego - ego,benlik
+conception - kavram,fikir
+willingness - isteklilik,gönüllülük
+terrific - muhteşem,harika,müthiş
+congregation - cemaat,topluluk
+misleading - yanıltıcı,aldatıcı
+predator - yırtıcı,avcı
+whereby - vasıtasıyla,aracılığıyla
+capitalism - kapitalizm,serbest piyasa ekonomisi
+inequality - eşitsizlik
+educator - eğitimci,öğretmen
+interfere - karışmak,müdahale etmek,engellemek
+guilt - suçluluk,vicdan azabı
+fade - solmak,azalmak,zayıflamak
+scrutiny - inceleme,denetleme,araştırma
+nonsense - saçmalık,anlamsızlık,saçma
+mob - kalabalık,çete,taşkın kalabalık
+monk - keşiş,rahip
+conscience - vicdan,iç ses
+crush - ezmek,sıkıştırmak,bozguna uğratmak
+enthusiast - meraklı,tutkun,hevesli
+meantime - bu arada,bu süre zarfında,arada
+revival - canlanma,yeniden canlanma,diriliş
+specimen - numune,örnek,örnek öğe
+councillor - meclis üyesi,belediye meclis üyesi,konsey üyesi
+influential - etkili,nüfuzlu,etkileyici
+beneficiary - lehtar,yararlanıcı
+offspring - yavru,nesil,evlat
+clash - çatışma,çarpışma,uyuşmazlık
+emergence - ortaya çıkış,belirme,ortaya çıkma
+feminist - feminist,kadın hakları yanlısı
+compassion - merhamet,şefkat
+pronounced - belirgin,bariz
+reign - saltanat,hüküm sürmek
+accountable - sorumlu,hesap verebilir
+appealing - çekici,cazip
+stark - çarpıcı,sert
+consolidate - birleştirmek,pekiştirmek
+refusal - reddetme,ret
+secular - laik,dünyevi,dinsel olmayan
+distress - sıkıntı,ıstırap
+notably - özellikle, dikkat çekici şekilde
+presumably - muhtemelen, büyük olasılıkla
+plea - rica, yalvarış
+prey - av, av hayvanı
+violate - ihlal etmek, çiğnemek
+whip - kırbaçlamak, savurmak
+lifelong - ömür boyu, hayat boyu
+handful - bir avuç, avuç dolusu
+expire - süresi dolmak, sona ermek
+midst - ortasında, ortası
+appetite - iştah, arzu
+sensation - hissiyat, his, duyum
+morality - ahlak, ahlaki değerler
+successor - halef, yerine geçen
+prosecutor - savcı, kamu avukatı
+aide - yardımcı, asistan
+columnist - köşe yazarı
+elaborate - ayrıntılı, detaylı
+descent - iniş, köken
+disturbing - rahatsız edici, huzursuz edici
+notorious - kötü şöhretli, adı çıkmış
+residue - kalıntı, artık, tortu
+assert - iddia etmek, ileri sürmek, savunmak
+inspect - incelemek, denetlemek, kontrol etmek
+casualty - yaralı, mağdur
+designate - atanmak, belirlemek, tayin etmek
+grasp - tutmak, kavramak
+irrelevant - alakasız, ilgisiz
+shrink - küçülmek, daralmak, büzülmek
+fairness - adalet, hakkaniyet, eşitlik
+quota - kota,kontenjan
+unprecedented - eşi görülmemiş,benzeri görülmemiş
+frustration - hayal kırıklığı,hüsran
+ally - müttefik,destekçi,ortak
+solidarity - dayanışma,birlik
+frustrated - sinirli,hayal kırıklığına uğramış
+verdict - karar,hüküm
+nominee - aday
+allegedly - iddia edilene göre,sözde
+rhetoric - retorik,söylem
+accelerate - hızlanmak,hızlandırmak
+hatred - nefret,kin
+manifest - ortaya çıkmak,göstermek
+smash - parçalamak,kırmak
+destructive - yıkıcı,zararlı
+countless - sayısız, sayamayacak kadar çok
+sigh - iç çekiş, iç çekmek
+frankly - açıkça, dürüstçe
+encouragement - cesaretlendirme, teşvik, destek
+cooperate - işbirliği yapmak, birlikte çalışmak
+premise - önkabul, varsayım, temel fikir
+epidemic - salgın
+realization - farkına varma,kavrayış,gerçekleşme
+reportedly - söylentilere göre,haberlere göre
+dilemma - ikilem,çıkmaz,zor seçim
+aesthetic - estetik,görsel,güzel
+outbreak - damar, toplardamar, damar çizgisi
+vein - damar, damar çizgisi
+lethal - ölümcül, öldürücü
+succession - ardışıklık, ardı ardına
+allocate - ayırmak, tahsis etmek, paylaştırmak
+aftermath - sonrası, sonuç, akıbet
+squeeze - sıkmak, sıkıştırmak, sıkışmak
+amid - arasında, ortasında
+worthwhile - uğraşmaya değer, değer, faydalı
+ideology - ideoloji, düşünce sistemi, görüş
+gut - mide, bağırsak, içgüdü, sezgi
+suspicious - şüpheli, kuşkulu, şüphe uyandıran
+imprisonment - hapis, hapis cezası, tutukluluk
+halt - durmak,durdurmak,duraklama,durma
+autonomy - özerklik,bağımsızlık
+slash - kesmek,azaltmak
+assertion - iddia,beyan
+dismissal - işten çıkarma,kovma,reddetme,sonlandırma
+supposedly - sözde,denildiğine göre,güya
+patron - mecenas,destekçi,müşteri
+induce - sebep olmak,tetiklemek,yol açmak
+sovereignty - egemenlik,bağımsızlık,hâkimiyet
+credible - inandırıcı,güvenilir
+crawl - emeklemek,yavaş ilerlemek
+rotate - dönmek,döndürmek
+fragile - kırılgan,narin,dayanıksız
+wipe - silmek,silerek temizlemek,ovalamak
+referendum - referandum,halk oylaması
+subsidy - sübvansiyon,destek ödemesi
+exile - sürgün
+reside - ikamet etmek,yaşamak
+hail - övülmek,övmek,alkışlamak
+genocide - soykırım
+seldom - nadiren,seyrek olarak
+vague - belirsiz, muğlak
+diagnose - teşhis etmek, tanı koymak
+curiosity - merak, merak duygusu
+thoughtful - düşünceli, nazik
+damaging - zararlı, zarar verici
+successive - ardışık, peş peşe
+philosopher - filozof, düşünür
+lengthy - uzun, uzun süren
+undoubtedly - şüphesiz, kuşkusuz
+reluctant - isteksiz, gönülsüz
+inclined - eğilimli, meyilli
+utterly - tamamen, bütünüyle
+solicitor - avukat, hukuk danışmanı
+glimpse - kısa bakış, göz atma
+attain - ulaşmak, elde etmek
+riot - kargaşa,isyan,ayaklanma
+adhere - yapışmak,uymak,bağlı kalmak
+enquire - sormak,bilgi almak
+toss - fırlatmak,atmak,savurmak
+aspire - hedeflemek,arzulamak,istemek
+fixture - sabit öğe,sabit tesisat,düzenli etkinlik
+massacre - katliam,kıyım,toplu katliam
+problematic - sorunlu,problemli,sıkıntılı
+assemble - birleştirmek,monte etmek,toplamak
+predominantly - çoğunlukla,ağırlıklı olarak,baskın olarak
+restraint - itidal,kontrol,sınırlama
+disruption - aksama,bozulma,kesinti
+manipulate - manipüle etmek,yönlendirmek,kullanmak
+collaborate - işbirliği yapmak,beraber çalışmak,ortaklaşa çalışmak
+fierce - şiddetli,sert,kızgın
+resignation - istifa, ayrılma
+sack - torbaya koymak, işten kovmak
+aggression - saldırganlık, agresiflik
+halfway - yarı yolda, kısmen
+compensate - telafi etmek, tazmin etmek
+suspicion - şüphe, kuşku
+privatization - özelleştirme
+peculiar - tuhaf, garip, sıra dışı
+commence - başlamak, başlatmak
+obsession - takıntı, saplantı
+grind - öğütmek, çok çalışmak
+albeit - her ne kadar, olmasına rağmen
+rebellion - isyan, başkaldırı
+misery - sefalet, ızdırap, mutsuzluk
+sentiment - duygu, görüş, fikir
+frustrating - sinir bozucu, hayal kırıklığına uğratıcı
+coup - darbe, devlet darbesi
+dominance - egemenlik, üstünlük
+overly - aşırı derecede, çok fazla
+chunk - parça, büyük parça
+limb - uzuv, kol, bacak
+immense - muazzam, çok büyük
+capitalist - kapitalist, serbest piyasa yanlısı
+affection - şefkat, sevgi
+vicious - vahşi, acımasız
+stimulus - uyarı, uyarıcı
+constituency - seçmen bölgesi, seçmen kitlesi
+invoke - başvurmak, kullanmak
+memoir - anı, hatıra
+dispose - bertaraf etmek, atmak
+intriguing - ilginç, ilgi çekici, merak uyandıran
+flaw - kusur, hata, eksiklik
+conquer - fethetmek, ele geçirmek, yenmek
+testify - tanıklık etmek, şahitlik etmek, ifade vermek
+analogy - benzetme, analoji, karşılaştırma
+irony - ironi, tezatlık
+concession - taviz, ödün, imtiyaz
+nod - başını sallamak, onaylamak
+suppress - bastırmak, engellemek, gizlemek
+precedent - emsal, örnek, emsal karar
+steer - yönlendirmek, sürmek, idare etmek
+confession - itiraf, itiraf etme
+absurd - saçma, mantıksız, gülünç
+motive - güdü, sebep, motiv
+infamous - kötü şöhretli, adı kötü çıkmış
+gaze - dik dik bakmak, bakış
+assassination - suikast
+lad - delikanlı, oğlan, genç
+characterize - nitelendirmek, tanımlamak
+hostage - rehin, esir
+contention - anlaşmazlık, tartışma, ihtilaf
+cater - yiyecek sağlamak, yemek servisi yapmak
+simulate - simüle etmek, canlandırmak, benzetmek
+grin - sırıtmaya benzeyen gülümseme, sırıtış
+contempt - küçümseme, hor görme
+erect - dikmek, inşa etmek, dik olarak koymak
+confront - yüzleşmek, karşılaşmak
+inmate - mahkum, tutuklu
+thrilled - çok heyecanlı, çok memnun
+indictment - iddianame, suçlama
+flawed - kusurlu,hatalı
+imminent - yakında olacak,eli kulağında
+injustice - adaletsizlik
+slap - tokatlamak,şaplak atmak
+prescribe - reçete yazmak,reçetelemek
+nominate - aday göstermek,atamak
+firearm - ateşli silah,silah
+ideological - ideolojik
+bleed - kanamak
+incur - maruz kalmak,üstlenmek
+hopeful - umutlu,ümidvar
+predecessor - önceki,selef
+discard - atmak,elden çıkarmak,reddetmek
+weave - dokumak,aralardan geçmek
+insult - hakaret,aşağılamak
+differentiate - ayırt etmek, ayırmak, farkını göstermek
+instinct - içgüdü, sezgi
+empower - güçlendirmek, yetki vermek, cesaretlendirmek
+prevail - galip gelmek, üstün gelmek, hakim olmak
+undermine - zayıflatmak, baltalamak, zarar vermek
+endure - katlanmak, dayanmak, sürdürmek
+inhibit - engellemek, kısıtlamak, önlemek
+oversee - denetlemek, gözetmek, yönetmek
+contradiction - çelişki, tutarsızlık
+tolerate - tahammül etmek, hoşgörmek, katlanmak
+neighbouring - komşu, bitişik, yakın
+seize - ele geçirmek, kapmak, yakalamak
+decisive - kararlı, belirleyici, kesin
+accomplishment - başarı, elde edilen şey, kazanım
+cautious - temkinli, dikkatli, ihtiyatlı
+counterpart - muadil, karşılık, karşı taraf
+militia - milis, milis gücü
+formulate - formüle etmek, oluşturmak, geliştirmek
+arguably - muhtemelen, tartışılabilir şekilde
+endeavour - çaba, girişim, gayret
+thrive - gelişmek, başarılı olmak, serpilmek
+turnout - katılım, katılımcı sayısı, oy verme oranı
+persist - ısrar etmek, devam etmek, sürmek
+creep - sürünmek, gizlice ilerlemek, yavaşça artmak
+supervise - denetlemek, gözetmek, yönetmek
+confrontation - yüzleşme, çatışma, karşı karşıya gelme
+backdrop - arka plan, fon, sahne arkası
+articulate - açıkça ifade etmek, telaffuz etmek, açıklamak
+ironic - ironik, alaycı, beklenmedik
+await - beklemek, sabırsızlıkla beklemek
+soar - uçmak, süzülmek
+flee - kaçmak, firar etmek
+favourable - elverişli, uygun, olumlu
+optimism - iyimserlik, umut
+accumulate - biriktirmek, toplanmak
+ironically - ironik olarak, şaşırtıcı şekilde
+regain - yeniden kazanmak, geri almak
+soak - ıslatmak, suda bekletmek
+infect - bulaştırmak, enfekte etmek
+outing - gezinti, kısa gezi, dışarı çıkma
+instruct - talimat vermek, öğretmek
+plunge - daldırmak, batmak, düşmek
+resemble - benzemek, andırmak
+yell - bağırmak, haykırmak
+intervene - müdahale etmek, araya girmek
+tactic - taktik,yöntem
+stab - bıçaklamak,saplamak
+sanction - onay,yaptırım
+magistrate - sulh hakimi,yargıç
+faction - fraksiyon,grup
+bureaucracy - bürokrasi
+conserve - korumak,tasarruf etmek
+overlook - göz ardı etmek,farketmemek
+militant - militan,mücadeleci
+outrage - öfke,tepki
+encompass - kapsamak,içermek
+contend - iddia etmek,ileri sürmek
+indulge - kendini şımartmak,müsamaha göstermek
+coincide - aynı zamana rastlamak,örtüşmek
+enrich - zenginleştirmek,geliştirmek
+preach - vaaz etmek, vaaz vermek, öğüt vermek
+thankfully - şükür ki, neyse ki
+depict - tasvir etmek, betimlemek, göstermek
+confer - görüşmek, danışmak, müzakere etmek
+dictate - dikte etmek, emretmek, dayatmak
+condemn - kınamak, suçlamak, ayıplamak
+cynical - şüpheci, alaycı, kötümser
+diminish - azalmak, azaltmak, küçültmek
+originate - kaynaklanmak, ortaya çıkmak, -den gelmek
+peasant - köylü, toprak işçisi, çiftçi
+spectacle - gösteri, görsel şölen, manzara
+hostility - düşmanlık, hasmane tutum, husumet
+tighten - sıkılaştırmak, sıkmak, germek
+dictator - diktatör, zorba lider, tek adam
+disrupt - aksatmak, bozmak, engellemek
+deem - saymak, kabul etmek
+guerrilla - gerilla
+diplomat - diplomat, elçi
+loom - belirmek, yaklaşmak
+devise - tasarlamak, icat etmek, geliştirmek
+uphold - savunmak, sürdürmek, onaylamak
+dissolve - çözünmek, feshetmek
+allegation - suçlama, iddia
+conceive - tasarlamak, hamile kalmak
+disastrous - feci, yıkıcı
+presume - farz etmek, varsaymak
+enact - yasa çıkarmak, yürürlüğe koymak
+revive - canlandırmak, diriltmek
+embarrassment - utanç, mahcubiyet
+boast - övünmek, böbürlenmek
+embed - gömmek, yerleştirmek
+flourish - gelişmek, büyümek, canlanmak
+stabilize - istikrara kavuşturmak, sabitlemek
+inject - enjekte etmek, iğnelemek
+widen - genişletmek, genişlemek
+outsider - dışarıdan biri, yabancı, dışlanmış kişi
+drown - boğulmak, suda boğmak
+aspiration - hedef, arzu, özlem
+cultivate - yetiştirmek, geliştirmek, ekip biçmek
+plead - yalvarmak, rica etmek
+vow - yemin etmek, söz vermek
+commentator - yorumcu, spiker
+conceal - gizlemek, saklamak
+congratulate - tebrik etmek, kutlamak
+stumble - tökezlemek, sendelemek
+exert - uygulamak, sarf etmek, kullanmak
+portray - tasvir etmek, betimlemek, canlandırmak
+prosecute - kovuşturmak, dava açmak
+embark - başlamak, yola çıkmak, girişmek
+descend - inmek, alçalmak, aşağı inmek
+contender - aday, rakip, yarışmacı
+correlate - ilişkilendirmek, bağıntılı olmak, korele olmak
+weaken - zayıflatmak, güçsüzleştirmek
+complication - komplikasyon, zorluk, sorun
+stun - sersemletmek, şoke etmek, afallatmak
+compel - zorlamak, mecbur etmek
+divert - saptırmak, yönlendirmek, dikkati başka yöne çekmek
+proclaim - ilan etmek, duyurmak, açıklamak
+haunt - musallat olmak, akılda kalmak, takip etmek
+circulate - dolaşmak, yayılmak, dağıtılmak
+provoke - kışkırtmak, tahrik etmek, neden olmak
+carve - oymak, yontmak
+cling - yapışmak, sıkıca tutunmak, sarılmak
+rumour - söylenti, dedikodu, rivayet
+foreigner - yabancı, ecnebi
+extremist - aşırılıkçı, radikal
+contemplate - düşünmek, üzerinde uzun süre düşünmek
+applaud - alkışlamak, onaylamak
+abolish - kaldırmak, yürürlükten kaldırmak, sona erdirmek
+counsellor - danışman, rehber
+vanish - yok olmak, ortadan kaybolmak
+postpone - ertelemek, ötelemek
+enrol - kayıt olmak, kaydolmak, yazılmak
+mobilize - seferber etmek, harekete geçirmek, organize etmek
+stereotype - stereotip, kalıp yargı
+accusation - suçlama, itham
+convict - mahkûm etmek, suçlu bulmak
+recount - anlatmak, yeniden anlatmak
+evoke - anımsatmak, çağrıştırmak
+elevate - yükseltmek, artırmak
+defy - karşı gelmek, meydan okumak
+unveil - ortaya çıkarmak, tanıtmak
+concede - kabul etmek, itiraf etmek
+intensify - şiddetlenmek, yoğunlaşmak
+shrug - omuz silkmek, aldırmamak
+deprive - mahrum etmek, yoksun bırakmak
+evacuate - tahliye etmek, boşaltmak
+linger - oyalanmak, kalmak
+distort - çarpıtmak, bozmak
+inflict - uğratmak, vermek
+allege - iddia etmek, suçlamak
+unify - birleştirmek, bütünleştirmek
+motorist - sürücü, otomobil sürücüsü
+overturn - devirmek, ters çevirmek, iptal etmek
+reassure - rahatlatmak, güven vermek, teskin etmek
+embody - somutlaştırmak, vücutlandırmak, temsil etmek
+confine - sınırlamak, hapsetmek, kapatmak
+betray - ihanet etmek, ele vermek, satmak
+villager - köylü, köy sakini
+deteriorate - kötüleşmek, bozulmak
+youngster - genç, genç kişi
+kidnap - kaçırmak, rehin almak
+escalate - şiddetlenmek, tırmanmak, artmak
+shatter - paramparça etmek, kırmak, parçalamak
+overwhelm - bunaltmak, ezmek, boğmak
+preside - başkanlık etmek,yönetmek
+tempt - ayartmak,cezbetmek
+displace - yerinden etmek,yerini almak
+detain - gözaltına almak,alıkoymak
+denounce - kınamak,suçlamak
+entitle - hak vermek,yetki vermek
+sceptical - şüpheci,kuşkucu
+oblige - zorunlu kılmak,yardım etmek
+heighten - artırmak,güçlendirmek
+ensue - sonra gelmek,ortaya çıkmak
+atrocity - vahşet,gaddarlık
+exaggerate - abartmak
+imprison - hapse atmak,hapsetmek
+devastate - harap etmek,yıkmak
+obsess - takıntı haline getirmek,saplantı olmak
+decision-making - karar verme, karar alma
+film-maker - film yapımcısı, yönetmen
+high-profile - yüksek profilli, çok tanınan
+large-scale - büyük ölçekli, geniş çaplı
+line-up - kadro, program
+long-standing - uzun süreli, köklü
+long-time - uzun süreli, uzun zamandır
+non-profit - kâr amacı gütmeyen, kar amacı olmayan
+post-war - savaş sonrası
+set-up - kurulum, düzen
+thought-provoking - düşündürücü, düşündürmeye sevk eden
+well-being - refah, esenlik, iyilik hali
+used - kullanılmış, ikinci el
+set - takım, set, koymak, ayarlamak
+content - içerik, memnun
+plus - artı, ayrıca, ile birlikte
+row - sıra, dizi
+stick - çubuk, sopa, yapıştırmak, yapışmak

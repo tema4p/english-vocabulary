@@ -1,0 +1,5312 @@
+the - その,あの
+of - の
+and - と,そして
+to - に,へ,（不定詞）
+a - 一つの,ある
+in - 中に,で
+for - 〜のために,に対して
+on - 上に,に
+that - その,あの,〜という
+by - そばに,によって
+this - この,これ
+with - と一緒に,で
+I - 私
+you - あなた,君
+it - それ
+not - 〜ない, ではない, いいえ, いません
+or - か, または, それとも
+be - いる, ある, なる, ～である
+from - ～から, 出身, 起点
+at - に, で, ～で
+as - として, ～のように
+your - あなたの, 君の
+all - すべて, 全部, みんな
+have - 持っている, 食べる, 経験する
+new - 新しい, 新規の
+more - もっと, より多くの, さらに
+an - 一つの, ある
+we - 私たち, 僕たち, 我々
+will - ～だろう, ～するつもりだ, ～でしょう
+home - 家, 自宅, 家へ
+us - 私たちを,私たちに,私たち
+about - 〜について,およそ,約
+if - もし,〜ならば
+page - ページ,頁
+my - 私の,僕の
+free - 無料の,自由な,暇な
+but - しかし,けれども
+our - 私たちの
+other - 他の,別の,もう一方の
+no - いいえ,ない,〜ではない
+information - 情報
+time - 時間,時刻
+they - 彼ら,彼女ら,それら
+he - 彼
+up - 上へ,上に,上がる
+May - 5月,メイ
+what - 何,どんな
+which - どちら,どの,どれ
+their - 彼らの,彼女らの,その人たちの
+news - ニュース,報道
+out - 外,外に,外へ,外側
+use - 使う,利用する,用いる
+any - 何か,どれでも,いくつか
+there - そこ,あそこ,そこに
+see - 見る,見える,気づく
+only - 唯一の,だけ,のみ
+so - とても,だから,そのように
+his - 彼の
+when - いつ,〜するとき,その時
+here - ここ,こちら,ここに
+business - ビジネス,商売,事業
+who - 誰,どなた
+also - また,も
+now - 今,現在
+help - 助ける,手伝う,助け
+get - 得る,もらう,手に入れる
+online - オンライン,ネット上,ネットで
+first - 最初の,第一,1番目
+would - 〜だろう,〜でしょう,〜したい
+how - どう,どのように,どうやって
+me - 私,私を,私に
+some - いくつかの,いくらか,少し
+its - その,それの
+than - より,よりも
+find - 見つける,発見する,見出す
+price - 値段,価格,料金
+date - 日付,デート
+back - 背中,後ろ
+people - 人々,人たち
+list - リスト,一覧
+name - 名前,呼び名
+just - たった今,ちょうど,ほんの
+over - 上,越えて,終わり
+year - 年,年間
+day - 日,一日
+into - 中へ,中に
+email - メール,電子メール
+two - 二,二つ,2
+health - 健康,体調
+world - 世界,地球
+next - 次の,次に,その次の
+go - 行く,向かう
+work - 働く,仕事
+most - ほとんどの,ほとんど,最も
+music - 音楽
+buy - 買う,購入する
+make - 作る,する
+them - 彼ら,彼女ら,それら
+should - べき,〜するはずだ,〜した方がいい
+product - 製品,商品
+post - 投稿,送る,郵送する
+her - 彼女,彼女の
+city - 都市,市
+add - 加える,足す,追加する
+number - 番号,数
+please - お願いします,どうぞ,ください
+message - メッセージ,伝言,連絡
+after - ～の後で,後に,あとで
+best - 最高の,一番良い
+then - その時,それから,あの頃
+good - 良い,いい,おいしい
+video - ビデオ,動画
+well - 上手に,元気,さて
+where - どこ,どこで,〜する場所
+high - 高い,高所
+school - 学校
+through - ～を通って,ずっと,通じて
+each - それぞれ,各々,一つずつ
+she - 彼女
+order - 注文,命令,順序
+very - とても,非常に
+book - 本
+company - 会社
+read - 読む
+group - グループ,集団,団体
+need - 必要とする,必要がある
+many - 多くの,たくさんの
+under - 下に,下を,〜の下
+university - 大学
+January - 1月
+full - いっぱい,満杯の
+map - 地図
+life - 生活,人生
+know - 知っている
+way - 方法,道,仕方
+part - 部分, 一部
+could - できた, できますか
+great - すばらしい, 大きい
+hotel - ホテル
+real - 本物の, 現実の
+must - 〜しなければならない, 必要だ
+travel - 旅行する, 旅行
+report - 報告, レポート
+off - 離れて, 外れて
+member - 会員, 構成員, メンバー
+line - 線, 列
+before - 前に, 以前に
+send - 送る, 発送する
+right - 正しい, 右
+type - 種類, タイプ
+because - なぜなら、〜ので、〜から
+local - 地元の、近くの
+office - オフィス、事務所
+car - 車、自動車
+design - デザイン、設計
+take - 取る、持っていく、乗る
+internet - インターネット、ネット
+address - 住所
+area - 地域、エリア、場所
+want - 欲しい、〜したい、望む
+phone - 電話、携帯（動詞：電話する）
+DVD - DVD、ディーブイディー
+subject - 科目、話題、テーマ
+between - 〜の間に、〜の間で
+family - 家族,家庭,一族
+show - 見せる,ショー,番組
+even - さえ,均等に,さらに
+black - 黒い,黒,ブラック
+check - 確認する,チェックする
+special - 特別な,スペシャル
+website - ウェブサイト,サイト
+much - 多く,たくさん,あまり,どれくらい
+open - 開く,開いている,開ける
+today - 今日,きょう
+south - 南,南の,南へ
+project - プロジェクト,課題,計画
+same - 同じ,同一の,同様に
+section - 部分,セクション,区画
+own - 自分の,自身の,自分のもの
+house - 家,家屋,住宅
+both - 両方,両方とも,両者
+photo - 写真,フォト
+game - ゲーム,遊び
+down - 下へ,下に,下
+computer - コンピューター,パソコン
+three - 三,3,三つ
+place - 場所,所
+end - 終わり,終了,終える
+him - 彼,彼を,彼に
+without - 〜なしで,〜がなくて
+think - 考える,思う
+north - 北,北部,北へ
+big - 大きい,大きな,巨大な
+water - 水
+history - 歴史
+art - 芸術,アート,美術
+personal - 個人的,私的,個人の
+shop - 店,ショップ,商店
+change - 変える,変化,変更
+white - 白い,白,白色
+text - テキスト,文章,本文
+small - 小さい,小,小さな
+during - 〜の間,〜中
+return - 戻る,返す,帰る
+shopping - 買い物,ショッピング
+form - 形,用紙,フォーム
+love - 愛,愛情,大好き
+old - 年を取った,古い
+main - 主な,主要な,メイン
+call - 呼ぶ,電話する,コール
+title - タイトル,題名
+description - 説明,描写
+another - もう一つ,別の,もう一杯
+why - なぜ,どうして
+class - クラス,授業
+CD - CD,シーディー
+still - まだ,それでも
+money - お金,マネー
+every - 毎,すべての
+country - 国,国家
+little - 小さい,少し
+visit - 訪問する,訪ねる,訪れる
+customer - 客,顧客
+December - 12月,ディッセンバー
+compare - 比較する,比べる
+include - 含む,含まれる
+college - 大学,カレッジ
+article - 記事,アーティクル
+man - 男性,男の人
+card - カード,札
+food - 食べ物,食品
+different - 違う,異なる
+learn - 学ぶ,習う
+around - 周りに,あちこちに,近くに
+course - コース,講座
+job - 仕事,職
+room - 部屋,室
+too - 〜すぎる,も
+point - 点,要点,ポイント
+join - 参加する,加わる,入る
+science - 科学
+west - 西, 西の, 西へ
+look - 見る
+left - 左
+team - チーム
+box - 箱
+week - 週
+note - メモ
+large - 大きい, 大きな
+table - テーブル, 机
+however - しかし, しかしながら
+June - 6月
+October - 10月
+November - 11月
+market - 市場, マーケット
+library - 図書館
+really - 本当に,とても
+action - 行動,行為
+start - 始める,開始する
+model - モデル,模範,模型
+air - 空気
+plan - 計画,予定,プラン
+TV - テレビ
+yes - はい,ええ
+hot - 熱い,暑い
+cost - 費用,値段,かかる
+movie - 映画
+March - 3月
+September - 9月
+better - より良い,もっと良い
+say - 言う, 述べる
+July - 7月, 七月
+test - テスト, 試験, 検査
+friend - 友だち, 友人
+come - 来る, 到着する
+study - 勉強, 学ぶ
+again - もう一度, 再び
+play - 遊ぶ, プレーする, 演奏する, 劇
+April - 4月, 四月
+never - 決して, まったく〜ない
+complete - 完全な, 完成する, 完了する
+street - 通り, 街路
+topic - 話題, トピック, 主題
+person - 人, 人間, 人物
+below - 下に,下方に,以下
+blog - ブログ
+party - パーティー, 宴会
+student - 学生
+let - 許す, させる
+above - 上, 上に
+park - 公園, 停める
+problem - 問題
+red - 赤い, 赤
+give - 与える, 渡す
+August - 8月
+language - 言語
+story - 物語, 話
+sell - 売る
+create - 作る, 創造する
+key - 鍵, 重要な
+body - 体,身体
+young - 若い,幼い
+important - 重要な,大切な
+few - 少ない,少数の
+east - 東,東部
+paper - 紙,用紙
+age - 年齢,歳
+club - クラブ,部活動
+example - 例,見本
+something - 何か
+road - 道,道路
+question - 質問,疑問
+night - 夜,夜間
+hard - 難しい,大変な,一生懸命
+pay - 払う,支払う
+four - 四,フォー
+building - 建物,ビル
+February - 2月,二月
+always - いつも,常に
+result - 結果
+write - 書く,記す
+blue - 青い,青,ブルー
+easy - 簡単,やさしい
+event - イベント,出来事,行事
+picture - 写真,絵,画像
+possible - 可能な,できる
+month - 月,ヶ月
+star - 星
+future - 未来,将来
+space - 空間,スペース,場所
+hand - 手,手のひら
+sun - 太陽
+meeting - 会議,ミーティング
+become - なる,〜になる
+interest - 興味,関心,利子
+child - 子供,子ども
+keep - 保つ,持ち続ける,取っておく
+share - 分ける,共有する
+similar - 似ている,同様の
+garden - 庭,ガーデン
+million - 百万
+baby - 赤ちゃん,乳児
+run - 走る,ラン
+popular - 人気のある,流行っている
+film - 映画,フィルム
+put - 置く,入れる,載せる
+try - 試す,やってみる,試みる
+welcome - ようこそ,歓迎する,歓迎される
+head - 頭,先端
+radio - ラジオ
+until - 〜まで,〜までに
+away - 離れて,遠くへ,いない
+once - かつて,一度
+sure - 確信して,きっと
+tell - 言う,教える,伝える
+fun - 楽しみ,面白さ
+green - 緑,緑色
+common - 一般的な,共通の,普通の
+drive - 運転する,ドライブする
+short - 短い,短めの
+lot - たくさん, 多く, 大量, たっぷり
+ask - 尋ねる, 聞く, 頼む, たずねる
+beach - 浜辺, ビーチ, 海岸
+past - 過去, 昔, 以前, 過ぎた
+natural - 自然の, 天然の, 自然な
+five - 五, 5, 五つ, 五人
+period - 期間, 時期, ピリオド, 期
+weather - 天気, 気候, 気象
+land - 土地, 陸, 大地
+window - 窓, ウィンドウ
+island - 島, アイランド
+style - スタイル, 方式, 風格
+front - 前, 正面, フロント
+statement - 発言, 文, 声明, ステートメント
+ever - 今までに, これまでに, 一度でも, たまに
+early - 早い,早めに
+sound - 音,鳴る
+present - 贈り物,現在,渡す
+ago - ～前,前に
+word - 単語,言葉
+bill - 請求書,勘定
+talk - 話す,会話する
+final - 最後の,最終の
+adult - 大人,成人
+thing - 物,こと
+centre - 中心,中央
+cheap - 安い,安価な
+true - 本当の,正しい
+else - 他の,他に
+third - 三番目,3番目
+reading - 読書,読み
+bad - 悪い,よくない
+usually - たいてい,普通は
+together - 一緒に,共に
+fast - 速い,速く
+fact - 事実
+meet - 会う,出会う
+far - 遠い
+player - 選手,プレーヤー
+often - よく,しばしば,頻繁に
+watch - 見る,腕時計
+feel - 感じる,思う
+thanks - ありがとう,感謝
+everything - すべて,全部,何もかも
+town - 町,タウン
+choose - 選ぶ, 選択する
+magazine - 雑誌
+camera - カメラ
+girl - 女の子, 少女
+half - 半分, 半
+quick - 速い, 手早い
+Friday - 金曜日
+later - 後で, あとで
+practice - 練習, 実践
+fire - 火, 炎
+holiday - 休日, 祝日, 休暇
+enough - 十分, 十分な, 足りる
+writing - 書くこと, 字, 筆跡
+face - 顔
+remember - 覚える, 思い出す
+yellow - 黄色い,黄色
+near - 近く,近い
+oh - ああ,おお
+stay - いる,泊まる,滞在する
+turn - 曲がる,振り向く,順番
+mean - 意味する,言うつもり
+Monday - 月曜日
+activity - 活動,アクティビティ
+river - 川
+stop - 止まる,やめる,停留所
+dog - 犬
+build - 建てる,作る
+soon - すぐに,間もなく
+across - 向こう側へ,横切って,向かい
+someone - 誰か
+anything - 何か,何でも
+believe - 信じる,思う
+Sunday - 日曜,日曜日
+menu - メニュー
+anyone - 誰か,誰でも
+hope - 望む,願う,期待する
+nothing - 何も,何もない
+fine - 元気,大丈夫,良い
+hour - 時間,1時間
+six - 六,6
+advice - 助言,アドバイス
+career - 職業,キャリア,経歴
+leave - 去る,出発する,離れる
+woman - 女性,婦人
+move - 動く,移動する,引っ越す
+Tuesday - 火曜日,火曜
+object - 物体,物,もの
+machine - 機械,マシン
+nice - 良い,親切な,素敵な,いい
+OK - オーケー,大丈夫,了承
+capital - 首都,資本
+follow - 従う,ついて行く,フォローする
+Saturday - 土曜日
+culture - 文化
+band - バンド,楽団,グループ
+Thursday - 木曜日
+hi - やあ,こんにちは,ハイ
+airport - 空港
+artist - 芸術家,アーティスト,画家
+outside - 外で,屋外に,外側に
+letter - 手紙,レター
+Wednesday - 水曜日
+summer - 夏
+song - 歌,ソング
+late - 遅い,遅れる,遅刻
+fall - 落ちる,転ぶ
+idea - 考え,アイデア
+win - 勝つ,優勝する
+reason - 理由
+spring - 春
+answer - 答え,返事,応答
+friendly - 親しみやすい,友好的
+bed - ベッド,寝床
+police - 警察
+everyone - みんな,全員
+brown - 茶色,褐色
+glass - ガラス,コップ,グラス
+happy - うれしい,幸せ
+thank - 感謝する,お礼を言う,ありがとうを言う
+telephone - 電話,電話をかける,電話機
+sport - スポーツ,競技
+ready - 準備ができている,用意ができている
+animal - 動物
+station - 駅,バス停,停車場
+understand - 理解する,わかる
+probably - おそらく,たぶん
+sea - 海,大海
+cut - 切る,切断する,切れる
+improve - 改善する,上達する,良くする
+kitchen - 台所,キッチン
+strong - 強い,濃い,丈夫
+hospital - 病院
+perfect - 完璧な,完全な
+hair - 髪,髪の毛
+tree - 木
+wall - 壁
+extra - 余分な,追加の
+success - 成功
+quite - かなり,とても,完全に
+boy - 男の子,少年
+beautiful - 美しい,きれいな
+wine - ワイン,ぶどう酒
+horse - 馬
+useful - 役に立つ,便利な
+son - 息子
+rule - 規則,ルール
+bring - 持って来る,連れて行く,連れて来る
+mother - 母,お母さん,母親
+traffic - 交通,渋滞,交通量
+programme - プログラム,番組,予定表
+modern - 現代的な,モダンな,最近の
+door - ドア,扉
+cool - かっこいい,冷たい,クール
+positive - 前向きな,肯定的な,プラスの
+opinion - 意見,見解,考え
+football - サッカー,フットボール
+vacation - 休暇,バケーション,休み
+century - 世紀,百年
+mountain - 山,山岳
+behind - 〜の後ろに,後ろに,遅れて
+floor - 床, フロア
+morning - 朝
+plant - 植物, 植木
+pool - プール, 泳ぎ場
+partner - パートナー, 相手
+fish - 魚
+eye - 目
+born - 生まれる, 誕生する
+maybe - たぶん, もしかしたら
+pretty - かわいい, かなり
+yourself - 自分で, あなた自身
+winter - 冬
+television - テレビ
+interested - 興味がある, 興味を持っている
+break - 壊す, 休憩
+dance - ダンス, 踊る
+reader - 読者, 読む人
+dark - 暗い
+apple - りんご
+enjoy - 楽しむ
+wrong - 間違っている, 間違い
+beginning - 始まり, 初め
+fat - 太っている, ふとった
+father - 父, お父さん
+driver - 運転手, ドライバー
+restaurant - レストラン, 食事処
+trip - 旅行, 旅
+poor - 貧しい, 質が悪い
+teacher - 先生, 教師
+farm - 農場, ファーム
+agree - 同意する,賛成する
+hear - 聞く,聞こえる
+sometimes - ときどき,時々
+museum - 博物館,ミュージアム
+interesting - 面白い,興味深い
+wife - 妻
+ten - 十,10
+cat - 猫
+die - 死ぬ
+flat - アパート,マンション
+parent - 親,父母
+stand - 立つ
+detail - 詳細,細部
+begin - 始める,開始する
+clean - きれいな,清潔な,掃除する
+cup - カップ,コップ,湯のみ
+diet - 食事,食生活,ダイエット
+difference - 違い,差
+correct - 正しい,訂正する,直す
+piece - 一切れ,かけら,部分
+seven - 七,7
+ball - ボール,球
+listen - 聞く,傾聴する,注意して聞く
+discuss - 話し合う,議論する,討論する
+situation - 状況,事態
+difficult - 難しい,困難な
+village - 村,田舎の小さな町
+coffee - コーヒー,珈琲
+ice - 氷,アイス
+pink - ピンク,淡い赤色,薄紅色
+bus - バス
+dictionary - 辞書,辞典
+cold - 寒い,冷たい,風邪
+chair - 椅子
+bag - バッグ,かばん
+shirt - シャツ
+foot - 足
+quickly - 速く,急いで
+miss - 恋しい,逃す,会えない
+doctor - 医者,ドクター
+exercise - 運動,練習
+flight - フライト,飛行機の便
+walk - 歩く,散歩
+wait - 待つ
+orange - オレンジ,オレンジ色
+rich - 裕福,お金持ち
+guitar - ギター
+quarter - 4分の1,クォーター,25セント硬貨
+breakfast - 朝ごはん,朝食
+moment - 瞬間,少しの時間
+sorry - ごめんなさい,すみません,申し訳ない
+snow - 雪
+weekend - 週末,土日
+dollar - ドル
+fill - 満たす,いっぱいにする
+chart - 図表,グラフ,チャート
+yesterday - 昨日
+funny - おかしい,面白い
+brother - 兄弟,兄,弟
+boat - ボート,小舟,船
+theatre - 劇場,シアター
+evening - 夕方,夕暮れ
+mouse - ネズミ,マウス
+false - 偽り,偽の,間違った
+flower - 花,フラワー
+carry - 運ぶ,持って行く,持ち運ぶ
+hello - こんにちは,もしもし,ハロー
+eight - 八,8
+interview - 面接,インタビュー
+desk - 机,デスク
+festival - 祭り,フェスティバル
+train - 列車,電車
+speak - 話す,しゃべる
+cent - セント
+apartment - アパート,マンション
+bath - お風呂,入浴
+negative - 否定的,ネガティブ
+healthy - 健康な,健康的な
+married - 結婚している,既婚の
+birthday - 誕生日
+wear - 着る,身に付ける,かける
+finish - 終える,終わる,済ませる
+sleep - 眠る,寝る
+bird - 鳥,小鳥
+famous - 有名な,名高い
+writer - 作家,ライター,著者
+drink - 飲む,飲み物
+eat - 食べる,食事をする
+colour - 色,色彩
+meaning - 意味,意味合い
+wonderful - 素晴らしい,すばらしい,すてき
+ticket - 切符,チケット
+guess - 推測する,予想する,当てる
+fly - 飛ぶ
+daughter - 娘
+hey - ねえ,やあ
+tea - お茶,ティー
+dress - ドレス,ワンピース,服を着せる,着る
+happen - 起こる,起きる
+clothes - 服,衣類
+newspaper - 新聞
+slow - 遅い,ゆっくり
+nine - 九,9
+spend - 使う,過ごす
+grow - 成長する,育つ,伸びる
+amazing - すごい,びっくりするほど良い,驚くべき
+clock - 時計,掛け時計,置き時計
+feeling - 気持ち,感情,感覚
+rain - 雨
+tennis - テニス
+bedroom - 寝室,ベッドルーム
+ride - 乗る,（自転車・馬などに）乗る
+pair - 一対,一組,ペア
+dinner - 夕食,ディナー
+cream - クリーム,生クリーム
+yeah - うん,はい
+fourth - 4番目,第四
+euro - ユーロ
+salt - 塩,しお
+forget - 忘れる
+sister - 姉,妹
+explain - 説明する,解説する
+paragraph - 段落,パラグラフ
+describe - 説明する,描写する
+cook - 料理する,調理する
+hat - 帽子,ハット
+bike - 自転車
+blonde - 金髪の,ブロンド
+favourite - 一番好きな,お気に入り
+lose - 失う,負ける
+cooking - 料理,調理
+arm - 腕
+chocolate - チョコレート
+husband - 夫
+concert - コンサート,音楽会
+mouth - 口
+fruit - 果物
+draw - 描く, スケッチする
+warm - 暖かい, 温かい
+sugar - 砂糖
+mile - マイル
+paint - 塗る, ペンキ
+dish - 皿, 器
+painting - 絵, 絵画
+hate - 嫌う, 大嫌い
+rice - 米, ご飯
+twenty - 二十, 20
+prepare - 準備する
+tomorrow - 明日
+milk - 牛乳, ミルク
+decide - 決める,決定する
+boot - ブーツ,長靴
+lunch - 昼食,ランチ
+chicken - 鶏,鶏肉,チキン
+shower - シャワー,浴びること
+tonight - 今夜,今晩
+dear - 愛しい,親愛なる,大切な
+beer - ビール
+swimming - 水泳,泳ぐこと
+classroom - 教室,クラスルーム
+visitor - 訪問者,来訪者,ビジター
+twice - 二回,2回,2度
+sit - 座る,腰を下ろす
+piano - ピアノ
+journey - 旅,旅行
+teach - 教える, 指導する
+afternoon - 午後
+exam - 試験, テスト
+hundred - 百, 100
+grey - 灰色, グレー
+bathroom - 浴室, バスルーム, トイレ
+lesson - 授業, レッスン
+cinema - 映画館, シネマ
+expensive - 高価な, 高い
+plane - 飛行機
+bottle - ボトル, 瓶
+thousand - 千, 1000
+meat - 肉
+busy - 忙しい, 多忙な
+fantastic - 素晴らしい, すごい
+imagine - 想像する,思い描く
+leg - 足,脚
+jacket - ジャケット,上着
+dangerous - 危険な
+exciting - ワクワクする,刺激的な
+nurse - 看護師,ナース
+quiet - 静かな
+cheese - チーズ
+cake - ケーキ
+cafe - カフェ,喫茶店
+pen - ペン
+shoe - 靴
+actor - 俳優,役者
+fifth - 5番目,第五
+dirty - 汚い,よごれた
+worker - 労働者, 働き手, ワーカー
+prefer - 好む, より好む
+sick - 病気の, 具合が悪い
+purple - 紫色の, 紫, パープル
+skill - 技能, スキル, 技
+dad - お父さん, 父, パパ
+tourist - 観光客, ツーリスト
+ear - 耳
+everybody - みんな, 皆
+nobody - 誰も, 誰もいない
+sentence - 文, 文章
+tall - 背が高い, 高い
+dancing - 踊り, ダンス, 踊ること
+wake - 起きる, 目を覚ます
+repeat - 繰り返す, もう一度言う
+pound - ポンド,一撃,強打
+bread - パン
+conversation - 会話,談話
+geography - 地理,地理学
+phrase - フレーズ,句,言い回し
+introduce - 紹介する,導入する
+sad - 悲しい
+meal - 食事,食べ物
+egg - 卵,たまご
+wash - 洗う
+routine - 日課,ルーティン,決まった手順
+coat - コート,上着
+singer - 歌手,シンガー
+thirty - 三十,30
+opposite - 反対の,逆の,向かい側
+jeans - ジーンズ,ジーパン
+arrive - 到着する,着く
+dialogue - 対話,会話
+midnight - 真夜中,午前0時
+lion - ライオン,獅子
+twelve - 十二,12
+tired - 疲れた,疲れている
+sing - 歌う
+somebody - 誰か
+photograph - 写真
+juice - ジュース,果汁
+afraid - 怖がっている,恐れている
+mistake - 間違い,誤り
+farmer - 農民,農家
+soup - スープ
+nose - 鼻
+skirt - スカート
+gym - ジム,体育館
+laugh - 笑う,笑い
+butter - バター
+pepper - ピーマン,こしょう
+autumn - 秋
+toilet - トイレ,便所
+excited - ワクワクしている,興奮している
+angry - 怒っている,腹を立てている
+passport - パスポート
+homework - 宿題
+sheep - 羊
+salad - サラダ
+relax - くつろぐ,リラックスする
+swim - 泳ぐ
+terrible - ひどい,恐ろしい
+scientist - 科学者
+spell - つづる,スペルする
+bicycle - 自転車
+cow - 牛
+hobby - 趣味
+fifty - 五十,50
+uncle - おじ,叔父
+snake - 蛇,ヘビ
+delicious - おいしい
+vegetable - 野菜
+forty - 四十,40
+spelling - つづり,綴り
+taxi - タクシー
+pig - 豚
+actress - 女優
+boring - 退屈な,つまらない
+bye - さようなら,バイ
+potato - じゃがいも,ジャガイモ
+onion - 玉ねぎ,タマネギ
+sandwich - サンドイッチ
+girlfriend - 彼女,ガールフレンド
+fifteen - 十五
+hungry - お腹がすいた,空腹の
+elephant - 象,ゾウ
+eleven - 十一
+climb - 登る,よじ登る
+tomato - トマト
+banana - バナナ
+tooth - 歯
+pencil - 鉛筆
+bored - 退屈している, つまらない
+sixty - 六十, 60
+boyfriend - 彼氏, ボーイフレンド
+goodbye - さようなら, バイバイ
+aunt - おば, 伯母, 叔母
+cousin - いとこ
+umbrella - 傘
+dancer - ダンサー, 踊り手
+grandfather - 祖父, おじいさん
+trousers - ズボン
+sweater - セーター, ニット
+mum - お母さん, 母, ママ
+grandmother - 祖母, おばあさん
+sixteen - 十六, 16
+thirteen - 十三, 13
+eighteen - 十八, 18
+fourteen - 十四, 14
+teenager - ティーンエイジャー, 十代の若者
+supermarket - スーパーマーケット, スーパー
+seventy - 七十, 70
+ninety - 九十, 90
+upstairs - 上の階, 上へ
+eighty - 八十, 80
+metre - メートル
+seventeen - 十七, 17
+carrot - にんじん, 人参
+neighbour - 隣人, ご近所さん
+downstairs - 下の階, 階下
+practise - 練習する,練習
+nineteen - 十九,19
+waiter - ウェイター,給仕
+policeman - 警察官,警官
+thirsty - のどが渇いた,喉が渇いた
+grandparent - 祖父母,祖父または祖母
+kilometre - キロメートル,キロ
+cannot - できない,～できない
+bank - 銀行
+can - できる,可能
+close - 閉める,閉じる
+do - する,行う
+have to - ～しなければならない,～しなくてはいけない
+ice cream - アイスクリーム,アイス
+kind - 種類,タイプ
+last - 最後の, 最後
+lie - 横たわる, 横になる
+light - 光, 明かり, 軽い
+like - ～のような, 似ている
+like - 好きだ, 気に入る
+live - 住む, 生きる
+long - 長い, 長く
+match - 試合, 一致する, 合う
+minute - 分
+next to - 隣に, ～のそばに
+no one - 誰もいない, 誰も〜ない
+o’clock - 時
+one - 一つの, 一人の, 1
+second - 2番目の, 第二の
+second - 秒
+T-shirt - Tシャツ
+as - 〜のように,同じくらい
+all - 全部,すべて,完全に
+have - 持つ,所有する,経験する
+home - 家,自宅,家庭の
+search - 探す,捜索,検索
+free - 無料で,自由な
+site - 場所,サイト,敷地
+may - 〜かもしれない,〜してよい
+use - 使用,利用,使うこと
+any - どれでも,何でも,いつでも
+his - 彼の
+web - クモの巣,ウェブ,ネット
+view - 眺め,視界,見えるもの
+first - 最初,第一,一番目
+service - サービス, 手助け
+back - 後ろの, 背中の
+top - 頂上, 最上, 最高
+state - 状態, 州
+data - データ, 情報
+system - システム, 仕組み
+number - 番号を付ける, 数える
+such - そのような, そんな
+please - 喜ばせる, 満足させる
+available - 利用できる, 入手できる, 空いている
+support - 支援, サポート, 支える
+after - 〜の後で, 後に
+best - 最も, 最高, 一番
+good - 利益, 良いこと, 善
+public - 公共の, 公衆の, 公の
+high - 高く, 高い
+review - レビュー, 見直す, 再検討する
+book - 予約する, 取る
+need - 必要, 必要性
+user - ユーザー, 利用者, 使用者
+general - 一般的な, 全体的な
+research - 研究, 調査する, リサーチ
+mail - 郵便物, メール, 郵送する, 送る
+program - プログラム, ソフト, 計画
+united - 団結した, 統一された
+item - 品目, アイテム, 項目
+international - 国際的な
+store - 店, 店舗, ストア
+report - 報告する, レポートする
+before - 前に, 以前に
+education - 教育, 学習
+national - 国の, 全国の, 国家の
+community - コミュニティ, 地域社会, 共同体
+between - 間, 〜の間に
+based - 基づく, 基にした
+code - コード, 暗号, 番号
+check - 確認, チェック, 点検
+sign - 標識, サイン, 署名
+link - つながり, リンク, 関連
+technology - 技術, テクノロジー
+case - 場合, ケース, 箱
+own - 所有する, 持つ
+power - 力, 権力, 電力
+while - 〜の間に, 一方で
+care - 世話, 注意, 気にかける
+network - ネットワーク, ネット, 人脈
+following - 次の, 次に来る
+download - ダウンロードする, ダウンロード
+per - 〜につき, あたり
+media - メディア, 報道機関
+law - 法律, 法
+control - 制御, 管理, 操作
+size - サイズ, 大きさ
+since - 〜以来, 〜なので
+including - 〜を含めて, 含む
+guide - ガイド, 案内する, 導く
+board - 板, ボード, 黒板
+text - メッセージを送る, テキストする
+rate - 率, レート, 心拍数
+government - 政府, 行政府
+level - レベル,水準,水位
+digital - デジタル,電子的
+profile - プロフィール,紹介文
+image - 画像,イメージ,写真
+department - 部門,部署
+shall - 〜します,〜すべきだ,〜でしょう（書）
+quality - 品質,質
+little - 少し,あまり
+save - 保存する,貯める,節約する
+low - 低い,少ない
+reply - 返事する,返答,答える
+provide - 提供する,与える
+source - 源,出所,供給源
+author - 著者,作家
+sale - セール,販売,売り出し
+print - 印刷する,プリントする
+process - 過程,プロセス,手順
+training - 訓練,トレーニング,研修
+credit - クレジット,信用,賞賛
+look - 一目,見ること
+gallery - ギャラリー,美術館,展示室
+start - 始まり,スタート,開始
+series - シリーズ,連続,連載
+industry - 産業,業界,工業
+human - 人間,人の,ヒューマン
+better - より良く,もっと良く,より上手に
+medical - 医療の,医学の,医療
+comment - コメント,意見,感想
+working - 働いている,仕事の,稼働中の
+against - 反対して,寄りかかって,対して
+mobile - 移動できる,可動の,携帯電話,携帯
+less - 少ない,より少なく
+equipment - 機器,装備,道具
+recent - 最近の,近頃の
+side - 側,側面,片側
+act - 行動する,行う,演じる
+memory - 記憶,思い出
+social - 社会的な,社交的な
+experience - 経験,体験
+field - 片道,未婚,シングル,1つの
+single - 一つの,独身の,片道,シングル
+gift - 贈り物,プレゼント,ギフト
+question - 質問する,尋ねる,問う
+pay - 戦争
+war - 戦争, 戦闘
+offer - 提供する,申し出る,差し出す
+request - 依頼,要請,お願い
+might - かもしれない,かもしれません
+professional - 専門的な,プロの,職業的な
+yet - まだ,今のところ
+major - 主要な,大きな,重大な
+star - 主演する,主役を務める
+future - 将来の,未来の
+enter - 入る,入室する,入場する
+learning - 学習,習得
+energy - エネルギー,活力,気力
+run - 走ること,ランニング,疾走
+term - 用語,期間
+film - 撮影する,映画を撮る,録画する
+welcome - 歓迎,歓迎のあいさつ
+president - 大統領,社長,会長
+notice - 気づく,通知,掲示
+god - 神
+original - 独創的な,元の,オリジナル
+track - 道,線路,足跡
+discussion - 議論,討論,話し合い
+least - 最も少ない,最小,少なくとも
+society - 社会,共同体,社交界
+sure - もちろん,確かに,確信している
+further - さらに,もっと遠くに
+able - できる,有能な
+fun - 楽しい,面白い
+already - 既に,もう
+drive - ドライブ,運転
+specific - 具体的な,特定の
+several - いくつか, 数個, 数人
+gold - 金, 黄金, ゴールド
+director - 監督, 取締役, ディレクター
+daily - 毎日, 日々, デイリー
+past - 過ぎて, 通り過ぎて, 過去
+land - 着陸する, 降りる, 着地する
+average - 平均の, 普通の, 平均
+region - 地域, 地方, エリア
+record - 記録, レコード, 記載
+direct - 直接の, 直通の, 直接的な
+conference - 会議, カンファレンス, 集会
+environment - 環境, 自然環境
+present - 贈る, 示す, 発表する
+either - どちらか, どちらの, いずれか
+document - 書類, 文書, ドキュメント
+material - 材料,素材,生地,布地
+talk - 話,会話,講演
+final - 期末試験,最終,決勝
+adult - 大人の,成人の,成年の
+mark - 印をつける,マークする,印,跡
+third - 三番目,第3,3分の1
+individual - 個人,個々,個別
+cover - 覆う,かぶせる,カバーする
+unit - 単位,ユニット,部品
+amount - 量,金額,総量
+included - 含まれている,同封されている,含有
+weight - 重さ,体重
+heart - 心臓,心,ハート
+advertising - 広告業,広告,宣伝
+knowledge - 知識,学問,情報
+error - エラー,誤り,間違い
+clear - はっきりした,明確な,透き通った
+golf - ゴルフ
+receive - 受け取る,受領する,もらう
+wide - 広い,幅広い
+manager - マネージャー,管理者,店長
+position - 位置,場所
+sort - 種類,タイプ,性質
+half - 半分,1/2
+step - 一歩,ステップ,足音
+simple - 簡単な,単純な
+none - ない,ひとつもない,誰もいない
+lake - 湖
+whole - 全体の,全部の,丸ごとの
+later - あとで,後で,のちに
+church - 教会
+method - 方法,やり方
+active - 活発な,活動的な
+response - 返事,応答
+figure - 図,姿,人物
+chat - おしゃべりする,おしゃべり,会話
+along - 沿って,一緒に
+among - 〜の中で,〜の間に
+death - 死,死亡
+speed - 速さ,スピード
+oil - 油,オイル
+bit - 少し,少量,かけら
+increase - 増える,増加,増やす
+advertise - 宣伝する,広告する
+thought - 考え,思い
+stay - 滞在, とどまる
+nature - 自然, 自然界
+king - 王, 国王
+copy - コピー, 写し, 複写
+although - 〜けれども, 〜にもかかわらず
+drug - 薬, 薬物
+cash - 現金, キャッシュ
+engine - エンジン, 機関
+bar - バー, 酒場
+double - 二倍, 二重の, 倍にする
+screen - 画面, スクリーン
+electronic - 電子の, 電子的
+continue - 続ける, 続く, 続行する
+season - 季節, シーズン
+apply - 申し込む, 適用する, 塗る
+printer - プリンター,印刷機
+condition - 状態,コンディション
+organization - 組織,団体
+effect - 効果,影響,結果
+mind - 心,思考,気にする
+lost - 迷っている,なくした
+tour - ツアー,観光旅行,見学
+cross - 渡る,横切る,十字
+hope - 希望,望み
+silver - 銀,銀色,シルバー
+wish - 願う,望む,願い
+inside - 内側,中,内部,中で
+solution - 解決策,解答
+role - 役割,役目
+rather - むしろ,かなり,〜したい
+certain - 確か, 確信している, 特定の
+running - 走ること, ランニング
+necessary - 必要な, 不可欠な
+clothing - 衣類, 服
+particular - 特定の, 特別な, 具体的な
+gas - ガス, 気体, 燃料
+decision - 決定, 決断
+huge - 巨大な, 非常に大きい
+middle - 中央, 真ん中, 中間
+actually - 実は, 実際に
+score - 得点する, 点数, スコア
+choice - 選択, 選択肢
+foreign - 外国の, 海外の
+outside - 外, 外側, 屋外で
+furniture - 家具
+structure - 構造,構成
+allow - 許す,許可する,させる
+degree - 度,学位
+button - ボタン,釦
+male - 男性,オス
+matter - 事柄,問題,重要である
+almost - ほとんど,もうすぐ
+cause - 原因,引き起こす
+focus - 集中する,焦点,重点
+fall - 秋
+female - 女性,メス
+tool - 道具,ツール
+voice - 声,ボイス
+schedule - 予定,スケジュール
+purpose - 目的,意図
+feature - 特徴, 特性, 機能
+independent - 自立した, 独立した
+physical - 身体の, 物理的な
+hill - 丘, 小山
+medicine - 薬, 薬剤
+deal - 扱う, 取引する
+hold - 持つ, 抱く, 握る
+safe - 安全な, 無事な
+survey - 調査, アンケート
+feed - 食べさせる, 餌をやる
+population - 人口, 住民数
+regular - 定期的な, 規則的な, 普通の
+evidence - 証拠, 根拠
+round - 丸い, 周りに, ～の周りに
+option - 選択肢, オプション
+valley - 谷, 谷間
+recently - 最近, 近頃
+blood - 血
+hall - ホール, 大広間, 玄関ホール
+earth - 地球, 地面
+introduction - 紹介, 導入
+wedding - 結婚式
+ground - 地面, 土
+ship - 船, 船舶
+disease - 病気, 疾病
+excellent - すばらしい, 優れた, 非常に良い
+opportunity - 機会, チャンス
+express - 表現する, 伝える
+award - 賞, 表彰
+distance - 距離
+especially - 特に, とりわけ, 特別に
+forward - 前へ, 前方へ
+owner - 所有者, オーナー, 持ち主
+strategy - 戦略, 方針, 作戦
+bin - ごみ箱, 容器, 収納箱
+teaching - 教えること, 教え方, 教職
+instead - 代わりに, その代わりに
+normal - 普通の, 正常な, 日常的な
+metal - 金属, メタル
+likely - 〜しそう, ありそう, 可能性が高い
+develop - 発達する, 発展する, 成長する, 習得する
+alternative - 代案, 選択肢, 代替品
+guest - 客, ゲスト, 来客
+pass - 通り過ぎる, 渡す, 手渡す
+van - バン, ワゴン, 小型貨物車
+skin - 肌,皮膚
+pop - ポップ,ポン
+vehicle - 乗り物,車
+consider - 考える,検討する
+deep - 深い
+plant - 植える
+hit - 打つ,当たる,ぶつける
+fish - 釣る
+sense - 感覚,理解
+pack - 詰める,荷造りする
+stage - 段階,舞台
+background - 背景,経歴
+target - 目標,的,標的
+except - 除いて,〜を除く
+character - 登場人物,性格
+ability - 能力,才能
+wood - 木材,薪
+itself - それ自身,自分で
+device - 装置,機器
+dark - 暗闇,暗い所
+remove - 取り除く,外す
+variety - 多様性,種類,変化
+repair - 修理する,直す
+fair - 公正な,公平な
+understanding - 理解,分かり
+finally - ついに,やっと
+fat - 脂肪,脂
+electric - 電気の,電動の
+officer - 警官,役員
+dead - 死んでいる,動かない
+relationship - 関係, 人間関係
+farm - 農業をする, 育てる, 飼う
+peace - 平和, 安らぎ
+traditional - 伝統的な, 従来の
+creative - 創造的な, クリエイティブな
+coast - 海岸, 沿岸
+benefit - 利益, 利点, 恩恵
+progress - 進歩, 進展, 前進
+fiction - 小説, 架空の話, フィクション
+themselves - 彼ら自身, 自分たち
+fan - ファン, 扇風機
+transport - 輸送, 交通, 運搬
+flat - 平らな, フラット
+helpful - 役に立つ, 親切な, 助けになる
+musical - 音楽の, ミュージカルの, 音楽的な
+secretary - 秘書,事務員
+employee - 従業員,社員
+bottom - 底,下部,一番下
+pet - ペット,飼い動物
+guy - 男の人,やつ
+connect - つなぐ,接続する,つながる
+square - 正方形,四角形,四角い
+attention - 注意,注目
+army - 軍隊,陸軍
+sheet - シーツ,紙
+jump - 跳ぶ,ジャンプ,跳躍
+fashion - 流行,ファッション
+forest - 森,森林
+whose - 誰の
+couple - 二つ,カップル,二人
+chance - 機会,可能性
+ending - 終わり,結末,エンディング
+accept - 受け入れる,承諾する,受け取る
+goal - 目標,ゴール
+successful - 成功した,成功的な
+appear - 現れる,現す,〜のように見える
+temperature - 温度,気温
+patient - 患者,病人
+stone - 石,石ころ
+perhaps - たぶん,おそらく,ひょっとすると
+fit - 合う,フィットする,健康な
+pain - 痛み,痛
+easily - 簡単に,容易に,楽に
+poster - ポスター,張り紙
+closed - 閉まっている,閉じた
+architecture - 建築, 建築学
+thinking - 思考, 考えること
+recommend - 勧める, 推薦する
+fishing - 釣り, 魚釣り
+professor - 教授, 教員
+context - 文脈, 背景
+crime - 犯罪
+count - 数える
+driving - 運転, ドライブ
+permission - 許可, 承認
+heat - 暑さ, 熱
+wild - 野生の, 手に負えない
+task - 仕事, 課題
+reduce - 減らす, 縮小する
+himself - 彼自身, 自分で
+leader - 指導者,リーダー
+soft - 柔らかい,ソフト
+alone - 一人で,孤独に,単独で
+wait - 待ち時間,待つこと
+pocket - ポケット
+argument - 議論,口論,主張
+competition - 競争,大会
+fresh - 新鮮な,さわやかな,新しい
+factor - 要因,要素,因子
+pick - 選ぶ,拾う,摘む
+serious - 深刻な,真剣な,重大な
+quantity - 量,数量,分量
+myself - 私自身,自分で,自分自身
+platform - プラットフォーム,ホーム,台
+immediately - すぐに,直ちに,即座に
+heavy - 重い,重量のある
+expert - 専門家,達人,エキスパート
+protect - 守る,保護する,防ぐ
+drop - 落とす,落ちる,低下させる
+prevent - 防ぐ,妨げる,阻止する
+seem - 思われる,〜のように見える,感じられる
+touch - 触る,さわる,触れる
+towards - 〜に向かって,〜の方へ,〜のほうに
+suggest - 提案する,示唆する,勧める
+serve - 出す,提供する,仕える,接客する
+avoid - 避ける,回避する,避けて通る
+manage - 管理する,うまくやる,運営する
+corner - 角,隅,コーナー
+birth - 出生,誕生,生まれ
+virus - ウイルス,病原体,ウィルス
+separate - 別々の,別の,分ける
+column - 柱,縦列,コラム
+identify - 特定する,識別する,確認する
+missing - 見つからない,欠けている,不在の
+reach - 到着する,届く,手が届く
+attack - 攻撃,襲う,攻撃する
+lab - 研究室,実験室,ラボ
+plastic - プラスチック,合成樹脂,ビニール
+produce - 生産する,作る,生み出す
+camp - キャンプ,野営,宿営
+bridge - 橋,橋梁,ブリッジ
+movement - 動き,運動,移動
+baseball - 野球,ベースボール
+adventure - 冒険,冒険旅行
+assistant - 助手,アシスタント,補助
+advertisement - 広告, 宣伝
+expect - 予想する, 見込む
+parking - 駐車場, 駐車
+completely - 完全に, すっかり
+electrical - 電気の, 電気的な
+pattern - 模様, パターン
+classical - 古典的な, クラシック
+direction - 方向, 方角
+basketball - バスケットボール, バスケ
+criminal - 犯罪者, 犯人
+brain - 脳, 頭脳
+dream - 夢, 夢を見る
+advantage - 利点, 長所
+tourism - 観光, 観光業
+straight - まっすぐ, 直線的
+queen - 女王,王妃
+clearly - はっきり,明確に
+fix - 直す,修理する
+sweet - 甘い,優しい
+truck - トラック,大型トラック
+ocean - 海洋,大海
+laptop - ノートパソコン,ラップトップ
+train - 訓練する,トレーニングする
+exactly - 正確に,ちょうど
+dry - 乾いた,乾燥した
+nearly - ほとんど,もう少しで
+billion - 十億,ビリオン
+route - ルート,経路
+broken - 壊れた,故障した
+blow - 吹く,吹き出す
+expression - 表情,表現
+speech - スピーチ,演説,話すこと
+fight - 戦う,けんかする,戦い,けんか
+height - 身長,高さ
+zero - ゼロ,0,なし
+speaker - 話し手,スピーカー,発言者
+designer - デザイナー,設計者
+secret - 秘密,内緒,機密
+perform - 行う,演じる,実行する
+injury - 弁護士,法律家
+lawyer - 弁護士,法律家
+fail - 失敗する,不合格になる
+jazz - 終わり,終える,ゴール
+finish - 物理学,物理,フィジックス
+physics - 物理学, 物理
+extreme - 極端な,極度の
+cycle - 周期,サイクル,循環
+contain - 含む,含有する
+rise - 上がる,上昇する,昇る
+sleep - 眠り,睡眠
+scene - 場面,シーン,光景
+lady - 女性,婦人
+seat - 席,座席
+recording - 録音,録画,記録
+tip - 助言,ヒント,チップ
+ski - スキーをする,スキー用,スキー板
+soccer - サッカー
+connected - つながった,接続された,連結した
+moon - 月
+fly - ハエ
+manner - やり方,話し方,態度
+fear - 恐れ,不安
+beat - かき混ぜる,たたく,打ち負かす
+smoking - 喫煙,たばこを吸うこと
+achieve - 達成する,成し遂げる
+sky - 空,そら
+hide - 隠す,隠れる
+refer - 参照する,紹介する,言及する
+certainly - もちろん,確かに,きっと
+toy - おもちゃ,玩具
+mostly - 主に,大部分は
+factory - 工場,製造所
+onto - 〜の上へ,〜の上に
+planet - 惑星,プラネット
+recipe - レシピ,料理法
+empty - 空っぽ,空,中身がない
+hole - 穴,空洞
+ride - 乗車,乗ること,ドライブ
+ideal - 理想的,完璧,最適
+stress - ストレス,強調する,圧力,緊張
+discover - 発見する,見つける,知る
+shape - 形,形状,かたち
+exist - 存在する,ある,いる
+wheel - 車輪,ホイール,輪
+noise - 騒音,音,ノイズ
+climate - 気候,気候帯
+instruction - 指示,説明,指令
+kill - 殺す,死なせる
+mathematics - 数学
+employer - 雇用主,雇い主,会社
+trouble - 困難,問題,トラブル
+coach - コーチ,指導者,監督
+audience - 観客,聴衆
+cook - 料理人,コック,調理師
+affect - 影響する,変える,作用する
+plate - 皿,プレート
+extremely - 非常に,極めて,とても
+chemistry - 化学
+anyway - とにかく,それでも
+circle - 円,輪,回る
+anywhere - どこでも,どこか,どこにも
+wet - 濡れている,湿っている
+respond - 返答する,応答する,反応する
+wave - 波
+symbol - 象徴,シンボル,記号
+celebrity - 有名人, セレブ
+pub - パブ, 酒場
+biology - 生物学
+ancient - 古代の, 古い
+crazy - おかしい, 夢中
+comedy - コメディ, 喜劇
+gun - 銃
+discovery - 発見
+neither - どちらも〜ない, どちらでもない
+engineer - エンジニア, 技術者
+lifestyle - ライフスタイル, 生活様式
+replace - 取り替える, 交換する
+exact - 正確な, ちょうどの
+formal - 正式な, フォーマルな
+lock - 施錠する, 錠
+hockey - ホッケー
+storm - 嵐,ストーム
+bowl - ボウル,どんぶり
+kid - 子供,キッズ
+pilot - パイロット
+novel - 小説,長編小説
+winner - 勝者,優勝者
+mirror - 鏡
+salary - 給料,サラリー
+raise - 上げる,持ち上げる
+drama - ドラマ,劇
+push - 押す
+typical - 典型的な,普通の
+tower - 塔,タワー
+yours - あなたのもの,君のもの
+attend - 出席する,参加する,通う
+dear - あらまあ,まあ,おや
+catch - 捕まえる,乗る,間に合う
+sir - サー,紳士
+earn - 稼ぐ,得る
+twin - 双子,双子の
+drawing - 絵,ドローイング
+instrument - 楽器,器具
+normally - 普通は,通常は
+suit - スーツ,礼服
+chip - かけら,チップ,ポテトチップ
+wow - わあ,すごい
+cartoon - 漫画,アニメ
+comfortable - 快適な,楽な
+bright - 明るい,鮮やかな
+pull - 引く,引っ張る
+accident - 事故
+airline - 航空会社,エアライン
+narrow - 狭い,細い
+castle - 城
+strange - 奇妙な,不思議な,変な
+mention - 言及する,述べる,触れる
+blank - 空白,白紙,空欄
+flying - 飛行,飛ぶこと,飛んでいる
+camping - キャンプ,野営
+jewellery - 宝飾品,ジュエリー,アクセサリー
+bone - 骨
+gate - 門,ゲート
+neck - 首
+taste - 味,味わう,嗜好
+gap - 隙間,間隔
+belt - ベルト,帯
+disaster - 災害,大惨事
+instructor - 講師,インストラクター,指導者
+usual - いつもの,通常の
+worst - 最悪の,もっとも悪い
+possibility - 可能性,見込み
+unfortunately - 残念ながら,不幸にして
+pants - ズボン,パンツ
+luck - 運,幸運,不運
+carefully - 注意深く,慎重に
+underground - 地下の,地下鉄
+appearance - 外見,見た目
+smoke - 煙,喫煙する,吸う
+prize - 賞,賞品
+lecture - 講義,講演,授業
+ill - 病気,具合が悪い
+alive - 生きている,生存している
+promise - 約束する,約束
+thin - 薄い,細い
+collect - 集める,収集する
+definitely - 絶対に,間違いなく,確かに
+prison - 刑務所,監獄
+everyday - 普段の,日常の,普通の
+throw - 投げる,捨てる
+desert - 砂漠
+worse - より悪い,悪い,もっとひどい
+impossible - 不可能な,ありえない
+explanation - 説明,解説,理由
+electricity - 電気,電力
+lift - 持ち上げる,車での送迎
+motorcycle - オートバイ,バイク
+diary - 日記,ダイアリー
+pollution - 汚染,公害
+abroad - 海外,外国で
+tie - 結ぶ,ネクタイ
+roof - 屋根
+experiment - 実験
+surprise - 驚き,びっくり
+lamp - ランプ,灯り
+palace - 宮殿,王宮
+ordinary - 普通の,ありふれた
+boss - 上司,ボス
+reporter - 記者,レポーター
+uniform - 制服,ユニフォーム
+somewhere - どこか, どこかに, どこかへ
+recognize - 認識する, 見覚えがある, わかる
+publish - 出版する, 公表する, 発表する
+behaviour - 行動, ふるまい, 態度
+charity - 慈善, 慈善団体, チャリティー
+intelligent - 賢い, 知的な, 頭がいい
+stupid - ばか, 愚かな, 頭が悪い
+realize - 気づく, 理解する, はっきり知る
+lucky - 運がいい, 幸運な, ラッキー
+thick - 厚い, 濃い, 厚みのある
+lovely - 素敵な, 愛らしい, 美しい
+smile - 微笑む, 笑う, 笑顔
+tradition - 伝統, 慣習, 伝承
+finger - 指
+burn - 燃える, 焼く, 焦がす
+ourselves - 私たち自身,自分たちで
+wooden - 木製の,木の
+herself - 彼女自身,自分で
+solve - 解く,解決する
+ah - ああ,あ
+weak - 弱い,薄い
+reception - 受付,受け入れ
+correctly - 正しく,正確に
+worry - 心配する,気にする
+pleased - 喜んでいる,満足している
+danger - 危険,危険性
+slowly - ゆっくり,ゆっくりと
+communicate - 伝える,連絡する,コミュニケーションを取る
+hurt - 痛める,痛む,痛い
+grass - 草,芝生
+passenger - 乗客,旅客
+wash - 洗い,洗うこと,洗車
+illness - 病気,疾病
+teenage - 十代の,ティーンの
+soap - 石けん,ソープ
+jam - ジャム,フルーツジャム
+unusual - 珍しい,普通でない
+hero - 英雄,ヒーロー
+carpet - カーペット,敷物
+app - アプリ,アプリケーション
+shoulder - 肩
+invite - 招待する,誘う
+suppose - 思う,推測する
+involve - 含む,関わる,巻き込む
+attractive - 魅力的な,引きつける
+careful - 注意深い,気をつける
+essay - エッセイ,小論文,作文
+shut - 閉める,閉まっている,閉じる
+cry - 泣く,叫ぶ
+suddenly - 突然に,急に,不意に
+arrangement - 手配,取り決め,配置
+beef - 牛肉,ビーフ
+crowd - 群衆,人ごみ
+personality - 性格,人格
+skiing - スキー,スキーをすること
+cloud - 雲
+knife - ナイフ,包丁,刃物
+incredible - 信じられない,すばらしい,驚くべき
+everywhere - 至る所に,どこにでも,あちこち
+photograph - 写真を撮る,撮影する,写す
+sauce - ソース,タレ
+railway - 鉄道,列車の線路
+flu - インフルエンザ
+tablet - タブレット,錠剤
+anybody - 誰か
+singing - 歌うこと,歌唱
+brilliant - 素晴らしい,天才的な
+depend - 頼る,依存する,〜次第である
+surprised - 驚いた,びっくりした
+suggestion - 提案,おすすめ,示唆
+soldier - 兵士,軍人
+brush - ブラシ,磨く
+monkey - サル,猿
+oven - オーブン,かまど
+destroy - 破壊する,こわす
+stamp - 切手
+chef - シェフ,料理長
+spider - クモ
+sailing - セーリング,ヨット(乗り)
+compete - 競う,対抗する
+belong - 属する,〜のものである
+possession - 所有物,所持品
+trainer - トレーナー,コーチ
+lemon - レモン
+joke - 冗談,ジョーク
+celebrate - 祝う,お祝いする
+architect - 建築家,設計士
+bean - 豆
+loud - うるさい,大きな音の
+knee - 膝
+argue - 議論する,口論する,主張する
+invention - 発明,考案,新しいもの
+washing - 洗うこと,洗濯,洗い物
+informal - 非公式な,くだけた,カジュアルな
+invitation - 招待状,招待
+frog - カエル
+disagree - 反対する,意見が合わない,賛成しない
+nervous - 緊張した,不安な
+farming - 農業,農作業,耕作
+fork - フォーク
+organize - 整理する,組織する,準備する
+arrange - 手配する,整える,配置する
+succeed - 成功する,うまくいく,達成する
+runner - 走者,ランナー,競走者
+stomach - 胃,お腹
+penny - ペニー,一セント硬貨
+cigarette - たばこ,シガレット
+enormous - 巨大な,非常に大きい
+shake - 振る,揺する,握手する
+smell - 嗅ぐ,におい,香り
+worried - 心配な,不安な
+nut - ナッツ,木の実
+steal - 盗む
+predict - 予測する,予言する
+differently - 違って,異なって
+musician - 音楽家,ミュージシャン
+researcher - 研究者,リサーチャー
+traveller - 旅行者,旅人
+journalist - 記者,ジャーナリスト
+employ - 雇う,採用する
+lazy - 怠惰な, やる気のない, 怠け者の
+nowhere - どこにもない, どこにも
+scary - 怖い, 恐ろしい
+surprising - 驚くべき, 意外な
+fridge - 冷蔵庫
+detective - 探偵, 刑事
+colleague - 同僚, 職場の仲間
+badly - ひどく, 下手に, 非常に
+sail - 航海する, 帆走する
+awful - ひどい, 酷い, 最悪の
+knock - ノックする, 叩く
+continent - 大陸
+scared - 怖がっている, 恐れている
+athlete - 選手, アスリート
+towel - タオル
+habit - 習慣,くせ
+clever - 賢い,利口
+dentist - 歯医者,歯科医
+complain - 文句を言う,不平を言う
+insect - 昆虫,虫
+marry - 結婚する,夫婦になる
+headache - 頭痛,頭が痛い
+smartphone - スマートフォン,スマホ
+painter - 画家,塗装工
+cooker - 調理器具,炊飯器,コンロ
+ankle - 足首
+borrow - 借りる,借用する
+react - 反応する,応じる
+spoon - スプーン,さじ
+fortunately - 幸いに,運良く
+asleep - 眠っている,寝ている
+shout - 叫ぶ,大声を出す,叫び
+sadly - 悲しく,残念ながら
+quietly - 静かに,小さな声で
+laughter - 笑い声,笑い
+sock - 靴下
+noisy - うるさい,騒がしい
+petrol - ガソリン
+rude - 失礼だ,無礼だ
+disappear - 消える,見えなくなる
+listener - 聞き手,聴き手
+secondly - 第二に,次に
+happily - 幸せに,嬉しそうに
+crowded - 混んでいる,いっぱいの
+maths - 数学
+behave - ふるまう, 行動する, おとなしくする
+thief - 泥棒, どろぼう
+lend - 貸す
+unhappy - 不幸な, 悲しい, 不満な
+recycle - リサイクルする, 再生利用する
+rubbish - ごみ, くだらないこと
+upstairs - 上の階, 上階
+firstly - 第一に, まず第一に
+divorced - 離婚した, 離婚している
+boil - 沸かす, 沸く, 煮る
+curly - 縮れた, カールした, 巻き毛の
+polite - 礼儀正しい, 丁寧な
+hers - 彼女のもの, 彼女の
+stair - 階段, 段, 階段の段
+greet - あいさつする, 迎える
+tidy - きちんとした,整理された,片付ける
+businessman - 実業家,ビジネスマン,会社経営者
+biscuit - ビスケット,クッキー,小さなパン
+downstairs - 下の階,下のフロア,下階
+loudly - 大声で,うるさく
+invent - 発明する,考案する,作り出す
+cupboard - 戸棚,食器棚,収納棚
+pronounce - 発音する,言う
+lorry - トラック,大型トラック,貨物自動車
+according to - 〜によると,〜によれば
+all right - 大丈夫,いい,よし
+any more - もう〜ない,これ以上,もはや
+bear - クマ
+can - 缶,カン
+close - 近い,接近した,近く
+last - 最後に,最終的に
+last - 続く,持つ
+lead - 導く,率いる,主導する
+light - 点ける,灯す,明かりをつける
+light - 軽い
+mine - 私のもの
+per cent - パーセント,%
+race - 競争,レース
+refuse - 断る,拒否する
+rest - 残り,残りの部分
+rest - 休憩,休み
+ring - 指輪
+ring - 電話をかける,鳴らす
+rock - 岩,石
+rock - ロック
+second - 第二に,次に,二番目に
+used to - 以前(は),かつて
+wind - 風,風(かぜ)
+that - それほど,そんなに,あんなに
+by - そばに,〜のそばに,〜によって
+this - この,これほど,こんなに
+IT - IT,情報技術,情報システム
+will - 意志,意欲,決意
+contact - 連絡,連絡先,接触,連絡する
+now - さて,今,では
+view - 見る,観る,閲覧する
+click - クリックする,クリック,カチッという音
+state - 述べる,明言する,一定の,固定の
+next - 次,次の人,順番
+go - 試み,挑戦,順番
+policy - 方針,規則,政策
+software - ソフトウェア,ソフト,プログラム
+need - 必要がある,要る,必要
+program - プログラムする,プログラミングする,作る
+management - 管理,マネジメント,経営
+store - 保存する,保管する,しまう
+development - 開発,発展,成長
+type - 入力する,タイプする,打つ
+local - 地元の人,住民,ローカル
+within - 〜以内に,中に,内に
+file - ファイル,文書,書類
+version - バージョン,版,型
+related - 関連した,関係のある,関連の
+security - 安全,警備,セキュリティ
+while - しばらく, 少しの間, 間
+total - 合計の, 全体の, 合計
+place - 置く, 配置する
+following - 支持者, フォロワー, ファン
+access - アクセス, 利用, 接近
+current - 現在の, 今の
+water - 水をやる, 水やりする
+since - 以来, ～以来, から
+board - 乗る, 搭乗する
+location - 場所, 位置
+account - アカウント, 口座, 記録
+level - 平らな, 水平な, 冷静な
+previous - 前の, 以前の
+property - 財産, 不動産, 所有物
+still - 静かな, 動かない, まだ
+private - 私的,非公開,個人的
+value - 価値,値打ち,評価
+press - 押す,報道,プレス
+point - 指す,指さす,示す
+advanced - 上級の,高度な,進んだ
+category - カテゴリー,分類,類
+note - 書き留める,メモする,注目する
+market - 販売する,宣伝する,売り込む
+better - より良いもの,優れたもの
+application - 申請,申し込み,アプリ,アプリケーション
+staff - 職員,スタッフ,従業員
+comment - コメントする,意見を言う,批評する
+financial - 財政の,金融の,金銭的な
+standard - 基準,標準,規格
+tax - 税金,課税する,税をかける
+payment - 支払い, 支払
+legal - 合法, 法的, 法律の
+act - 行為, 行動
+performance - 公演, 業績
+quote - 引用する, 引用, 引用句
+experience - 経験する, 体験する
+key - 入力する, 打ち込む
+young - 若者, 青年
+age - 年を取る, 熟成する
+latest - 最新の, 最近の
+issue - 問題, 論点, 課題
+range - 範囲, 品ぞろえ, 幅
+court - 裁判所
+result - 生じる, もたらす
+release - 解放する, 公開する, 釈放
+analysis - 分析,解析
+request - 頼む,依頼する,要請する
+hand - 渡す,手渡す
+share - 取り分,分担,分け前
+reference - 参考,参照,参考資料
+net - 網,ネット
+journal - 日記,ジャーナル,記録
+central - 中心の,中央の,主要な
+original - 原本,オリジナル,元のもの
+head - 率いる,向かう,主導する
+once - 一度〜すると,〜するとすぐに
+entertainment - 娯楽,エンターテインメント,楽しみ
+agreement - 合意,協定,契約
+safety - 安全,保安
+trade - 貿易,取引,商売,交換
+marketing - マーケティング,販売促進
+further - さらに,もっと,さらに遠く
+living - 生きている,生活,生計
+collection - コレクション,収集品,収集
+daily - 毎日,日刊の
+whether - かどうか,か
+due - 期限の,支払期限,期日
+upon - 上に,到着してすぐに,に際して
+planning - 計画,企画,立案
+official - 公式の, 公的な, 正式な
+average - 平均する, 平均的な, 普通の
+technical - 技術的な, 専門的な
+direct - 指揮する, 指示する, 直接, 直行で
+update - 更新する, 更新, 最新情報
+resource - 資源, 資料, リソース
+written - 書かれた,書面の
+centre - 中央に置く,中心にする
+cheap - 安く,安価に
+cover - カバー,覆い
+function - 機能,役割
+global - 世界的な,グローバルな
+far - 遠い,離れている
+economic - 経済の,経済的な
+though - けれども,だけれど,でも,とはいえ
+risk - リスク,危険,冒す
+various - さまざまな,多様な
+production - 生産,制作
+commercial - 商業の,コマーシャル
+treatment - 治療,処置
+currently - 現在,今
+clear - はっきり, 明らか, 片付ける, クリア
+chapter - 章, チャプター
+beauty - 美しさ, 美, きれいさ
+sort - 分類する, 分ける, 並べ替える
+engineering - 工学, エンジニアリング, 技術学
+whole - 全体, 全部, まるごと
+basic - 基本的, 初歩的, ベーシック
+fire - 点火する, 発砲する, 火をつける
+loss - 損失, 失うこと, 紛失
+face - 直面する, 向き合う
+brand - ブランド, 商標, ブランド化する
+discount - 割引, 値引き
+political - 政治的, 政治の
+base - 基礎, 土台, 拠点, 基づける
+environmental - 環境の, 環境的, 環境保護の
+stuff - 物,持ち物
+entry - 項目,記録
+summary - 要約,まとめ
+growth - 成長,増加,発展
+western - 西洋の,西の
+force - 力,強制する
+employment - 雇用,仕事,就業
+ad - 広告,宣伝
+package - 包み,小包,パッケージ
+port - 港,ポート
+album - アルバム,写真集,音楽盤
+double - 二倍に,二重に
+exchange - 交換,やり取り,両替
+effective - 効果的な,有効な
+tour - 見学する,見て回る,ツアーする
+addition - 追加,増加,付け足し,増築
+supply - 供給,補給,備蓄,備品
+union - 組合,連合,団結
+move - 動き,移動,引っ越し,手
+length - 長さ,長度
+client - 顧客,クライアント,依頼人
+sample - 見本,サンプル,試料
+consumer - 消費者,ユーザー,購入者
+channel - チャンネル,経路,伝達経路
+custom - 習慣,慣習,風習
+located - 位置する,ある,位置している
+editor - 編集者,校正者
+responsible - 責任がある,責任感のある
+win - 勝つ,勝利
+primary - 主要な,第一の,主たる
+spring - 跳ぶ,跳ねる,飛び乗る,飛び起きる
+communication - コミュニケーション,伝達,情報交換
+feature - 特色とする,含む,起用する
+deal - 取引,合意,契約
+therefore - したがって,それゆえ,だから
+simply - 簡単に,単に,ただ
+cut - 切り傷,傷
+worldwide - 世界的な,世界中の,全世界の
+connection - つながり,関係,接続
+impact - 影響,衝撃,影響を与える
+accommodation - 宿泊施設,住まい,宿泊先
+basis - 基礎,根拠,基に
+award - 授与する,与える,表彰する
+involved - 関与している,参加している,関わっている
+extra - 余分,追加,追加料金,追加で
+operation - 手術, 操作, 作戦, 業務
+warning - 警告, 注意
+vote - 投票, 票
+directly - 直接, すぐに
+rule - 支配する, 統治する
+authority - 権限, 権威, 当局
+agent - 代理人, 代理店, 仲介者
+charge - 料金, 請求, 請求する
+cool - 冷ます, 冷める
+normal - 通常, 普通, 正常
+educational - 教育的な, 学習の
+leading - 主要な, 先導的な, 一流の
+fitness - 体力, 健康, フィットネス
+alternative - 代替の, 別の
+responsibility - 責任, 任務
+pass - 入場券,通行券,定期券,パス
+photography - 写真撮影,写真術
+academic - 学問的,学業の,学術的
+expected - 予想される,見込まれる,期待される
+grade - 成績,評点,等級
+northern - 北の,北部の,北方の
+require - 必要とする,要求する,必須とする
+outdoor - 屋外の,野外の,アウトドアの
+deep - 深く,強く
+politics - 政治,政治学
+string - ひも,紐,糸
+pack - パック,包み,群れ
+goods - 商品,品物,貨物
+unless - 〜でない限り,〜しない限り
+except - 〜を除いて,〜以外は
+southern - 南部,南の,南側
+battery - バッテリー,電池
+youth - 若者,青春時代,若い頃
+pressure - 圧力,プレッシャー,圧迫
+medium - 中くらい,中間,中程度
+throughout - 〜中ずっと,至る所で,終始,国中
+studio - スタジオ,制作室
+rent - 家賃,賃料,借りる
+remote - 遠い,辺鄙な,遠隔の
+theory - 理論,考え
+surface - 表面,外側,表面の
+host - ホスト,司会者,主人
+block - 塊,ブロック,ふさぐ
+repair - 修理,直す
+fixed - 固定された,変わらない,固定の
+wrong - 間違って,間違い,誤って
+respect - 尊敬,尊重
+worth - 価値がある,値する
+campus - キャンパス,校地
+benefit - 利益,恩恵
+transport - 輸送する,運ぶ
+complex - 複雑な
+flow - 流れる,流れ
+literature - 文学,文学作品
+setting - 設定,舞台,背景
+economy - 経済,景気
+frame - 枠,額縁,枠組み
+musical - ミュージカル
+definition - 定義,意味
+path - 道,小道,通路
+royal - 王室の,皇室の,王の
+switch - 切り替える,替える,スイッチする
+nation - 国,国家
+highly - 非常に,強く,大いに
+emergency - 緊急事態,緊急
+currency - 通貨,貨幣
+leather - 革,レザー
+determine - 決定する,判断する,突き止める
+historical - 歴史的な,史的な
+scientific - 科学的な,学術的な
+particularly - 特に,とりわけ,特別に
+cultural - 文化的な,文化の
+edge - 端,縁,へり
+balance - バランス,均衡,平衡
+graduate - 卒業する,卒業生
+label - ラベル, 札, 表示
+waste - 無駄, 廃棄物, 不要な
+effort - 努力
+generally - 一般に, たいてい, 普通は
+count - 数える, カウント, 合計
+religion - 宗教, 信仰
+claim - 主張する, 主張, 請求
+generation - 世代
+chemical - 化学の, 化学物質, 薬品
+nor - …も〜ない
+diamond - ダイヤモンド, 宝石
+fuel - 燃料
+eastern - 東の, 東部の
+limit - 制限, 限界, 制限する
+essential - 不可欠な, 必要な
+covered - 覆われた, かぶさった
+drop - しずく, 一滴
+solid - 固体, 頑丈な, 固い
+presentation - プレゼンテーション, 発表
+theme - テーマ, 主題
+campaign - キャンペーン, 運動
+improvement - 改善, 向上
+spirit - 精神, 士気
+challenge - 挑戦, 難題
+touch - 触れること, 感触
+hire - 雇う
+election - 選挙
+branch - 枝, 支店
+magic - 魔法, マジック, 不思議な
+smart - 賢い, 利口な, かしこい
+element - 要素,元素
+separate - 分ける,別々にする,離す
+define - 定義する,意味を説明する
+racing - レース,競走
+religious - 宗教的な,信心深い
+chain - 鎖,チェーン,連鎖
+approximately - およそ,約,だいたい
+comparison - 比較,比べること
+mental - 精神の,心の
+damage - 損害,損傷,傷つける
+truth - 真実,本当のこと
+native - 出身の,母国の,土着の
+printing - 印刷
+equal - 等しい,同等の,同じ
+profit - 利益,もうけ,利潤
+determined - 決心している,断固とした,意志の固い
+nuclear - 核の,原子力の
+signal - 合図,信号
+criminal - 犯罪の,犯罪に関する
+powerful - 強い,強力な,影響力のある
+promote - 促進する,宣伝する,推進する
+flag - 旗,国旗
+iron - 鉄,アイロン,アイロンをかける
+script - 台本,脚本
+prepared - 準備ができている,用意された
+mix - 混ぜる,ミックス,混合
+frequently - 頻繁に,しばしば,よく
+measure - 測る,測定,尺度,分量
+duty - 義務,任務,使命
+laboratory - 実験室,ラボ
+lack - 欠乏,不足,欠ける
+whatever - 何でも,どれでも,どちらでも
+explore - 探検する,探索する,調べる
+reality - 現実,実際
+destination - 目的地,行き先
+intelligence - 知能,知性
+battle - 戦い,戦闘
+tape - テープ,粘着テープ,録音テープ
+judge - 裁判官,判断する,評価する
+remain - 残る,留まる
+marriage - 結婚,夫婦関係
+roll - 転がる,巻く,ロールパン
+translation - 翻訳,訳
+slightly - わずかに,少し
+assist - 助ける,手伝う,補助する
+rare - まれ,珍しい
+rise - 上昇,増加
+practical - 実用的,実際的
+originally - 元々,当初
+aim - ねらう,目指す,目的,狙い
+tip - チップを渡す,チップを払う
+secondary - 二次的,副次的
+import - 輸入,輸入する
+ahead - 前方に,先に,事前に
+despite - にもかかわらず,～をよそに
+strength - 力,強さ
+proper - 適切な,正しい
+fear - 恐れる,怖がる
+previously - 以前に,かつて
+outdoors - 屋外で,外で
+luxury - 贅沢,豪華
+indeed - 確かに,本当に
+layer - 層,レイヤー
+slow - 遅らせる,遅くする
+spot - しみ,場所,斑点
+relative - 相対的,親戚
+identity - 身元,アイデンティティ
+influence - 影響,影響力
+importance - 重要性,大切さ
+empty - 空にする,中身を出す
+specifically - 具体的に,はっきりと
+represent - 表す,代表する,示す
+cream - クリーム色,薄黄色
+aware - 気づいている,認識している
+cap - 帽子,キャップ,ふた
+competitive - 競争的,競争心が強い
+poetry - 詩
+bell - ベル,鐘
+pin - ピン,留める
+alcohol - アルコール,酒
+sharp - 鋭い,とがった
+export - 輸出品,輸出する
+occur - 起こる
+percentage - 割合,パーセンテージ
+immediate - 即時の,直ちの
+spread - 塗る,広がる
+coach - 指導する,コーチする
+expand - 拡大する,膨張する
+participate - 参加する
+experienced - 経験豊富な
+totally - 完全に,まったく
+indicate - 示す,指し示す,示唆する
+prince - 王子,皇子
+soil - 土,土壌
+wave - 手を振る,振る
+cotton - 綿,コットン
+border - 国境,境界
+leisure - 余暇,レジャー
+historic - 歴史的な,史上重要な
+reflect - 反射する,反映する,熟考する
+deliver - 配達する,届ける
+wonder - 不思議に思う,疑問に思う,驚き
+qualified - 資格のある,適任の
+confirm - 確認する,裏付ける
+warm - 温める,暖める
+neither - どちらも…ない,どちらも
+relation - 関係,つながり,関係性
+volunteer - ボランティア,志願者,志願する
+encourage - 励ます,促す,勇気づける
+continuous - 連続した,途切れない,持続的な
+pan - フライパン,鍋,調理器具
+episode - エピソード,回,一話
+candidate - 候補者,志願者,応募者
+hate - 憎しみ,嫌悪,大嫌い
+liquid - 液体,流体,液状
+reservation - 予約,予約席,取り置き
+guard - 警備員,守る,警護する
+properly - 適切に,正しく,ちゃんと
+illegal - 違法な,不法の,非合法の
+keyboard - キーボード,鍵盤,入力装置
+suitable - 適した,ふさわしい,合う
+absolutely - 完全に,絶対に,まったく
+push - 押すこと,押し,押す力
+muscle - 筋肉
+shell - 殻,甲羅,貝殻
+reliable - 信頼できる,頼りになる,確実な
+doubt - 疑い,疑う,不安
+unable - できない,不可能な
+fighting - 戦い,けんか,戦闘
+suit - 合う,似合う,適する
+shift - 変化,交代,移動
+spending - 支出,出費,使うこと
+effectively - 効果的に,上手に,うまく
+treat - 扱う,もてなす,ごちそうする
+poverty - 貧困,貧しさ
+mystery - 謎,秘密,不可解なこと
+pull - 引くこと,引っ張り
+technique - 技術,テクニック,技法
+plot - 筋,筋書き,プロット
+possibly - おそらく,多分,ひょっとすると
+typically - 通常,普段,典型的に
+smooth - 滑らか,円滑,順調
+mention - 言及,触れ,述べること
+scan - ざっと見る,スキャンする,見回す
+reaction - 反応,リアクション,反響
+aged - 年を取った,熟成した,高齢の
+successfully - 成功して,無事に,うまく
+tight - きつい,ぴったり,きつく
+contrast - 対照,対比,コントラスト
+recommendation - 推薦,勧め,推奨
+organized - 整理された, きちんとした, 組織的な
+seed - 種, 種子
+eventually - 結局, 最終的に, やがて
+conclusion - 結論, 結末
+valuable - 価値がある, 貴重な, 高価な
+forever - 永遠に, いつまでも, ずっと
+captain - キャプテン, 船長, 機長
+heating - 暖房, 暖房設備
+wing - 翼, 羽, 飛行機の翼
+commit - 約束する, 犯す, 専念する
+tiny - とても小さい, 小さな, 微小な
+tube - 管, チューブ, 筒
+proud - 誇りに思う, 誇らしい, 自慢に思う
+giant - 巨大な, 巨人, 大きな
+alarm - 警報, アラーム, 警報機
+worst - 最も悪く,最悪に
+garage - 車庫,ガレージ
+pleasure - 喜び,楽しみ
+prayer - 祈り,お祈り
+appointment - 予約,約束
+hurricane - ハリケーン,暴風雨
+producer - プロデューサー,制作人
+apart - 離れて,別々に
+mad - 怒っている,頭に来ている
+strongly - 強く,断固として
+horror - 恐怖,ホラー
+familiar - なじみのある,見覚えのある
+till - まで
+sand - 砂,砂地
+mainly - 主に,主として
+substance - 物質,素材
+pipe - パイプ,管,配管
+lay - 置く,横たえる,敷く
+donate - 寄付する,寄贈する,提供する
+prove - 証明する,立証する
+exhibition - 展示,展示会,展覧会
+necessarily - 必然的に,必ず
+trend - 傾向,トレンド,流行
+obviously - 明らかに,当然
+worse - より悪い,悪化する
+escape - 逃げる,脱出する,逃げ道,逃避
+obvious - 明らかだ,明白な
+folk - 人々,民俗,民間の
+arrival - 到着,到来
+princess - 王女,姫
+mall - ショッピングモール,モール,商業施設
+yard - 庭,中庭,ヤード
+murder - 殺人,殺害,殺す
+pour - 注ぐ,つぐ
+dust - ほこり,ダスト
+seriously - 真剣に,本気で
+atmosphere - 空気,雰囲気,大気
+kiss - キスする,キス,接吻
+experiment - 実験する,試す
+assignment - 課題,宿題,任務
+glad - うれしい,喜んでいる
+receipt - 領収書,レシート
+ghost - 幽霊,おばけ
+champion - 優勝者,チャンピオン,擁護者
+personally - 個人的に,個人として,自分では
+plenty - 十分, たくさん, たっぷり
+throat - のど, 喉
+ignore - 無視する, 気に留めない
+toe - つま先, 足の指
+whenever - いつでも, 〜するたびに
+fairly - かなり, ある程度
+enemy - 敵, 敵対者
+repeat - 繰り返し, リピート
+drum - 太鼓, ドラム
+flood - 洪水, あふれる
+announcement - お知らせ, 発表, アナウンス
+appreciate - 感謝する, 評価する
+clause - 節, 条項
+indoor - 室内の, 屋内の
+regularly - 定期的に, しばしば
+tend - 〜しがちだ, 傾向がある
+hunt - 狩る, 探す
+complaint - 苦情, 文句, 不満
+locate - 見つける, 位置を突き止める
+chest - 胸, 胸部, 箱
+passion - 情熱, 熱中
+sight - 視力, 光景, 見えるもの
+worry - 心配, 不安
+leaf - 葉, 葉っぱ
+combine - 組み合わせる, 混ぜる, 合わせる
+romantic - ロマンチックな, 恋愛的な
+examine - 調べる, 検査する, 診察する
+rugby - ラグビー
+kick - 蹴る, キック, 蹴り
+unlike - 〜とは違って, ～と異なって
+pot - 鍋, ポット, つぼ
+achievement - 達成, 成果, 業績
+convenient - 便利な, 都合の良い
+silent - 静かな, 無音の
+childhood - 幼少期, 子ども時代
+talent - 才能, 才能のある人
+shoot - 撃つ, 発砲する, シュートする
+robot - ロボット, 自動機械
+powder - 粉末, 粉, パウダー
+entrance - 入口, 入り口, 入場口
+attitude - 態度, 考え方
+engaged - 忙しい, 取り組んでいる, 従事している
+difficulty - 困難, 難しさ, 苦労
+container - 容器, コンテナ, 入れ物
+departure - 出発, 発車, 離陸
+belief - 信念,信じること
+killing - 殺害,殺人,殺すこと
+attraction - 魅力,観光名所,引力
+ban - 禁止する,禁止
+odd - 奇妙な,変な
+mood - 気分,機嫌
+occasion - 機会,行事,場合
+victim - 被害者,犠牲者
+photographer - 写真家,カメラマン
+coal - 石炭
+pleasant - 楽しい,快適な,心地よい
+announce - 発表する,告知する,アナウンスする
+rough - でこぼこな,粗い,大変な
+shelf - 棚,棚板
+decade - 10年,十年
+honest - 正直な, 率直な
+hang - 掛ける, 吊るす
+retired - 退職した, 引退した
+stadium - スタジアム, 競技場
+translate - 翻訳する, 訳す
+costume - 衣装, コスチューム
+perfectly - 完璧に, 完全に
+tin - スズ, ブリキ
+portrait - 肖像画, ポートレート
+equally - 同じように, 平等に, 同等に
+guilty - 罪悪感のある, 有罪の
+naturally - 自然に, 当然
+tail - しっぽ, 尾
+violent - 暴力的な, 激しい
+underwear - 下着
+cottage - コテージ,小さな家
+drunk - 酔っている,泥酔した
+documentary - ドキュメンタリー,記録映画
+ceiling - 天井
+afford - ～する余裕がある,買う余裕がある
+quit - やめる,辞める
+highlight - 強調する,目立たせる,見どころ,ハイライト
+spoken - 話された,口頭の,口語の
+grain - 穀物,穀粒,粒
+breath - 息,呼吸
+similarly - 同様に,同じように
+coin - 硬貨,コイン
+bomb - 爆弾,爆撃する
+investigate - 調査する,捜査する
+repeated - 繰り返された,反復する
+tongue - 舌
+invest - 投資する,投資
+cheat - ずるをする,カンニングする,だます,不正者
+celebration - お祝い,祝賀,祝うこと
+viewer - 視聴者,観覧者,見る人
+cloth - 布,ぬの,クロス
+weapon - 武器,兵器
+fold - 折る,折りたたむ,たたむ
+qualify - 資格がある,適格である,合格する
+diagram - 図,図表,図解
+attach - 付ける,添付する,取り付ける
+bend - 曲げる,曲がる,曲がり角
+unemployment - 失業
+profession - 職業,専門職
+friendship - 友情,友達関係
+frozen - 凍った,固まった
+ceremony - 式典,儀式
+nail - 釘,爪
+mixture - 混合,混ぜ合わせ
+impressive - 印象的な,見事な
+poem - 詩
+hardly - ほとんど〜ない,わずかしかない
+bubble - 泡,気泡
+admit - 認める,告白する
+fancy - 好む,欲する,おしゃれな,高級な
+relate - 関係する,共感する
+swim - 泳ぎ
+suffer - 苦しむ,悩む
+confused - 混乱した,困惑した
+bee - 蜂,ミツバチ
+bride - 花嫁,新婦
+surely - きっと,確かに,間違いなく
+pray - 祈る
+injured - 負傷した,けがをした
+unlikely - ありそうにない,起こりそうにない
+rarely - めったに～ない,ほとんど～ない
+advise - 助言する,忠告する,勧める
+survive - 生き延びる,生き残る
+protest - 抗議,デモ,抗議する
+trick - だます,トリック,コツ
+dirt - 汚れ,土,泥
+heavily - 激しく,非常に,大きく
+sink - 沈む,沈める
+meanwhile - その間に,一方で
+innocent - 無罪の,無邪気な,罪のない
+intention - 意図,つもり,目的
+happiness - 幸福,幸せ
+impression - 印象,感想
+calm - 落ち着いた,落ち着かせる,静けさ
+lip - 唇
+gather - 集める,集まる
+indirect - 間接的な,遠回りの
+wool - 羊毛,ウール
+arrest - 逮捕する,逮捕
+attract - 引きつける,惹きつける
+lonely - 寂しい,孤独な
+confident - 自信がある,確信している
+ought - 〜すべき,〜したほうがいい
+ugly - 醜い,見苦しい
+priest - 司祭,牧師
+queue - 列,行列,並ぶ
+sculpture - 彫刻,彫像
+punishment - 罰,刑罰
+prediction - 予測,予想,予言
+mess - 散らかり,めちゃくちゃ,混乱
+sudden - 突然の,急な
+rope - ロープ,縄,綱
+gentle - 優しい,穏やかな,柔らかい
+headline - 見出し,ヘッドライン
+narrative - 物語,語り,叙述
+consist - 成る,構成される,～から成る
+shake - 揺れ,振る,震え
+silly - ばかげた,愚かな,おかしい
+mild - 穏やかな,やさしい,控えめな
+fur - 毛皮,毛,ファー
+fence - 柵,フェンス,塀
+breathing - 呼吸
+divide - 分ける,分割する,分配する
+tent - テント
+qualification - 資格,能力,免許
+consequence - 結果,影響
+earthquake - 地震
+poet - 詩人,詩作家
+organizer - 主催者,企画者,オーガナイザー,手帳
+reject - 拒否する,断る,はねつける
+peaceful - 平和な,静かな,穏やかな
+conclude - 終える,結論を出す,終了する
+talented - 才能のある,有能な,才能がある
+horrible - ひどい,恐ろしい,ぞっとする
+dressed - 服を着た,身なりをした,着飾った
+intend - つもりだ,意図する,〜する予定だ
+bite - 噛む,刺す,噛み傷,一口
+mud - 泥,ぬかるみ
+grateful - 感謝している,ありがたい
+shine - 光る,輝く
+explosion - 爆発,破裂音
+concentrate - 集中する,専念する
+keen - 熱心だ,意欲的だ
+needle - 針
+generous - 寛大だ,気前がいい
+climb - 登り,クライム
+fascinating - 魅力的だ,とても面白い
+educated - 教育を受けた,教養のある
+pale - 青白い,淡い
+stranger - 見知らぬ人,他人
+painful - 痛い,つらい
+remind - 思い出させる,知らせる
+annoying - うっとうしい,迷惑な
+upset - 動揺した,腹を立てた,動揺させる
+helicopter - ヘリコプター,ヘリ
+freeze - 凍る,凍らせる
+unnecessary - 不必要な,余計な
+disappointed - 失望した,がっかりした
+excitement - 興奮,わくわく
+sail - 航海,船旅,セーリング
+brave - 勇敢な,勇ましい
+favour - お願い,親切な行為,好意
+knock - ノック,打つ音
+ours - 私たちのもの,私たちの
+flour - 小麦粉,粉
+gentleman - 紳士,ジェントルマン
+prisoner - 囚人,受刑者
+bother - 悩ませる,困らせる,迷惑をかける
+poison - 毒,毒物,毒殺する
+countryside - 田舎,田園
+incredibly - 信じられないほど,非常に,とても
+similarity - 類似点,共通点,似ているところ
+ingredient - 材料,成分,原料
+curtain - カーテン,幕布
+expedition - 遠征,探検,調査旅行
+sailor - 船員,水兵,航海士
+statue - 像,彫像
+quotation - 引用,引用文,引証
+relaxing - リラックスさせる,くつろげる,安らかな
+emotion - 感情,情緒,気持ち
+educate - 教育する, 教える
+glove - 手袋
+slice - 一切れ, スライスする, 薄く切る
+relaxed - リラックスした, 落ち着いた
+unfair - 不公平な, フェアでない
+fry - 揚げる, 炒める
+servant - 使用人, 召使い
+clue - 手がかり, ヒント
+shy - 内気な, 恥ずかしがり屋の
+cruel - 残酷な, 意地悪な
+warn - 警告する, 注意する
+convince - 納得させる, 確信させる
+alcoholic - アルコール飲料の, アルコール中毒の
+breathe - 呼吸する
+coloured - 色のついた, カラフルな
+bake - オーブンで焼く,焼く
+symptom - 症状,兆候
+unemployed - 失業中,無職
+definite - 明確な,はっきりした
+immigrant - 移民,移住者
+neighbourhood - 近所,近隣
+weigh - 量る,重さを測る
+hurry - 急ぐ,急ぎ
+retire - 引退する,退職する
+sensible - 賢明な,分別のある,現実的な
+revise - 見直す,改訂する
+backwards - 後ろ向きに,後ろから,逆に
+competitor - 競争相手,ライバル
+analyse - 分析する,解析する
+ambitious - 野心的な,向上心のある
+pretend - ふりをする,〜のように振る舞う
+shiny - ピカピカの,光る,つやのある
+spicy - 辛い,スパイシーな
+consume - 消費する,摂取する,使い果たす
+amazed - 驚いた,感嘆した
+uncomfortable - 不快な,居心地が悪い,落ち着かない
+bury - 埋める,土に埋める
+entertain - 楽しませる,もてなす
+supporter - 支持者,サポーター,支援者
+ambition - 野心,意欲,目標
+apologize - 謝る,お詫びする
+politician - 政治家,国会議員
+disadvantage - 不利な点,欠点,不利益
+indoors - 屋内で,室内で
+disappointing - がっかりさせる,期待はずれの
+statistic - 統計, 統計値, 数値
+imaginary - 想像上の, 架空の, 想像の
+fashionable - 流行の, おしゃれな, ファッショナブル
+admire - 感心する, 賞賛する, 尊敬する
+summarize - 要約する, まとめる
+theirs - 彼らのもの, 彼女たちのもの, 彼らの
+decorate - 飾る, 装飾する, デコレーションする
+dislike - 嫌う, 好きではない, 嫌悪
+punish - 罰する, 罰を与える
+persuade - 説得する, 促す, 納得させる
+tyre - タイヤ, 車輪のゴム
+explode - 爆発する, 破裂する
+unpleasant - 不快な, 嫌な, 気持ち悪い
+cheerful - 快活な, 陽気な, 明るい
+embarrassing - 恥ずかしい, 困惑させる, 気まずい
+annoyed - いらいらした, 迷惑そうな
+confuse - 困らせる, 混乱させる
+frightened - 恐がっている, おびえた
+embarrassed - 恥ずかしい, 気まずい
+frightening - 怖い, 恐ろしい
+annoy - いらいらさせる, 困らせる
+poisonous - 有毒な, 毒のある
+careless - 不注意な, うっかりした
+injure - 傷つける, 怪我をさせる
+fasten - 締める, 留める, 固定する
+frighten - 怖がらせる, おびえさせる
+bank - 土手, 川岸
+close - 近くに, 近くで
+content - 内容, 中身
+kind - 親切な, 優しい
+lead - 鉛
+lie - うそをつく, うそ
+like - 好み, 好き
+live - 生放送の, ライブの, 生中継の
+mine - 鉱山, 採掘場
+old-fashioned - 時代遅れの, 古風な, 昔ながらの
+plus - プラス, 加えて
+race - 人種
+ring - 指輪
+row - 列
+set - 置く, 設定する
+set - セット, 一組
+stick - 貼る, 差し込む, くっつける
+stick - 棒, 小枝
+used - 慣れている
+used - 慣れている,慣習的な
+free - 解放する,自由にする
+but - ～以外,～を除いて
+time - タイミングを決める,時を計る
+price - 値段を付ける,価格を設定する
+date - デートする,付き合う
+back - 支持する,後援する
+make - メーカー,製造元
+high - 高値,高揚感
+very - 非常に,まさに,ちょうど
+privacy - プライバシー,私生活の秘密
+map - 地図に示す,地図化する,計画する
+way - ずっと,はるかに
+line - 並べる,列を作る,沿う
+national - 国民,市民
+address - 話をする,書く,対処する,演説する
+subject - 〜の対象となる,影響を受けやすい,変更されやすい,〜次第である
+even - 平らな,均等な,互角の
+being - 存在,生き物,生物
+file - ファイルする,整理する,保存する
+project - 計画する,予測する,見積もる
+found - 設立する,創立する,作る
+house - 収容する,住まわせる,所蔵する
+county - 郡,地方行政区
+power - 電力を供給する,動力を与える,駆動する
+following - 〜のあとで,次の,以下の
+current - 流れ,電流,潮流
+rate - 評価する,格付けする,評定する
+account - 説明する,原因となる,占める
+level - 平らにする,均す,水平にする
+title - 題名をつける, タイトルをつける
+insurance - 保険
+low - 低迷, どん底, 落ち込み
+value - 価値を認める, 大切に思う
+print - 印刷物, プリント
+process - 処理する, 加工する
+stock - 在庫, ストック
+credit - 信用する, 功績を認める
+estate - 屋敷, 財産, 不動産
+select - 選ぶ
+register - 登録する, 登録簿, 名簿
+model - 模範を示す, 手本を示す
+feedback - フィードバック, 反応, 評価
+additional - 追加の, 余分の
+latest - 最新情報, 最近のニュース
+status - 地位,状態,ステータス
+issue - 発行する,発表する,出す
+range - 及ぶ,幅がある,範囲にわたる
+picture - 描写する,心に描く,想像する
+professional - 専門家,プロ
+yet - しかしながら,だが,それでも
+committee - 委員会
+delivery - 配達,配送,納品
+term - 呼ぶ,呼称する,〜と言う
+try - 試み,挑戦,トライ
+cell - 細胞,小部屋,独房
+self - 自己,自分自身
+council - 評議会,協議会,会議体
+track - 追跡する,追う,記録する
+edition - 版,号,新版
+association - 協会,関連,結びつき
+display - 表示,展示,陳列
+limited - 限られた,制限された,少ない
+means - 手段,方法,資金
+official - 役人,職員,公務員
+district - 地区,区域,学区
+document - 記録する,文書化する,記録に残す
+material - 物質的な,物的な,具体的な
+bill - 請求する,請求書を送る
+via - 経由で,〜を通じて,〜によって
+finance - 財政,資金,金融
+edit - 編集する,手直しする,校正する
+function - 働く,機能する,作動する
+submit - 提出する,送る,差し出す
+amount - 合計する,達する,〜に達する
+feel - 雰囲気,手触り,感覚
+construction - 建設,工事
+protection - 保護,防護
+loan - ローン,借り入れ,貸付
+position - 置く,配置する,位置づける
+step - 一歩下がる,踏み出す,入る
+annual - 年次の,毎年の,年一回の
+corporate - 企業の,法人の,会社の
+purchase - 購入,買う,購入品
+figure - 考える,理解する,見つける
+speed - スピードを出す,速度を出す,急ぐ
+discount - 値引きする,割引する
+stuff - 詰め込む,押し込む,詰める
+agency - 機関,代理店,主体性
+income - 所得,収入
+overall - 全体的に,総合的に,全体の
+commission - 手数料,委員会,委嘱する,依頼する
+package - 梱包する,包装する,パッケージする
+regional - 地域の,地方の,地域的な
+administration - 管理,運営,行政
+bar - 締め出す,入れないようにする,阻止する
+institute - 研究所,機関,学院
+screen - ふるいにかける,選別する,検査する
+selection - 選択,選抜,品揃え
+volume - 容積,量,音量
+executive - 重役,幹部,経営の
+lower - 下げる,下ろす,減らす
+bush - 低木,茂み
+military - 軍隊,軍事の,軍の
+leave - 休暇,休み,許可
+cable - ケーブル, 太い電線
+division - 分割, 分配, 部門
+object - 反対する, 異議を唱える
+appropriate - 適切な, ふさわしい
+sample - 試す, 試食する
+investment - 投資, 出資
+flash - 閃光, ひらめき, 点滅する, 提示する
+structure - 構成する, 組織化する, 構造化する
+fund - 基金, 資金, 資金を提供する
+contract - 契約, 契約書, 契約する, 委託する
+multiple - 複数の, 多数の
+distribution - 分配, 配布, 分布, 配給
+industrial - 工業の, 産業の, 工業用の
+potential - 可能性, 潜在的な, 潜在能力
+associated - 関連した, 関連する, 結びついた
+cancer - がん, 癌
+schedule - 予定する, スケジュールする, 予定を入れる
+approach - アプローチ, 方法, 近づく
+hold - 握り, つかみ, 保持
+unique - 独特, ユニーク, 唯一
+survey - 調査する, アンケートを取る
+feed - 飼料, エサ
+secure - 施錠する, 保護する, 確保する, 安全な
+round - ラウンド, 回, 一回戦
+master - 達人, 主人, 習得する, マスター
+transfer - 移す, 転送する, 振替, 転勤
+ship - 発送する, 出荷する, 船で送る
+classic - 古典的な, 名作, クラシック
+command - 命令, 指示, 指揮する, 命じる
+assessment - 評価, 査定, アセスメント
+ensure - 確保する,保証する,確実にする
+thus - したがって,このようにして,このように
+budget - 予算,家計予算,予算案
+maximum - 最大の,最高,最大値
+forward - 前方へ,前に,前向きな
+significant - 重要な,意味のある,かなりの
+housing - 住宅,住居,住宅供給
+senior - 年上の,上級の,先輩
+grand - 壮大な,盛大な,立派な
+trial - 試験,試み,裁判
+entire - 全体の,全部の,全ての
+positive - 良い点,長所,ポジティブな面
+publication - 出版物,刊行物,公表物
+trust - 信頼,信用,頼る
+session - セッション,会合,時間枠
+academic - 学者,大学教員,研究者
+grade - 採点する,評価する
+panel - パネル,委員会,パネル板
+otherwise - さもなければ,それ以外は,別の方法で
+mission - 使命,任務,ミッション
+sense - 感じる,感づく,気づく
+stage - 上演する,計画する,行う
+internal - 内部の,社内の,体内の
+detailed - 詳細な,細かい
+target - 狙う,対象とする,ターゲットにする
+debt - 借金,負債,債務
+medium - 中くらい,媒体,画材,手段
+core - 核心,中核,中心
+fee - 料金,手数料,費用
+virtual - 仮想の,バーチャル,実質的な
+external - 外部の,外側の,外の
+aid - 援助,助け,支援
+minimum - 最小の,最低の,最少
+visual - 視覚的な,見える,ビジュアル
+host - 主催する,開催する,司会する
+civil - 礼儀正しい,市民の,民間の
+steel - 鋼,スチール,鋼鉄
+wrong - 不正,誤り,間違い
+sector - 部門,セクター,部分
+capacity - 容量,能力,収容力
+fully - 完全に,十分に,すっかり
+unknown - 不明な,未知の,知られていない
+trip - つまずく,つまづく,転びかける
+worth - 価値,値打ち
+progress - 進む,進展する,発展する
+funding - 資金, 助成金
+lord - 領主, 主
+grant - 与える, 助成金
+beyond - ～の向こうに, ～を越えて, それ以上
+former - 前の, かつての, 元
+zone - 区域, 地帯, ゾーン
+complex - 複合施設, コンプレックス, 施設群
+scale - 目盛り, 尺度, スケール
+stand - 屋台, 売店, 台
+critical - 重要な, 批判的, 危機的
+chief - 主要な, 長, チーフ
+detail - 詳述する, 詳細, 細部
+switch - スイッチ, 切り替え
+relevant - 関連する, 関係ある, 該当する
+justice - 正義, 公正
+demand - 要求する,必要とする,需要
+advance - 進む,進展,前払い,前売り
+firm - 会社,企業
+species - 種,種族
+resort - リゾート,最後の手段
+facility - 施設,設備
+minister - 大臣
+monitor - モニター,監視する
+vision - 視力,ビジョン,先見の明
+patient - 我慢強い,辛抱強い
+actual - 実際の,本当の
+satellite - 衛星
+root - 根,根元
+shot - 一発,ショット,一杯
+initial - 最初の,初期の
+league - リーグ, 同盟, 連盟
+chair - 議長を務める, 司会する
+phase - 段階, フェーズ, 期
+motor - モーター, モータ, エンジン
+install - インストールする, 設置する, 導入する
+mass - 大量, 大勢, マス, 質量
+breast - 胸, 乳房, 胸肉
+surgery - 手術, 外科手術
+component - 構成要素, 部品, 要素
+enable - 可能にする, 有効にする, 可能にさせる
+guarantee - 保証する, 確約する, 保証
+fuel - 燃料を供給する, 燃料を入れる, 活力を与える
+freedom - 自由, 自由権, 権利
+stream - 小川, 流れ, ストリーム
+pick - 選択, ピック, おすすめ
+hearing - 聴力,公聴会,審理
+therapy - 治療,セラピー
+upper - 上の,上部の,上段の
+prime - 最良の,主要な,最重要の
+urban - 都市の,都会の
+load - 積み荷,荷物,積む,積み込む
+finding - 発見,所見,結果
+challenge - 挑戦する,異議を唱える
+intended - 意図された,〜向けの
+hire - 賃貸,貸し出し,雇用
+mount - 登る,乗る,増す
+rank - 地位,順位,等級,順位付けする
+procedure - 手順,手続き
+leadership - 指導力,リーダーシップ
+faith - 信頼,信仰,信念
+chain - 鎖でつなぐ,連結する,つなぐ
+domestic - 家庭の,国内の,家の
+reach - 届く範囲,手の届く距離,到達点
+sequence - 連続,順序,一連
+inch - インチ,2.54センチ
+opening - 開始,空き,機会
+reserve - 取っておく,予約する,予備,備蓄
+produce - 農産物,生鮮食品,産物
+failure - 失敗,不成功,挫折
+approval - 承認,賛成,認可
+draft - 草案,下書き,起草する
+chart - 図表にする,記録する,グラフ化する
+equal - 同等者,同等の人,同格
+matching - お揃いの,一致する,合う
+disc - ディスク,円盤,円盤型媒体
+sponsor - スポンサー,後援する,支援する
+cast - 投げる,配役する,出演者
+soul - 魂,心,精神
+maintain - 維持する,保つ,管理する
+priority - 優先事項,優先,最優先
+brief - 短い,手短な,簡潔な
+fix - 修理,直すこと,解決策
+handle - 扱う,対処する,取っ手
+associate - 得る,増える,獲得する
+gain - 得る,増える,増加,利益
+depth - 概念,考え,コンセプト
+concept - 起源,由来,出所
+origin - 起源, 出所, 始まり
+battle - 戦う, 闘う, 奮闘する
+wire - 電線, 針金, ワイヤー
+rural - 田舎の,農村の
+obtain - 得る,入手する,取得する
+negative - 否定,いいえの返事,陰性
+proposal - 提案,企画書,案
+conduct - 実施する,進行する,行動
+representative - 代表者,代表的な,代理人
+frequency - 頻度,回数,頻発
+minor - 小さい,ささいな,軽微な
+extreme - 極端,極度
+creation - 創造,作成,作品
+chairman - 議長,会長,代表
+violence - 暴力,暴力行為,暴力性
+permanent - 永久の,恒久的な,不変の
+seat - 座らせる,着席させる,席を与える
+philosophy - 哲学,考え方,理念
+regulation - 規制, 規則
+reduction - 削減, 減少
+junior - 年下の, 下位の, ジュニア
+whom - 誰を, 誰に
+presence - 存在, 出席
+majority - 多数, 過半数
+scheme - 計画, 仕組み
+combination - 組み合わせ, 結合
+comfort - 快適さ, 慰め, 慰める
+appeal - 訴え, 魅力, 上訴
+beat - 拍子, ビート, リズム
+household - 世帯, 家庭
+arms - 武器, 兵器
+contemporary - 現代の, 同時代の
+spot - 見つける, 気づく
+reasonable - 妥当な,合理的な
+relief - 安心,安堵,軽減
+permit - 許可する,許可証,許可
+proof - 証拠,立証
+instance - 例,事例
+ideal - 理想,理想像
+evil - 邪悪な,悪,悪事
+shape - 形作る,形成する,形
+concerned - 心配している,気にかけている
+mixed - 混合の,複雑な,混在している
+preparation - 準備,用意
+attempt - 試みる,試み,挑戦
+accurate - 正確な,精密な
+raw - 生の,未加工の
+establish - 設立する,確立する,創設する
+extent - 程度, 範囲
+aircraft - 航空機, 飛行機
+conflict - 対立, 衝突, 紛争
+concern - 心配, 関心, 懸念
+trouble - 困らせる, 悩ます, 問題を引き起こす
+spread - 広がり, 伝播, 拡大
+specialist - 専門家, 専門医
+investigation - 捜査, 調査
+institution - 機関, 団体, 施設
+seek - 探す, 求める, 追い求める
+agenda - 議題, アジェンダ, 予定表
+psychology - 心理学, 心理
+wildlife - 野生動物, 自然動物
+plain - 質素な, 平易な, 無地の
+launch - 開始する, 打ち上げる, 発売
+holy - 神聖な,聖なる
+bond - 絆,結びつき,つながり
+requirement - 必要条件,要件,必須事項
+border - 隣接する,接する,境を接する
+debate - 討論,議論
+efficient - 効率的な,能率的な
+commitment - 約束,献身,コミットメント
+constant - 絶え間ない,常時の,一定の
+pure - 純粋な,混じりけのない,清らかな
+hell - 地獄,最悪の状況,苦境
+assume - 仮定する,思い込む,推定する
+confidence - 自信,確信,信頼
+consistent - 一貫した,安定した,矛盾のない
+objective - 目的,目標,客観的な
+crew - 乗組員,クルー,スタッフ
+genre - ジャンル,種類
+slide - 滑る,滑らせる,スライドする
+enhance - 高める,向上させる
+contribute - 貢献する,寄付する,提供する
+tank - タンク,戦車
+estimate - 見積もる,見積もり,推定する
+cancel - キャンセルする,取り消す
+delay - 遅らせる,遅延,遅れ
+initiative - 自主性,イニシアチブ,率先力
+examination - 試験,検査,診察
+modify - 修正する,変更する
+truly - 本当に,心から
+universe - 宇宙,宇宙全体
+perspective - 視点,観点
+consideration - 考慮,配慮
+broad - 幅広い,広い,広範な
+labour - 労働,仕事,労働力,労働者
+saving - 貯金,貯蓄,節約
+vary - 変わる,異なる,変動する
+contest - コンテスト,競争,争う
+sum - 合計,総額,足し算する
+significantly - 著しく,大幅に,かなり
+temporary - 一時的な,仮の,臨時の
+contribution - 貢献,寄付,寄与,提供
+measurement - 測定,計測,寸法,測定値
+solar - 太陽の,太陽光の,ソーラー
+catch - 捕る,キャッチ,捕球
+transition - 移行,変化,過渡期
+split - 分ける,分裂,分割,分岐
+heaven - 天国,極楽,天
+pregnant - 妊娠した,妊婦,妊娠している
+spiritual - 精神的,霊的
+hunting - 狩猟,狩り
+shift - 移す,移動させる,変える
+flexible - 柔軟な,融通が利く
+numerous - 多数の,多くの,非常に多い
+relatively - 比較的,相対的に
+crisis - 危機,クライシス
+massive - 大規模な,巨大な,膨大な
+revolution - 革命,革命運動
+landscape - 風景,景観,地形
+rapid - 速い,急速な,迅速な
+sensitive - 敏感な,傷つきやすい
+calculate - 計算する,算出する,見積もる
+broadcast - 放送する,放送,中継
+anniversary - 記念日,周年
+resident - 住民,居住者
+plot - 計画する,たくらむ,構想する
+regard - みなす,尊重する,配慮
+strike - 打つ,ストライキする,打撃
+narrow - 狭くする,絞る,限定する
+threat - 脅威,脅し
+willing - 進んで,意欲的な,快く
+operate - 操作する,作動する,運営する
+stable - 安定した,落ち着いた
+severe - 深刻な,厳しい,激しい
+generate - 生み出す,発生させる,作る
+capture - 捕らえる,記録する,逮捕する
+desire - 願望,欲求,望む
+rubber - ゴム,ラバー
+inner - 内側の,内部の,内なる
+tone - 口調,調子,音色
+alarm - 不安にさせる,驚かせる,警告する
+angle - 角度,角,観点
+worst - 最悪,最も悪いもの
+convert - 変換する,転用する,改装する
+principle - 原則,原理,主義
+gang - ギャング,一団
+fellow - 仲間の,同僚,同じ立場の
+blind - 目の見えない,盲目の
+capable - 有能な,能力がある
+victory - 勝利,勝ち
+joy - 喜び,歓喜
+parliament - 議会,国会
+citizen - 市民,国民
+absolute - 絶対の,完全な
+concentration - 集中,集中力
+evaluate - 評価する,判断する
+tropical - 熱帯の,トロピカルな
+bet - 賭ける,賭け
+existence - 存在,実在
+apparently - どうやら,明らかに
+surrounding - 周辺の,周囲の
+popularity - 人気,人気度
+desert - 見捨てる,放棄する
+worse - より悪い,さらに悪い
+fundamental - 基本的な,根本的な
+somewhat - いくぶん,やや
+emphasis - 強調,重視
+aspect - 側面,面,見方
+crash - 衝突,墜落,クラッシュ
+shadow - 影
+infection - 感染,感染症
+expense - 費用,出費,経費
+extend - 延ばす,延長する,伸ばす
+entirely - 完全に,まったく
+rescue - 救助,救出,救う
+closely - 注意深く,密接に,詳しく
+shooting - 発砲,撮影,銃撃
+elsewhere - 他の場所で,ほかで,別の場所で
+conservative - 保守的,保守派
+shock - ショック,衝撃,驚き
+demonstrate - 示す,実演する,証明する
+rush - 急ぐ,殺到,高揚感
+whereas - 一方で,〜だが
+acceptable - 許容できる,受け入れられる
+satisfied - 満足している,満たされている
+sentence - 刑を宣告する,判決を下す
+wealth - 富,財産
+venue - 会場,開催地
+vital - 非常に重要な,不可欠な
+obligation - 義務,責務
+insight - 洞察,見識
+outcome - 結果,成り行き
+armed - 武装した,武器を持った
+partly - 部分的に,一部
+hunt - 狩り,捜索
+moral - 道徳的な,倫理的な,教訓
+burn - やけど,火傷
+tough - 丈夫な,大変な,難しい
+incident - 事件,出来事,事故
+decrease - 減る,減少する,下がる
+minority - 少数,少数派,マイノリティ
+defence - 防御,守備,防衛
+wise - 賢明な,賢い
+vitamin - ビタミン,栄養素
+widely - 広く,幅広く,広範囲に
+emotional - 感情的な,情緒的な,感動的な
+fault - 過失,責任,欠点
+silk - 絹,シルク
+hurt - 痛み,傷,心の痛み
+slip - 滑る,すべる,忍ばせる
+witness - 目撃者,証人,目撃する
+assess - 評価する,査定する,見積もる
+loose - 緩い,ゆるい,はずれた
+increasingly - ますます,次第に
+routine - 日常の,通常の,決まりきった
+basically - 基本的に,要するに
+pace - ペース,歩調,速さ,歩き回る
+wage - 賃金,給料,時給
+observation - 観察,観測,所見
+opposition - 反対,抵抗,敵対
+recall - 思い出す,回想する
+rapidly - 急速に,速やかに,素早く
+vast - 広大な,莫大な,広い
+outline - 概要,輪郭,概説,要約する
+wrap - 包む,巻く,包み込む
+licence - 免許,許可証,ライセンス
+discipline - 規律,訓練,しつけ
+commonly - 一般に,普通に,一般的に
+inform - 知らせる, 通知する, 報告する
+cry - 泣く, 叫ぶ, 泣き声
+largely - 主に, 大部分は, ほとんど
+stretch - 伸ばす, 広げる, 伸びる, 期間
+furthermore - さらに, その上, しかも
+decline - 断る, 減る, 低下する
+adopt - 採用する, 養子にする, 採る
+outer - 外側の, 外の, 外部の
+crop - 作物, 収穫物
+reputation - 評判, 名声
+curve - 曲線, 曲がる, カーブ
+passage - 一節, 通路
+logical - 論理的な, 筋の通った
+criticism - 批判, 批評
+initially - 最初は, 当初, はじめに
+pointed - とがった,尖った
+mistake - 間違える,誤解する
+mineral - 鉱物,ミネラル
+fortune - 運,財産
+exploration - 探検,調査
+tune - 曲,メロディ
+slave - 奴隷
+ethical - 倫理的な,道徳的な
+struggle - 苦労する,闘い
+ultimately - 最終的に,結局
+artificial - 人工の,人工的な
+constantly - 絶えず,常に
+resolve - 解決する,決意する
+bunch - 束,一団
+lung - 肺
+tale - 物語,話,昔話
+opposed - 反対,反対している
+cure - 治す,治療する,治療,治療法
+harm - 害,損害,傷つける
+engage - 従事する,参加する,関わる
+suspect - 疑う,容疑者
+crucial - 非常に重要,重大,決定的
+pitch - 音の高さ,ピッチ
+offensive - 侮辱的,不快,攻撃的
+dozen - ダース,12個
+occasionally - 時々,たまに
+apparent - 明らか,一見してわかる,明白
+recover - 回復する,持ち直す
+fold - 折り目,折りたたみ
+approve - 承認する,認める,賛成する
+desperate - 必死の、絶望的な
+participant - 参加者、出席者
+drag - 引きずる、引く
+rely - 頼る、あてにする
+silence - 静けさ、沈黙
+organ - 臓器、器官
+satisfy - 満足させる、満たす
+shelter - 避難所、避難させる、保護する、かくまう
+preserve - 保存する、保護する、維持する
+praise - 称賛、ほめる
+realistic - 現実的な、実際的な
+float - 浮く、漂う
+acquire - 得る、習得する、取得する
+retain - 保持する、保つ、記憶する
+tunnel - トンネル、地下道
+distribute - 配る,分配する,配布する
+dramatic - 劇的な,大げさな,ドラマチック
+nevertheless - それにもかかわらず,それでも
+flame - 炎,火炎
+elderly - 高齢の,年配の
+extraordinary - 並外れた,特別な,驚くべき
+illustration - イラスト,挿絵,例
+construct - 建設する,組み立てる,作る
+detect - 検出する,発見する,見つける
+complicated - 複雑な,込み入った
+collapse - 崩壊する,倒れる,崩れる
+barrier - 障害,障壁,バリア
+arise - 生じる,発生する,起こる
+reveal - 明らかにする,暴露する,示す
+strict - 厳しい,厳格な,きびしい
+enquiry - 問い合わせ,質問
+intense - 強い,激しい,強烈な
+steady - 安定した,一定の,着実な
+blame - 非難,責任,責める
+decent - まずまずの,きちんとした,妥当な
+anger - 怒り,憤り
+rid - 取り除く,除く,なくす
+alter - 変更する,変える,修正する
+reward - 報酬,褒美,報いる
+artistic - 芸術的な,創造的な,美的な
+slight - わずかな,少しの,軽い
+deeply - 深く,非常に,心から
+pursue - 追求する,追う,続ける
+grab - つかむ,取る,さっと取る
+observe - 観察する,よく見る,注意する
+bacteria - 細菌,バクテリア
+transform - 変える,一変させる,変換する
+bullet - 弾,弾丸,銃弾
+encounter - 出会う,遭遇する,出会い,遭遇
+notion - 考え,観念,概念,考え方
+defend - 守る,弁護する,防御する
+aggressive - 攻撃的な,積極的な,好戦的な
+dig - 掘る,掘り起こす
+deny - 否定する,拒否する
+folding - 折りたたみの,折り畳める
+prospect - 見込み,可能性,展望
+cite - 引用する,挙げる,例示する
+imagination - 想像力,創造力
+shade - 日陰,陰,濃淡
+rhythm - リズム,拍子
+unexpected - 思いがけない,予期しない
+characteristic - 特徴,特性
+defeat - 打ち負かす,敗北
+shame - 恥,恥ずかしさ
+wherever - どこでも,どこへ行っても
+surround - 囲む,取り囲む
+divide - 隔たり,分割
+deserve - 値する,ふさわしい
+nerve - 度胸,神経
+acknowledge - 認める,確認する
+impressed - 感心した,感銘を受けた
+slope - 坂,斜面
+lean - 傾く,寄りかかる
+excuse - 言い訳,許す
+courage - 勇気,度胸
+settle - 落ち着かせる,決める,安定させる
+propose - 提案する,提議する
+criterion - 基準,標準
+phenomenon - 現象
+conscious - 意識している,意識がある
+remark - 発言,意見,注釈
+convinced - 確信している,納得している
+gradually - 徐々に,だんだん
+afterwards - その後,あとで
+opponent - 対戦相手,敵,相手
+wound - 傷,傷口,傷つける
+elect - 選ぶ,選出する
+sticky - べたべたする,粘着性がある
+delight - 喜ばせる,喜び
+declare - 宣言する,述べる
+affair - 出来事,事件,恋愛関係,行事
+heel - かかと,ヒール
+justify - 正当化する,弁解する,理由を示す
+possess - 所有する,所蔵する,持っている
+hollow - 中空の,空洞の
+harmful - 有害な,害になる
+mysterious - 神秘的な,謎めいた,不思議な
+pose - 提示する,引き起こす,ポーズをとらせる
+nightmare - 悪夢,ひどい経験
+impose - 課す,押し付ける
+favour - 支持する,好む
+urge - 強く勧める,促す
+creature - 生き物,生物,クリーチャー
+sympathy - 同情,思いやり,共感
+resist - 抵抗する,耐える,反抗する
+bent - 曲がった,湾曲した
+interpret - 解釈する,説明する
+bitter - 苦い,恨んでいる
+honour - 名誉,光栄,尊敬する,守る
+illustrate - 説明する,例を示す,図解する
+shallow - 浅い,表面的な
+pile - 山積み,積み上げる,積む
+humour - ユーモア,おかしさ
+offence - 犯罪,侮辱,違反
+decoration - 飾り,装飾
+adapt - 適応する,順応する,改変する
+neat - きちんとした,整頓された,いい
+imply - 暗示する,ほのめかす,示唆する
+critic - 批評家,評論家
+enthusiasm - 熱意,意欲,情熱
+confusing - 分かりにくい,紛らわしい,混乱させる
+weakness - 弱点,苦手な点,弱さ
+scream - 悲鳴を上げる,叫ぶ,悲鳴
+emerge - 現れる,浮上する,明らかになる
+pupil - 生徒,児童,瞳孔
+expectation - 期待,予想,要求される基準
+interrupt - 中断する,遮る,口を挟む
+shocked - ショックを受けた,驚いた,衝撃を受けた
+delighted - とてもうれしい,大喜びの,喜んだ
+judgement - 判断,判定,評価
+regret - 後悔する,残念に思う,後悔
+oppose - 反対する,対抗する
+lively - 元気な,生き生きした,活発な
+sweep - 掃く,掃除する,一掃する
+expose - 暴露する,さらす,明らかにする
+inspire - 鼓舞する,刺激する,感化する
+stiff - 硬い,こわばった
+accompany - 付き添う,同行する,添える,伴う
+hesitate - ためらう,ちゅうちょする
+rub - こする,摩る,こすり合わせる
+emphasize - 強調する,重視する
+steep - 急な,険しい,急勾配の
+forgive - 許す,容赦する
+depressed - 落ち込んだ,憂鬱な
+wealthy - 裕福な,富裕な,金持ちの
+govern - 統治する,管理する,支配する,規定する
+feather - 羽,羽毛
+owe - 借りがある,負っている,返すべき
+melt - 溶ける,とかす
+curved - 曲がった,曲線の
+swear - 誓う,ののしる,罵る,悪口を言う
+threaten - 脅す,脅かす
+enthusiastic - 熱心な,熱狂的な,意欲的な
+anxious - 不安な,心配な
+insist - 主張する,強く言う,要求する
+deliberately - 故意に,わざと,意図的に
+obey - 従う,守る
+multiply - 掛ける,増やす,増える
+humorous - ユーモアのある,面白い,ユーモラスな
+dominate - 支配する,優勢である,圧倒する
+abandon - 放棄する,見捨てる,置き去りにする
+psychologist - 心理学者,カウンセラー
+beg - 懇願する,乞う,頼む
+sincere - 誠実な,心からの
+dismiss - 解雇する,解散する,棄却する,退ける
+deliberate - 意図的な,慎重な,故意の
+impress - 感動させる,印象づける,感銘を与える
+circumstance - 状況,事情,環境
+whisper - ささやく,小声で話す,囁き
+unconscious - 気を失って,無意識の
+ashamed - 恥ずかしい,恥じている,申し訳ない
+stare - じっと見る,凝視する,見つめる
+upwards - 上向きに,上へ,上方へ
+depressing - 気分を暗くする,憂鬱にさせる
+offend - 怒らせる,傷つける,不快にする
+criticize - 批判する,非難する,批評する
+accuse - 非難する,告発する,責める
+dishonest - 不正直な,不誠実な
+impatient - せっかちな,我慢できない
+downwards - 下向きに,下へ,下方へ
+bear - 耐える,我慢する,受け入れる
+close - 終わり,終了,終結
+long-term - 長期的な,長期にわたる
+pension - 年金
+plus - プラス,さらに,同伴者
+tear - 裂く, 引き裂く, 破れ, 裂け目
+tear - 涙
+wind - 巻き付ける,曲がりくねる,絡みつく
+can - 缶,できる
+one - 一つ,一,一人
+do - する,行う
+like - 好き,〜のように,好み
+last - 最後の,最後に,続く,最後
+long - 長い,長く
+live - 生放送,生で,住む,生きる
+second - 第二,二番目,秒
+light - 軽い,明かり,点ける
+close - 近い,閉める
+bank - 銀行
+kind - 親切な,種類
+match - 試合,合う
+minute - 小さい,分
+lie - うそをつく,嘘
+o'clock - 〜時
+info - 情報
+terms - 条件,用語
+forum - フォーラム,討論の場
+index - 索引,インデックス
+rating - 評価,格付け
+password - パスワード,暗証番号
+audio - 音声,オーディオ
+making - 作ること,制作,作成
+id - イド,本能的欲求
+format - 形式,フォーマット,体裁
+electronics - 電子工学,電子機器,エレクトロニクス
+database - データベース
+federal - 連邦の,国の
+mortgage - 住宅ローン,モーゲージ
+corporation - 企業,法人,会社
+teens - 十代,ティーン
+bid - 入札,入札する,入札額
+logo - ロゴ,マーク,紋章
+registration - 登録,申し込み
+mode - モード,状態,方式
+super - とても良い,すごい,スーパー
+foundation - 基礎,土台
+prior - 以前の,先の,事前の
+navigation - ナビゲーション,航行,道案内
+kit - キット,セット,用具一式
+retail - 小売,小売業,小売販売
+input - 入力,投入,意見
+valid - 有効な,妥当な,正当な
+testing - 検査,テスト,試験
+abstract - 抽象的な,抽象の
+output - 出力,成果,生産量
+resolution - 決意,解決策
+assistance - 援助,補助,手助け
+graphics - グラフィック,画像,図
+protein - たんぱく質,プロテイン
+transportation - 交通機関,輸送,移動手段
+membership - 会員資格,会員,会員権,メンバーシップ
+moving - 感動的,心を動かす,胸を打つ
+programming - プログラミング,コーディング,プログラム作成
+evaluation - 評価,査定,見積もり
+monthly - 月ごとの,毎月の,月額の,月刊の
+basket - かご,バスケット,籠,バスケット（容器）
+weekly - 週ごとの,毎週の,週刊の,週例の
+installation - 設置,インストール,取り付け,設置作業
+auction - 競売,オークション,入札販売
+random - ランダム,無作為な,偶然の,任意の
+certificate - 証明書,認定証,修了証,サーティフィケート
+motion - 動き,運動,提案,モーション
+trading - 取引,売買,トレーディング,商取引
+coverage - 補償範囲,報道の範囲,カバレッジ,適用範囲
+naked - 裸の,露出した,丸裸の,むき出しの
+publishing - 出版、出版業
+palm - 手のひら
+manufacturing - 製造、製造業
+fantasy - ファンタジー、空想
+bug - 虫、バグ
+rose - バラ
+joint - 共同の、関節
+reporting - 報道、報告
+nursing - 看護、看護学
+recovery - 回復、復旧
+comprehensive - 包括的な、総合的な
+universal - 普遍的な、世界共通の
+counter - カウンター、反論する
+automatically - 自動的に
+workshop - ワークショップ、研修会
+extension - 延長,増設,付属部分
+golden - 金色の,黄金の,貴重な
+lighting - 照明,ライティング
+gene - 遺伝子
+icon - アイコン,象徴
+delete - 削除する,消す
+aids - 助け,支援,補助
+graphic - 図示した,生々しい,グラフィック
+tag - タグ,札,付ける
+framework - 枠組み,フレームワーク,基盤
+disk - ディスク,磁気ディスク
+revenue - 収入,収益,歳入
+gaming - ゲーミング,ゲームをすること,ゲームプレイ
+clip - クリップ,留め具
+partnership - パートナーシップ,提携,共同事業
+editorial - 社説,編集の,意見の
+economics - 経済学,経済
+acid - 酸,酸性の
+failed - 失敗した,成功しなかった
+ultimate - 究極の,最終的な,最終
+forecast - 予報,予測,見通し
+accuracy - 正確さ,精度
+dynamic - ダイナミック,活発な,力学
+gender - 性別,ジェンダー
+agriculture - 農業,農耕
+infrastructure - インフラ,社会基盤,基盤設備
+nutrition - 栄養,栄養学
+instant - 即時の,瞬間の
+automatic - 自動の,オートマチック
+healthcare - 医療,ヘルスケア
+participation - 参加,参画
+convention - 大会,会議,コンベンション
+principal - 主要な, 校長
+cruise - クルーズ, 巡航する
+dealer - 販売業者,ディーラー,商人
+nearby - 近くの,近くにある,近所の
+exposure - 露出,さらされること
+signature - 署名,サイン
+circuit - 回路,周回ルート
+hip - 股関節,腰
+promotion - 昇進,プロモーション,販促
+dot - 点,ドット
+hidden - 隠れた,隠された
+revision - 修正,改訂
+conservation - 保護,保存,環境保護
+evolution - 進化,発展
+operator - オペレーター,操作員,事業者
+usage - 使用,利用,使い方
+ink - インク,墨
+lane - 車線,小路
+sporting - スポーツマンらしい,フェア
+organic - 有機（の）,オーガニック,自然な
+equivalent - 同等の,等価の,相当する
+curriculum - カリキュラム,教育課程
+investor - 投資家,出資者
+elementary - 基本的な,初歩的な,初級の
+exit - 出口,退出する,出る
+highway - 高速道路,ハイウェイ
+booking - 予約,予約手続き
+portion - 部分,一人前,取り分
+notebook - ノート,ノートブック
+disabled - 障がいのある,無効になった
+retirement - 退職,引退,リタイア
+visa - ビザ,査証
+lens - レンズ
+democratic - 民主的な,民主主義の
+bound - 縛られた,制限された
+recognition - 認識,承認,表彰
+territory - 領土,領域,縄張り
+disability - 障害,障がい
+extensive - 広範な,大規模な,広い
+affordable - 手ごろな,手ごろな価格の
+outstanding - 優れた,傑出した,目立つ
+tournament - トーナメント,大会,競技会
+terminal - 末期の,ターミナル,終点
+empire - 帝国
+newly - 最近, 新たに, 新しく
+expansion - 拡大, 拡張
+downtown - 中心街, 繁華街
+implement - 実行する, 実施する, 実装する
+sufficient - 十分な, 足りる
+awareness - 意識, 認識, 気づき
+governor - 知事, 統治者
+democracy - 民主主義, 民主制度
+insert - 差し込む, 挿入する, 入れる
+biological - 生物学的, 生物の
+romance - 恋愛, 恋愛小説, ロマンス
+bargain - お買い得, バーゲン, 格安品
+satisfaction - 満足, 満足感, 満足度
+intellectual - 知的な, 知識人
+carbon - 炭素, カーボン
+interaction - 相互作用, 交流, やりとり
+dependent - 頼っている, 依存している
+mechanical - 機械の, 機械的な
+applicant - 応募者, 申請者
+diversity - 多様性, 多様さ
+deposit - 預金, 頭金, 保証金
+seminar - セミナー, 講習会, 研究会
+specify - 明確に示す, 指定する
+concrete - 具体的な, コンクリート, 具体的
+completion - 完了, 完成, 終了
+voting - 投票, 選挙
+consumption - 消費, 消費量
+consultant - コンサルタント, 顧問, 相談役
+ownership - 所有権, 所有
+sustainable - 持続可能な,サステナブル
+innovation - 革新,イノベーション
+parallel - 平行,並行,類似
+bold - 大胆な,勇敢な
+opera - オペラ,歌劇
+asset - 資産,強み
+exception - 例外
+duration - 期間,持続時間,所要時間
+fabric - 布地,織物,構造
+primarily - 主に,主として
+recruitment - 採用,募集
+cute - かわいい,愛らしい
+expertise - 仕組み,機構,メカニズム
+mechanism - 福祉,福利
+welfare - 福祉,生活保護,援助
+peer - 仲間,同年代の人,同等の立場の人
+innovative - 革新的な,独創的な,新しいアイデアのある
+legend - 伝説,偉人,有名人
+monster - 怪物,化け物,モンスター
+formation - 形成,編成,隊形
+rail - レール,線路,手すり
+determination - 決意,やる気,根気
+animation - アニメーション,アニメ,動画
+rob - 奪う,強盗する,襲う
+ongoing - 進行中の,継続している,現在進行中の
+era - 時代,年代,時期
+analyst - 分析者,アナリスト,解析者
+attachment - 添付ファイル,愛着,付着
+comic - コミカル,漫画,コミック
+jet - ジェット機,高速飛行機,ジェット旅客機
+crack - ひび、ひび割れ、割れ目、割る
+craft - 工芸、手工芸、技術
+terrorism - テロ、テロ行為
+ethnic - 民族の、エスニック、民族的
+vertical - 垂直、縦、直立
+interpretation - 解釈、説明、解説
+deck - 甲板、デッキ、屋外床
+temple - 寺院、神殿、こめかみ
+genetic - 遺伝の、遺伝子の、遺伝的
+immigration - 移民、移住、入国
+inquiry - 問い合わせ、照会、質問
+exhibit - 展示、展示品、展示する
+visible - 目に見える、可視の、見える
+receiver - 受け手、受信機、受取人
+progressive - 進歩的な、改革的、プログレッシブ
+championship - 選手権,選手権大会,チャンピオンシップ
+depression - うつ病,うつ,不況
+tissue - ティッシュ,ティッシュペーパー
+fraud - 詐欺,不正行為
+workplace - 職場,勤務先
+clinic - 診療所,クリニック
+packet - 小包,小袋,パッケージ
+placement - 配置,配属,置き場所
+subsequent - その後の,続く,次の
+mayor - 市長,町長
+adequate - 十分な,適切な
+hence - したがって,それゆえに,だから
+occupation - 職業,仕事
+radiation - 放射線,放射
+overseas - 海外,外国
+globe - 地球,地球儀
+medication - 薬,投薬
+pride - 誇り,自尊心
+independence - 独立,自立
+survival - 生存,生き残り
+screening - 検査,スクリーニング
+lifetime - 一生,生涯,寿命
+puzzle - パズル,なぞ
+penalty - 罰,罰金,ペナルティ
+casual - カジュアル,気楽な
+divorce - 離婚,離婚する
+boost - 後押し,増加,促進
+scholarship - 奨学金
+pension - 年金
+diverse - 多様な,多彩な
+genuine - 本物,誠実な,偽りのない
+overnight - 一晩,夜の間に,翌日までに
+exceed - 超える,上回る
+probability - 確率,見込み,可能性
+literary - 文学の,文芸的,文筆の
+pill - 錠剤,丸薬,ピル
+theft - 窃盗,盗み,盗難
+seeker - 探求者,求職者,探し求める人
+wisdom - 知恵,賢明さ,英知
+deadline - 締め切り,期日,デッドライン
+shore - 岸,海岸,湖畔
+destruction - 破壊,壊滅,破損
+disorder - 障害,乱れ,病気
+conventional - 従来の,伝統的な,通常の
+habitat - 生息地,生育地,住みか
+punk - パンク,パンク・ロック,パンク系
+besides - その上,それに,〜以外に
+collector - 収集家,コレクター,収集者
+convenience - 便利さ,便宜,便利なもの
+terror - 恐怖,恐れ
+clerk - 店員,事務員,受付
+orchestra - オーケストラ,管弦楽団
+moreover - さらに,その上,加えて
+lottery - 宝くじ,ロッテリー
+aside - 脇へ,横に,別に
+trace - 跡,形跡,痕跡,たどる
+voluntary - 自発的な,任意の,ボランティアの
+consult - 相談する,参照する,調べる
+greatly - 非常に,大いに,すごく
+arrow - 矢,矢印
+weird - 変な, 奇妙, 不思議
+oxygen - 酸素
+stroke - 一打, 一撫で, 脳卒中
+headquarters - 本社, 本部
+hook - フック, かぎ
+proceed - 進む, 続ける, 続行する
+timing - タイミング, 時期
+donation - 寄付, 寄贈
+workforce - 労働力, 従業員
+founder - 創設者, 創業者
+steam - 蒸気
+restore - 修復する, 復元する, 回復する
+variation - 変化, ばらつき, バリエーション
+chase - 追跡, 追いかける, 追う
+fame - 名声, 名誉, 評判
+extract - 抜粋, 抽出, 引用
+eliminate - 除去する, 取り除く, 排除する
+preference - 好み, 優先
+shaped - 形をした, 〜型の, 形状の
+instantly - すぐに, 即座に, 直ちに
+artwork - 芸術作品, 美術作品, アート作品
+terrorist - テロリスト, 過激派
+suffering - 苦しみ, 痛み, 苦難
+neutral - 中立, 中立の, 中性的
+rat - ネズミ, ラット
+spectacular - 壮観な, 見事な, 目を見張る
+jury - 陪審団, 陪審員団
+potentially - 潜在的に, 可能性があって
+considerable - かなりの, 相当な, 多大な
+alien - 異質な, 外国の, 宇宙人
+thesis - 論文, 学位論文, 卒業論文
+frequent - 頻繁な, 頻繁に, しばしば
+distinct - はっきり違う, 明確に違う, 独特の
+hopefully - うまくいけば, 願わくば, 希望的に
+differ - 異なる, 違う
+candle - ろうそく, キャンドル, ローソク
+formerly - 以前は, かつて, 前は
+comparative - 比較の, 比較的, 比較研究
+strictly - 厳密に, 厳しく, 厳守
+psychological - 心理的, 心理学的, 精神的
+elegant - 上品な, 優雅な, エレガント
+margin - 余白, マージン, 差額
+fake - 偽の, 偽物の, フェイク
+commander - 指揮官, 司令官, 指揮者
+interval - 間隔, 休憩, インターバル
+spare - 余分な, 予備の, 割く, 救う
+proportion - 比率, 割合
+significance - 重要性, 意義, 意味
+scenario - シナリオ, 想定
+exotic - 異国の, 珍しい, エキゾチック
+mate - 仲間, 友達, つがいになる, 交尾する
+grocery - 食料品店, 食料品
+emission - 排出, 放出, 排気
+balanced - バランスの取れた, 均衡のとれた, 公平な
+exclude - 除外する, 含めない, 排除する
+anxiety - 不安, 心配, 緊張
+prompt - 促す, 刺激する
+precious - 貴重な, 大切な, 宝物の
+annually - 毎年, 年1回, 年間
+essentially - 本質的に, 基本的に, 要するに
+isolated - 孤立した,隔離された,孤立している
+compound - 化合物,複合体,合成物
+technological - 技術的な,テクノロジーの,技術の
+demonstration - デモ,抗議集会,示威行動
+addiction - 依存症,中毒,常習
+identical - 同一の,全く同じ,同じ
+observer - 観察者,観測者,オブザーバー
+somehow - どういうわけか,なんとかして,どうにかして
+adjust - 調整する,合わせる,調節する
+sophisticated - 洗練された,高度な,複雑な
+darkness - 暗闇,暗さ,闇
+manufacture - 製造する,生産する,作る
+challenging - 挑戦的な,やりがいがある,難しい
+landing - 着陸,着地,踊り場
+composer - 作曲家,作曲者
+bias - 偏見,先入観,偏り
+dairy - 乳製品,乳の,酪農の
+tap - 蛇口,軽くたたく,軽く触れる
+additionally - その上,さらに,加えて
+martial - 軍事の,武術の,戦いの
+wheat - 小麦
+unity - 団結,結束,統一
+parade - パレード,行進
+trigger - 引き金,きっかけ,引き起こす
+fever - 熱,発熱
+inflation - インフレ,物価上昇
+reasonably - かなり,合理的に,まずまず
+treasure - 宝物,財宝,大切な物
+limitation - 制限,限界
+curious - 好奇心旺盛な,興味がある
+stunning - 驚くほど美しい, 目を見張る
+ton - トン
+immune - 免疫がある, 影響を受けない
+incorrect - 不正確な, 間違っている
+perception - 知覚, 認識, 見方
+canal - 運河, 水路
+dive - 飛び込む, 飛び込み, 潜る
+assumption - 想定, 仮定, 思い込み
+incentive - インセンティブ, 動機付け, 刺激
+assure - 保証する, 安心させる, 確約する
+brick - レンガ, 煉瓦
+shortly - すぐに, 間もなく
+cabin - 小屋, キャビン, 山小屋
+journalism - ジャーナリズム, 報道
+interact - 交流する, 相互作用する, やり取りする
+gorgeous - 豪華な,華やかな,美しい
+tribe - 部族,一族
+skilled - 熟練した,技能のある,有能な
+confusion - 混乱,困惑
+medal - メダル,勲章
+harbour - 港,湾
+bat - コウモリ,バット
+precise - 正確な,精密な
+cave - 洞窟,洞穴
+creativity - 創造性,クリエイティビティ
+overcome - 克服する,乗り越える
+inspector - 検査官,検査員
+trap - 罠,わな
+fool - 愚か者,ばか,まぬけ
+racial - 人種の,人種的な
+integrate - 統合する,一体化する,組み入れる
+jail - 刑務所,留置所,監獄
+scratch - 引っかき傷,引っ掻く,キズ
+rocket - ロケット,打ち上げロケット
+nasty - 不快な,ひどい,意地悪な
+invasion - 侵略,侵入,進攻
+strengthen - 強化する,強める,強くする
+motivation - 動機,やる気,モチベーション
+consistently - 一貫して,継続的に,常に
+subsequently - その後,後で,続いて
+thumb - 親指
+restriction - 制限,規制,制約
+incorporate - 組み込む,取り入れる,含める
+dominant - 支配的な,優勢な,優位な
+sponsorship - 後援,スポンサー支援,スポンサーシップ
+fraction - 一部分,分数,ごく一部
+uncertainty - 不確実性,不確かさ,不安
+marker - マーカー,蛍光ペン,油性ペン
+beneficial - 有益な,ためになる,良い
+fabulous - 素晴らしい,とても良い,すごい
+literally - 文字通り,本当に
+spice - 香辛料,スパイス
+tension - 緊張,緊張感,張りつめた雰囲気
+envelope - 封筒
+remarkable - 注目すべき,驚くべき,素晴らしい
+assign - 割り当てる,課す,任命する
+accommodate - 収容する,対応する,順応させる
+lyric - 歌詞,リリック
+dump - 捨てる,投げ捨てる,放置する
+warming - 温暖化,暖めること,暖気運転
+entrepreneur - 起業家,実業家
+excessive - 過度な,過剰な
+consequently - したがって,その結果
+freely - 自由に,制限なく
+briefly - 短く,手短に
+genius - 天才,天才的な人
+barely - かろうじて,ほとんど〜ない
+balloon - 風船,ゴム風船
+urgent - 緊急の,至急の
+indication - 兆候,しるし,表示
+roughly - おおよそ,だいたい
+accurately - 正確に,的確に
+thoroughly - 徹底的に,完全に
+questionnaire - アンケート,質問票
+dare - あえて〜する,勇気を出して〜する
+conspiracy - 陰謀,共謀
+evident - 明らか,明白
+tackle - 取り組む,対処する,タックル
+panic - パニック,恐慌
+basement - 地下室,ベースメント
+efficiently - 効率的に,能率よく
+textbook - 教科書,テキスト
+entertaining - 面白い,楽しい
+hypothesis - 仮説,推測
+precisely - 正確に,ちょうど
+widespread - 広範囲に及ぶ,広く行き渡っている,広い
+homeless - ホームレス,家のない
+publicity - 宣伝,注目,広報
+marathon - マラソン,長距離レース
+badge - バッジ,名札
+wrist - 手首
+civilization - 文明
+helmet - ヘルメット
+tsunami - 津波
+scholar - 学者,研究者
+accomplish - 成し遂げる,達成する
+myth - 神話,迷信
+gig - ギグ,演奏仕事
+accent - アクセント,なまり
+fare - 運賃,料金
+herb - ハーブ,薬草
+cliff - 崖,絶壁
+ballet - バレエ
+distant - 遠い,よそよそしい
+worm - ミミズ
+deadly - 致命的な, 死を招く, 命取りの
+necessity - 必需品, 必要性, 必要なもの
+obesity - 肥満, 過体重
+survivor - 生存者, 生き残った人
+undertake - 引き受ける, 着手する, 取り組む
+tear - 涙, （を）破る, 引き裂く
+tragedy - 悲劇, 惨事
+lately - 最近, このところ
+likewise - 同様に, 同じように, こちらこそ
+charming - 魅力的な, 愛らしい, 魅惑的な
+restrict - 制限する, 限る, 制約する
+beside - 〜のそばに, 〜の隣に, 〜の傍らに
+ladder - はしご
+dramatically - 劇的に, 大幅に, はっきりと
+negotiation - 交渉, 話し合い, ネゴシエーション
+controversial - 議論を呼ぶ, 物議を醸す
+blanket - 毛布, ブランケット
+pursuit - 追求, 追跡
+greenhouse - 温室, グリーンハウス
+colony - 植民地, コロニー
+temporarily - 一時的に, 仮に
+transmit - 送る, 伝える, 送信する
+hunger - 空腹, 飢え
+surgeon - 外科医
+magnificent - 壮大な, 素晴らしい, 華麗な
+norm - 基準, 規範, 普通
+fossil - 化石
+therapist - セラピスト, 心理療法士
+promising - 有望な, 見込みのある
+thorough - 徹底的な, 完全な
+cope - 対処する,乗り切る,うまくやる
+controversy - 論争,論議,物議
+choir - 合唱団,聖歌隊
+spokesman - 報道官,スポークスマン,代表者
+sufficiently - 十分に,充分に
+racism - 人種差別,レイシズム
+modest - 控えめな,謙虚な,質素な
+clarify - 明確にする,はっきりさせる,説明する
+activate - 作動させる,起動する,有効にする
+depart - 出発する,離れる
+considerably - かなり,大幅に
+useless - 役に立たない,無駄な
+enjoyable - 楽しい,愉快な,面白い
+negotiate - 交渉する,取り決める,折衝する
+exploit - 搾取する,利用する,悪用する
+permanently - ずっと, 永久に
+distinguish - 区別する, 見分ける
+patience - 忍耐, 我慢, 辛抱
+sometime - いつか, そのうち
+alongside - そばに, 一緒に, 並んで
+probable - ありそうな, 起こりそうな
+appropriately - 適切に, ふさわしく
+withdraw - 引き出す, 撤退する
+pause - 休止, 一時停止, 間
+globalization - グローバリゼーション, 世界化, 国際化
+corridor - 廊下
+rebuild - 再建する, 建て直す
+memorable - 記憶に残る, 忘れられない, 印象的な
+monument - 記念碑, モニュメント
+loyal - 忠実な, 忠誠心のある
+spite - 意地悪,悪意,恨み
+guideline - ガイドライン,指針,方針
+tendency - 傾向,性向,癖
+embrace - 受け入れる,抱きしめる
+purely - 完全に,単に,純粋に
+skull - 頭蓋骨,頭骨
+adequately - 十分に,適切に
+fragment - 断片,破片,かけら
+recruit - 新入社員,採用する,募集する
+ambulance - 救急車
+scandal - スキャンダル,不祥事
+rival - ライバル,競争相手,対抗する
+accountant - 会計士,経理担当者
+offender - 違反者,犯人,加害者
+refugee - 難民,避難民
+mechanic - 整備士, 修理工
+firmly - しっかりと, 固く
+outfit - 服装, 衣装
+altogether - 完全に, 合計で, 全部で
+equip - 装備する, 備え付ける, 備える
+compulsory - 義務的な, 必須の, 強制の
+severely - ひどく, 厳しく
+whoever - 誰でも, 誰であっても
+regulate - 規制する, 調整する, 管理する
+shortage - 不足, 欠乏, 供給不足
+spill - こぼす, こぼれる
+goodness - 善良さ, 善意, おやまあ
+bombing - 爆撃, 爆破攻撃
+inevitable - 避けられない, 必然的な
+swallow - 飲み込む, 嚥下する
+cue - 合図,きっかけ
+drought - 干ばつ,日照り
+heal - 治る,治す,癒す
+passionate - 情熱的な,熱心な
+economist - 経済学者,エコノミスト
+litter - ごみ,ポイ捨てごみ
+viewpoint - 見解,視点,考え方
+cheer - 歓声,応援する,元気づける
+extensively - 広く,詳しく,徹底的に
+ridiculous - 馬鹿げた,ばかばかしい,不合理な
+elbow - ひじ,肘
+specialize - 専門にする,専攻する,特化する
+stimulate - 刺激する,活性化する,促す
+hilarious - とても面白い,爆笑ものの,おかしい
+unfortunate - 不運な,残念な,不幸な
+defender - 擁護者,守備者
+racist - 人種差別主義者,人種差別的
+convey - 伝える,伝達する
+fond - 好き,大好き
+prohibit - 禁止する,禁じる
+suspend - 停学にする,吊るす,一時停止する
+illusion - 幻想,錯覚,幻
+tragic - 悲劇的な,悲惨な
+stance - 立場,姿勢,構え
+derive - 由来する,得る,引き出す
+dull - 退屈な,鈍い,冴えない
+critically - 批判的に,慎重に,厳しく
+fortunate - 受け入れられない,不適切な
+unacceptable - 受け入れられない,容認できない,許されない
+honesty - 正直さ,誠実さ
+suburb - 郊外
+relieve - 和らげる,軽減する
+evolve - 進化する,発展する,変化する
+scare - 怖がらせる,驚かす,恐怖
+historian - 歴史家
+comprise - 成る,含む,構成する
+referee - 審判
+broadly - 大まかに,おおむね,概して
+speculation - 推測,憶測
+shocking - 衝撃的な,ショッキング
+anticipate - 予期する,予想する,見越す
+unite - 団結する,結合する,統合する
+ruin - 台無しにする,破滅,荒廃,破壊する
+openly - 公然と,率直に,隠さずに
+convincing - 説得力のある,納得させる
+optimistic - 楽観的, 前向き
+certainty - 確信, 確実性
+cheek - 頬, お尻の片側
+predictable - 予測できる, 予想通り
+pity - 同情, 憐れみ
+accidentally - 誤って, 偶然に
+steadily - 着実に, 安定して
+undergo - 経験する, 受ける
+troop - 部隊, 一隊
+inevitably - 必然的に, 避けられずに
+nowadays - 最近は, 現代では
+perceive - 知覚する, 認識する
+disappointment - 失望, がっかり
+robbery - 強盗, 強奪
+amusing - 面白い, 愉快な
+risky - 危険な,リスキー,危ない
+desperately - 必死に,切実に,絶望的に
+reinforce - 強化する,補強する,支える
+emotionally - 感情的に,情緒的に,感情面で
+absorb - 吸収する,取り込む,吸い取る
+occupy - 占める,占有する,使用する
+chop - 切る,みじん切りにする,砕く
+compose - 作る,作曲する,構成する
+miner - 鉱夫,採掘者
+spectator - 観客,見物人
+obstacle - 障害,妨げ,障壁
+gesture - 身振り,しぐさ,ジェスチャー
+litre - リットル
+fundamentally - 根本的に,基本的に,本質的に
+metaphor - 比喩,隠喩,メタファー
+furious - 激怒した,怒り狂った
+sympathetic - 同情的な,思いやりのある
+isolate - 隔離する,孤立させる,分離する
+remarkably - 目立って,著しく,驚くほど
+stall - 売店,屋台,停滞
+miserable - 惨めな,悲惨な,不幸な
+trillion - 一兆
+apology - 謝罪,お詫び,詫び
+awkward - 気まずい,不器用な,ぎこちない
+wander - ぶらぶら歩く,さまよう,うろつく
+relieved - 安堵した,ほっとした
+ancestor - 先祖,祖先
+mosque - モスク,イスラム教寺院,礼拝所
+terribly - ひどく,非常に,とても
+implication - 含意,示唆,暗示
+sibling - きょうだい, 兄弟姉妹
+genuinely - 本当に, 心から
+flavour - 風味, 味
+motivate - やる気を起こさせる, 動機づける
+coincidence - 偶然, 偶然の一致
+confess - 告白する, 白状する
+fulfil - 果たす, 満たす
+disagreement - 意見の相違, 意見の不一致
+firefighter - 消防士, 消防隊員
+slogan - スローガン, キャッチフレーズ
+classify - 分類する, 分ける
+leaflet - リーフレット, ビラ
+trait - 特徴, 特性
+spokesperson - 広報担当者, 代弁者
+resign - 辞職する, 辞める
+recession - 景気後退, 不景気, リセッション
+astonishing - 驚くべき, びっくりするような, 目を見張る
+devote - 捧げる, 注ぐ, 充てる
+discourage - 落胆させる, 思いとどまらせる, やる気をそぐ
+colourful - 色彩豊かな, カラフルな, 派手な
+novelist - 小説家, 作家
+inherit - 相続する, 受け継ぐ
+spoil - 台無しにする, だめにする, 甘やかす
+invade - 侵入する, 侵略する, 侵攻する
+ethic - 倫理, 倫理観, 行動規範
+spokeswoman - 女性報道官, 広報担当の女性, スポークスウーマン
+broadcaster - 放送局, 放送者, ブロードキャスター
+disturb - 邪魔する, 乱す, 不安にする
+forbid - 禁止する, 許さない
+reckon - 考える, 思う, 見積もる
+infer - 推測する,推量する
+unfold - 開く,広げる,展開する
+speculate - 推測する,憶測する
+tonne - トン (1000キログラム),メートルトン
+distract - 気を散らす,注意をそらす
+disappoint - 失望させる,がっかりさせる
+precede - 先行する,先に来る,先立つ
+settler - 入植者,開拓者,植民者
+starve - 飢える,餓死する
+firework - 花火
+erupt - 噴火する,爆発する,吹き出す
+inhabitant - 住民,居住者
+protester - 抗議者,デモ参加者
+terrify - 怖がらせる,恐れさせる
+full-time - フルタイム,常勤
+make-up - 化粧, メイク
+part-time - パートタイム, 非常勤, パート
+short-term - 短期の, 一時的な
+so-called - いわゆる
+rock - 岩, 揺れる
+lead - 導く, 先頭, リード
+ring - 指輪, 鳴る音
+rest - 休憩, 休む
+race - 競争, レース, 競走
+wind - 風, 巻く
+bear - 熊, 耐える, 持つ
+mine - 鉱山, 私のもの
+refuse - 断る, 拒否する
+copyright - 著作権
+shipping - 配送, 発送, 送料
+directory - ディレクトリ,名簿,案内書
+listing - 掲載情報,リスト,広告
+thread - 糸,スレッド,話題
+archive - アーカイブ,保存庫,記録保管
+log - ログ,記録,丸太
+auto - 自動車,オート,自動
+newsletter - ニュースレター,通信,会報
+domain - 領域,ドメイン,分野
+license - 許可する,免許を与える,ライセンスする
+hardware - ハードウェア,機器,部品
+kingdom - 王国,キングダム
+storage - 保管,収納,ストレージ
+availability - 利用可能性,空き状況,可用性
+bay - 湾,入り江
+casino - カジノ,賭博場
+mature - 成熟した,大人びた,落ち着いた
+rental - 賃貸,レンタル,貸借料
+browser - ウェブブラウザ,ブラウザ
+interface - インターフェース,接点,界面
+enterprise - 企業,事業,会社,エンタープライズ
+processing - 処理,加工,プロセス
+republic - 共和国,リパブリック
+filter - フィルター,ろ過装置,濾過器
+default - デフォルト,既定,初期設定
+faculty - 教員,学部,教授陣
+maintenance - 保守,メンテナンス,維持管理
+desktop - デスクトップ,デスクトップ画面,机の上
+implementation - 実施,導入,実装
+respective - それぞれの,各々の,各自の
+suite - スイート,一式,組み合わせ
+skip - 抜かす, スキップする, サボる
+gear - 歯車, 装備, ギア
+documentation - 文書, 書類, ドキュメント
+clinical - 臨床の, 臨床的な
+commerce - 商業, 商取引, コマース
+amateur - アマチュア, 素人
+oral - 口頭の, 口述の
+functional - 機能的な, 実用的な
+patch - 当て布, パッチ, 部分
+saint - 聖人, 聖者
+premium - プレミアム, 追加料金, 高級
+attorney - 弁護士, 代理人
+upgrade - アップグレード, 改良, 更新
+administrative - 管理の, 行政の, 事務的な
+integrated - 統合された, 一体化した, 統合的な
+configuration - 設定,構成,配置
+merchant - 商人,取引業者,販売業者
+compliance - 遵守,コンプライアンス
+marine - 海の,海洋の,海生の
+acceptance - 受け入れ,承諾,承認
+abuse - 虐待,乱用,悪用
+interactive - インタラクティブ,双方向,対話式
+offering - 提供,提供物,贈り物
+variable - 可変,変動する,変数
+applicable - 適用できる,該当する,当てはまる
+laser - レーザー,レーザービーム,レーザー装置
+dedicated - 献身的な,熱心な,専念した
+assembly - 集会,組立,組み立て
+personnel - 人員,職員,スタッフ
+anonymous - 匿名の,名前不詳の,作者不明の
+alert - 警戒, 警報, アラート, 注意
+integration - 統合, 一体化, 結合
+vice - 悪習, 悪徳
+ray - 光線, 放射線, ひかり
+eligible - 資格がある, 適格
+handling - 扱い, 対応, 操作性
+residential - 住宅の, 居住用
+protocol - 手順, 規約, プロトコル
+query - 質問, 問い合わせ, クエリ
+replacement - 交換, 代替, 代わり
+strategic - 戦略的, 戦略上の
+spam - 迷惑メール, スパム, 迷惑メッセージ
+ministry - 省, 省庁
+legislation - 法律, 法令, 立法
+administrator - 管理者, 管理職
+dual - 二重の,二つの,二元の
+crystal - 結晶,クリスタル
+academy - アカデミー,学院,学校
+portfolio - ポートフォリオ,作品集,経歴
+exclusive - 排他的な,独占的な,限定の
+toll - 通行料,料金
+prevention - 予防,防止
+utility - 公共料金,有用性,役立つもの
+amendment - 修正,改正,付則
+standing - 立っている,直立している
+bonus - ボーナス,賞与,特典
+subscription - 定期購読,サブスクリプション,契約
+gambling - ギャンブル,賭博
+provision - 供給,準備,支給物資
+removal - 除去,撤去,取り外し
+trademark - 商標,トレードマーク,登録商標
+interior - 内部,室内,内装
+optical - 光学的,視覚の,光の
+conversion - 変換,転換,改装
+serial - 連続した,連載の,シリアル
+broadband - ブロードバンド,高速回線,広帯域
+ratio - 比率,割合
+bass - 低音,ベース,バス（魚）
+prescription - 処方箋,処方
+marketplace - 市場,マーケットプレイス,売買の場
+remains - 残り,遺物,残骸
+generic - 一般的な,ジェネリック,非特有
+peak - ピーク,頂点,最高点
+transit - 輸送,通過,公共交通
+angel - 天使,親切な人
+accordance - 遵守, 合致
+width - 幅, 広さ
+array - 配列, 並び, 列
+compensation - 補償, 報酬, 賠償
+backup - バックアップ, 予備コピー, 保存コピー
+heritage - 遺産, 文化遺産, 伝統
+agricultural - 農業の, 農耕の, 農業的な
+plug - 栓, プラグ, 差し込む, 塞ぐ
+transmission - 伝達, 伝送, 送信, 伝播
+logic - 論理, 論理性, 筋道
+identification - 身分証明, 身元確認, 識別
+guidance - 指導, 指示, 助言
+trail - 小道, 跡, 足跡, 追う
+enforcement - 執行, 施行, 取締り, 強制
+buddy - 友達, 仲間, 相棒
+poll - 世論調査、世論
+notify - 通知する、知らせる
+scope - 範囲、領域
+pregnancy - 妊娠、懐妊
+biography - 伝記、略歴
+upcoming - 近日の、間近の、今度の
+efficiency - 効率、能率
+linear - 直線的、線状の
+reform - 改革、改正、改善
+alliance - 同盟、連合、提携
+suck - 吸う、しゃぶる、ひどい（俗）
+rear - 後部、背後、育てる（rear）
+parameter - パラメータ、変数、制約
+processor - プロセッサ、処理装置、CPU
+supreme - 最高の、至上の、最上位の
+submission - 提出, 提出物
+regulatory - 規制の, 規制に関する
+inspection - 検査, 点検
+transaction - 取引, トランザクション
+outlet - 媒体, はけ口, 販売店
+execution - 実行, 執行, 処刑
+contractor - 請負業者, 契約業者
+patent - 特許, 特許権
+slot - スロット, 溝, 時間枠
+catalogue - カタログ, 目録
+behalf - 代表, 代理
+loop - ループ, 輪, 繰り返し
+resume - 再開する, 続ける
+premier - 一流の, 最高の, 第一の
+consent - 同意, 承諾, 許可
+audit - 監査, 会計監査
+chamber - 会議室, 室, 部屋
+province - 州, 省, 地方
+formula - 公式, 式, 方法
+constitution - 憲法, 規約
+consultation - 相談, 診察
+resistance - 抵抗, 反抗
+memorial - 記念碑, 記念
+forth - 前へ, 以降
+spy - スパイ, 偵察者
+classification - 分類, 区分
+physician - 医師, 医者
+cutting - 切断, 切り抜き, 切り分け
+superior - 優れている, 上位の
+magnetic - 磁石の, 磁気の
+outlook - 見通し,考え方,展望
+echo - 反響,こだま,エコー
+grid - 格子,グリッド,網目
+experimental - 実験的な,試験的な,実験用の
+earnings - 収入,稼ぎ,利益
+banner - 横断幕,バナー,旗
+charter - 憲章,チャーター,規約
+acquisition - 取得,獲得,買収
+reverse - 逆,反対,逆転,裏返し
+pulse - 脈拍,鼓動,パルス
+strip - 細長い帯,剥ぎ取る,はがす
+specification - 仕様書,明細書,規格
+accessible - アクセスしやすい,利用しやすい,行きやすい
+representation - 表現,代表,代理
+pump - ポンプ,くみ上げる,注入する
+legislative - 立法の, 法律制定の
+trailer - トレーラー, 予告編
+residence - 住居, 居住地, 住宅
+density - 密度, 濃度
+statistical - 統計の, 統計的な
+bulk - 大部分, 大量
+sin - 罪, 罪悪
+adoption - 養子縁組, 採用
+grace - 優雅さ, 寛大さ
+collaboration - 協力, 共同作業
+detection - 発見, 検出
+entity - 実体, 法人
+settlement - 和解, 居留地, 入植地
+operational - 稼働している, 運用可能な, 使用可能な
+liberal - 自由主義の, リベラルな, 寛容な
+corresponding - 対応する,一致する
+excess - 過剰,余剰
+mining - 採掘,鉱業
+liberty - 自由,自由権
+commissioner - 長官,委員
+reliability - 信頼性
+respectively - それぞれ,各々
+productivity - 生産性,生産効率
+crown - 王冠,冠
+diagnosis - 診断,診断名
+gross - 不快,総収入
+admission - 入場,告白
+seal - アザラシ,密封する,封をする
+structural - 構造の,構造的な
+municipal - 市の,自治体の,市営の
+simulation - シミュレーション,模擬実験,模擬訓練
+layout - レイアウト,配置,版面
+cabinet - 戸棚,キャビネット,収納棚
+dose - 用量,投与量,一回分
+composition - 構成,組成,作曲,作文
+nationwide - 全国的な,全国規模の
+buffer - 緩衝材,緩衝物,バッファー
+commentary - 解説,コメント,実況解説
+mutual - 相互の,互いの,共同の
+pipeline - パイプライン,導管,流通経路
+attribute - 属性,特性,〜に帰する,〜のせいにする
+coordinator - 調整者,コーディネーター,まとめ役
+summit - 頂上,サミット,首脳会議
+substantial - かなりの,実質的な,大きな
+glance - 一瞥,ちらりと見る,ちらっと見る,一見
+foster - 育てる,促進する,里親になる
+passing - 通過,経過,通り過ぎること
+spectrum - 範囲,スペクトル,幅
+venture - 冒険的事業,冒険する,ベンチャー
+involvement - 関与,参加,関係
+disclosure - 開示,暴露,公表
+establishment - 施設,設立,機関,店舗
+senator - 上院議員,議員
+yield - 生む,産出する,譲る,収穫量,利回り
+radar - レーダー,探知装置
+undergraduate - 学部生,大学生（学士課程）
+combat - 戦闘,戦う,取り組む
+effectiveness - 効果,有効性
+ward - 病棟,区,地区
+beast - 獣,化け物,獰猛な人
+absence - 不在,欠席,欠勤,留守
+cluster - 群れ,集団,集まり,クラスター
+partial - 部分的な,不完全な,一部の
+ranking - 順位,ランキング,格付け
+verify - 確認する,検証する,確かめる
+copper - 銅,コッパー
+warehouse - 倉庫,物流センター,ウェアハウス
+violation - 違反,違反行為,侵害
+stability - 安定,安定性,安定感
+institutional - 組織の,制度的な,機関の
+solo - 単独で,一人で,ソロ
+excellence - 卓越,優秀さ,優秀性
+vacuum - 掃除機,真空
+quest - 探求,追求,捜索
+pioneer - 先駆者,開拓者,先駆ける,開拓する
+coastal - 沿岸の,海岸の,海辺の
+segment - 部分,区分,セグメント
+regardless - ～にかかわらず,関係なく
+latter - 後者,後の
+syndrome - 症候群,シンドローム
+attendance - 出席,出席者数,出席率
+ease - 容易さ,気楽さ,和らげる,緩和する
+arena - アリーナ,競技場,会場
+deputy - 代理,副代表,副官
+governance - ガバナンス,統治,運営
+mill - 製粉所,工場,粉砕機
+chronic - 慢性の,慢性的な,長期の
+tobacco - たばこ,タバコ,たばこ葉
+worship - 崇拝,礼拝,崇拝する,礼拝する
+capability - 能力,力量,可能性
+precision - 精度,正確さ,精密さ
+reproduction - 再生,複製,繁殖,生殖
+sole - 唯一の,単独の,ただ一つの
+franchise - フランチャイズ,権利販売,チェーン店
+rehabilitation - リハビリ,回復訓練,社会復帰
+odds - 可能性,見込み,確率,倍率
+insider - 内部の人,関係者,内情者
+integrity - 誠実さ,高潔さ,正直
+discrimination - 差別,区別,識別
+legacy - 遺産,残されたもの,レガシー
+intermediate - 中級の,中間の,中級者向け
+pad - パッド,敷物,詰め物,ナプキン
+glory - 栄光,名誉,輝かしさ
+versus - 対,対戦,〜対〜
+rod - 棒,竿,ロッド
+preliminary - 予備の,事前の
+suspension - 一時停止,停止
+correction - 訂正,修正
+supplement - 補足,補充,サプリメント
+infant - 乳児,幼児
+fluid - 流体,液体
+machinery - 機械,機械類
+equation - 方程式,等式
+dimension - 寸法,次元,側面
+devil - 悪魔, 悪人
+comply - 従う, 応じる
+funeral - オリエンテーション,説明会,導入
+orientation - 揺れ,ブランコ,揺れる
+swing - ブランコ, 揺れる, 揺らす
+flexibility - 柔軟性, 融通性, 適応力
+boundary - 境界,境目,国境
+elite - エリート,上位層,精英
+spin - 回転,スピン,回す
+jurisdiction - 管轄,管轄権,権限
+declaration - 宣言,声明,表明
+noble - 高潔な,高貴な,気高い
+recipient - 受取人,受領者,受け手
+migration - 移住,移動,渡り
+judicial - 司法の,裁判の,裁判所の
+adjustment - 調整,調節,修正
+collective - 集団の,共同の,集合的な
+coalition - 連合,同盟,連立
+dawn - 夜明け,黎明,明け方
+torture - 拷問,苦痛,苦しめる
+restoration - 復元,回復,修復
+confirmation - 確認, 確証, 承認
+supervisor - 上司, 監督, 指導者
+liver - 肝臓, レバー
+liable - 責任がある, ～しやすい, 法的責任
+petition - 請願書, 嘆願書, 署名請願
+literacy - 読み書き能力, リテラシー
+intervention - 介入, 干渉, 介入措置
+modification - 修正, 変更, 改良
+moderate - 中程度の, 適度な, 控えめな
+assurance - 保証, 確信, 安心
+beam - 梁, 光線, ビーム
+minimal - 最小限の, 最低限の, ごくわずかな
+allocation - 配分, 割り当て, 充当
+disposal - 処分, 廃棄, 取り除き
+mask - マスク, 仮面, 隠れ蓑
+intent - 意図,狙い,目的
+engagement - 約束,予定,関与
+blade - 刃,ブレード,刀身
+merely - 単に,ただ
+cooperative - 協力的な,協力する
+transformation - 変化,変革,変貌
+facilitate - 促進する,容易にする,助ける
+subscriber - 加入者,登録者,購読者
+organizational - 組織の,組織的な,組織上の
+dispute - 紛争,争い,論争
+adverse - 有害な,不利な
+discharge - 退院させる,排出する,解放する
+acute - 急性の,鋭い,深刻な
+methodology - 方法論,手法,やり方
+sue - 訴える,告訴する
+creator - 創作者,クリエイター,作り手
+underlying - 根底にある,基本的な,潜在的な
+suicide - 自殺
+gathering - 集まり,会合,集会
+projection - 予測,見積もり,予想
+mathematical - 数学的な,数理の
+specialized - 専門的な,特殊な,特化した
+courtesy - 礼儀,丁寧さ,親切
+injection - 注射,注入
+protective - 保護的な,防護の,保護用の
+indicator - 指標,しるし,サイン
+canvas - キャンバス,帆布
+threshold - しきい値,閾値,境界
+parish - 教区,教会区
+cemetery - 墓地,墓場
+stem - 茎,幹,抑える,食い止める
+opt - 選ぶ,選択する,決める
+bishop - 司教,ビショップ
+constitutional - 憲法上の,憲法の
+mobility - 移動性,流動性,機動性
+prospective - 見込みのある,将来の,期待される
+coordination - 調整,連携,コーディネーション
+activation - 活性化,起動,有効化
+charm - 魅力,おもむき,お守り
+lawn - 芝生,芝地
+complexity - 複雑さ,複雑性
+presidential - 大統領の,大統領に関する
+legislature - 立法府,議会
+fleet - 艦隊,車両隊,船団
+theoretical - 理論的な,理論上の
+surveillance - 監視, 見張り, 監視活動
+substitute - 代わり, 代用品, 代役
+inclusion - 包含, 受け入れ, 包摂
+civic - 市民の, 市の, 公民の
+authentic - 本物の, 本場の, 真正の
+regime - 政権, 体制, 統治体制
+architectural - 建築の, 建築様式の, 建築学的な
+situated - 位置する, 立地している, ある
+expenditure - 支出, 出費, 経費
+solely - 単独で, のみ, 専ら
+spotlight - スポットライト, 注目, 焦点
+assault - 襲撃, 暴行, 攻撃
+junction - 交差点, 接続点, つなぎ目
+intensive - 集中的な, 集中した, 強化された
+noon - 正午, 昼の12時
+correspondence - 通信, 文通, やり取り
+supervision - 監督, 指導, 管理
+separation - 分離, 別離, 分けること
+testimony - 証言, 供述, 証言書
+mandatory - 必須の, 義務的な, 強制の
+adjacent - 隣接した, 近接した, 隣の
+tuition - 授業料, 学費
+spouse - 配偶者, 夫, 妻
+surgical - 外科の, 手術の, 手術用の
+deployment - 配備, 配置, 展開
+cargo - 貨物, 積み荷, 荷物
+burden - 負担, 重荷, 荷
+blend - 混ぜる, ブレンド, 混合
+bow - 弓, お辞儀, リボン結び
+probe - 捜査, 調査, 探査
+timely - タイムリー,適時の,時宜にかなった
+explicit - 明確な,はっきりした,明示的な
+calculation - 計算,算出,計算結果
+exceptional - 並外れた,例外的な,非常に優れた
+whilst - 一方で,〜している間に,その間に
+sensitivity - 感受性,敏感さ
+preservation - 保存,保護,維持
+interim - 暫定の,一時的な,当面の
+divine - 神の,神聖な,天の
+intensity - 強度,激しさ,強さ
+abortion - 中絶,人工妊娠中絶
+blast - 爆発,爆風,突風,吹き飛ばす
+pole - 棒,ポール,柱
+harvest - 収穫,刈り取り,収穫期
+constitute - 構成する,成す,〜を形成する
+sacred - 神聖な,聖なる
+synthesis - 統合,合成,総合
+pond - 池,小さな池
+dam - ダム,堰（せき）
+warrant - 令状,正当な理由,保証
+rally - 集会,結集する,盛り返す
+strain - 負担,緊張,圧力
+provincial - 地方の,田舎の,偏狭な
+treaty - 条約,協定
+vocal - 声の大きい,発言が多い,率直な
+toxic - 有毒な,有害な,毒性の
+span - 期間,幅,またがる,及ぶ
+vulnerability - 弱点,脆弱性,傷つきやすさ
+accountability - 説明責任,責任
+bench - ベンチ,長椅子,作業台
+accordingly - それに応じて,したがって
+nursery - 保育園,託児所
+ash - 灰
+tender - 柔らかい,優しい,敏感な
+discretion - 慎重さ,思慮分別,裁量
+veteran - ベテラン,退役軍人,経験者
+integral - 不可欠な,欠かせない
+congressional - 議会の,国会の
+sword - 剣
+absent - 欠席の,不在の,いない
+contrary - 反対の,逆の,それとは反対に
+vessel - 船,容器
+equality - 平等,均等
+companion - 仲間,連れ,同伴者
+squad - 小隊,分隊,チーム
+execute - 実行する,遂行する,実施する
+chaos - 混乱,無秩序
+accused - 被告人,告発された人
+indigenous - 先住民,先住の,土着の,固有の
+anchor - 碇（いかり）,支え,アンカー
+corruption - 汚職,腐敗,不正
+transcript - 文字起こし,写し,記録
+bare - 裸の,むき出しの,ありのままの,素足の
+cattle - 牛,家畜,牛群
+radical - 急進的な,根本的な,ラジカルな
+pit - 穴,深い穴,くぼみ
+coordinate - 調整する,コーディネートする,連携させる
+exclusively - 専ら,排他的に,のみ
+compile - 編集する,まとめる,集める,編纂する
+inspiration - 刺激,ひらめき,励み,インスピレーション
+tribal - 部族の, 部族的
+tribute - 賛辞, 敬意のしるし, 捧げ物
+thereby - それによって, その結果
+circulation - 循環, 流通
+cognitive - 認知の, 認知的
+closure - 閉鎖, 終了, 区切り
+raid - 襲撃, 手入れ, 急襲
+timber - 木材, 材木
+ruling - 判決, 決定, 裁定
+withdrawal - 引き出し, 撤退, 撤回
+screw - ねじ, ねじを締める
+intake - 摂取量, 吸入量
+relevance - 関連性, 妥当性
+reflection - 熟考, 反射, 振り返り
+grip - 握力, つかむ, しっかり握る
+naval - 海軍の
+medieval - 中世の
+warrior - 戦士
+consensus - 合意、コンセンサス
+horn - 角、クラクション
+hazard - 危険、リスク
+mainland - 本土、大陸
+snap - パキッと折れる、パチンと閉まる
+substantially - 大幅に、大いに
+bizarre - 奇妙な、非常に変な
+handy - 便利な、手元に
+correlation - 相関、関連
+superb - 素晴らしい、見事な
+transparent - 透明な、率直な
+boom - ドーンという音、急増
+inappropriate - 不適切,場違い
+harmony - 調和,一致
+rip - 引き裂く,破る
+amend - 修正する,改正する,訂正する
+hydrogen - 水素
+comparable - 比較できる,同等の
+advocate - 擁護者,支持する,主張する
+vulnerable - 傷つきやすい,脆弱な,弱い
+breed - 品種,繁殖する,育てる
+mainstream - 主流,一般的
+colonial - 植民地の,植民地時代の
+embassy - 大使館
+proceeds - 収益,売上金
+horizon - 地平線,視野
+tolerance - 寛容,許容
+reminder - リマインダー, 思い出しメモ
+simultaneously - 同時に, 同時発生で
+kidney - 腎臓
+verse - 詩節, 連, ヴァース
+custody - 親権, 養育権
+alignment - アライメント, 整列, 一致
+consciousness - 意識, 自覚
+beneath - 下に, 下方に
+mere - 単なる, ほんの, ただの
+surplus - 余剰, 余り, 過剰
+appreciation - 感謝, 評価
+gravity - 重力
+essence - 本質, 要点
+humanity - 人類, 人間性, 思いやり
+twist - ねじる, ひねり, どんでん返し
+partially - 部分的に,一部
+minimize - 最小化する,最小限にする,減らす
+debut - デビュー,初舞台,初登場
+trio - 三重奏,三人組,トリオ
+proceeding - 手続き,訴訟手続き,進行
+breakdown - 故障,崩壊,内訳
+reconstruction - 再建,復元,復興
+clarity - 明確さ,明瞭さ
+encouraging - 励みになる,勇気づける,励ます
+fate - 運命,宿命
+robust - 頑丈な,堅牢な,強固な
+battlefield - 戦場,戦地
+ecological - 生態学的な,環境の
+donor - 寄付者,提供者,ドナー
+homeland - 母国,故郷,祖国
+eternal - 永遠の,永遠
+rotation - 回転,輪番,順番交代
+productive - 生産的な,実りの多い
+varied - 多様な,変化に富んだ
+isolation - 孤立,隔離
+rational - 合理的な,理性的な
+grave - 重大な,深刻な,墓
+legitimate - 合法的な,正当な
+investigator - 調査員,捜査官,調査者
+footage - 映像,記録映像,フィルム
+worthy - 価値のある,ふさわしい
+duo - デュオ,二人組,ペア
+lobby - ロビー,玄関ホール,陳情する
+punch - パンチ,殴る,一撃
+distinction - 区別,差異,識別
+tenant - 入居者,賃借人
+mercy - 慈悲,哀れみ,寛大さ
+readily - すぐに,進んで
+revolutionary - 革命的,画期的,革新的
+civilian - 民間人,一般市民,非軍人
+fatal - 致命的,致死的,命取りになる
+remedy - 治療法,解決策,対処法
+meaningful - 有意義,意味のある,意義深い
+flesh - 肉,果肉,肉体
+retreat - 退却,静養,避難所
+meditation - 瞑想,メディテーション
+instrumental - 不可欠,重要な,手段となる
+shed - 抜ける,落とす,脱落する
+memo - メモ,覚え書き,社内メモ
+tide - 潮,潮の満ち引き,満潮,干潮
+invisible - 見えない,目に見えない
+sheer - 切り立った,全くの,純粋な
+commodity - 商品,コモディティ
+bind - 縛る,結ぶ,拘束する
+buck - 雄鹿,ドル（口語）
+acre - エーカー
+revenge - 復讐,報復
+patrol - 巡回,パトロール
+consecutive - 連続した,続けて
+parliamentary - 議会の,国会の
+barrel - 樽,バレル
+deficit - 赤字,不足
+renew - 更新する,延長する
+texture - 手触り,食感,質感
+caution - 注意,用心
+namely - すなわち,つまり,具体的には
+rebel - 反逆者,反抗者,反乱者
+systematic - 体系的な,組織的な,計画的な
+magnitude - 大きさ,規模,重要さ
+fundraising - 資金集め,募金活動,ファンドレイジング
+theology - 神学,宗教学
+sake - ため,利益,理由
+merit - 価値,長所,功績
+arbitrary - 恣意的な,任意の,気まぐれな
+prominent - 有名な,著名な,目立つ
+retrieve - 取り戻す,回収する,取得する
+occasional - 時々の,時折の,たまの
+drain - 水を切る,排水する,抜く
+explicitly - 明確に,はっきりと,明示的に
+citizenship - 市民権,国籍
+strand - 一本,筋,要素
+lawsuit - 訴訟,裁判
+hierarchy - 階層,序列
+complement - 補う,補完する,引き立てる
+cult - カルト,崇拝集団
+passive - 受動的,消極的
+lap - 膝の上,膝
+doctrine - 教義,教え
+consistency - 一貫性,継続性
+rage - 激怒,憤怒
+incidence - 発生率,発生件数
+alike - 似ている,同様に
+interference - 干渉,妨害
+parental - 親の,親に関する
+lesser - より小さい,重要度の低い
+proposition - 提案,申し出
+allowance - 小遣い,手当,許可
+denial - 否認,拒否
+tremendous - 巨大な,ものすごい,素晴らしい
+ballot - 投票用紙,投票
+validity - 妥当性,有効性,正当性
+trustee - 受託者,管理者
+realm - 領域,王国,分野
+ambassador - 大使,代表
+striking - 目立つ,印象的な,著しい
+weed - 雑草,望まれない植物
+utilize - 利用する,活用する,使う
+pledge - 誓約,約束,公約
+merger - 合併,統合
+hint - ヒント,手掛かり,暗示
+reasoning - 推論,論理的思考
+merge - 統合する,合併する,結合する
+privilege - 特権,特典,恩恵
+breach - 違反,侵害,漏えい,破れ
+benchmark - ベンチマーク,基準,標準
+competent - 有能な,適格な,能力がある
+momentum - 勢い,運動量,勢力
+pastor - 牧師,教会の指導者
+contributor - 寄付者,貢献者,寄稿者
+desirable - 望ましい,好ましい,魅力的な
+dip - 浸す,つける,短時間入れる
+magical - 魔法のような,不思議な
+miracle - 奇跡
+conviction - 確信,信念,有罪判決
+apparatus - 装置,器具,機器
+terrain - 地形,地勢
+nomination - 指名,ノミネート,推薦
+empirical - 経験的,実証的,実験的
+dependence - 依存,依存性,依存関係
+remainder - 残り,余り,残余
+intimate - 親密な,親しい,内密の
+exclusion - 排除,除外,排他
+brutal - 残酷な,凶暴な,過酷な
+selective - 選択的な,厳選する,選り好みする
+sacrifice - 犠牲,捧げる,犠牲にする
+suburban - 郊外の,郊外にある
+humanitarian - 人道的な,人道主義の,救援の
+nest - 巣,鳥の巣
+tribunal - 裁判所,審問会,審判団
+cop - 警官,警察官,巡査
+adolescent - 思春期の若者, 青年
+occurrence - 出来事, 発生
+disclose - 明らかにする, 開示する, 公表する
+mentor - メンター, 指導者, 助言者
+sphere - 球, 球体
+maximize - 最大化する, 最大限に活用する, 高める
+workout - 運動, トレーニング, ワークアウト
+likelihood - 可能性, 見込み, 確率
+compromise - 妥協, 妥協する, 折衷案
+align - 整列させる, 揃える, 一致させる
+bless - 祝福する, 祈る, 加護を願う
+engaging - 魅力的な, 興味を引く
+triumph - 勝利, 大成功, トライアンフ
+electoral - 選挙の, 選挙に関する
+surge - 急増, 急上昇, 殺到
+trauma - トラウマ, 心的外傷, 心の傷
+defensive - 守備的, 防御的
+practitioner - 専門家, 実践者
+dumb - 話せない, 愚かな, 馬鹿げた
+revelation - 暴露, 新事実, 啓示
+delegation - 代表団, 委任
+backing - 支援, 支持, 後押し
+transparency - 透明性, 情報公開
+endless - 終わりのない, 果てしない, 無限の
+spine - 背骨, 脊椎
+feat - 偉業, 功績, 大仕事
+endorsement - 推薦, 支持, 承認
+missile - ミサイル, 飛翔体
+persistent - 粘り強い, しつこい, 持続的な
+adaptation - 適応, 翻案
+continually - 絶えず,何度も,継続的に
+communist - 共産主義の,共産党の
+verbal - 口頭の,言葉の,口述の
+presently - まもなく,現在
+render - 〜にする,提供する,与える,する
+thereafter - その後,以後
+forge - 作り上げる,偽造する,鍛造する
+dense - 密集した,濃い,密度が高い
+harassment - 嫌がらせ,ハラスメント
+aluminium - アルミニウム,アルミ
+subtle - 微妙な,かすかな,巧妙な
+legendary - 伝説的な,非常に有名な
+wit - 機知,ウィット
+virtue - 美徳,長所
+burst - 破裂する,はじける,突然始まる
+mandate - 命令, 指令, 権限
+fibre - 繊維, 食物繊維, ファイバー
+reproduce - 複製する, 繁殖する
+crude - 粗い, 大まかな, 下品な
+compute - 計算する, コンピュートする
+insertion - 挿入, 挿入箇所, 挿入物
+constraint - 制約, 制限, 制約条件
+asylum - 亡命, 避難所, 保護
+stake - 利害, 持ち分, 出資
+cocktail - カクテル
+costly - 高くつく, 高価な, 高額な
+rifle - ライフル, 銃
+notable - 注目すべき, 著名な, 顕著な
+warfare - 戦争, 戦闘, 軍事行為
+forthcoming - まもなく来る, 提供される, 率直な
+detention - 拘留,居残り
+gallon - ガロン
+psychiatric - 精神科の,精神医学の
+distinctive - 独特な,目立つ
+supportive - 支援的な,援助的な
+enforce - 施行する,実行する,強制する
+landlord - 大家,家主
+leak - 漏れ,漏る,漏らす
+compelling - 説得力のある,心を引きつける
+turnover - 売上高,離職率
+imagery - イメージ,映像表現
+competence - 能力,技量
+inadequate - 不十分な,足りない
+scattered - 散らばった,点在する
+abundance - 豊富さ,豊富
+insufficient - 不十分,足りない,十分でない
+spark - 引き起こす,きっかけを作る,呼び起こす
+pathway - 小道,通路,道筋
+stir - かき混ぜる,かき回す
+tactical - 戦術的,作戦的,巧妙な
+prosecution - 起訴,検察,訴追
+viable - 実行可能,実現可能,可能な
+defect - 欠陥,不備,欠点
+loyalty - 忠誠心,忠実,忠義
+beloved - 愛されている,最愛の,大切な
+whatsoever - 全く,少しも,まったく
+leap - 跳躍,飛躍,飛び越える
+manipulation - 操作,操る,ごまかし
+trophy - トロフィー,優勝杯,賞
+profitable - 利益になる,儲かる,有利な
+prejudice - 偏見,先入観
+evolutionary - 進化の,進化的
+tenure - 在職期間,任期,終身在職権
+regulator - 規制当局,規制機関
+carriage - 馬車,運搬車,キャリッジ
+terminate - 終わらせる,終了する,解約する
+landmark - 目印,名所,ランドマーク
+idiot - ばか,間抜け,愚か者
+symbolic - 象徴的,象徴の
+demon - 悪魔,悪霊
+renowned - 著名な,有名な,名高い
+philosophical - 哲学的,思索的
+justification - 正当な理由,正当化,弁明
+manuscript - 原稿,手稿
+inherent - 固有の,本来の,内在する
+grief - 悲しみ,悲嘆
+taxpayer - 納税者,税金を払う人
+deficiency - 不足,欠乏
+wholly - 完全に,まったく
+initiate - 開始する,始める,起こす
+critique - 批評,評論,批判
+prevalence - 流行,有病率,普及
+authorize - 許可する,認可する,承認する
+bounce - 弾む,跳ね返る
+dedication - 献身,専念,熱意
+marginal - わずかな,重要でない,ぎりぎりの
+collision - 衝突,ぶつかり合い,追突
+pirate - 海賊
+propaganda - プロパガンダ,宣伝
+melody - 旋律,メロディー,曲
+burial - 埋葬, 葬儀
+neglect - 無視, 怠慢, 放置
+discourse - 談話, 議論, 討論
+socialist - 社会主義の, 社会主義者の
+slavery - 奴隷制度, 奴隷制
+credibility - 信頼性, 信憑性
+deed - 行為, 行い, 善行
+sustain - 維持する, 支える, 持続させる
+rejection - 拒絶, 不採用, 断り
+shareholder - 株主
+eager - 熱心な,意欲的な,待ちきれない
+counselling - カウンセリング,相談支援
+profound - 深い,深遠な,重大な
+strive - 努力する,励む
+sketch - スケッチ,下書き,素描
+harsh - 厳しい,厳酷な,辛辣な
+substitution - 代替,置き換え,交代
+cease - 止む,やめる,停止する
+overwhelming - 圧倒的な,非常に強い,手に負えない
+dignity - 威厳,尊厳,気品
+accumulation - 蓄積,堆積,たまること
+activist - 活動家,運動家
+exploitation - 搾取,不当利用,悪用
+surrender - 降伏する,降参する,放棄する
+dub - 呼ぶ,名付ける
+niche - ニッチ,適所,すみわけ
+nonetheless - それでも,とはいえ
+liberation - 解放,自由獲得,解放感
+blessing - 祝福,恵み,ありがたいこと
+presidency - 大統領職,在任期間,任期
+delicate - 繊細な,壊れやすい
+intact - 無傷の,そのままの
+delegate - 代表者,代議員
+refuge - 避難所,避難場所
+prestigious - 名門の,一流の,権威ある
+deploy - 配置する,展開する,配備する
+drift - 漂う,流れる,ぶれる
+inability - できないこと,無能力
+theatrical - 演劇の,大げさな,劇的な
+ritual - 儀式,習慣,儀礼
+slam - バタンと閉める,激しく打つ,強く置く
+correspond - 一致する,通信する,対応する
+straightforward - 率直な,わかりやすい,単純な
+monopoly - 独占,専売
+debris - がれき,破片,残骸
+widow - 未亡人,寡婦
+troubled - 悩んでいる,問題を抱えた,困っている
+vibrant - 活気のある,鮮やかな,生き生きした
+corrupt - 汚職した,腐敗した,不正な
+correspondent - 特派員,通信員,レポーター
+ignorance - 無知,知らないこと
+explosive - 爆発物,爆発性の,爆発的な
+prosperity - 繁栄,成功,富裕
+seemingly - 一見,見たところ,外見上
+breakthrough - 突破口,大発見,画期的な進展
+administer - 投与する,管理する,実施する
+glorious - 素晴らしい,栄光ある,見事な
+bail - 保釈金,保釈
+endorse - 支持する,承認する,推薦する
+objection - 反対,異議,難色
+appoint - 任命する,指名する
+humble - 謙虚な,控えめな
+hostile - 敵意のある,敵対的な
+diplomatic - 外交的な,配慮のある
+ego - 自我,自尊心,エゴ
+conception - 概念,構想,考え
+willingness - 意欲,進んで〜する気持ち
+terrific - 素晴らしい,すごい,とても良い
+congregation - 会衆,信徒の集まり
+misleading - 誤解を招く,紛らわしい
+predator - 捕食者,肉食動物
+whereby - それによって,〜という方法で
+capitalism - 資本主義
+inequality - 不平等,格差
+educator - 教育者,教員,指導者
+interfere - 干渉する,介入する
+guilt - 罪悪感,罪の意識
+fade - 薄れる,色あせる,弱まる
+scrutiny - 精査,綿密な調査
+nonsense - 無意味なこと,ばかげたこと,でたらめ
+mob - 暴徒,群衆,民衆
+monk - 修道士,僧侶
+conscience - 良心,良識
+crush - 押しつぶす,粉砕する,打ち負かす
+enthusiast - 愛好者,熱心な人,熱中している人
+meantime - その間,その合間に,一方で
+revival - 復活,再生,再興
+specimen - 標本,サンプル,見本
+councillor - 評議員,市議会議員
+influential - 影響力のある,有力な
+beneficiary - 受益者,受取人
+offspring - 子,子孫
+clash - 衝突,対立
+emergence - 出現,台頭
+feminist - フェミニスト,女性平等支持者
+compassion - 思いやり,同情,哀れみ
+pronounced - はっきりした,顕著な,明白な
+reign - 治世,統治,支配
+accountable - 説明責任がある,責任がある
+appealing - 魅力的な,心を引く
+stark - はっきりした,厳しい,明白な
+consolidate - 統合する,まとめる,強化する
+refusal - 拒否,断り
+secular - 非宗教的な,世俗的な
+distress - 苦悩,苦しみ,困難
+notably - 特に, 著しく, 目立って
+presumably - おそらく, 推定で
+plea - 懇願, 嘆願, 乞い
+prey - 獲物, えじき
+violate - 違反する, 破る, 侵害する
+whip - むちで打つ, かき立てる
+lifelong - 一生の, 生涯の
+handful - 一握り, 少量, 少数
+expire - 期限が切れる, 失効する
+midst - 真ん中, 中心, さなか
+appetite - 食欲, 欲求, 意欲
+sensation - 感覚, 感触, 感動
+morality - 道徳, 倫理, 善悪の基準
+successor - 後任, 継承者, 後継者
+prosecutor - 検察官, 起訴側の弁護士, 検事
+aide - 補佐,助手,補助者
+columnist - コラムニスト,寄稿者,論説家
+elaborate - 手の込んだ,詳しい,入念な
+descent - 下降,降下,出自
+disturbing - 不安にさせる,衝撃的な,不穏な
+notorious - 悪名高い,有名（悪い意味で）,評判が悪い
+residue - 残留物,残り,残渣
+assert - 主張する,断言する,言い張る
+inspect - 点検する,検査する,視察する
+casualty - 死傷者,被害者,犠牲者
+designate - 指名する,指定する,任命する
+grasp - つかむ,把握する,理解する
+irrelevant - 無関係な,関係のない,重要でない
+shrink - 縮む,縮小する,小さくなる
+fairness - 公平,公正,正当性
+quota - ノルマ,割当,割当量
+unprecedented - 前例のない,かつてない
+frustration - 欲求不満,フラストレーション
+ally - 同盟国,同盟者,味方
+solidarity - 団結,連帯
+frustrated - いらいらする,欲求不満だ,フラストレーションを感じる
+verdict - 評決,判決,判断
+nominee - 候補者,指名者
+allegedly - 伝えられるところでは,〜とされている,申し立てによれば
+rhetoric - レトリック,修辞,説得的表現
+accelerate - 加速する,速める,促進する
+hatred - 憎しみ,憎悪,嫌悪
+manifest - 示す,明らかにする,現れる
+smash - 粉々にする,打ち壊す,打ち割る
+destructive - 破壊的な,有害な,ダメージを与える
+countless - 無数,数え切れない,無数の
+sigh - ため息,ためいき
+frankly - 率直に,正直に,ぶっちゃけ
+encouragement - 励まし,激励,応援
+cooperate - 協力する,協働する,共同で働く
+premise - 前提,仮定,根拠
+epidemic - 流行病,疫病,蔓延
+realization - 気づき,実現
+reportedly - 報道によれば,伝えられるところでは,と言われている
+dilemma - ジレンマ,板挟み
+aesthetic - 美的,審美的
+outbreak - 静脈,血管,すじ,筋
+vein - 静脈,葉脈,脈
+lethal - 致命的な,致死的な
+succession - 連続,一続き
+allocate - 割り当てる,配分する,振り分ける
+aftermath - 余波,影響,結果
+squeeze - 絞る,押し込む,ぎゅっと押す
+amid - 〜の中で,〜の只中で,の真ん中で
+worthwhile - 価値がある,やる価値がある,有益な
+ideology - イデオロギー,思想,理念
+gut - 腹,胃,勘
+suspicious - 疑わしい,怪しい,不審な
+imprisonment - 投獄,懲役,服役
+halt - 停止,中断,止まる
+autonomy - 自治,自主,自律
+slash - 切り裂く,斬る,大幅に下げる
+assertion - 主張,断言,表明
+dismissal - 解雇,棄却,免職
+supposedly - どうやら,〜と言われている,たぶん
+patron - 後援者,常連客,パトロン
+induce - 引き起こす,誘発する,もたらす
+sovereignty - 主権,独立権
+credible - 信頼できる,もっともらしい
+crawl - はいはいする,這う,のろのろ進む
+rotate - 回転する,回す,交替する
+fragile - 壊れやすい,もろい,弱い
+wipe - 拭く,ぬぐう,ふき取る
+referendum - 国民投票,住民投票,レファレンダム
+subsidy - 補助金,助成金,補助
+exile - 追放,亡命,国外追放
+reside - 住む,居住する,在住する
+hail - 称賛する,歓迎する,絶賛する
+genocide - 大量虐殺,ジェノサイド
+seldom - めったに〜ない,ほとんど〜ない,滅多に
+vague - あいまい, 漠然とした, 不明瞭
+diagnose - 診断する, 見抜く
+curiosity - 好奇心
+thoughtful - 思いやりのある, 思慮深い
+damaging - 有害な, 損害を与える
+successive - 連続した, 連続して, 相次ぐ
+philosopher - 哲学者
+lengthy - 長い, 長時間の, 長引く
+undoubtedly - 間違いなく, 疑いなく
+reluctant - 気が進まない, 乗り気でない, 消極的
+inclined - 傾向がある, 傾いている, 〜しがち
+utterly - 全く, 完全に, まったく
+solicitor - 弁護士, 法律顧問
+glimpse - 一目, ちらりとした一見
+attain - 達成する, 獲得する
+riot - 暴動,騒動,反乱
+adhere - 付着する,守る,従う
+enquire - 問い合わせる,尋ねる
+toss - 軽く投げる,放り投げる,投げる
+aspire - 志す,目指す,熱望する
+fixture - 据え付け設備,備え付け,定番
+massacre - 大虐殺,虐殺,集団殺害
+problematic - 問題のある,問題となる,厄介な
+assemble - 組み立てる,集める
+predominantly - 主に,主として,大部分は
+restraint - 抑制,自制,制限
+disruption - 混乱,妨害,中断
+manipulate - 操作する,操る,巧みに扱う
+collaborate - 協力する,共同で働く,連携する
+fierce - 激しい,鋭い,猛烈な
+resignation - 辞職,辞職届,辞任
+sack - 袋詰めする,袋に入れる,解雇する,首にする
+aggression - 攻撃性,侵略性,攻撃行為
+halfway - 途中で,中ほどで,半ば
+compensate - 補償する,埋め合わせる,補う
+suspicion - 疑い,疑念,嫌疑
+privatization - 民営化,私有化
+peculiar - 奇妙な,変わった,独特の
+commence - 開始する,始める,着手する
+obsession - 執着,強迫観念,こだわり
+grind - 挽く,粉にする,（長時間）懸命に働く
+albeit - 〜とはいえ,〜だけれども
+rebellion - 反乱,暴動,反抗
+misery - 悲惨さ,苦しみ,惨めさ
+sentiment - 感情,感想,意見
+frustrating - いらいらさせる,もどかしい
+coup - クーデター,政変
+dominance - 支配力,優位性
+overly - 過度に,あまりに
+chunk - 塊,かたまり
+limb - 手足,四肢
+immense - 巨大な,莫大な
+capitalist - 資本主義の,資本家の
+affection - 愛情,好意
+vicious - 凶暴な,悪意のある,残忍な
+stimulus - 刺激,きっかけ
+constituency - 選挙区,有権者
+invoke - 援用する,行使する,呼び出す
+memoir - 回想録,自伝
+dispose - 処分する,捨てる,処理する
+intriguing - 興味をそそる,興味深い
+flaw - 欠点,欠陥
+conquer - 征服する,打ち負かす,克服する
+testify - 証言する,証明する
+analogy - 類推,類似
+irony - 皮肉,アイロニー
+concession - 譲歩,妥協
+nod - うなずく,頷く
+suppress - 抑える,抑圧する,抑制する
+precedent - 先例,前例
+steer - 操縦する,導く,運転する
+confession - 自白,告白
+absurd - ばかげた,不合理な
+motive - 動機,理由
+infamous - 悪名高い,悪名のある
+gaze - 見つめる, 視線, 凝視
+assassination - 暗殺
+lad - 少年, 若者
+characterize - 特徴づける, 特性を述べる
+hostage - 人質
+contention - 論争, 争い
+cater - ケータリングする, 料理を提供する
+simulate - 模擬する, シミュレートする
+grin - にっこり笑う, にやりと笑う, にっこり笑い
+contempt - 軽蔑, 侮蔑
+erect - 建てる, 立てる, 建設する
+confront - 直面する, 立ち向かう, 直言する
+inmate - 受刑者, 囚人, 入所者
+thrilled - わくわくしている, とてもうれしい
+indictment - 起訴, 起訴状, 告発
+flawed - 欠陥のある,不完全な,欠点のある
+imminent - 差し迫った,間近に迫った
+injustice - 不正,不公平,不当
+slap - 平手打ちする,はたく
+prescribe - 処方する,処方箋を出す
+nominate - 指名する,推薦する
+firearm - 銃器,火器
+ideological - イデオロギーの,思想的な
+bleed - 出血する,血が出る
+incur - 負う,被る
+hopeful - 希望に満ちた,楽観的な
+predecessor - 前任者,先代
+discard - 捨てる,処分する,放棄する
+weave - 織る,編む,縫うように進む
+insult - 侮辱,中傷
+differentiate - 区別する,見分ける
+instinct - 本能,直感
+empower - 権限を与える,力を与える,自信を与える
+prevail - 勝つ,打ち勝つ,優勢である
+undermine - 弱める,損なう,浸食する
+endure - 耐える,我慢する,継続する
+inhibit - 抑制する,妨げる,阻む
+oversee - 監督する,管理する,取り仕切る
+contradiction - 矛盾,食い違い
+tolerate - 許容する,我慢する,容認する
+neighbouring - 隣接する,隣の,近隣の
+seize - つかむ,押収する,奪う
+decisive - 決定的な,断固とした,決断力のある
+accomplishment - 達成,業績,成し遂げたこと
+cautious - 慎重な,用心深い,注意深い
+counterpart - 対応する人,相当するもの
+militia - 民兵,自警団
+formulate - 考案する,策定する,まとめる
+arguably - おそらく,議論の余地はあるが
+endeavour - 努力,試み
+thrive - 繁栄する,成長する,うまくいく
+turnout - 参加者数,投票率
+persist - 続く,持続する,粘り強く続ける
+creep - 忍び寄る,ゆっくり動く,徐々に増す
+supervise - 監督する,管理する,指導する
+confrontation - 対立,衝突
+backdrop - 背景,舞台背景
+articulate - はっきり述べる,明確に表現する
+ironic - 皮肉な,意外な
+await - 待つ,到着を待つ
+soar - 舞い上がる,急上昇する,高く飛ぶ
+flee - 逃げる,逃亡する,逃走する
+favourable - 好都合な,有利な,好意的な
+optimism - 楽観主義,楽観,希望
+accumulate - 蓄積する,ためる,積み上げる
+ironically - 皮肉なことに,意外にも
+regain - 取り戻す,回復する,再獲得する
+soak - 浸す,びしょ濡れにする,吸わせる
+infect - 感染させる,うつす
+outing - お出かけ,遠足,外出
+instruct - 指示する,教える,指導する
+plunge - 突っ込む,急落する,飛び込む
+resemble - 似ている,類似する
+yell - 叫ぶ,大声で言う,わめく
+intervene - 介入する,仲裁する,介在する
+tactic - 戦術,方針,戦略
+stab - 刺す,突き刺す
+sanction - 制裁,許可,承認
+magistrate - 治安判事,裁判官
+faction - 派閥,分派
+bureaucracy - 官僚制,官僚主義
+conserve - 節約する,保存する
+overlook - 見落とす,見逃す,容認する
+militant - 好戦的,過激な,過激派
+outrage - 憤り,激怒,憤慨
+encompass - 含む,包む
+contend - 主張する,争う
+indulge - 甘やかす,ふける,楽しむ
+coincide - 同時に起こる,一致する
+enrich - 豊かにする,向上させる,充実させる
+preach - 説教する, 伝道する, 教え説く
+thankfully - ありがたいことに, 幸いにも
+depict - 描写する, 描く, 表す
+confer - 相談する, 協議する, 話し合う
+dictate - 口述する, 指示する, 命じる
+condemn - 強く非難する, 責める, 断罪する
+cynical - 皮肉な, 冷笑的な, 疑い深い
+diminish - 減る, 減少する, 和らぐ
+originate - 始まる, 生じる, 発祥する
+peasant - 農民, 小作農, 田舎の貧しい人
+spectacle - 見世物, 見もの, 光景
+hostility - 敵意, 敵対心, 敵対
+tighten - 締める, きつくする, 強化する
+dictator - 独裁者, 独裁政治者
+disrupt - 混乱させる, 中断する, 妨げる
+deem - 考える,見なす
+guerrilla - ゲリラ,ゲリラ戦士
+diplomat - 外交官,使節
+loom - 迫る,不気味に現れる
+devise - 考案する,工夫する
+uphold - 支持する,守る,維持する
+dissolve - 溶ける,解散する,解消する
+allegation - 申し立て,告発
+conceive - 考える,思いつく,妊娠する
+disastrous - 破滅的な,悲惨な
+presume - 推定する,想定する,〜だとみなす
+enact - 制定する,施行する,可決する
+revive - よみがえらせる,復活させる,蘇生する
+embarrassment - 当惑,恥ずかしさ
+boast - 自慢する,ほこる
+embed - 埋め込む,組み込む,挿入する
+flourish - 繁栄する,栄える,盛んになる
+stabilize - 安定させる,安定化する
+inject - 注入する,注射する
+widen - 広げる,拡大する
+outsider - よそ者,部外者,外部の人
+drown - 溺れる,溺死する,水没させる,水浸しにする
+aspiration - 志望,望み,願望
+cultivate - 耕す,栽培する,育てる,身につける
+plead - 懇願する,嘆願する,訴える
+vow - 誓う,誓約する
+commentator - 解説者,コメンテーター,評論家
+conceal - 隠す,覆い隠す,秘匿する
+congratulate - 祝う,祝福する,お祝いを言う
+stumble - つまずく,よろめく,口ごもる
+exert - 努力する,行使する,発揮する
+portray - 描く,表現する,描写する
+prosecute - 起訴する,訴追する
+embark - 乗り出す,着手する,出発する
+descend - 下る,降りる,下降する
+contender - 競争者,有力候補,候補者
+correlate - 相関する,関連する
+weaken - 弱める,衰えさせる,弱くする
+complication - 困難,合併症,複雑さ
+stun - びっくりさせる,呆然とさせる,気絶させる
+compel - 強いる,強制する
+divert - そらす,転換する,迂回させる
+proclaim - 宣言する,公表する,表明する
+haunt - 付きまとう,出没する,悩ませる
+circulate - 流通する,循環する,回る,配布する
+provoke - 引き起こす,挑発する
+carve - 彫る,刻む,削る
+cling - しがみつく,固執する,張り付く
+rumour - 噂,うわさ
+foreigner - 外国人
+extremist - 過激派,過激主義者
+contemplate - 熟考する,考える
+applaud - 拍手する,称賛する
+abolish - 廃止する,撤廃する
+counsellor - カウンセラー,相談員
+vanish - 消える,消滅する
+postpone - 延期する,後ろ倒しにする
+enrol - 登録する,入学する
+mobilize - 動員する,集める,動かす
+stereotype - 固定観念,ステレオタイプ,先入観
+accusation - 告発,非難
+convict - 有罪とする,有罪判決を下す
+recount - 詳しく述べる,物語る
+evoke - 呼び起こす,想起させる
+elevate - 高める,引き上げる,昇進させる
+defy - 反抗する,無視する,挑戦する
+unveil - 発表する,公表する,明らかにする
+concede - 認める,譲る
+intensify - 激化する,強める,増す
+shrug - 肩をすくめる
+deprive - 奪う,取り上げる
+evacuate - 避難させる,立ち退かせる,退去させる
+linger - いつまでも残る,長居する
+distort - 歪める,ねじ曲げる,変形する
+inflict - 与える,負わせる
+allege - 主張する,申し立てる
+unify - 統一する,一つにする
+motorist - ドライバー,自動車運転者
+overturn - ひっくり返す,覆す,転覆させる
+reassure - 安心させる,なぐさめる
+embody - 体現する,表す,具体化する
+confine - 制限する,閉じ込める,限定する
+betray - 裏切る,暴露する
+villager - 村人,村の住人
+deteriorate - 悪化する,劣化する,悪くなる
+youngster - 若者,子ども,青年
+kidnap - 誘拐する,拉致する
+escalate - エスカレートする,激化する,悪化する
+shatter - 粉々にする,打ち砕く,粉砕する
+overwhelm - 圧倒する,負担を与える,押しつぶす
+preside - 議長を務める,司会する,主宰する
+tempt - 誘惑する,そそのかす
+displace - 移す,立ち退かせる,取って代わる
+detain - 拘留する,引き止める,拘束する
+denounce - 非難する,糾弾する,告発する
+entitle - 権利を与える,資格を与える,題名を付ける
+sceptical - 懐疑的な,疑い深い,疑念を抱く
+oblige - 義務づける,余儀なくする,（お願いを）聞く
+heighten - 高める,増す,強める
+ensue - 続いて起こる,結果として生じる,起こる
+atrocity - 残虐行為,凄惨な行為,虐殺
+exaggerate - 誇張する,大げさに言う,過度に言う
+imprison - 投獄する,収監する,閉じ込める
+devastate - 荒廃させる,壊滅させる,打ちのめす
+obsess - 取りつかれる,執念的に考える,こだわる
+decision-making - 意思決定,決定すること
+film-maker - 映画監督,映画製作者
+high-profile - 注目度の高い,知名度の高い
+large-scale - 大規模な,大掛かりな
+line-up - ラインアップ,出演者一覧,出場者
+long-standing - 長年の,長続きしている
+long-time - 長年の,長い間の
+non-profit - 非営利の,非営利団体の
+post-war - 戦後の
+set-up - 仕組み,セットアップ,準備
+thought-provoking - 考えさせる,示唆に富む
+well-being - 健康と幸福,幸福,健康
+used - 中古の,使用済み
+set - セット,置く,整える
+content - 満足した,中身,内容
+plus - プラス,その上,＋,加えて
+row - 列,行,並び
+stick - 棒,スティック,くっつける,貼り付ける

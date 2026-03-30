@@ -1,0 +1,5312 @@
+the - ten, tá, to
+of - z, od
+and - a
+to - do, k, na
+a - jeden, nejaký
+in - v, vo, vnútri
+for - pre, na
+on - na
+that - ten, tá, to, že
+by - pri, od
+this - tento, táto, toto
+with - s
+I - ja
+you - ty, vy
+it - to, ono
+not - nie
+or - alebo
+be - byť, existovať
+from - z, od
+at - v, pri, o
+as - ako
+your - tvoj, váš
+all - všetko, všetci
+have - mať
+new - nový
+more - viac
+an - jeden, nejaký
+we - my
+will - budem, bude
+home - domov, dom
+us - nás,nám
+about - o,asi,okolo
+if - ak,keby
+page - strana,stránka
+my - môj,moja,moje
+free - zadarmo,voľný,bezplatný
+but - ale,avšak
+our - náš,naša,naše
+other - iný,ostatný,ďalší
+no - nie,žiadny
+information - informácia,informácie
+time - čas
+they - oni,ony
+he - on
+up - hore, nahor, dohora
+May - máj
+what - čo, aký
+which - ktorý
+their - ich
+news - správy
+out - vonku, von
+use - používať, použiť
+any - akýkoľvek, nejaký, žiadny
+there - tam
+see - vidieť
+only - len, iba, jediný
+so - tak, takže
+his - jeho
+when - kedy, keď
+here - tu, sem
+business - podnik, firma, obchod
+who - kto
+also - tiež, navyše
+now - teraz, práve teraz
+help - pomôcť, pomoc
+get - dostať, získať, kúpiť
+online - online, na internete
+first - prvý, najprv
+would - by
+how - ako
+me - mňa, mi
+some - niekoľko, nejaké, trochu
+its - svoje, jeho
+than - ako, než
+find - nájsť, zistiť
+price - cena
+date - dátum, rande
+back - chrbát, späť
+people - ľudia, osoby
+list - zoznam
+name - meno, nazvať, pomenovať
+just - práve, len, presne
+over - nad, cez, skončené
+year - rok
+day - deň
+into - do, dovnútra
+email - e-mail, posielať e-mail
+two - dva, dve
+health - zdravie
+world - svet
+next - ďalší, ďalej
+go - ísť, chodiť
+work - pracovať, práca
+most - väčšina, najviac
+music - hudba
+buy - kúpiť
+make - vytvoriť, robiť
+them - ich, im
+should - mal by
+product - produkt, výrobok
+post - príspevok, posielať
+her - ju, jej
+city - mesto
+add - pridať, sčítať
+number - číslo, počet
+please - prosím
+message - správa, odkaz
+after - po, potom
+best - najlepší, najlepšie
+then - potom, vtedy
+good - dobrý, dobré
+video - video, nahrávka
+well - dobre, zdravý, no
+where - kde, kam
+high - vysoký, veľký
+school - škola
+through - cez, skrz
+each - každý, po jednom
+she - ona
+order - objednávka, objednať
+very - veľmi
+book - kniha
+company - spoločnosť, firma
+read - čítať, prečítať
+group - skupina
+need - potrebovať
+many - mnoho, veľa
+under - pod
+university - univerzita, vysoká škola
+January - január
+full - plný
+map - mapa
+life - život
+know - vedieť, poznať
+way - cesta, spôsob
+part - časť, diel
+could - mohol, mohli by ste
+great - skvelý, veľký
+hotel - hotel
+real - skutočný, pravý
+must - musieť, treba
+travel - cestovať, cestovanie
+report - správa, referát
+off - preč, vypnutý
+member - člen
+line - čiara, rad
+before - pred
+send - poslať, odoslať
+right - správny, pravý, vpravo
+type - druh, typ
+because - pretože, lebo
+local - miestny, lokálny
+office - kancelária, úrad
+car - auto, automobil
+design - dizajn, návrh
+take - brať, vziať
+internet - internet
+address - adresa
+area - oblasť, zóna
+want - chcieť
+phone - telefón, volať
+DVD - DVD, disk
+subject - predmet, téma
+between - medzi
+family - rodina, príbuzní
+show - ukázať, predstavenie, predstavenie
+even - dokonca, rovnomerne
+black - čierny, čierna, čierna farba
+check - skontrolovať, overiť
+special - špeciálny, výnimočný
+website - webová stránka, stránka
+much - veľa, mnoho
+open - otvorený, otvoriť
+today - dnes
+south - juh, južný
+project - projekt
+same - rovnaký, ten istý
+section - časť, oddiel, sekcia
+own - vlastný, svoj
+house - dom, rodinný dom, budova
+both - obaja, obe, oba
+photo - fotografia, foto, snímka
+game - hra
+down - dole, nadol, smerom dole
+computer - počítač
+three - tri
+place - miesto, priestor
+end - koniec, skončiť
+him - ho, jemu, mu
+without - bez
+think - myslieť, myslieť si
+north - sever, severný, na sever
+big - veľký
+water - voda
+history - história
+art - umenie
+personal - osobný, súkromný
+shop - obchod, nakupovať
+change - zmeniť, zmena
+white - biely, biela
+text - text
+small - malý
+during - počas
+return - vrátiť sa, vrátiť, návrat
+shopping - nakupovanie, nákupy
+form - formulár, vytvoriť, tvoriť, tvar
+love - láska, milovať
+old - starý
+main - hlavný
+call - volať, hovor
+title - názov, titul
+description - popis, opis
+another - ďalší, iný
+why - prečo
+class - hodina, trieda
+CD - CD, kompaktný disk
+still - stále, ešte
+money - peniaze
+every - každý, každá, každé
+country - krajina, štát
+little - malý, málo, trochu
+visit - navštíviť, návšteva
+customer - zákazník
+December - december
+compare - porovnávať, porovnať
+include - zahŕňať, obsahovať
+college - vysoká škola, univerzita
+article - článok
+man - muž
+card - karta, kartička
+food - jedlo
+different - rôzny, iný
+learn - učiť sa, naučiť sa
+around - okolo, všade okolo
+course - kurz
+job - práca, zamestnanie
+room - izba, miestnosť
+too - príliš, tiež
+point - bod, myšlienka
+join - pridať sa, pripojiť sa
+science - veda
+west - západ, západný, na západ
+look - pozerať sa, pozrieť sa
+left - ľavý, vľavo
+team - tím, družstvo
+box - krabica, box
+week - týždeň
+note - poznámka, zápis
+large - veľký, rozsiahly
+table - stôl, tabuľka
+however - avšak, napriek tomu
+June - jún
+October - október
+November - november
+market - trh, trhovisko
+library - knižnica
+really - naozaj, skutočne
+action - čin, akcia
+start - začať, začínať
+model - model, vzor
+air - vzduch
+plan - plán, program
+TV - televízor, televízia
+yes - áno
+hot - horúci, teplý
+cost - cena, stáť
+movie - film
+March - marec
+September - september
+better - lepší, lepšie
+say - povedať, hovoriť
+July - júl
+test - test, skúška
+friend - priateľ, kamarát
+come - prísť, prichádzať
+study - študovať, štúdium, učiť sa
+again - znovu, opäť
+play - hrať sa, hrať, hra
+April - apríl
+never - nikdy
+complete - úplný, dokončiť, kompletný
+street - ulica
+topic - téma
+person - osoba, človek
+below - pod, dole, nižšie
+blog - blog,weblog
+party - oslava,večierok,párty
+student - študent,študentka
+let - dovoliť,nechať
+above - nad,hore,zhora
+park - park,zaparkovať
+problem - problém,ťažkosť
+red - červený,červená
+give - dať,podať
+August - august
+language - jazyk,reč
+story - príbeh,rozprávka
+sell - predať,predávať
+create - vytvoriť,tvoriť
+key - kľúč,kľúčový
+body - telo, postava
+young - mladý
+important - dôležitý
+few - málo, niekoľko, pár, málokto
+east - východ, východný, na východ
+paper - papier
+age - vek
+club - klub, diskotéka, združenie
+example - príklad
+something - niečo
+road - cesta, vozovka
+question - otázka
+night - noc
+hard - ťažký, náročný, tvrdo, usilovne
+pay - platiť, zaplatiť
+four - štyri
+building - budova
+February - február
+always - vždy
+result - výsledok
+write - písať
+blue - modrý, modrá
+easy - ľahký
+event - udalosť
+picture - obrázok, fotografia
+possible - možný
+month - mesiac
+star - hviezda
+future - budúcnosť
+space - priestor
+hand - ruka,dlaň
+sun - slnko
+meeting - stretnutie,schôdza
+become - stať sa,zmeniť sa
+interest - záujem,úrok
+child - dieťa
+keep - ponechať,udržať
+share - zdieľať,podeliť sa
+similar - podobný
+garden - záhrada
+million - milión
+baby - bábätko
+run - bežať
+popular - obľúbený,populárny
+film - film
+put - dať,položiť,umiestniť
+try - skúsiť,snažiť sa
+welcome - vitajte,privítať,vítaný
+head - hlava
+radio - rádio,rozhlas
+until - až do,kým
+away - preč,ďaleko
+once - raz,kedysi
+sure - istý,samozrejme
+tell - povedať,oznámiť
+fun - zábava,potešenie
+green - zelený,zelená
+common - bežný,častý
+drive - šoférovať,riadiť
+short - krátky,nízky
+lot - veľa,mnoho,často,veľmi
+ask - pýtať sa,požiadať,žiadať
+beach - pláž
+past - minulý,minulosť,po
+natural - prírodný,prirodzený
+five - päť
+period - obdobie,perióda
+weather - počasie
+land - pevnina,zem
+window - okno
+island - ostrov
+style - štýl
+front - predok,predná časť
+statement - výrok,vyhlásenie,vyjadrenie
+ever - kedykoľvek,niekedy
+early - ranný, skorý, skoro
+sound - zvuk, znieť
+present - súčasný, prítomný, darček
+ago - pred, predtým
+word - slovo
+bill - účet, faktúra
+talk - rozprávať sa, hovoriť
+final - finálny, posledný, záverečný
+adult - dospelý
+thing - vec, predmet, záležitosť
+centre - stred, centrum
+cheap - lacný, lacno
+true - pravdivý, skutočný
+else - iný, inak
+third - tretí
+reading - čítanie
+bad - zlý
+usually - zvyčajne, obvykle
+together - spolu
+fast - rýchly, rýchlo
+fact - fakt, skutočnosť
+meet - stretnúť sa
+far - ďaleko
+player - hráč
+often - často
+watch - pozerať, sledovať, hodinky
+feel - cítiť (sa)
+thanks - ďakujem, vďaka
+everything - všetko
+town - mestečko
+choose - vybrať, zvoliť
+magazine - časopis
+camera - fotoaparát, kamera
+girl - dievča
+half - pol, polovica
+quick - rýchly
+Friday - piatok
+later - neskôr, potom
+practice - cvičenie, tréning
+fire - oheň
+holiday - dovolenka, sviatok
+enough - dosť
+writing - písanie, písmo
+face - tvár
+remember - pamätať si, spomenúť si
+yellow - žltý, žltá, žlté
+near - blízko, blízky
+oh - ach, ó, och
+stay - zostať, ostať
+turn - otočiť, odbočiť, poradie
+mean - znamenať, chcieť povedať
+Monday - pondelok
+activity - činnosť, aktivita
+river - rieka
+stop - zastaviť, prestať, zastávka
+dog - pes, psík
+build - stavať, budovať
+soon - čoskoro, onedlho
+across - cez, naprieč
+someone - niekto
+anything - čokoľvek, niečo
+believe - veriť, domnievať sa
+Sunday - nedeľa
+menu - menu, jedálny lístok
+anyone - niekto, ktokoľvek
+hope - dúfať
+nothing - nič
+fine - v poriadku, dobrý
+hour - hodina
+six - šesť
+advice - rada, poradenstvo
+career - kariéra, povolanie
+leave - odísť, opustiť
+woman - žena
+move - pohybovať sa, presunúť (sa)
+Tuesday - utorok
+object - predmet, vec
+machine - stroj, zariadenie
+nice - príjemný, milý
+OK - OK, dobre
+capital - hlavné mesto, kapitál, hlavný, veľké písmeno
+follow - sledovať, nasledovať, dodržiavať
+Saturday - sobota
+culture - kultúra
+band - kapela, skupina
+Thursday - štvrtok
+hi - ahoj, čau
+airport - letisko
+artist - umenec, umelecký tvorca
+outside - vonku, mimo
+letter - dopis, list
+Wednesday - streda
+summer - leto
+song - pieseň, skladba
+late - neskorý, neskoro
+fall - spadnúť, padať
+idea - myšlienka, nápad
+win - vyhrať, zvíťaziť
+reason - dôvod, príčina
+spring - jar
+answer - odpoveď, odpovedať
+friendly - priateľský, priateľsky
+bed - posteľ, lôžko
+police - polícia, policajti
+everyone - každý, všetci
+brown - hnedý, hnedá
+glass - sklo, pohár
+happy - šťastný, radostný
+thank - poďakovať, ďakovať
+telephone - telefón, zatelefonovať
+sport - šport
+ready - pripravený, hotový
+animal - zviera
+station - stanica
+understand - rozumieť, pochopiť
+probably - pravdepodobne, asi
+sea - more
+cut - rezať
+improve - zlepšiť, zlepšovať
+kitchen - kuchyňa
+strong - silný, pevný
+hospital - nemocnica
+perfect - dokonalý, perfektný
+hair - vlasy
+tree - strom
+wall - stena
+extra - extra, navyše, ďalší
+success - úspech
+quite - celkom, dosť
+boy - chlapec
+beautiful - krásny, nádherný
+wine - víno
+horse - kôň
+useful - užitočný
+son - syn
+rule - pravidlo, predpis
+bring - priniesť, zobrať so sebou
+mother - matka, mama, mamička
+traffic - doprava, premávka
+programme - program, rozvrh
+modern - moderný, súčasný
+door - dvere
+cool - skvelý, fajn, chladný
+positive - pozitívny, optimistický
+opinion - názor, mienka
+football - futbal
+vacation - dovolenka, prázdniny
+century - storočie, sto rokov
+mountain - hora, vrch
+behind - za, vzadu
+floor - podlaha
+morning - ráno
+plant - rastlina
+pool - bazén
+partner - partner,spolupracovník
+fish - ryba
+eye - oko
+born - narodiť sa,narodený
+maybe - možno
+pretty - pekný,dosť
+yourself - seba,sám/sama
+winter - zima
+television - televízor,televízia
+interested - zaujatý,zainteresovaný
+break - zlomiť,prestávka,prerušiť
+dance - tanec,tancovanie
+reader - čitateľ
+dark - tmavý,temný
+apple - jablko
+enjoy - užívať si,vychutnávať si
+wrong - nesprávny,chybný
+beginning - začiatok,úvod
+fat - tučný
+father - otec,tata
+driver - vodič,šofér
+restaurant - reštaurácia
+trip - výlet,cesta
+poor - chudobný,slabý,nekvalitný
+teacher - učiteľ,učiteľka
+farm - farma,statok
+agree - súhlasiť, dohodnúť sa
+hear - počuť
+sometimes - niekedy, občas
+museum - múzeum
+interesting - zaujímavý, pútavý
+wife - manželka
+ten - desať
+cat - mačka
+die - zomrieť, umrieť
+flat - byt
+parent - rodič
+stand - stáť
+detail - detail, podrobnosť
+begin - začať, začínať
+clean - čistý, upratať
+cup - šálka, pohár
+diet - strava, diéta
+difference - rozdiel
+correct - správny, opraviť
+piece - kúsok, časť
+seven - sedem
+ball - lopta, guľa
+listen - počúvať
+discuss - diskutovať
+situation - situácia, stav
+difficult - ťažký, náročný
+village - dedina
+coffee - káva
+ice - ľad
+pink - ružový, ružová
+bus - autobus
+dictionary - slovník
+cold - studený, chladný, nádcha
+chair - stolička
+bag - taška
+shirt - košeľa
+foot - noha, chodidlo
+quickly - rýchlo
+miss - postrádať, zmeškať
+doctor - lekár
+exercise - cvičenie, cvičiť
+flight - let
+walk - chodiť, prechádzka
+wait - čakať
+orange - pomaranč, oranžový
+rich - bohatý, zámožný, majetný
+guitar - gitara
+quarter - štvrť, štvrtina, štvrťdolár
+breakfast - raňajky
+moment - okamih, chvíľa
+sorry - prepáč, je mi ľúto, ospravedlňujem sa
+snow - sneh, snežiť
+weekend - víkend
+dollar - dolár
+fill - naplniť, vyplniť
+chart - graf, diagram
+yesterday - včera, včerajšok
+funny - zábavný, vtipný
+brother - brat
+boat - loď, čln
+theatre - divadlo, kino
+evening - večer
+mouse - myš, počítačová myš
+false - nepravdivý, falošný
+flower - kvet
+carry - niesť, prenášať
+hello - ahoj, dobrý deň
+eight - osem
+interview - rozhovor, pohovor
+desk - stôl, písací stôl
+festival - festival, slávnosť
+train - vlak
+speak - hovoriť, rozprávať
+cent - cent
+apartment - byt
+bath - kúpeľ, vaňa
+negative - negatívny, záporný
+healthy - zdravý
+married - ženatý, vydatá
+birthday - narodeniny
+wear - nosiť, mať na sebe
+finish - dokončiť, skončiť
+sleep - spať
+bird - vták
+famous - slávny, známy
+writer - spisovateľ, autor
+drink - piť, nápoj
+eat - jesť
+colour - farba
+meaning - význam
+wonderful - úžasný, skvelý, nádherný
+ticket - lístok, vstupenka
+guess - hádať, tipovať, odhad, tip
+fly - letieť, lietať
+daughter - dcéra
+hey - hej, ahoj
+tea - čaj
+dress - šaty, obliecť, obliekať sa
+happen - stať sa, diať sa
+clothes - oblečenie, šaty, odev
+newspaper - noviny
+slow - pomalý
+nine - deväť
+spend - minúť, tráviť
+grow - rásť, pestovať
+amazing - úžasný, úžasná
+clock - hodiny
+feeling - pocit
+rain - dážď
+tennis - tenis
+bedroom - spálňa
+ride - jazdiť, cestovať, ísť
+pair - pár, dvojica
+dinner - večera
+cream - smotana
+yeah - jo, hej, áno
+fourth - štvrtý, štvrtá, štvrté
+euro - euro, eurá
+salt - soľ
+forget - zabudnúť, zabúdať
+sister - sestra
+explain - vysvetliť,objasniť
+paragraph - odsek
+describe - opísať,popisovať
+cook - variť
+hat - klobúk,čiapka
+bike - bicykel
+blonde - blond,plavý
+favourite - obľúbený
+lose - stratiť,prehrať
+cooking - varenie
+arm - ruka,paža
+chocolate - čokoláda
+husband - manžel
+concert - koncert
+mouth - ústa, papuľa
+fruit - ovocie, plod
+draw - kresliť, nakresliť
+warm - teplý, vlažný
+sugar - cukor
+mile - míľa
+paint - maľovať, natierať, farba
+dish - tanier, miska
+painting - maľba, obraz
+hate - nenávidieť
+rice - ryža
+twenty - dvadsať
+prepare - pripraviť, pripravovať
+tomorrow - zajtra
+milk - mlieko
+decide - rozhodnúť sa, rozhodovať sa
+boot - čižma
+lunch - obed
+chicken - kurča, kuracie mäso
+shower - sprcha
+tonight - dnes večer, dnes v noci
+dear - drahý, milovaný
+beer - pivo
+swimming - plávanie
+classroom - učebňa, trieda
+visitor - návštevník
+twice - dvakrát
+sit - sedieť
+piano - klavír
+journey - cesta
+teach - učiť, vyučovať
+afternoon - popoludnie, poobede
+exam - skúška, test
+hundred - sto
+grey - šedý, sivý
+bathroom - kúpeľňa, toaleta
+lesson - lekcia, hodina
+cinema - kino
+expensive - drahý
+plane - lietadlo
+bottle - fľaša
+thousand - tisíc
+meat - mäso
+busy - zaneprázdnený
+fantastic - fantastický, úžasný, skvelý
+imagine - predstavovať si,predstaviť si
+leg - noha,končatina
+jacket - bunda,kabát
+dangerous - nebezpečný,škodlivý
+exciting - vzrušujúci,zaujímavý
+nurse - sestra,zdravotná sestra
+quiet - tichý,pokojný
+cheese - syr
+cake - koláč,torta
+cafe - kaviareň,bistro
+pen - pero,guľôčkové pero
+shoe - topánka,obuv
+actor - herec,herečka
+fifth - piaty,piata
+dirty - špinavý,znečistený
+worker - pracovník, robotník
+prefer - preferovať, mať radšej
+sick - chorý, nevoľný
+purple - fialový, purpurový
+skill - zručnosť, schopnosť, dovednosť
+dad - otec, ocko
+tourist - turista, návštevník
+ear - ucho
+everybody - každý, všetci
+nobody - nikto
+sentence - veta
+tall - vysoký
+dancing - tancovanie, tanec
+wake - prebudiť sa, zobudiť sa
+repeat - opakovať, zopakovať
+pound - libra, libra (mena), úder
+bread - chlieb, pečivo
+conversation - rozhovor, konverzácia
+geography - geografia
+phrase - fráza, slovné spojenie
+introduce - predstaviť, uviesť
+sad - smutný, nešťastný
+meal - jedlo, pokrm
+egg - vajce, vajíčko
+wash - umývať, umyť
+routine - rutina, režim
+coat - kabát, bunda
+singer - spevák, speváčka
+thirty - tridsať
+opposite - opačný, protikladný, oproti, naproti
+jeans - džínsy, rifle
+arrive - prísť, doraziť
+dialogue - dialóg, rozhovor
+midnight - polnoc
+lion - lev
+twelve - dvanásť
+tired - unavený, vyčerpaný
+sing - spievať
+somebody - niekto
+photograph - fotografia, foto
+juice - šťava, džús
+afraid - vystrašený, zľaknutý
+mistake - chyba, omyl
+farmer - farmár, roľník
+soup - polievka
+nose - nos
+skirt - sukňa
+gym - posilňovňa,telocvičňa
+laugh - smiať sa,smiech
+butter - maslo
+pepper - paprika,korenie
+autumn - jeseň
+toilet - záchod,toaleta,WC
+excited - nadšený,vzrušený
+angry - nahnevaný,rozčúlený
+passport - pas
+homework - domáca úloha,domáce úlohy
+sheep - ovca
+salad - šalát
+relax - oddýchnuť si,relaxovať
+swim - plávať, kúpať sa
+terrible - strašný, hrozný, príšerný
+scientist - vedec, vedkyňa
+spell - hláskovať, písmenkovať
+bicycle - bicykel
+cow - kráva
+hobby - koníček, hobby
+fifty - päťdesiat
+uncle - strýko, ujo
+snake - had
+delicious - lahodný, chutný
+vegetable - zelenina
+forty - štyridsať
+spelling - pravopis, hláskovanie
+taxi - taxi, taxík
+pig - prasa, ošípané
+actress - herečka
+boring - nudný
+bye - zbohom, čau, dovidenia
+potato - zemiak
+onion - cibuľa
+sandwich - sendvič
+girlfriend - priateľka
+fifteen - pätnásť
+hungry - hladný
+elephant - slon
+eleven - jedenásť
+climb - liezť, šplhať
+tomato - paradajka
+banana - banán
+tooth - zub, zuby
+pencil - ceruzka
+bored - znudený, znudená
+sixty - šesťdesiat
+boyfriend - priateľ
+goodbye - dovidenia, zbohom
+aunt - teta
+cousin - bratranec, sesternica
+umbrella - dáždnik
+dancer - tanečník, tanečnica
+grandfather - starý otec, dedko
+trousers - nohavice
+sweater - sveter
+mum - mama, matka
+grandmother - babička, stará mama
+sixteen - šestnásť, 16
+thirteen - trinásť, 13
+eighteen - osemnásť, 18
+fourteen - štrnásť, 14
+teenager - tínedžer, tínedžerka, dospievajúci
+supermarket - supermarket, hypermarket
+seventy - sedemdesiat, 70
+ninety - deväťdesiat, 90
+upstairs - hore, na poschodí
+eighty - osemdesiat, 80
+metre - meter, m
+seventeen - sedemnásť, 17
+carrot - mrkva
+neighbour - sused, susedka
+downstairs - dolu, na prízemí
+practise - cvičiť, precvičovať, trénovať
+nineteen - devätnásť
+waiter - číšnik, servír
+policeman - policajt, policista
+thirsty - smädný
+grandparent - prarodič
+kilometre - kilometer, km
+cannot - nemôcť
+bank - banka
+can - môcť
+close - zatvoriť, zavrieť
+do - robiť, urobiť
+have to - musieť
+ice cream - zmrzlina
+kind - druh, typ
+last - posledný
+lie - ležať
+light - svetlo, ľahký
+like - ako
+like - mať rád, páčiť sa
+live - žiť, bývať
+long - dlhý, dlho
+match - zápas, hodiť sa, zhodovať sa
+minute - minúta
+next to - vedľa, pri
+no one - nikto
+o’clock - hodina, o
+one - jeden
+second - druhý
+second - sekunda
+T-shirt - tričko
+as - ako, keď
+all - úplne, celkom
+have - mať
+home - domáci, domov
+search - hľadanie, hľadať
+free - zadarmo
+site - miesto, lokalita
+may - môcť, možno
+use - použitie, využitie
+any - akýkoľvek, nejaký
+his - jeho
+web - pavučina, web
+view - výhľad, pohľad
+first - prvý
+service - služba, servis
+back - zadný, vzadu
+top - vrchol, horný, najlepší
+state - stav, štát
+data - údaje, dáta, informácie
+system - systém, sústava
+number - číslovať, označovať číslami
+such - taký, takýto
+please - potešiť, uspokojiť
+available - dostupný, k dispozícii
+support - podporovať, podpora
+after - po, potom, neskôr
+best - najlepšie, najlepší
+good - dobro, prínos
+public - verejný, verejnosť
+high - vysoko, vysoký
+review - recenzia, preskúmanie, prehodnotiť
+book - rezervovať, objednať
+need - potrebovať, potreba
+user - používateľ, užívateľ
+general - všeobecný, všeobecne
+research - výskum, skúmať
+mail - pošta, posielať
+program - program, plán
+united - zjednotený, jednotný
+item - položka, predmet
+international - medzinárodný
+store - obchod, predajňa
+report - ohlásiť, nahlásiť
+before - pred, skôr než
+education - vzdelanie
+national - národný
+community - komunita, spoločenstvo
+between - medzi
+based - založený
+code - kód
+check - kontrola, overenie
+sign - znak,nápis,podpis,podpísať
+link - spojenie, odkaz, prepojenie
+technology - technológia
+case - prípad,puzdro
+own - vlastniť
+power - moc, sila, energia
+while - zatiaľ čo,kým
+care - starostlivosť, opatera, starať sa, záležať
+network - sieť, sieť kontaktov
+following - nasledujúci, ďalší
+download - stiahnuť, stiahnutie, sťahovanie, súbor na stiahnutie
+per - za, na
+media - médiá
+law - zákon, právny predpis
+control - kontrola, riadenie, ovládať, kontrolovať
+size - veľkosť, rozmer
+since - od, keďže
+including - vrátane
+guide - sprievodca, príručka, viesť
+board - doska, tabuľa
+text - poslať SMS, textovať, posielať správu
+rate - miera, tempo, rýchlosť
+government - vláda, štátna správa
+level - úroveň, hladina, stupeň
+digital - digitálny, elektronický
+profile - profil, opis
+image - obrázok, snímka, obraz
+department - oddelenie, úsek, katedra
+shall - bude, musí
+quality - kvalita
+little - málo, trochu
+save - uložiť, šetriť, zachrániť
+low - nízky, nízko
+reply - odpovedať, odpoveď
+provide - poskytnúť, zabezpečiť
+source - zdroj, pôvod
+author - autor, spisovateľ
+sale - výpredaj, predaj, zľava
+print - tlačiť, vytlačiť
+process - proces, postup
+training - tréning, školenie, príprava
+credit - úver, uznanie, zásluha
+look - pohľad, pozretie
+gallery - galéria
+start - začiatok, štart
+series - séria, rad
+industry - priemysel, odvetvie
+human - ľudský, človek
+better - lepšie
+medical - lekársky, zdravotný
+comment - komentár, poznámka
+working - pracujúci, fungujúci
+against - proti, pri
+mobile - pohyblivý,mobilný,mobil
+less - menej
+equipment - vybavenie,zariadenie
+recent - nedávny
+side - strana,bok
+act - konať,hrať
+memory - pamäť,spomienka
+social - sociálny,spoločenský
+experience - skúsenosť
+field - pole,lúka
+single - jediný,slobodný,jednosmerný,singel
+gift - darček,dar
+question - pýtať sa,spýtať sa
+pay - mzda,plat
+war - vojna
+offer - ponúknuť, ponúkať, ponuka, návrh
+request - žiadosť, požiadavka
+might - môže, mohol by, možno
+professional - profesionálny, odborný
+yet - ešte, zatiaľ
+major - významný, veľký, hlavný
+star - hrať hlavnú úlohu, stvárniť hlavnú postavu
+future - budúcnosť, budúci
+enter - vstúpiť, vojsť
+learning - učenie, učenie sa
+energy - energia, sila
+run - beh
+term - pojem, semestr, obdobie
+film - natáčať, filmovať
+welcome - privítanie, vítanie
+president - prezident,predseda
+notice - všimnúť si,oznam,upozornenie
+god - Boh,božstvo
+original - pôvodný,originálny
+track - stopa,dráha,trať,cesta
+discussion - diskusia,rozhovor
+least - najmenej,najmenší
+society - spoločnosť,spoločenstvo
+sure - určite,iste
+further - schopný
+able - zábavný,veselý
+fun - zábavný, veselý, príjemný
+already - už
+drive - jazda, výlet autom
+specific - konkrétny, špecifický, presný
+several - niekoľko, pár
+gold - zlato, zlatý
+director - riaditeľ, režisér
+daily - denný
+past - okolo, v minulosti
+land - pristáť, dopadnúť
+average - priemerný, priemer
+region - región, oblasť
+record - záznam, nahrávka
+direct - priamy
+conference - konferencia
+environment - životné prostredie, prostredie
+present - darovať, odovzdať
+either - buď, ktorýkoľvek, ani
+document - dokument
+material - materiál, látka
+talk - rozhovor, prednáška
+final - záverečný test, finále
+adult - dospelý, plnoletý
+mark - označiť, značka
+third - tretí, tretina
+individual - jednotlivec, jednotlivý, individuálny
+cover - zakryť, pokryť
+unit - jednotka
+amount - množstvo, objem
+included - zahrnuté, vrátane
+weight - váha
+heart - srdce
+advertising - reklama, reklamná činnosť
+knowledge - vedomosti, znalosti
+error - chyba, omyl
+clear - jasný, čistý, zrozumiteľný
+golf - golf
+receive - dostať, prijímať, obdržať
+wide - široký, priestranný
+manager - manažér, vedúci
+position - pozícia, poloha, postavenie
+sort - druh, typ
+half - pol, polovica, napoly
+step - krok
+simple - jednoduchý, ľahký
+none - žiadny, nič
+lake - jazero
+whole - celý
+later - neskôr, potom
+church - kostol,cirkev
+method - metóda,spôsob
+active - aktívny,činný
+response - odpoveď,reakcia
+figure - postava,tvar,osoba
+chat - pokecať,chatovať,rozhovor
+along - popri,spolu,dopredu
+among - medzi
+death - smrť,úmrtie
+speed - rýchlosť,tempo
+oil - olej,ropa
+bit - kúsok,trochu,chvíľa
+increase - zvýšiť,nárast,zvýšenie
+advertise - inzerovať,reklamovať
+thought - myšlienka,názor
+stay - pobyt,zostať
+nature - príroda,prírodný svet
+king - kráľ,panovník
+copy - kópia,kopírovať,skopírovať
+although - hoci,napriek tomu že
+drug - liek,droga
+cash - hotovosť,peniaze
+engine - motor,stroj
+bar - bar,krčma
+double - dvojitý,dvojnásobný,dvojlôžkový
+screen - obrazovka,displej
+electronic - elektronický
+continue - pokračovať,pokračovať v
+season - sezóna,ročné obdobie
+apply - uchádzať sa,aplikovať,naniesť
+printer - tlačiareň
+condition - stav, podmienka
+organization - organizácia, spoločnosť, inštitúcia
+effect - účinok, efekt, následok
+mind - myseľ, rozum
+lost - stratený
+tour - prehliadka, výlet, zájazd
+cross - prekročiť, prejsť, kríž
+hope - nádej
+silver - striebro, strieborný
+wish - želať, želanie
+inside - vnútro, vnútri, dovnútra, vnútorný
+solution - riešenie
+role - úloha, rola
+rather - skôr, radšej, dosť
+certain - istý, určitý, presvedčený
+running - beh, bežanie
+necessary - nutný, nevyhnutný, potrebný
+clothing - oblečenie, odevy
+particular - konkrétny, špecifický, osobitný
+gas - plyn, zemný plyn
+decision - rozhodnutie
+huge - obrovský, gigantický
+middle - stred, stredný
+actually - v skutočnosti, vlastne
+score - skóre, výsledok, skórovať
+choice - voľba, výber
+foreign - zahraničný, cudzí
+outside - vonku, mimo, vonkajší
+furniture - nábytok
+structure - štruktúra, stavba
+allow - dovoliť, umožniť
+degree - stupeň, titul
+button - tlačidlo, gombík
+male - muž, mužský, samec
+matter - vec, záležitosť, záležať
+almost - takmer, skoro
+cause - príčina, spôsobiť
+focus - sústrediť sa, zameranie
+fall - jeseň
+female - ženský, žena, samica
+tool - nástroj, pomôcka
+voice - hlas
+schedule - rozvrh, plán, harmonogram
+purpose - účel, cieľ, dôvod
+feature - vlastnosť, črta, funkcia
+independent - nezávislý, samostatný
+physical - telesný, fyzický
+hill - kopec, pahorok
+medicine - liek, medicína, liečivo
+deal - riešiť, obchodovať, zaobchádzať
+hold - držať, uchopiť, držať v rukách
+safe - bezpečný, v bezpečí
+survey - prieskum, anketa
+feed - kŕmiť, dávať jesť
+population - obyvateľstvo, populácia
+regular - pravidelný, stály
+evidence - dôkaz, dôkazy
+round - okrúhly, okolo, dookola
+option - možnosť, voľba, alternatíva
+valley - údolie,dolina
+recently - nedávno
+blood - krv
+hall - hala,predsieň
+earth - Zem,pôda
+introduction - úvod,predstavenie
+wedding - svadba,sobáš
+ground - povrch zeme,zem
+ship - loď,plavidlo
+disease - choroba,ochorenie
+excellent - vynikajúci,výborný
+opportunity - príležitosť,možnosť
+express - vyjadriť,prejaviť
+award - ocenenie,cena
+distance - vzdialenosť,diaľka
+especially - najmä, obzvlášť, zvlášť
+forward - dopredu, vpred
+owner - majiteľ, vlastník
+strategy - stratégia, plán
+bin - kôš, kontajner, odpadkový kôš
+teaching - vyučovanie, učenie, pedagogika
+instead - namiesto, miesto toho
+normal - normálny, bežný
+metal - kov
+likely - pravdepodobný, pravdepodobne
+develop - rozvíjať (sa), vyvíjať
+alternative - alternatíva, náhrada, iná možnosť
+guest - hosť
+pass - prejsť, podať
+van - dodávka, van
+skin - koža
+pop - prasknutie, pop
+vehicle - vozidlo, dopravný prostriedok
+consider - zvážiť, uvažovať
+deep - hlboký
+plant - zasadiť, vysadiť, sadiť
+hit - udrieť, naraziť, úder
+fish - chytať, loviť
+sense - zmysel, čuch
+pack - zabaliť, baliť
+stage - fáza, javisko
+background - pozadie, zázemie
+target - cieľ
+except - okrem, s výnimkou
+character - postava, charakter
+ability - schopnosť, zručnosť
+wood - drevo
+itself - sám, sama, samo
+device - zariadenie, prístroj
+dark - tma
+remove - odstrániť, vziať
+variety - rôznorodosť, rozmanitosť, výber
+repair - opravovať, opraviť
+fair - spravodlivý, férový
+understanding - pochopenie, porozumenie
+finally - nakoniec, konečne
+fat - tuk
+electric - elektrický
+officer - dôstojník, úradník
+dead - mŕtvy, vybitý
+relationship - vzťah, pomer
+farm - obrábať, chovať
+peace - mier, pokoj
+traditional - tradičný, ľudový
+creative - tvorivý, kreatívny
+coast - pobrežie, pobrežná oblasť
+benefit - výhoda, prínos, prospech
+progress - pokrok, posun
+fiction - fikcia, beletria
+themselves - sa, si, seba
+fan - fanúšik, ventilátor
+transport - doprava, preprava
+flat - rovný, plochý
+helpful - nápomocný, užitočný
+musical - hudobný, muzikálny
+secretary - sekretár, sekretárka
+employee - zamestnanec, zamestnankyňa
+bottom - spodok, dno, spodná časť
+pet - domáce zviera, miláčik
+guy - chalan, chlapík, muž
+connect - spojiť, pripojiť, prepojiť
+square - štvorec, štvorcový
+attention - pozornosť
+army - armáda
+sheet - plachta, list
+jump - skákať, skočiť, skok
+fashion - móda, trend
+forest - les
+whose - čí, čia, čie
+couple - pár, dvojica, niekoľko
+chance - šanca, príležitosť, možnosť
+ending - koniec, záver, zakončenie
+accept - prijať, akceptovať
+goal - cieľ, zámer
+successful - úspešný, prosperujúci
+appear - objaviť sa, javiť sa, zdať sa
+temperature - teplota
+patient - pacient
+stone - kameň, kamienok
+perhaps - možno, asi
+fit - sediť, pasovať, v dobrej kondícii
+pain - bolesť
+easily - ľahko, bez námahy
+poster - plagát, poster
+closed - zatvorený, uzavretý
+architecture - architektúra
+thinking - myslenie,premýšľanie
+recommend - odporučiť,doporučiť
+fishing - rybolov,rybárčenie
+professor - profesor
+context - kontext
+crime - zločin,trestný čin
+count - počítať
+driving - šoférovanie,riadenie
+permission - povolenie,súhlas
+heat - teplo,ohrievať,zahrievať
+wild - divoký,nezdomácnený
+task - úloha,zadanie
+reduce - znížiť,znižovať
+himself - sa,sám,seba
+leader - vodca, líder, vedúci
+soft - mäkký, jemný
+alone - osamote, sám, sama
+wait - čakanie
+pocket - vrecko, kapsa
+argument - spor, hádka, argument
+competition - súťaž, preteky
+fresh - čerstvý, svieži
+factor - faktor, činiteľ, prvok
+pick - vybrať, zobrať, trhať
+serious - vážny, seriózny
+quantity - množstvo, kvantita
+myself - sám, seba
+platform - nástupište, plošina, podstavec
+immediately - okamžite, hneď
+heavy - ťažký
+expert - odborník, odborný
+protect - chrániť, ochraňovať
+drop - pustiť, upustiť
+prevent - zabrániť, predchádzať
+seem - zdá sa, javiť sa
+touch - dotknúť sa, dotyk
+towards - smerom k, k, ku
+suggest - navrhnúť, odporučiť
+serve - podávať, obsluhovať, slúžiť
+avoid - vyhýbať sa, vyhnúť sa
+manage - zvládnuť, riadiť, manažovať
+corner - roh, kút
+birth - narodenie, pôrod
+virus - vírus
+separate - oddelený, samostatný
+column - stĺp, stĺpec
+identify - identifikovať, rozpoznať, určiť
+missing - chýbajúci, stratený
+reach - dosiahnuť, dostať sa, doraziť
+attack - útok, zaútočiť, napadnúť
+lab - laboratórium, labor
+plastic - plast, plastový
+produce - vyrábať, produkovať, pestovať
+camp - tábor, kemp, kempovať, táboriť
+bridge - most
+movement - pohyb, presun
+baseball - baseball
+adventure - dobrodružstvo
+assistant - asistent, pomocník, pomocný
+advertisement - reklama, inzerát, oznam
+expect - očakávať, predpokladať
+parking - parkovanie, parkovisko
+completely - úplne, celkom, dokonale
+electrical - elektrický, elektrotechnický
+pattern - vzor, vzorec, motív
+classical - klasický, tradičný
+direction - smer, smerovanie
+basketball - basketbal
+criminal - zločinec, páchateľ
+brain - mozog
+dream - sen, snívať
+advantage - výhoda, prednosť
+tourism - turizmus, cestovný ruch
+straight - priamo, rovno, priamy, rovný
+queen - kráľovná, panovníčka
+clearly - jasne, zreteľne
+fix - opravovať, opraviť
+sweet - sladký, milý, cukrík
+truck - nákladné auto, kamión
+ocean - oceán, veľké more
+laptop - notebook, prenosný počítač
+train - trénovať, cvičiť, zaučiť
+exactly - presne, práve
+dry - suchý, sušiť
+nearly - takmer, skoro
+billion - miliarda
+route - trasa, cesta
+broken - poškodený, rozbitý
+blow - fúkať, vyfúknuť
+expression - výraz, vyjadrenie
+speech - reč, príhovor
+fight - biť sa, bojovať, bitka
+height - výška
+zero - nula, nič
+speaker - rečník, reproduktor
+designer - dizajnér, návrhár
+secret - tajný, tajomstvo
+perform - vystupovať, vykonať
+injury - zranenie, poranenie
+lawyer - právnik, advokát
+fail - zlyhať, neuspieť
+jazz - džez
+finish - koniec, cieľ
+physics - fyzika
+extreme - extrémny, krajný
+cycle - cyklus, kolobeh
+contain - obsahovať, zahŕňať
+rise - vzrastať, stúpať
+sleep - spánok
+scene - scéna, výjav, miesto činu
+lady - dáma, pani
+seat - sedadlo, miesto
+recording - záznam, nahrávka
+tip - lyžovať, lyža, lyžiarsky
+ski - lyžovať, lyža, lyžiarsky
+soccer - futbal
+connected - spojený, prepojený, pripojený
+moon - mucha
+fly - mucha, muška
+manner - spôsob, spôsob správania
+fear - strach, obava
+beat - biť, poraziť, šľahať
+smoking - fajčenie
+achieve - dosiahnuť, dosahovať
+sky - obloha, nebo
+hide - schovať, skryť, skrývať sa
+refer - odkázať, odporučiť
+certainly - určite, iste
+toy - hračka, hračkový
+mostly - zväčša, väčšinou
+factory - továreň, fabrika
+onto - na, na povrch
+planet - planéta
+recipe - recept
+empty - prázdny
+hole - diera
+ride - jazda
+ideal - ideálny
+stress - stres, zdôrazniť
+discover - objaviť, zistiť
+shape - tvar
+exist - existovať
+wheel - koleso
+noise - hluk
+climate - podnebie, klíma
+instruction - inštrukcia, pokyn
+kill - zabiť
+mathematics - matematika
+employer - zamestnávateľ
+trouble - problém, trápenie
+coach - tréner, kouč
+audience - publikum, obecenstvo
+cook - kuchár, kuchárka
+affect - ovplyvniť, pôsobiť na
+plate - tanier
+extremely - mimoriadne, veľmi
+chemistry - chémia
+anyway - každopádne, aj tak, tak či onak
+circle - kruh, krúžiť, obkolesiť
+anywhere - kdekoľvek, kamkoľvek
+wet - mokré, vlhké
+respond - odpovedať, reagovať
+wave - vlna
+symbol - symbol, znak
+celebrity - slávna osoba, celebrita
+pub - krčma, hospoda
+biology - biológia
+ancient - starobylý, pradávny
+crazy - bláznivý, šialený, nadšený
+comedy - komédia, veselohra
+gun - pištoľ, zbraň
+discovery - objav
+neither - ani jeden, ani druhý, žiadny z
+engineer - inžinier
+lifestyle - životný štýl, spôsob života
+replace - vymeniť, nahradiť
+exact - presný
+formal - formálny, oficiálny
+lock - zamknúť, zámok
+hockey - hokej
+storm - búrka, víchrica
+bowl - miska
+kid - dieťa
+pilot - pilot, pilotka
+novel - román
+winner - víťaz
+mirror - zrkadlo
+salary - mzda, plat
+raise - zdvihnúť, zvýšiť
+drama - dráma
+push - tlačiť, strčiť
+typical - typický, bežný
+tower - veža
+yours - tvoj, tvoja, vaše
+attend - zúčastniť sa, chodiť (na), navštevovať
+dear - ach, ojej, och
+catch - chytiť, zachytiť
+sir - pane, pán
+earn - zarobiť, získať
+twin - dvojča, dvojitý
+drawing - kresba, nákres
+instrument - nástroj, prístroj
+normally - normálne, obyčajne, zvyčajne
+suit - oblek, kostým
+chip - úlomok, čips
+wow - uau, wau
+cartoon - kreslený film, karikatúra
+comfortable - pohodlný, komfortný
+bright - jasný, svetlý
+pull - ťahať,potiahnuť
+accident - nehoda,incident
+airline - letecká spoločnosť,aerolínia
+narrow - úzky,tesný
+castle - hrad,zámok
+strange - zvláštny,čudný
+mention - spomenúť,zmieniť
+blank - prázdny,prázdne miesto,políčko
+flying - lietanie,lietajúci,let
+camping - kempovanie,stanovanie
+jewellery - šperky,bižutéria
+bone - kosť,kosti
+gate - brána,bránka
+neck - krk
+taste - chuť, ochutnať, cítiť chuť
+gap - medzera, otvor
+belt - opasok, pás
+disaster - katastrofa, pohroma
+instructor - inštruktor, lektor, učiteľ
+usual - obvyklý, zvyčajný
+worst - najhorší
+possibility - možnosť
+unfortunately - bohužiaľ
+pants - nohavice
+luck - šťastie
+carefully - opatrne, starostlivo
+underground - podzemný, metro, podzemie
+appearance - vzhľad, vonkajší vzhľad
+smoke - dym, fajčiť
+prize - cena, výhra
+lecture - prednáška, prednášať
+ill - chorý, chorá
+alive - živý, nažive
+promise - sľub, sľúbiť
+thin - tenký, chudý
+collect - zbierať, zhromažďovať
+definitely - určite, rozhodne
+prison - väzenie
+everyday - každodenný, bežný
+throw - házať, hodiť
+desert - púšť
+worse - horší
+impossible - nemožné
+explanation - vysvetlenie
+electricity - elektrina
+lift - zdvihnúť, odvoz
+motorcycle - motocykel, motorka
+diary - denník, zápisník
+pollution - znečistenie
+abroad - v zahraničí, do zahraničia
+tie - zaviazať, kravata
+roof - strecha
+experiment - experiment, pokus
+surprise - prekvapenie, prekvapiť
+lamp - lampa, svetlo
+palace - palác
+ordinary - obyčajný, bežný
+boss - šéf, nadriadený
+reporter - reportér, novinár
+uniform - uniforma, pracovné oblečenie
+somewhere - niekde, niekam
+recognize - rozpoznať, spoznať
+publish - vydávať, publikovať
+behaviour - správanie, chovanie
+charity - charita, dobročinnosť
+intelligent - inteligentný, múdry
+stupid - hlúpy, nerozumný
+realize - uvedomiť si, zistiť
+lucky - šťastný, majúci šťastie
+thick - hrubý, hustý
+lovely - pôvabný, krásny, milý
+smile - usmievať sa, úsmev
+tradition - tradícia, zvyk
+finger - prst
+burn - spaľovať, horieť, popáliť
+ourselves - sami, seba, sa, my sami
+wooden - drevený, drevená, drevené
+herself - sama, si, sa, sebe
+solve - riešiť, vyriešiť
+ah - ach, aha, au
+weak - slabý, krehký
+reception - recepcia, prijatie
+correctly - správne, korektne
+worry - obávať sa, mať obavy, znepokojovať sa
+pleased - potešený, spokojný
+danger - nebezpečenstvo, riziko
+slowly - pomaly, pomaly
+communicate - komunikovať, dorozumievať sa, informovať
+hurt - boľať, zraniť, ublížiť; zranený, bolavý
+grass - tráva
+passenger - cestujúci,pasažier
+wash - umývanie,umytie
+illness - choroba,ochorenie
+teenage - dospievajúci,tínedžerský
+soap - mydlo
+jam - džem,marmeláda
+unusual - neobvyklý,nezvyčajný
+hero - hrdina,hrdinka
+carpet - koberec
+app - aplikácia,appka
+shoulder - rameno,plece
+invite - pozvať,pozývať
+suppose - predpokladať,domnievať sa
+involve - zahŕňať,zapojiť
+attractive - atraktívny,príťažlivý
+careful - opatrný, pozorný
+essay - esej, sloh
+shut - zavrieť, zatvoriť
+cry - plakať
+suddenly - náhle, zrazu
+arrangement - dohoda, usporiadanie
+beef - hovädzie, hovädzie mäso
+crowd - dav, zástup
+personality - osobnosť, charakter
+skiing - lyžovanie
+cloud - oblak
+knife - nôž
+incredible - neuveriteľný, úžasný
+everywhere - všade
+photograph - fotografovať, fotiť
+sauce - omáčka,sos
+railway - železnica,železničná trať
+flu - chrípka
+tablet - tablet,tabletový počítač,tableta
+anybody - niekto,hocikto
+singing - spev,spievanie
+brilliant - brilantný,skvelý
+depend - závisieť,záležať
+surprised - prekvapený,udivený
+suggestion - návrh,odporúčanie
+soldier - vojak
+brush - kefa,štetec,kefovať
+monkey - opica
+oven - rúra,pec
+destroy - zničiť
+stamp - známka, poštová známka
+chef - šéfkuchár, kuchár
+spider - pavúk
+sailing - plachtenie, plavba
+compete - súťažiť, konkurovať
+belong - patriť, náležať
+possession - majetok, vlastníctvo
+trainer - tréner, inštruktor
+lemon - citrón
+joke - vtip, žart
+celebrate - oslavovať
+architect - architekt
+bean - fazuľa, fazuľka
+loud - hlasný, nahlas
+knee - koleno
+argue - hádať sa, argumentovať
+invention - vynález, objav
+washing - pranie, umývanie
+informal - neformálny, uvoľnený
+invitation - pozvánka, pozvanie
+frog - žaba
+disagree - nesúhlasiť
+nervous - nervózny, vystresovaný
+farming - poľnohospodárstvo, farmárčenie
+fork - vidlička
+organize - organizovať, zorganizovať
+arrange - zorganizovať, usporiadať
+succeed - uspieť, dosiahnuť úspech
+runner - bežec
+stomach - žalúdok
+penny - cent, penny
+cigarette - cigareta
+enormous - obrovský
+shake - potriasť, zatriasť, triasť
+smell - cítiť, vôňa, zápach
+worried - znepokojený, ustarostený
+nut - orech
+steal - ukradnúť, kradnúť
+predict - predpovedať, predvídať
+differently - inak, odlišne, rozdielne
+musician - hudobník, muzikant
+researcher - výskumník, bádateľ
+traveller - cestovateľ, turista
+journalist - novinár, reportér
+employ - zamestnať, zamestnávať
+lazy - lenivý, pohodlný
+nowhere - nikde, nikam
+scary - desivý, strašidelný
+surprising - prekvapujúci, neočakávaný
+fridge - chladnička
+detective - detektív, vyšetrovateľ
+colleague - kolega, kolegyňa
+badly - zle, veľmi
+sail - plaviť sa, plachtiť
+awful - hrozný, príšerný
+knock - zaklopať, ťuknúť
+continent - kontinent
+scared - vystrašený, zľaknutý
+athlete - športovec, atlét
+towel - uterák
+habit - návyk,zvyk
+clever - chytrý,bystrý,šikovný
+dentist - zubár,zubný lekár
+complain - sťažovať sa
+insect - hmyz
+marry - oženiť sa,vydať sa,zobrať si
+headache - bolesť hlavy
+smartphone - smartfón,mobilný telefón
+painter - maliar,maľiar
+cooker - sporák,varič
+ankle - členok
+borrow - požičať si
+react - reagovať
+spoon - lyžica,lyžička
+fortunately - našťastie
+asleep - spiací,zaspal
+shout - kričať,krik
+sadly - smutne,žiaľ
+quietly - ticho,potichu
+laughter - smiech
+sock - ponožka
+noisy - hlučný,rušný
+petrol - benzín,palivo
+rude - hrubý,nezdvorilý
+disappear - zmiznúť,stratiť sa
+listener - poslucháč
+secondly - po druhé
+happily - šťastne,radostne
+crowded - preplnený,plný ľudí
+maths - matematika
+behave - správať sa, chovať sa
+thief - zlodej
+lend - požičať
+unhappy - nešťastný, smutný, nespokojný
+recycle - recyklovať, triediť
+rubbish - odpad, smeti
+upstairs - na poschodí, hore
+firstly - po prvé, najprv
+divorced - rozvedený, rozvedená
+boil - variť, vrieť
+curly - kučeravý
+polite - zdvorilý, slušný
+hers - jej
+stair - schod
+greet - pozdraviť, privítať
+tidy - uprataný,upratať,upratovať
+businessman - obchodník,podnikateľ,biznismen
+biscuit - sušienka,piškóta
+downstairs - dolu,na dolnom poschodí
+loudly - hlasno,nahlas
+invent - vynájsť,vymyslieť
+cupboard - skrinka,kredenc
+pronounce - vysloviť,vyslovovať
+lorry - kamión,nákladné auto
+according to - podľa
+all right - v poriadku,dobre
+any more - už,už viac
+bear - medveď
+can - plechovka,konzerva
+close - blízko,blízky
+last - posledný, nakoniec
+last - trvať, vydržať
+lead - viesť, riadiť
+light - rozsvietiť, zapáliť
+light - ľahký, nenáročný
+mine - môj, moja, moje
+per cent - percento, percent
+race - závod, preteky, súťaž
+refuse - odmietnuť, odmietať
+rest - zvyšok, zostatok
+rest - odpočinok, odpočívať
+ring - prsteň
+ring - zavolať, volať
+rock - kameň, skala
+rock - rock, rocková hudba
+second - druhý, po druhé
+used to - kedysi, zvyčajne v minulosti
+wind - vietor
+that - tak, do takej miery
+by - pri, od
+this - tento, takto
+IT - IT, informačné technológie
+will - vôľa
+contact - kontakt
+now - teraz
+view - prezerať, pozerať
+click - kliknúť, klik
+state - stály, uviesť
+next - ďalší
+go - pokus, ťah
+policy - politika, pravidlo, smernica
+software - softvér, programy, aplikácie
+need - potrebovať, musieť
+program - programovať, naprogramovať
+management - riadenie, vedenie, manažment
+store - skladovať, ukladať
+development - vývoj, rozvoj
+type - písať (na klávesnici), zadávať text
+local - miestny obyvateľ, domáci, miestny
+within - v rámci, vo vnútri, do
+file - súbor, spis, dokument
+version - verzia, vydanie
+related - súvisiaci, príbuzný, spojený
+security - bezpečnosť, ochrana
+while - chvíľa, doba
+total - celkový, súčet
+place - položiť, umiestniť
+following - následovníci, priaznivci, fanúšikovia
+access - prístup, získať prístup, pristupovať
+current - súčasný, aktuálny
+water - polievať, zalievať
+since - od
+board - nastúpiť, vstúpiť
+location - miesto, poloha, umiestnenie
+account - účet, záznam, správa
+level - rovný, vyrovnaný
+previous - predchádzajúci
+property - nehnuteľnosť, majetok, vlastníctvo
+still - nehybný, pokojný
+private - súkromný, privátny, osobný
+value - hodnota, cena, význam
+press - tlač, tlačiť, stlačiť, tlačiť (médiá)
+point - ukazovať, ukázať
+advanced - pokročilý, vyspelý
+category - kategória, skupina, trieda
+note - zapísať, zaznamenať, poznamenať
+market - uvádzať na trh, propagovať, predávať
+better - lepší, lepšie
+application - žiadosť, aplikácia, program
+staff - personál, zamestnanci, kolektív
+comment - komentovať, poznamenať, vyjadriť sa
+financial - štandard, norma, bežný
+standard - štandard, norma, úroveň
+tax - daň, zdaňovať
+payment - platba,úhrada,splátka
+legal - legálny,právny
+act - čin,skutok
+performance - výkon,predstavenie,vystúpenie
+quote - citovať,citát,úryvok
+experience - zažiť,prežiť,skúsiť
+key - zadať,vložiť,písať
+young - mladí,mládež
+age - starnúť,zrieť
+latest - najnovší,posledný
+issue - problém,téma,otázka
+range - rozsah,škála,sortiment,ponuka
+court - súd,súdna sieň
+result - vyplývať,mať za následok,spôsobiť
+release - uvoľniť,prepustiť,vydanie,uvoľnenie
+analysis - analýza, rozbor
+request - požiadať, žiadať
+hand - podať, odovzdať
+share - podiel, diel, časť
+reference - referencia, odkaz, zdroj
+net - sieť, sieťka
+journal - denník, zápisník
+central - centrálny, hlavný
+original - originál, pôvodný kus
+head - viesť, riadiť, šéfovať
+once - akonáhle, keď
+entertainment - zábava, program
+agreement - dohoda, súhlas
+safety - bezpečnosť
+trade - obchod, obchodovať, výmena
+marketing - marketing,propagácia
+further - ďalej
+living - živý, žijúci, živobytie, obživa
+collection - zbierka,kolekcia
+daily - denne,každý deň
+whether - či,či už
+due - splatný,očakávaný
+upon - na,po
+planning - plánovanie
+official - oficiálny,úradný
+average - mať v priemere,priemerovať
+technical - technický,odborný
+direct - riadiť,viesť,režírovať,priamo
+update - aktualizovať,aktualizácia
+resource - zdroj,prostriedok
+written - písomný, napísaný
+centre - umiestniť do stredu, sústrediť (sa)
+cheap - lacno, lacný
+cover - kryt, obal, prikrývka
+function - funkcia, úloha
+global - globálny, svetový
+far - ďaleko, vzdialený, ďaleký
+economic - ekonomický, hospodársky
+though - hoci, napriek tomu, však
+risk - riziko, riskovať
+various - rôzny, rôznorodý
+production - výroba, produkcia
+commercial - komerčný, reklama
+treatment - liečba, ošetrenie
+currently - momentálne, v súčasnosti
+clear - vyčistiť, upratať, odstrániť
+chapter - kapitola, časť
+beauty - krása, pôvab
+sort - triediť, zoraďovať, rozdeliť
+engineering - inžinierstvo, technika
+whole - celok, úplnosť
+basic - základný, jednoduchý
+fire - zapáliť, strieľať, odpáliť
+loss - strata, úbytok
+face - čeliť, postaviť sa
+brand - značka, značkovať, označiť
+discount - zľava, zníženie ceny
+political - politický
+base - základ, báza, zakladať
+environmental - environmentálny, ekologický
+stuff - veci,materiál
+entry - záznam,položka,zápis
+summary - súhrn,zhrnutie,rekapitulácia
+growth - rast,nárast,vývoj
+western - západný
+force - sila,nátlak,prinútiť,donútiť
+employment - zamestnanie,práca,pracovné miesto
+ad - reklama,inzerát
+package - balík,balíček,zásielka
+port - prístav,prístavisko
+album - album,fotoalbum,zbierka
+double - dvojnásobne,dvakrát
+exchange - výmena,vymeniť
+effective - účinný,efektívny
+tour - cestovať,prehliadať,navštevovať
+addition - prídavok, doplnok, prístavba
+supply - zásoba, dodávka, zásobovať
+union - zväz, združenie, únia
+move - pohyb, presun, ťah
+length - dĺžka
+client - klient, zákazník
+sample - vzorka, ukážka
+consumer - spotrebiteľ, kupujúci
+channel - kanál, cesta, médium
+custom - zvyk, obyčaj
+located - umiestnený, nachádza sa
+editor - redaktor, upravovateľ
+responsible - zodpovedný
+win - víťazstvo, výhra
+primary - primárny, hlavný
+spring - skákať, vyskočiť
+communication - komunikácia
+feature - obsahovať, zahŕňať
+deal - dohoda, obchod
+therefore - preto
+simply - jednoducho, len
+cut - rez, porezanie
+worldwide - celosvetový, celosvetovo, po celom svete
+connection - spojenie, vzťah
+impact - dopad, vplyv, ovplyvniť
+accommodation - ubytovanie
+basis - základ, podklad
+award - udeliť, odmeniť
+involved - zapojený, zúčastnený
+extra - extra, naviac, príplatok, doplnok
+operation - operácia, prevádzka
+warning - upozornenie, varovanie
+vote - hlas, hlasovanie
+directly - priamo, bezprostredne
+rule - vládnuť, riadiť
+authority - moc, autorita, právomoc
+agent - agent, zástupca
+charge - poplatok, účtovať
+cool - ochladiť, chladnúť
+normal - normálny, bežný
+educational - vzdelávací, poučný
+leading - vedúci, popredný
+fitness - kondícia, fitnes
+alternative - alternatívny, iný, náhradný
+responsibility - zodpovednosť, povinnosť
+pass - priepustka, preukaz, vstupenka, karta
+photography - fotografia, fotografovanie
+academic - akademický, školský, univerzitný
+expected - očakávaný, predpokladaný
+grade - známka, stupeň, hodnotenie
+northern - severný, zo severu
+require - vyžadovať, požadovať, potrebovať
+outdoor - vonkajší, vonku
+deep - hlboko
+politics - politika, politické otázky
+string - šnúra, šnúrka, povraz, vlákno, šnúra
+pack - balenie, balík, svorka
+goods - tovar, výrobky, zásielky
+unless - ak nie, pokiaľ nie, pokiaľ
+except - okrem, s výnimkou
+southern - južný
+battery - batéria, akumulátor
+youth - mladosť, mladí ľudia
+pressure - tlak, nátlak
+medium - stredný, strednej veľkosti
+throughout - po celom, počas
+studio - štúdio, ateliér
+rent - nájom, prenájom
+remote - odľahlý, vzdialený
+theory - teória, hypotéza
+surface - povrch
+host - hostiteľ, moderátor
+block - blok, prekážka, zablokovať
+repair - oprava
+fixed - pevný, nemenný, pevne stanovený
+wrong - nesprávne, zle
+respect - úcta, rešpekt, vážiť si, rešpektovať
+worth - stojí za, má hodnotu
+campus - kampus, univerzitný areál
+benefit - prospech, úžitok, prospievať
+transport - prepravovať, dopraviť
+complex - zložitý, komplikovaný
+flow - prúdiť, tok
+literature - literatúra, písomné diela
+setting - prostredie, dejisko, nastavenie
+economy - ekonomika, hospodárstvo
+frame - rám, zarámovať, rámovať
+musical - muzikál, hudobné predstavenie
+definition - definícia, význam
+path - chodník, cesta, cestička
+royal - kráľovský
+switch - prepnúť, zmeniť
+nation - národ, štát
+highly - veľmi, mimoriadne
+emergency - núdzová situácia, pohotovosť
+currency - mena
+leather - koža
+determine - určiť, zistiť
+historical - historický
+scientific - vedecký
+particularly - veľmi, obzvlášť
+cultural - kultúrny
+edge - okraj, hrana, lem
+balance - rovnováha, vyváženie
+graduate - absolvent, absolvovať
+label - štítok, etiketa, označiť
+waste - odpad, plytvať, odpadový
+effort - úsilie, snaha
+generally - všeobecne, zvyčajne
+count - počítať, počet
+religion - náboženstvo
+claim - tvdiť, nárok, tvrdenie
+generation - generácia, pokolenie
+chemical - chemický, chemikália
+nor - ani
+diamond - diamant
+fuel - palivo
+eastern - východný
+limit - limit, obmedzenie
+essential - nevyhnutný, podstatný
+covered - pokrytý,krytý
+drop - kvapka
+solid - pevný,tuhý
+presentation - prezentácia,prednáška
+theme - téma,motív
+campaign - kampaň,akcia
+improvement - zlepšenie,vylepšenie
+spirit - duch,nálada
+challenge - výzva,ťažká úloha
+touch - dotyk
+hire - zamestnať,najať
+election - voľby
+branch - vetva,pobočka
+magic - mágia,čarovný
+smart - chytrý,bystrý,inteligentný
+element - prvok, element
+separate - oddeliť, rozdeliť
+define - definovať, vysvetliť
+racing - preteky, závodenie
+religious - náboženský, veriaci
+chain - reťaz, reťazec
+approximately - približne, asi
+comparison - porovnanie, zrovnanie
+mental - duševný, mentálny
+damage - škoda, poškodiť
+truth - pravda
+native - rodný, domáci, domorodý
+printing - tlač, tlačenie
+equal - rovnaký, rovnať sa
+profit - zisk, profit
+determined - odhodlaný, rozhodnutý
+nuclear - jadrový
+signal - signál, znamenie, signalizovať
+criminal - trestný, zločinecký
+powerful - silný, mocný, výkonný
+promote - propagovať, podporovať, presadzovať
+flag - vlajka, zástava
+iron - železo, žehliť, žehliť (upraviť teplom)
+script - scenár, text
+prepared - pripravený
+mix - miešať, zmes
+frequently - často
+measure - merať, miera, miara
+duty - povinnosť, úloha
+laboratory - laboratórium
+lack - nedostatok, chýbať, postrádať
+whatever - čokoľvek, akýkoľvek, hocičo
+explore - preskúmať, skúmať, objavovať
+reality - realita, skutočnosť
+destination - cieľ, destinácia
+intelligence - inteligencia, bystrosť
+battle - bitka, boj, súboj
+tape - páska, lepiaca páska
+judge - súdca, súdiť, posudzovať
+remain - ostať, zostať, pretrvávať
+marriage - manželstvo, sobáš
+roll - kotúľať sa, rožok, hod
+translation - preklad, prepis
+slightly - mierne, trochu, nepatrne
+assist - pomôcť, asistovať, pomáhať
+rare - zriedkavý,vzácny
+rise - nárast,zvýšenie
+practical - praktický,užitočný
+originally - pôvodne,spočiatku
+aim - cieľ,snažiť sa,zamerať (sa)
+tip - dávať dýško,dýško
+secondary - vedľajší,sekundárny
+import - dovoz,dovozy,dovážať
+ahead - pre/napred/vpredu
+despite - napriek,aj napriek
+strength - sila,pevnosť
+proper - správny,vhodný
+fear - báť sa,obávať sa
+previously - predtým,skôr
+outdoors - vonku,na čerstvom vzduchu
+luxury - luxus, prepych
+indeed - naozaj, skutočne, vskutku
+layer - vrstva, poschodie
+slow - spomaliť, spomaľovať
+spot - škvrna, miesto
+relative - relatívny, príbuzný
+identity - identita, totožnosť
+influence - vplyv, ovplyvňovať
+importance - dôležitosť, význam
+empty - vyprázdniť, vysypať
+specifically - konkrétne, špecificky
+represent - zastupovať, reprezentovať
+cream - smotanová, krémová
+aware - vedomý, uvedomelý
+cap - čiapka, viečko, uzáver
+competitive - súťaživý, konkurencieschopný
+poetry - poézia
+bell - zvon, zvonček
+pin - špendlík, pripnúť
+alcohol - alkohol
+sharp - ostrý
+export - export, vývoz, vyvážať
+occur - nastať, vyskytovať sa
+percentage - percento, percentuálny podiel
+immediate - okamžitý, bezodkladný
+spread - rozšíriť sa, natierať
+coach - tréner, trénovať
+expand - rozšíriť, zväčšiť sa
+participate - zúčastniť sa
+experienced - skúsený
+totally - úplne, celkom
+indicate - ukázať, naznačiť
+prince - princ
+soil - pôda, zemina
+wave - mávať, zamávať
+cotton - bavlna
+border - hranica
+leisure - voľný čas, oddych
+historic - historický, dejinný
+reflect - odrážať, premýšľať
+deliver - doručiť, doručovať
+wonder - čudovať sa, zaujímať sa, úžas
+qualified - kvalifikovaný, spôsobilý
+confirm - potvrdiť
+warm - zohriať, zahriať
+neither - ani
+relation - vzťah, súvislosť
+volunteer - dobrovoľník, dobrovoľníčka, dobrovoľne sa ponúknuť
+encourage - povzbudzovať, podporiť
+continuous - nepretržitý, súvislý
+pan - panvica
+episode - epizóda, diel
+candidate - kandidát, uchádzač
+hate - nenávisť
+liquid - kvapalina, tekutina, tekutý
+reservation - rezervácia
+guard - stráž, strážiť
+properly - správne, riadne
+illegal - nelegálny, nezákonný
+keyboard - klávesnica
+suitable - vhodný, primeraný
+absolutely - absolútne, úplne
+push - strčok, tlačenie
+muscle - sval
+shell - škrupina, lastúra
+reliable - spoľahlivý, dôveryhodný
+doubt - pochybnosť, pochybovať
+unable - neschopný
+fighting - bitka, boj
+suit - vyhovovať, hodiť sa
+shift - zmena, smena
+spending - výdavky, utrácanie
+effectively - efektívne, účinne
+treat - zaobchádzať, pohostiť
+poverty - chudoba
+mystery - tajomstvo,záhada
+pull - ťah,potiahnutie,ťahanie
+technique - technika,spôsob,metóda
+plot - dej,zápletka
+possibly - možno,prípadne
+typically - typicky,zvyčajne,obyčajne
+smooth - hladký,plynulý
+mention - spomenúť,zmieniť,zmienka
+scan - prezrieť,skenovať,prebehnúť očami
+reaction - reakcia,odpoveď
+aged - starý,postarší
+successfully - úspešne
+tight - tesný,pevný,úzky
+contrast - kontrast,rozdiel
+recommendation - odporúčanie,rada,doporučenie
+organized - usporiadaný, zorganizovaný, organizovaný
+seed - semeno, semienko
+eventually - nakoniec, napokon, časom
+conclusion - záver, koniec, konklúzia
+valuable - cenný, hodnotný, užitočný
+forever - navždy, večne, na vždy
+captain - kapitán, veliteľ
+heating - kúrenie, ohrievanie
+wing - krídlo
+commit - spáchať, zaviazať sa, zaväzovať sa
+tiny - malý, drobný, maličký
+tube - trubica, tubička, rúra
+proud - hrdý, pyšný
+giant - obrovský, gigantický, obor
+alarm - poplach, alarm, budík
+worst - najhoršie
+garage - garáž, autoservis
+pleasure - potešenie, radosť
+prayer - modlitba
+appointment - schôdzka, termín
+hurricane - hurikán
+producer - producent, výrobca
+apart - oddelene, zvlášť
+mad - nahnevaný, rozčúlený
+strongly - silno, dôrazne
+horror - hrôza, horor
+familiar - známy, povedomý
+till - až, kým
+sand - piesok
+mainly - hlavne, prevažne
+substance - látka, hmota
+pipe - rúrka, potrubie, trubica
+lay - položiť, klásť, uložiť
+donate - darovať, venovať
+prove - dokázať, preukázať
+exhibition - výstava, expozícia
+necessarily - nevyhnutne, nutne
+trend - trend, tendencia, smer
+obviously - zjavne, očividne, jasne
+worse - horšie, horší
+escape - uniknúť, utiecť, únik
+obvious - zrejmý, očividný, zjavný
+folk - ľudia, folklórny, ľudový
+arrival - príchod, príchádzka
+princess - princezná
+mall - nákupné centrum, obchodné centrum
+yard - dvor, záhrada
+murder - vražda, zavraždiť
+pour - liať, nalievať
+dust - prach
+seriously - vážne
+atmosphere - atmosféra, ovzdušie, nálada
+kiss - bozk, pobozkať, bozkávať
+experiment - experimentovať, vykonávať experiment
+assignment - úloha, zadanie
+glad - potešený, rád
+receipt - účtenka, potvrdenie, doklad
+ghost - duch
+champion - víťaz, šampión, obhajca, zástanca
+personally - osobne
+plenty - dostatok, veľa
+throat - hrdlo
+ignore - ignorovať, prehliadať
+toe - prst na nohe, prst
+whenever - kedykoľvek, vždy keď
+fairly - dosť, pomerne
+enemy - nepriateľ, protivník
+repeat - opakovať, opakovanie
+drum - bubon
+flood - povodeň, záplava
+announcement - oznámenie, oznam
+appreciate - oceniť, vážiť si
+clause - vetná časť, doložka, klauzula
+indoor - vnútorný, interiérový
+regularly - pravidelne
+tend - mať tendenciu, mať sklon
+hunt - lovit, hľadať
+complaint - sťažnosť, reklamácia
+locate - nájsť, lokalizovať, umiestniť
+chest - hrudník, truhla
+passion - vášeň, nadšenie
+sight - zrak, pohľad, výhľad
+worry - obava, starosť, znepokojenie
+leaf - list
+combine - kombinovať, spojiť, zlúčiť
+romantic - romantický
+examine - skúmať, preskúmať, preštudovať
+rugby - rugby
+kick - kopať, kopnúť, kop
+unlike - na rozdiel od, iný ako
+pot - hrniec,nádoba
+achievement - úspech,dosiahnutie
+convenient - pohodlný,výhodný,praktický
+silent - tichý
+childhood - detstvo
+talent - talent,nadanie
+shoot - strieľať,streliť,vystreliť
+robot - robot,stroj
+powder - prášok
+entrance - vchod,vstup
+attitude - postoj,prístup
+engaged - zaneprázdnený,zapojený
+difficulty - ťažkosť,problém
+container - nádoba,kontajner
+departure - odchod,odlet,odjazd
+belief - presvedčenie,názor,viera
+killing - zabitie,usmrtenie,mord
+attraction - príťažlivosť,atrakcia,záujem
+ban - zákaz,zakázať
+odd - divný,nezvyčajný,lichý
+mood - nálada
+occasion - príležitosť,udalosť
+victim - obeť,poškodený
+photographer - fotograf,fotografka
+coal - uhlie
+pleasant - príjemný,pohodlný
+announce - oznámiť,ohlásiť,vyhlásiť
+rough - drsný,hrubý,nerovný
+shelf - polica,regál
+decade - desaťročie,dekáda
+honest - úprimný, poctivý
+hang - zavesiť, vešať
+retired - v dôchodku, na dôchodku, dôchodca
+stadium - štadión, aréna
+translate - prekladať, preložiť
+costume - kostým, prestrojenie
+perfectly - perfektne, dokonale
+tin - cín, plech
+portrait - portrét, podobizeň
+equally - rovnako, rovnako tak
+guilty - vinený, vinný
+naturally - prirodzene
+tail - chvost
+violent - násilný, divoký
+underwear - spodné prádlo, spodná bielizeň
+cottage - chalupa, chata, chatka
+drunk - opitý, podgurážený
+documentary - dokument, dokumentárny film
+ceiling - strop
+afford - dovoliť si
+quit - prestať, odísť (z práce)
+highlight - zvýrazniť, zdôrazniť, vrchol, najlepšia časť
+spoken - hovorený, vyslovený
+grain - zrno, obilnina
+breath - dych, nádych
+similarly - podobne
+coin - minca
+bomb - bomba, bombardovať
+investigate - vyšetriť, skúmať, zisťovať
+repeated - opakovaný, opakovane
+tongue - jazyk
+invest - investovať,vložiť
+cheat - podvádzať,klamať,podvodník
+celebration - oslava,slávnosť
+viewer - divák,pozorovateľ
+cloth - látka,handra,utierka
+weapon - zbraň
+fold - zložiť,preložiť,ohnúť,záhyb
+qualify - kvalifikovať sa,spĺňať podmienky
+diagram - diagram,schéma,nákres
+attach - pripojiť,pripevniť,priložiť
+bend - ohýbať sa,zakrútiť,ohyb,zákruta
+unemployment - nezamestnanosť
+profession - povolanie,profesia,odbor
+friendship - priateľstvo
+frozen - zamrznutý, mrazený
+ceremony - ceremónia, slávnosť, obrad
+nail - klinec, necht
+mixture - zmes, miešanina
+impressive - pôsobivý, impozantný, ohromujúci
+poem - báseň, poema
+hardly - sotva, takmer vôbec
+bubble - bublina
+admit - priznať, pripustiť
+fancy - mať chuť, chcieť, luxusný, ozdobný
+relate - rozumieť, stotožniť sa
+swim - plávanie, kúpanie
+suffer - trpieť, znášať
+confused - zmätený, popletený
+bee - včela
+bride - nevesta
+surely - určite
+pray - modliť sa, prosiť
+injured - zranený, poranený
+unlikely - nepravdepodobné, málo pravdepodobné
+rarely - zriedka, málokedy
+advise - radiť, poradiť
+survive - prežiť, ostať nažive
+protest - protest, protestovať, demonštrácia
+trick - trik, finta, oklamať
+dirt - špina, nečistota, zemina
+heavily - silno, výrazne, ťažko
+sink - potopiť sa, klesnúť
+meanwhile - medzitým, zatiaľ
+innocent - nevinný, bez viny
+intention - zámer, úmysel
+happiness - šťastie, radosť
+impression - dojem
+calm - pokojný, kľudný, upokojiť, pokoj
+lip - ret
+gather - zhromaždiť, zhromažďovať
+indirect - nepriamy
+wool - vlna
+arrest - zatknúť, zatknutie
+attract - priťahovať, lákať
+lonely - osamelý, samotný
+confident - sebaistý, istý
+ought - mal by
+ugly - škaredý, ošklivý
+priest - kňaz
+queue - rad, fronta
+sculpture - socha, plastika
+punishment - trest
+prediction - predpoveď
+mess - neporiadok, chaos
+sudden - náhly, prudký
+rope - lano, šnúra
+gentle - jemný, láskavý
+headline - nadpis, titulok
+narrative - príbeh, rozprávanie
+consist - pozostávať, skladať sa
+shake - otras, trasenie
+silly - hlúpy, smiešny
+mild - mierny, jemný
+fur - srsť, kožuch
+fence - plot, ohrada
+breathing - dýchanie
+divide - rozdeliť, deliť
+tent - stan
+qualification - kvalifikácia, spôsobilosť
+consequence - dôsledok, následok
+earthquake - zemetrasenie
+poet - básnik
+organizer - organizátor, organizér
+reject - odmietnuť, zamietnuť
+peaceful - pokojný, mierový
+conclude - uzavrieť, skončiť, usúdiť
+talented - talentovaný, nadaný
+horrible - hrozný, strašný
+dressed - oblečený
+intend - mať v úmysle,zamýšľať
+bite - kúsať,uhryznúť,uhryznutie
+mud - blato,bahno
+grateful - vďačný,ďakovný
+shine - žiariť,svietiť,lesknúť sa
+explosion - výbuch
+concentrate - sústrediť sa,koncentrovať sa
+keen - nadšený,dychtivý
+needle - ihla
+generous - štedrý,veľkorysý
+climb - lezenie,výstup
+fascinating - fascinujúci,zaujímavý
+educated - vzdelaný
+pale - bledý,svetlý
+stranger - cudzinec,neznámy
+painful - bolestivý
+remind - pripomenúť, upozorniť
+annoying - otravný, dráždivý
+upset - rozrušený, znepokojený
+helicopter - vrtuľník
+freeze - zamrznúť, zmraziť
+unnecessary - nepotrebný, zbytočný
+disappointed - sklamaný
+excitement - nadšenie
+sail - plavba
+brave - odvážny, statočný
+favour - láskavosť, služba
+knock - ťukanie, klepanie
+ours - náš, naša, naše
+flour - múka
+gentleman - džentlmen, pán
+prisoner - väzeň, väzenkyňa
+bother - obťažovať, znepokojovať
+poison - jed, toxín
+countryside - vidiek, vidiecka krajina
+incredibly - neuveriteľne, neskutočne
+similarity - podobnosť
+ingredient - prísada, zložka
+curtain - záves, záclona
+expedition - expedícia, výprava
+sailor - námorník
+statue - socha
+quotation - citát
+relaxing - uvoľňujúci, relaxačný, upokojujúci
+emotion - emócia, cit
+educate - vzdelávať, vychovávať
+glove - rukavica
+slice - plátok, kúsok, krájať, nakrájať
+relaxed - uvoľnený, pokojný
+unfair - nespravodlivý, neférový
+fry - smažiť
+servant - služobník, slúžka
+clue - stopa, náznak
+shy - plachý, hanblivý
+cruel - krutý, surový
+warn - varovať, upozorniť
+convince - presvedčiť, presviedčať
+alcoholic - alkoholický, alkoholik
+breathe - dýchať
+coloured - farebný, sfarbený
+bake - piecť, upiecť
+symptom - symptóm, príznak
+unemployed - nezamestnaný, bez práce
+definite - určitý, jasný
+immigrant - prisťahovalec, imigrant
+neighbourhood - susedstvo, štvrť, okolie
+weigh - vážiť, zmerať hmotnosť
+hurry - ponáhľať sa, ponáhľanie, zhon
+retire - odísť do dôchodku, dôchodkovať sa
+sensible - rozumný, rozvážny, praktický
+revise - revidovať, prepracovať, upraviť
+backwards - dozadu, odzadu, pozpátku
+competitor - konkurent, súťažiaci
+analyse - analyzovať, rozobrať, študovať
+ambitious - ambiciózny, ctižiadostivý
+pretend - predstierať, hrať sa
+shiny - lesklý, lesknúci sa
+spicy - pikantný, štipľavý
+consume - spotrebovať, konzumovať
+amazed - ohromený, udivený
+uncomfortable - nepohodlný, nepríjemný
+bury - pochovať, zakopať
+entertain - baviť, zabávať
+supporter - podporovateľ, priaznivec
+ambition - ambícia, túžba
+apologize - ospravedlniť sa, ospravedlňovať sa
+politician - politik, politička
+disadvantage - nevýhoda, mínus
+indoors - dnu, vnútri
+disappointing - sklamávajúci, sklamaný
+statistic - štatistika
+imaginary - vymyslený, imaginárny
+fashionable - módny, štýlový
+admire - obdivovať, vážiť si
+summarize - zhrnúť, sumarizovať
+theirs - ich
+decorate - ozdobiť, vyzdobiť, dekorovať
+dislike - nemá rád, neobľubovať, nepáčiť sa
+punish - potrestať, trestať
+persuade - presvedčiť, nahovoriť
+tyre - pneumatika, plášť
+explode - vybuchnúť, explodovať
+unpleasant - nepríjemný, nechutný
+cheerful - veselý, radostný
+embarrassing - trápny, zahanbujúci
+annoyed - podráždený, nahnevaný
+confuse - zmiasť, popliesť
+frightened - vystrašený, vydesený
+embarrassed - zahanbený, v rozpakoch
+frightening - desivý, strašidelný
+annoy - otravovať, dráždiť
+poisonous - jedovatý, toxický
+careless - neopatrný, nedbanlivý
+injure - zraniť, ublížiť
+fasten - pripevniť, zapnúť
+frighten - vystrašiť, vydesiť
+bank - breh, nábrežie
+close - blízko, nablízku
+content - obsah
+kind - láskavý, milý
+lead - olovo
+lie - klamať, hovoriť nepravdu
+like - obľuba, sympatie
+live - živý, naživo
+mine - baňa, šachta
+old-fashioned - staromódny, zastaraný
+plus - plus, a navyše
+race - rasa
+ring - prsteň
+row - rad, riadok
+set - položiť, umiestniť
+set - sada, súprava, súbor
+stick - prilepiť, zapichnúť
+stick - vetvička, palička
+used - zvyknutý
+used - zvyknutý
+free - oslobodiť, uvoľniť
+but - okrem
+time - načasovať, určiť čas
+price - stanoviť cenu, naceniť
+date - randiť, chodiť na rande
+back - podporovať, podporiť
+make - značka, model
+high - výška, vrchol, eufória
+very - práve, priamo, veľmi
+privacy - súkromie
+map - zmapovať, zakresliť, zobraziť na mape
+way - omnoho, oveľa, výrazne
+line - zoraďovať, lemovať, postaviť do radu
+national - občan, štátny príslušník
+address - oslovit, obrátiť sa, adresovať, riešiť
+subject - podliehajúci, vystavený, závislý
+even - rovný, hladký, vyrovnaný
+being - bytosť, bytie
+file - uložiť, zaradiť, archivovať
+project - plánovať, odhadovať, projektovať
+found - založiť, zriadiť, vytvoriť
+house - ubytovať, poskytnúť priestor, umiestniť
+county - okres
+power - napájať, dodávať energiu
+following - po, nasledujúci po
+current - prúd
+rate - hodnotiť, ohodnotiť
+account - vysvetliť, odôvodniť, spôsobiť
+level - vyrovnať, zrovnať
+title - nazvať, pomenovať
+insurance - poistenie
+low - minimum, dno
+value - vážiť si, oceniť
+print - výtlačok, odtlačok
+process - spracovať, spracovávať
+stock - zásoba, tovar, sklad
+credit - prisudzovať, pripisovať, veriť
+estate - majetok, panstvo, pozemok
+select - vybrať, zvoliť
+register - registrovať, zaregistrovať, zoznam
+model - modelovať, predvádzať, ukázať príkladom
+feedback - spätná väzba, reakcia
+additional - dodatočný, ďalší
+latest - novinky, najnovšie informácie
+status - status, stav, postavenie
+issue - vydávať, oznámiť
+range - pohybovať sa, siahať
+picture - opísať, zobraziť, predstaviť
+professional - odborník, odborníčka, profesionál
+yet - predsa, však, napriek tomu
+committee - komisia, výbor
+delivery - doručenie, dodávka
+term - nazývať, označovať, pomenovať
+try - pokus, skúška
+cell - cela, bunka
+self - seba, sám sebou, ja
+council - rada, zastupiteľstvo
+track - sledovať, zaznamenávať
+edition - vydanie, edícia
+association - asociácia, združenie, spojenie
+display - zobraziť, vystaviť, displej
+limited - obmedzený, limitovaný
+means - prostriedok, spôsob, prostriedky
+official - úradník, predstaviteľ
+district - okres, štvrť, obvod
+document - dokumentovať, zaznamenať
+material - hmotný, materiálny
+bill - fakturovať, účtovať
+via - cez, prostredníctvom
+finance - financie, financovanie, financovať
+edit - upravovať, editovať
+function - fungovať, slúžiť
+submit - predložiť, odovzdať
+amount - dosahovať, činiť
+feel - pocit, dojem
+construction - stavba, výstavba, konštrukcia
+protection - ochrana
+loan - pôžička, úver
+position - umiestniť, postaviť
+step - urobiť krok, kráčať, stúpiť
+annual - ročný, každoročný
+corporate - firemný, korporátny
+purchase - kúpa, nákup, kúpiť, zakúpiť
+figure - zistiť, prísť na to
+speed - ísť príliš rýchlo, prekročiť rýchlosť
+discount - zlacniť, dať zľavu
+stuff - napchať, natlačiť, nahádzať
+agency - agentúra, úrad, služba; možnosť konať
+income - príjem, príjmy
+overall - celkovo, celkový, všeobecne
+commission - provízia, komisia, poveriť
+package - zabaliť, balíčkovať
+regional - regionálny, miestny
+administration - správa, administrácia, vedenie
+bar - zabrániť, vylúčiť, zakázať
+institute - inštitút, ústav
+screen - preveriť, kontrolovať
+selection - výber, selekcia
+volume - objem, hlasitosť
+executive - výkonný, manažér, vedúci
+lower - znižiť, spustiť
+bush - ker, krík
+military - vojenský, armáda
+leave - dovolenka, voľno, povolenie
+cable - kábel, vodič
+division - rozdelenie, oddelenie
+object - namietať, nesúhlasiť
+appropriate - vhodný, primeraný
+sample - ochutnať, vyskúšať
+investment - investícia
+flash - záblesk, blikať, ukázať
+structure - usporiadať, zorganizovať, rozdeliť
+fund - fond, financovať
+contract - zmluva, uzavrieť, zadať
+multiple - viacero, viacnásobný
+distribution - distribúcia, rozdelenie
+industrial - priemyselný
+potential - potenciálny, potenciál
+associated - spojený, súvisiaci
+cancer - rakovina, nádor
+schedule - naplánovať, plánovať
+approach - prístup, priblížiť sa
+hold - držanie, úchop
+unique - jedinečný, unikátny
+survey - robiť prieskum, opýtať sa
+feed - krmivo, kŕmenie
+secure - zabezpečiť, zaistiť, bezpečný
+round - kolo
+master - majster, ovládať, osvojiť si
+transfer - presunúť, previesť, presun
+ship - odoslať, prepraviť, poslať
+classic - klasický, klasika
+command - príkaz, rozkaz, rozkázať
+assessment - hodnotenie, posúdenie
+ensure - zabezpečiť, zaručiť, postarať sa
+thus - tak, teda, týmto spôsobom
+budget - rozpočet, finančný plán
+maximum - maximum, maximálny, najvyšší
+forward - dopredu, vpred, smerom k budúcnosti
+significant - významný, podstatný, značný
+housing - bývanie, ubytovanie, bytové jednotky
+senior - starší, skúsený, vyšší (v hodnosti)
+grand - veľkolepý, impozantný, veľký
+trial - skúška, súdny proces, test
+entire - celý, kompletný
+positive - pozitívum, klad, výhoda
+publication - publikácia, vydanie
+trust - dôvera, dôverovať, veriť
+session - sedenie, stretnutie, relácia
+academic - akademik, vysokoškolský učiteľ
+grade - hodnotiť, známkovať
+panel - panel, doska, komisia
+otherwise - inak
+mission - misia, úloha
+sense - vnímať, cítiť, spozorovať
+stage - uvedieť, usporiadať, inšcenovať
+internal - vnútorný
+detailed - podrobný, detailný
+target - zamerať sa na, cieliť na
+debt - dlh, zadlženie
+medium - stredný, médium
+core - jadro, podstata, stred
+fee - poplatok, taxa
+virtual - virtuálny
+external - vonkajší, externý
+aid - pomoc, podpora, pomáhať
+minimum - minimálny, minimum
+visual - vizuálny, obrazový
+host - hostiť, usporiadať, moderovať
+civil - slušný, občiansky
+steel - oceľ
+wrong - krivda, nespravodlivosť, chyba
+sector - sektor, odvetvie
+capacity - kapacita, schopnosť
+fully - úplne, celkom
+unknown - neznámy, nepoznaný
+trip - zakopnúť, potknúť sa
+worth - hodnota
+progress - napredovať, postupovať, pokročiť
+funding - financovanie, financie
+lord - pán, šľachtic, Pán
+grant - udeliť, priznať, dotácia, grant
+beyond - za, mimo, nad
+former - bývalý, predchádzajúci
+zone - zóna, oblasť
+complex - komplex, súbor
+scale - škála, mierka, rozsah
+stand - stánok, stojan
+critical - kritický, rozhodujúci
+chief - hlavný, šéf
+detail - popísať, uviesť podrobnosti
+switch - vypínač, spínač, prepínač
+relevant - relevantný, súvisiaci
+justice - spravodlivosť
+demand - požiadavka, dopyt, požadovať
+advance - pokrok, záloha, postupovať vpred, predbežný
+firm - firma, spoločnosť
+species - druh
+resort - letovisko, útočisko, prostriedok
+facility - zariadenie, vybavenie
+minister - minister
+monitor - monitor, obrazovka, sledovať, monitorovať
+vision - zrak, vízia
+patient - trpezlivý
+actual - skutočný, reálny
+satellite - satelit
+root - koreň
+shot - výstrel, panák
+initial - počiatočný, úvodný
+league - liga, zväz, spojenectvo
+chair - predsedávať, viesť
+phase - fáza, etapa
+motor - motor, pohon
+install - inštalovať, nainštalovať
+mass - masa, hmota
+breast - prsia, prsná časť
+surgery - operácia, chirurgický zákrok
+component - súčiastka, komponent, zložka
+enable - umožniť, povoliť
+guarantee - zaručiť, záruka
+fuel - palivo, poháňať
+freedom - sloboda, voľnosť
+stream - potok, prúd
+pick - výber, voľba
+hearing - sluch, vypočutie, pojednávanie
+therapy - terapia, liečba
+upper - horný, vyšší
+prime - prvotriedny, výborný, hlavný
+urban - mestský
+load - náklad, zaťaženie, naložiť, nakladať
+finding - zistenie, nález
+challenge - vyzvať, spochybniť
+intended - určený, zamýšľaný, plánovaný
+hire - prenájom, požičanie, zamestnanie
+mount - nasadnúť, stúpať
+rank - hodnosť, poradie, zaradiť, triediť
+procedure - postup, procedúra
+leadership - vodcovstvo, vedenie
+faith - viera, dôvera
+chain - spojiť, zviazať, priviazať
+domestic - domáci, vnútorný
+reach - dosah, dosiahnutie
+sequence - poradie, sled, sekvencia
+inch - palec
+opening - otvorenie, začiatok, voľné miesto
+reserve - rezerva, zásoba, rezervovať, vyhradiť
+produce - ovocie a zelenina, poľnohospodárske produkty
+failure - neúspech, zlyhanie
+approval - schválenie, súhlas
+draft - návrh, koncept, vypracovať
+chart - graf, zaznamenať, zobraziť
+equal - rovný, rovnocenný
+matching - zodpovedajúci, zladený
+disc - disk, kotúč
+sponsor - sponzor, sponzorovať
+cast - obsadenie, hodiť
+soul - duša
+maintain - udržiavať, zachovať
+priority - priorita, prednosť
+brief - krátky, stručný
+fix - opravovať, oprava, riešenie
+handle - riešiť, rukoväť
+associate - spájať, asociovať, spolupracovať
+gain - získať, zvýšiť
+depth - hĺbka
+concept - koncept, pojem
+origin - pôvod
+battle - bojovať, bitka
+wire - drôt
+rural - vidiecky, rurálny
+obtain - získať, dostať
+negative - negatív, záporná odpoveď
+proposal - návrh
+conduct - viesť, vykonávať, správanie
+representative - zástupca, typický
+frequency - frekvencia, četnosť
+minor - menší, drobný, nevýznamný
+extreme - extrém, krajnosť
+creation - tvorba, vytvorenie, dielo
+chairman - predseda
+violence - násilie, brutalita
+permanent - trvalý, permanentný
+seat - usadiť, posadiť
+philosophy - filozofia
+regulation - nariadenie, predpis
+reduction - zníženie, zmenšenie
+junior - juniorský, mladší
+whom - koho, komu, ktorého, ktorej
+presence - prítomnosť
+majority - väčšina
+scheme - plán, schéma
+combination - kombinácia, zmes
+comfort - pohodlie, útecha, utešiť
+appeal - odvolanie, žiadosť, obracať sa, páčiť sa
+beat - rytmus, úder
+household - domácnosť
+arms - zbrane
+contemporary - súčasný, moderný
+spot - spozorovať, všimnúť si
+reasonable - rozumný, primeraný
+relief - úľava
+permit - povoliť, dovoliť, povolenie
+proof - dôkaz, potvrdenie
+instance - prípad, príklad
+ideal - ideál, vzor
+evil - zlý, zlo
+shape - tvar, formovať, utvárať
+concerned - zmiešaný, rôzny
+mixed - zmiešaný, rôznorodý
+preparation - pokus, pokúsiť sa
+attempt - pokus, pokúsiť sa, skúsiť, snažiť sa
+accurate - surový, nespracovaný
+raw - surový,nevarený,nespracovaný
+establish - založiť,zriadiť,ustanoviť
+extent - rozsah, miera
+aircraft - lietadlo, vzdušné vozidlo
+conflict - konflikt, spor
+concern - obava, záležitosť
+trouble - problém, ťažkosť, trápiť
+spread - šírenie, rozšírenie
+specialist - špecialista, odborník, špecializovaný
+investigation - vyšetrovanie, prešetrenie
+institution - inštitúcia, ústav
+seek - hľadať, usilovať sa
+agenda - psychológia
+psychology - divá príroda, divé zvieratá
+wildlife - divá príroda, divé zvieratá, voľná príroda
+plain - jednoduchý, obyčajný, bez ozdôb
+launch - uviesť, spustiť, štart
+holy - svätý, posvätný
+bond - puto, väzba
+requirement - požiadavka, podmienka
+border - hraničiť, susediť
+debate - debata, diskusia, diskutovať
+efficient - efektívny, účinný
+commitment - záväzok, angažovanosť
+constant - stály, neustály
+pure - čistý, nevinný
+hell - peklo
+assume - predpokladať, domnievať sa
+confidence - sebadôvera, istota
+consistent - dôsledný, stály
+objective - cieľ, objektívny
+crew - posádka, štáb
+genre - žáner
+slide - kĺzať, kĺzanie, šmýkať sa
+enhance - vylepšiť, zlepšiť
+contribute - prispieť
+tank - nádrž, tank
+estimate - odhad, odhadnúť
+cancel - zrušiť, stornovať
+delay - odložiť, oneskoriť
+initiative - iniciatíva
+examination - skúška, vyšetrenie
+modify - upraviť, zmeniť
+truly - naozaj, skutočne
+universe - vesmír
+perspective - perspektíva, pohľad
+consideration - úvaha, zváženie
+broad - široký, rozsiahly
+labour - práca, pracovná sila
+saving - úspora, úspory
+vary - líšiť sa, meniť sa
+contest - súťaž, súťažiť
+sum - suma, súčet
+significantly - výrazne, podstatne
+temporary - dočasný, prechodný
+contribution - príspevok, prínos
+measurement - meranie, rozmer
+solar - solárny, slnečný
+catch - chytenie, úlovok
+transition - prechod, zmena
+split - rozdeliť, rozdelenie
+heaven - nebo, raj
+pregnant - tehotná
+spiritual - duchovný, spirituálny
+hunting - poľovanie, lov
+shift - posunúť, presunúť, zmeniť
+flexible - flexibilný, ohybný, prispôsobivý
+numerous - mnoho, početný
+relatively - relatívne, pomerne
+crisis - kríza
+massive - masívny, obrovský, mohutný
+revolution - revolúcia, prevrat
+landscape - krajina, krajinný ráz
+rapid - rýchly, prudký
+sensitive - citlivý, vnímavý
+calculate - vypočítať, počítať, rátať
+broadcast - vysielať, odvysielať, vysielanie
+anniversary - výročie
+resident - obyvateľ, rezident
+plot - plánovať, vymýšľať
+regard - považovať, úcta, rešpekt, ohľad
+strike - uderiť, štrajk
+narrow - zúžiť, obmedziť
+threat - hrozba, výhrážka
+willing - ochotný, pripravený
+operate - prevádzkovať, obsluhovať, pôsobiť
+stable - stabilný, pevný
+severe - vážny, silný
+generate - vytvoriť, generovať
+capture - chytiť, zachytiť, zadržanie
+desire - túžba, túžiť, želanie
+rubber - guma, gumový
+inner - vnútorný
+tone - tón
+alarm - znepokojovať, poplašiť
+angle - uhol, pohľad
+worst - najhorší, najhoršie
+convert - premeniť, konvertovať
+principle - zásada, princíp
+gang - gang, zločinecká skupina
+fellow - spolužiak, kolega
+blind - slepý
+capable - schopný
+victory - víťazstvo
+joy - radosť
+parliament - parlament
+citizen - občan
+absolute - absolútny, úplný
+concentration - koncentrácia, sústredenie
+evaluate - hodnotiť, posúdiť
+tropical - tropický, rovníkový
+bet - vsadiť, stávka
+existence - existencia, bytie
+apparently - zrejme, podľa všetkého
+surrounding - okolitý, obklopujúci
+popularity - popularita, obľúbenosť
+desert - opustiť, zanechať
+worse - horší, horšie
+fundamental - základný, fundamentálny
+somewhat - trochu, do istej miery
+emphasis - dôraz, zdôraznenie
+aspect - aspekt, stránka
+crash - havária, náraz, naraziť
+shadow - tieň
+infection - infekcia, nákaza
+expense - výdavok, náklad
+extend - predĺžiť, rozšíriť
+entirely - úplne, celkom
+rescue - zachrániť, záchrana, vyslobodiť
+closely - pozorne, dôkladne
+shooting - streľba, natáčanie
+elsewhere - niekde inde, inde
+conservative - konzervatívny, opatrný, tradicionalistický
+shock - šok, otras, zaskočiť
+demonstrate - demonštrovať, ukázať, predviesť
+rush - ponáhľať sa, nával, rútiť sa
+whereas - kdežto, zatiaľčo
+acceptable - prijateľný, prípustný
+satisfied - spokojný, uspokojený
+sentence - odsúdiť, potrestať
+wealth - bohatstvo, majetok
+venue - miesto konania, priestor
+vital - životne dôležitý, nevyhnutný
+obligation - povinnosť, záväzok
+insight - vhľad, porozumenie
+outcome - výsledok, následok
+armed - ozbrojený, vyzbrojený
+partly - čiastočne, sčasti
+hunt - lov, hon
+moral - morálny, mravný
+burn - popálenina
+tough - pevný, odolný, náročný
+incident - incident, udalosť
+decrease - znížiť, klesnúť, pokles
+minority - menšina
+defence - obrana, obhajoba
+wise - múdry, rozumný
+vitamin - vitamín
+widely - široko, všeobecne
+emotional - emocionálny, citový
+fault - vina, chyba
+silk - bolesť, zranenie
+hurt - bolesť, zranenie, ublíženie
+slip - svedok, svedčiť
+witness - svedok, svedčiť
+assess - posúdiť, ohodnotiť
+loose - voľný, uvoľnený
+increasingly - čoraz viac
+routine - rutinný, bežný
+basically - v podstate, v zásade
+pace - tempo, rýchlosť
+wage - mzda, plat
+observation - pozorovanie, poznámka
+opposition - odpor, opozícia
+recall - spomenúť si, pamätať si
+rapidly - rýchlo
+vast - rozsiahly, rozľahlý, obrovský
+outline - náčrt, osnova; načrtnúť, načrtnúť
+wrap - zabaliť, ovinúť
+licence - preukaz, povolenie, licencia
+discipline - disciplína
+commonly - bežne, obyčajne, často
+inform - informovať, oznámiť, dať vedieť
+cry - výkrik, plač
+largely - do veľkej miery, prevažne, väčšinou
+stretch - natiahnuť, roztiahnuť, úsek, obdobie
+furthermore - okrem toho, navyše, ďalej
+decline - odmietnuť, klesať, pokles, zhoršenie
+adopt - osvojiť si, prijať, adoptovať
+outer - vonkajší, okrajový
+crop - plodina, úroda
+reputation - povesť, reputácia
+curve - krivka, zákruta, ohýbať sa
+passage - úryvok, priechod, chodba
+logical - logický, rozumný
+criticism - kritika, hodnotenie
+initially - na začiatku, pôvodne
+pointed - špicatý, ostrý
+mistake - urobiť chybu, pomýliť sa, mýliť
+mineral - minerál, nerast
+fortune - šťastie, bohatstvo, majetok
+exploration - prieskum, objavovanie, preskúmanie
+tune - melódia, pieseň
+slave - otrok, otrokyňa
+ethical - etický, morálny
+struggle - zápasiť, snažiť sa, bojovať
+ultimately - nakoniec, v konečnom dôsledku
+artificial - umelý, syntetický
+constantly - stále, neustále
+resolve - riešiť, vyriešiť, rozhodnúť sa
+bunch - zväzok, skupina
+lung - pľúca
+tale - príbeh, rozprávka, báj
+opposed - proti, odmietavý, odporujúci
+cure - vyliečiť, liečba, liek
+harm - škoda, poškodiť, ublíženie
+engage - zapojiť sa, angažovať sa, zúčastniť sa
+suspect - podozrievať, podozrivý
+crucial - rozhodujúci, kľúčový, zásadný
+pitch - výška, tón
+offensive - urážlivý, urážajúci
+dozen - tucet, dvanásť
+occasionally - občas, príležitostne
+apparent - zrejmý, zjavný
+recover - zotaviť sa, vrátiť sa do normálu, uzdraviť sa
+fold - záhyb, záhybok, ohyb
+approve - schváliť, povoliť, schvaľovať
+desperate - zúfalý, beznádejný
+participant - účastník, účastníčka
+drag - ťahať, vlečiť
+rely - spoliehať sa, dôverovať
+silence - ticho, mlčanie
+organ - orgán
+satisfy - uspokojiť, potešiť
+shelter - prístrešie, útočisko, chrániť
+preserve - uchovať, zachovať
+praise - pochvala, pochváliť
+realistic - realistický
+float - plávať, vznášať sa
+acquire - získať, nadobudnúť
+retain - udržať, zachovať
+tunnel - tunel
+distribute - rozdávať, distribuovať, rozdeľovať
+dramatic - dramatický, pôsobivý
+nevertheless - napriek tomu, predsa
+flame - plameň
+elderly - starší, starý
+extraordinary - mimoriadny, výnimočný, neuveriteľný
+illustration - ilustrácia, obrázok, príklad
+construct - stavať, konštruovať, vytvárať
+detect - zistiť, odhaliť, detekovať
+complicated - zložitý, komplikovaný
+collapse - zrútiť sa, zrútenie, kolaps
+barrier - bariéra, prekážka, zábrana
+arise - vzniknúť, objaviť sa
+reveal - odkryť, odhaliť, zverejniť
+strict - prísny, tvrdý
+enquiry - dopyt, otázka, dotaz
+intense - intenzívny, silný
+steady - stály, stabilný, pevný
+blame - vina, obviňovať, obvinenie
+decent - slušný, prijateľný, poriadny
+anger - hnev, zlosť
+rid - zbaviť, oslobodiť
+alter - zmeniť, upraviť, pozmeniť
+reward - odmena, odmeniť, odmeňovať
+artistic - umelecký, výtvarný, kreatívny
+slight - mierny, drobný, nepatrný
+deeply - hlboko, veľmi
+pursue - snažiť sa, sledovať, prenasledovať
+grab - chytiť, uchopiť, popadnúť
+observe - pozorovať, sledovať, všímať si
+bacteria - baktéria, baktérie
+transform - premeniť, zmeniť, transformovať
+bullet - guľka, projektil
+encounter - stretnúť, naraziť na, stretnutie
+notion - pojem, predstava, názor
+defend - brániť, chrániť, obhajovať
+aggressive - agresívny, útočný
+dig - kopať, vykopať
+deny - poprieť, odmietnuť
+folding - skladací, zložiteľný
+prospect - vyhliadka, perspektíva, šanca
+cite - uviesť, citovať, odkázať
+imagination - predstavivosť, fantázia
+shade - tieň, zatienenie
+rhythm - rytmus, tempo
+unexpected - nečakaný, neočakávaný
+characteristic - vlastnosť, charakteristický rys, typický
+defeat - poraziť, porážka, prehra
+shame - hanba, ostuda
+wherever - kdekoľvek, kamkoľvek
+surround - obkolesiť, obklopiť
+divide - rozdelenie, rozdiel, priepasť
+deserve - zaslúžiť si
+nerve - odvaha, nerv
+acknowledge - priznať, uznať, potvrdiť
+impressed - ohromený, zaujatý
+slope - svah, sklon
+lean - ospravedlnenie, výhovorka, ospravedlniť, prepáčiť
+excuse - ospravedlnenie, výhovorka, ospravedlniť
+courage - odvaha, statočnosť
+settle - upokojiť, vyriešiť, usadiť sa
+propose - navrhnúť, predložiť návrh, ponúknuť
+criterion - kritérium, norma
+phenomenon - fenomén, jav
+conscious - pri vedomí, vedomý, uvedomelý
+remark - poznámka, komentár, komentovať
+convinced - presvedčený
+gradually - postupne, pomaly
+afterwards - následne, potom, neskôr
+opponent - súper, protivník
+wound - zranenie, rana, zraniť, poraniť
+elect - voliť, zvoliť
+sticky - lepkavý, lepivý
+delight - potešenie,potešiť,rádosť,rozveseliť
+declare - vyhlásiť,oznámiť,deklarovať
+affair - záležitosť, aféra, románik
+heel - päta, opätok
+justify - ospravedlniť, odôvodniť
+possess - vlastniť, mať
+hollow - prázdny, dutý
+harmful - škodlivý, škodný
+mysterious - tajomný, záhadný
+pose - postaviť, položiť, vyvolať
+nightmare - nočná mora, desivý sen
+impose - uložiť, vnucovať
+favour - uprednostňovať, podporovať
+urge - naliehať, pobádať
+creature - stvorenie, živočích
+sympathy - súcit, spolucítenie
+resist - odolať, vzdorovať
+bent - ohnutý, zakrivený
+interpret - interpretovať, vysvetliť
+bitter - horký, zatrpknutý
+honour - česť, úcta, uctiť, pocta
+illustrate - ilustrovať, demonštrovať, ukázať
+shallow - plytký, povrchný
+pile - hŕba, kopa, nahrnúť, nahromadiť
+humour - humor, vtip
+offence - urážka, priestupok, zločin
+decoration - ozdoba, dekorácia, výzdoba
+adapt - prispôsobiť (sa), adaptovať (sa), upraviť
+neat - uprataný, čistý, šikovný
+imply - naznačovať, implikovať, poukazovať
+critic - kritik, recenzent
+enthusiasm - nadšenie, zápal, entusiasmus
+confusing - mätúci, zmätočný
+weakness - slabina, slabosť
+scream - kričať, výkrik
+emerge - objaviť sa, vynoriť sa
+pupil - žiak, zrenica
+expectation - očakávanie
+interrupt - prerušovať, prerušiť
+shocked - šokovaný, otrasený
+delighted - nadšený, potešený
+judgement - úsudok, posúdenie
+regret - ľutovať, ľútosť
+oppose - odporovať, byť proti
+lively - živý, čulý
+sweep - zametať
+expose - odhaliť, vystaviť
+inspire - inšpirovať, povzbudiť
+stiff - tuhý, stuhnutý
+accompany - sprevádzať, doprevádzať
+hesitate - váhať, zaváhať
+rub - trieť
+emphasize - zdôrazniť, vyzdvihnúť
+steep - strmý, prudký
+forgive - odpustiť, prepáčiť
+depressed - deprimovaný, skleslý
+wealthy - bohatý, zámožný
+govern - riadiť, vládnuť
+feather - pierko, perie
+owe - dlžiť, mať dlh
+melt - roztopiť, taviť
+curved - zakrivený, zaoblený
+swear - prisahať, nadávať
+threaten - vyhrážať sa, ohrozovať
+enthusiastic - nadšený, zanietený
+anxious - znepokojený, nervózny
+insist - trvať na, naliehať
+deliberately - úmyselne, zámerne
+obey - poslúchať, dodržiavať
+multiply - násobiť, rozmnožiť
+humorous - humorný, vtipný
+dominate - dominovať, ovládať
+abandon - opustiť, zanechať
+psychologist - psychológ
+beg - prosiť, žobrať
+sincere - úprimný
+dismiss - prepustiť, odmietnuť
+deliberate - premyslený, úmyselný
+impress - ohromiť, zapôsobiť
+circumstance - okolnosť, situácia
+whisper - šeptať, šepot, zašepkať
+unconscious - v bezvedomí, nevedomý
+ashamed - zahanbený, hanbiaci sa
+stare - zízať, upierať pohľad
+upwards - nahor, smerom nahor
+depressing - skľučujúci, deprimujúci
+offend - ura­ziť, pohoršiť
+criticize - kritizovať, vyčítať
+accuse - obviňovať, obviniť
+dishonest - nepoctivý, nečestný
+impatient - netrpezlivý
+downwards - dole, smerom dolu
+bear - zniesť, vydržať
+close - koniec, záver
+long-term - dlhodobý, na dlhú dobu
+pension - dôchodok, penzia
+plus - plus, navyše, okrem toho
+tear - trhať, roztrhnúť, trhlina, roztrhnutie
+tear - trhlina, roztrhnutie, diera
+wind - omotať, ovíjať, vinúť
+can - plechovka, konzerva
+one - jeden, jedna, jedno
+do - robiť, urobiť
+like - mať rád, ako, obľuba
+last - posledný, nakoniec, trvať
+long - dlhý, dlho
+live - žiť, naživo, živý
+second - druhý, sekunda, potom
+light - ľahký, svetlo, zapáliť, rozsvietiť
+close - blízko, zatvoriť, koniec, blízky
+bank - banka
+kind - láskavý, druh, typ
+match - zápas, zhodovať sa, ladiť
+minute - maličký, minúta
+lie - klamať, lož
+o'clock - hodina, hodiny
+info - informácie, info
+terms - podmienky, pojmy
+forum - fórum
+index - index, zoznam
+rating - hodnotenie
+password - heslo
+audio - audio, zvuk
+making - výroba, tvorba, príprava
+id - id, ono
+format - formát, rozloženie
+electronics - elektronika, elektronické zariadenia
+database - databáza
+federal - federálny, centrálny
+mortgage - hypotéka, hypotekárny úver
+corporation - korporácia, spoločnosť
+teens - tínedžeri, tínedžerské roky
+bid - ponuka, ponúknuť
+logo - logo, emblém, znak
+registration - registrácia, prihlásenie
+mode - režim, mód, spôsob
+super - skvelý, super, výborný
+foundation - základ,nadácia
+prior - predchádzajúci
+navigation - navigácia,orientácia
+kit - súprava,balíček
+retail - maloobchod,predaj
+input - vstup,príspevok
+valid - platný,opodstatnený
+testing - testovanie,skúšanie
+abstract - abstraktný,teoretický
+output - výstup,produkcia
+resolution - rozhodnutie,riešenie
+assistance - pomoc,podpora
+graphics - grafika,obrázky
+protein - bielkovina,proteín
+transportation - doprava,preprava
+membership - členstvo, príslušnosť
+moving - dojímavý, dojemný
+programming - programovanie, kódovanie
+evaluation - hodnotenie
+monthly - mesačný
+basket - košík, kôš
+weekly - týždenný
+installation - inštalácia
+auction - aukcia, dražba
+random - náhodný
+certificate - certifikát, osvedčenie
+motion - pohyb, návrh
+trading - obchodovanie, obchod
+coverage - krytie, pokrytie
+naked - nahý, odkrytý
+publishing - vydavateľstvo, vydávanie
+palm - dlaň
+manufacturing - výroba, priemyselná výroba
+fantasy - fantasy, fantázia
+bug - chrobák, chyba
+rose - ruža
+joint - spoločný, kĺb
+reporting - reportovanie, spravodajstvo
+nursing - ošetrovateľstvo, ošetrovateľská starostlivosť
+recovery - zotavenie, obnova
+comprehensive - komplexný, obsiahly
+universal - všeobecný, univerzálny
+counter - pult, počítadlo, oponovať
+automatically - automaticky
+workshop - workshop, seminár
+extension - predĺženie, prídavná časť
+golden - zlatý, cenný
+lighting - osvetlenie
+gene - gén
+icon - ikona, symbol
+delete - vymazať, odstrániť
+aids - pomôcka, pomôcky
+graphic - grafický, drsný
+tag - štítok, označiť
+framework - rámec, štruktúra
+disk - disk
+revenue - príjem, výnos
+gaming - hraním videohier, hranie
+clip - svorka, spona
+partnership - partnerstvo, spolupráca
+editorial - editoriál, editoriálny, redakčný
+economics - ekonómia
+acid - kyselina, kyslý, kyselinový
+failed - neúspešný, zlyhaný
+ultimate - konečný, najvyšší, ultimátny
+forecast - predpoveď, prognóza, predpovedať
+accuracy - presnosť, správnosť
+dynamic - dynamický, dynamika
+gender - rod, pohlavie
+agriculture - poľnohospodárstvo, poľnohospodárska výroba
+infrastructure - infraštruktúra, vybavenie
+nutrition - výživa, nutričné hodnoty
+instant - okamžitý
+automatic - automatický
+healthcare - zdravotná starostlivosť, zdravotníctvo
+participation - účasť, participácia
+convention - konferencia, zjazd
+principal - hlavný, najdôležitejší, riaditeľ (školy), riaditeľka
+cruise - plavba, plaviť sa, krúžiť
+dealer - predajca, díler
+nearby - blízky, blízko, neďaleko
+exposure - vystavenie, expozícia
+signature - podpis
+circuit - obvod, okruh
+hip - bedro, bok
+promotion - povýšenie, propagácia, akcia
+dot - bodka, bod
+hidden - skrytý, ukrytý, schovaný
+revision - revízia, úprava
+conservation - ochrana, zachovanie
+evolution - evolúcia, vývoj
+operator - operátor, prevádzkovateľ
+usage - používanie, využitie
+ink - atrament
+lane - jazdný pruh, pruh
+sporting - férový, športový
+organic - organický, prírodný
+equivalent - rovnocenný, ekvivalentný, ekvivalent
+curriculum - učebný plán, osnovy
+investor - investor, vkladateľ
+elementary - základný, elementárny
+exit - východ, výstup, odísť
+highway - diaľnica, hlavná cesta
+booking - rezervácia, objednávka
+portion - časť, porcia
+notebook - zošit, poznámkový blok, zápisník
+disabled - postihnutý, zdravotne postihnutý, zablokovaný
+retirement - dôchodok, odchod do dôchodku, penzia
+visa - vízum
+lens - šošovka, objektív
+democratic - demokratický
+bound - pripútaný, zviazaný, viazaný, povinný
+recognition - rozpoznanie, uznanie
+territory - územie, teritórium, oblasť
+disability - postihnutie, invalidita, hendikep
+extensive - rozsiahly, rozsiahle
+affordable - cenovo dostupný, dostupný
+outstanding - vynikajúci, výnimočný, pozoruhodný
+tournament - turnaj, súťaž
+terminal - terminál, terminálny, konečný
+empire - ríša, impérium
+newly - nedávno, práve
+expansion - rozšírenie, expanzia
+downtown - mestský, v centre, centrum
+implement - zaviesť, implementovať, uskutočniť
+sufficient - dostatočný, postačujúci
+awareness - povedomie, vedomie
+governor - guvernér, gubernátor
+democracy - demokracia
+insert - vložiť, vsunúť
+biological - biologický
+romance - romantika, romanca, milostný vzťah
+bargain - výhodná kúpa, dobrý obchod
+satisfaction - spokojnosť, uspokojenie
+intellectual - intelektuálny, intelektuál
+carbon - uhlík
+interaction - interakcia, vzájomné pôsobenie
+dependent - závislý
+mechanical - mechanický
+applicant - uchádzač, žiadateľ
+diversity - rozmanitosť, rôznorodosť
+deposit - záloha, vklad, depozit
+seminar - seminár
+specify - špecifikovať, uviesť
+concrete - konkrétny, betón
+completion - dokončenie, ukončenie
+voting - hlasovanie
+consumption - spotreba
+consultant - poradca, konzultant
+ownership - vlastníctvo, zodpovednosť
+sustainable - udržateľný, trvalo udržateľný
+innovation - inovácia, novinka
+parallel - paralelný, rovnobežný, podobný
+bold - odvážny, smelý
+opera - opera
+asset - majetok, aktívum, prednosť
+exception - výnimka
+duration - dĺžka trvania, trvanie
+fabric - látka, tkanina, štruktúra
+primarily - primárne, hlavne, predovšetkým
+recruitment - nábor, získavanie zamestnancov
+cute - roztomilý, milý
+expertise - odborné znalosti, odbornosť
+mechanism - mechanizmus, zariadenie, spôsob
+welfare - sociálna pomoc, blaho
+peer - rovesník, rovnoletec
+innovative - inovatívny, novátorský
+legend - legenda, mýtus
+monster - príšera, monštrum
+formation - tvorba, formácia, usporiadanie
+rail - koľaj, zábradlie
+determination - odhodlanie, rozhodnosť
+animation - animácia, kreslený film
+rob - okradnúť, lúpiť
+ongoing - prebiehajúci, pokračujúci
+era - éra, obdobie
+analyst - analytik, odborník
+attachment - príloha, citové puto
+comic - komický, humorný, komiks
+jet - tryskové lietadlo, jet
+crack - prasklina, trhlina, prasknúť
+craft - remeslo, zručnosť, vytvárať
+terrorism - terorizmus
+ethnic - etnický, národnostný
+vertical - zvislý, vertikálny
+interpretation - interpretácia, výklad
+deck - paluba, terasa
+temple - chrám, svätyňa, spánok
+genetic - genetický
+immigration - imigrácia, prisťahovalectvo
+inquiry - dotaz, dopyt
+exhibit - exponát, výstava, vystavovať
+visible - viditeľný, zjavný
+receiver - prijímač, príjemca
+progressive - progresívny, pokrokový
+championship - majstrovstvá, šampionát
+depression - depresia, hospodárska kríza
+tissue - papierová vreckovka, vreckovka
+fraud - podvod, podvádzanie
+workplace - pracovisko, pracovné miesto
+clinic - ambulancia, klinika
+packet - balíček, paket
+placement - umiestnenie, umiestňovanie
+subsequent - následný, nasledujúci
+mayor - primátor, starosta
+adequate - dostačujúci, primeraný
+hence - preto, teda
+occupation - povolanie, zamestnanie, profesia
+radiation - žiarenie, radiácia
+overseas - zahraničný, zámorský, v zahraničí
+globe - glóbus, Zem
+medication - liek, lieky, medikament
+pride - hrdosť, pýcha
+independence - nezávislosť, samostatnosť
+survival - prežitie, prežívaniu
+screening - skríning, prehliadka, kontrola
+lifetime - život, životnosť
+puzzle - hádanka, hlavolam, puzzle
+penalty - pokuta, trest, penalta
+casual - neformálny, uvoľnený, príležitostný
+divorce - rozvod, rozviesť sa
+boost - nárast, posilnenie, zvýšiť
+scholarship - štipendium
+pension - dôchodok, penzia
+diverse - rôznorodý, rozmanitý
+genuine - skutočný, pravý, úprimný
+overnight - cez noc, počas noci, do rána
+exceed - prekročiť, presiahnuť
+probability - pravdepodobnosť, šanca
+literary - literárny
+pill - tableta, tabletka, pilulka
+theft - krádež, odcudzenie
+seeker - hľadač, hľadajúci, uchádzač
+wisdom - múdrosť, rozumnosť
+deadline - termín, lehota, uzávierka
+shore - pobrežie, breh
+destruction - zničenie, zdevastovanie
+disorder - porucha, ochorenie
+conventional - konvenčný, tradičný, obvyklý
+habitat - biotop, prirodzené prostredie
+punk - punk, pankáč
+besides - okrem toho, navyše, okrem
+collector - zbierateľ, zberateľ
+convenience - pohodlie, komfort, výhoda
+terror - hrôza, strach, teror
+clerk - úradník, predavač
+orchestra - orchester, symfónický orchester
+moreover - okrem toho, navyše, čo viac
+lottery - loteria, žreb
+aside - nabok, bokom, stranou
+trace - stopa, náznak, vystopovať
+voluntary - dobrovoľný, dobrovoľne
+consult - poradiť sa, konzultovať, poradiť
+greatly - veľmi, výrazne, značne
+arrow - šíp, šípka
+weird - divný, zvláštny, čudný
+oxygen - kyslík
+stroke - úder, ťah, mŕtvica
+headquarters - centrála, hlavné sídlo
+hook - háčik, zavesiť
+proceed - pokračovať, prejsť
+timing - načasovanie, časovanie
+donation - dar, príspevok
+workforce - pracovná sila, personál
+founder - zakladateľ, zakladateľka
+steam - para
+restore - obnoviť, opraviť
+variation - variácia, odchýlka
+chase - naháňať, naháňačka, prenasledovanie
+fame - sláva, povesť
+extract - úryvok, extrakt, extrahovať, vybrať
+eliminate - odstrániť, eliminovať, zlikvidovať
+preference - preferencia, prednosť, náklonnosť
+shaped - tvarovaný, formovaný, majúci tvar
+instantly - okamžite, ihneď
+artwork - umelecké dielo, výtvarné dielo, dielo
+terrorist - terorista
+suffering - utrpenie, trápenie
+neutral - neutrálny, nestranný
+rat - potkan, krysa
+spectacular - ohromujúci, impozantný, spektakulárny
+jury - porota
+potentially - potenciálne, možno, prípadne
+considerable - značný, významný, rozsiahly
+alien - cudzí, mimozemšťan, cudzinec
+thesis - dizertačná práca, dizertácia, diplomová práca
+frequent - častý, často sa vyskytujúci
+distinct - odlišný, zreteľný, jasne odlíšený
+hopefully - dúfajme, dúfam, s nádejou
+differ - líšiť sa, rozdielne sa prejavovať
+candle - sviečka
+formerly - predtým, kedysi, skôr
+comparative - porovnávací, komparatívny, porovnateľný
+strictly - prísne, dôsledne
+psychological - psychologický, psychický
+elegant - elegantný, vkusný
+margin - okraj, marža, rozdiel
+fake - falošný, nepravý, podvrh
+commander - veliteľ, veliteľ jednotky
+interval - interval, prestávka, rozstup
+spare - náhradný, voľný, ušetriť
+proportion - pomer, podiel
+significance - význam, dôležitosť
+scenario - scenár, situácia
+exotic - exotický, cudzokrajný
+mate - priateľ, kolega, partner
+grocery - potraviny, obchod s potravinami
+emission - emise, vypúšťanie
+balanced - vyvážený, vyrovnaný
+exclude - vylúčiť, nezahrnúť
+anxiety - úzkosť, obava, nervozita
+prompt - podnietiť, vyzvať, naviesť
+precious - vzácny, drahocenný
+annually - každoročne, ročne, každý rok
+essentially - v podstate, v zásade, v skutočnosti
+isolated - izolovaný, odľahlý, osamelý
+compound - zlúčenina, zloženina, zmes
+technological - technologický, technický
+demonstration - demonstrácia, protest
+addiction - závislosť, návyk
+identical - identický, rovnaký
+observer - pozorovateľ, pozorovateľka
+somehow - nejako, nejakým spôsobom
+adjust - nastaviť, upraviť, prispôsobiť
+sophisticated - sofistikovaný, vyspelý, prepracovaný
+darkness - tma, temnota
+manufacture - vyrábať, produkovať
+challenging - náročný, vyzývavý
+landing - pristátie, podesta
+composer - skladateľ, skladateľka
+bias - predsudok, sklon
+dairy - mliečny, mliečne výrobky
+tap - kohútik, ťuknúť
+additionally - okrem toho, navyše, dodatočne
+martial - vojenský, bojový
+wheat - pšenica
+unity - jednota, súdržnosť
+parade - sprievod, prehliadka, paráda
+trigger - spúšťač, vyvolať, spustiť
+fever - horúčka, teplota
+inflation - inflácia, rast cien
+reasonably - primerane, rozumne
+treasure - poklad, vzácnosť
+limitation - obmedzenie, limit
+curious - zvedavý
+stunning - úchvatný, ohromujúci, nádherný
+ton - tona
+immune - imúnny, odolný
+incorrect - nesprávny, chybný
+perception - vnímanie, predstava
+canal - kanál, prieplav
+dive - ponor, skok, potápať sa
+assumption - predpoklad, domnienka
+incentive - pobídka, motivácia
+assure - uistiť, ubezpečiť
+brick - tehla
+shortly - čoskoro, onedlho
+cabin - chata, chatka
+journalism - žurnalistika, novinárstvo
+interact - komunikovať, interagovať, vzájomne pôsobiť
+gorgeous - nádherný, úchvatný
+tribe - kmen, spoločenstvo
+skilled - zručný, skúsený, šikovný
+confusion - zmätok, nejasnosť
+medal - medaila, vyznamenanie
+harbour - prístav, prístavisko
+bat - netopier, pálka, palica
+precise - presný, precízny
+cave - jaskyňa, dutina
+creativity - tvorivosť, kreativita
+overcome - prekonať, zvládnuť
+inspector - inšpektor, kontrolór
+trap - pasca, nástraha
+fool - hlupák, blázon
+racial - rasový, etnický
+integrate - integrovať, začleniť, zlúčiť
+jail - väzenie, väzba, žalár
+scratch - škrabanec, poškriabanec, poškriabať
+rocket - raketa
+nasty - nepríjemný, nechutný, zlomyseľný
+invasion - invázia, vpád
+strengthen - posilniť, zosilniť, upevniť
+motivation - motivácia, pohnútka
+consistently - dôsledne, konzistentne, stabilne
+subsequently - následne, potom
+thumb - palec
+restriction - obmedzenie, limit, pravidlo
+incorporate - zahrnúť, začleniť, vložiť
+dominant - dominantný, prevládajúci
+sponsorship - sponzorstvo, sponzorovanie, podpora
+fraction - zlomok, časť
+uncertainty - neistota
+marker - fixka, marker
+beneficial - prospešný, užitočný
+fabulous - úžasný, skvelý, báječný
+literally - doslova, doslovne
+spice - korenie, korenina
+tension - napätie
+envelope - obálka
+remarkable - pozoruhodný, výnimočný
+assign - prideliť, zadať, priradiť
+accommodate - ubytovať, prispôsobiť, poskytnúť
+lyric - text piesne, lyrika
+dump - vyhodiť, odhodiť
+warming - ohrievanie, oteplenie
+entrepreneur - podnikateľ, podnikateľka
+excessive - nadmerný, prílišný
+consequently - v dôsledku toho, následne
+freely - slobodne, voľne
+briefly - stručne, krátko
+genius - génius, talent
+barely - sotva, len sotva
+balloon - balón, balónik
+urgent - naliehavý, urgentný
+indication - náznak, znak
+roughly - približne, zhruba
+accurately - presne, správne
+thoroughly - dôkladne, starostlivo
+questionnaire - dotazník, formulár
+dare - odvážiť sa, trúfať si
+conspiracy - sprisahanie, spiknutie
+evident - zrejmý, zjavný
+tackle - riešiť, zákrok
+panic - panika
+basement - pivnica, suterén
+efficiently - efektívne, účinne
+textbook - učebnica
+entertaining - zábavný, pobavný
+hypothesis - hypotéza
+precisely - presne, precízne
+widespread - rozšírený, bežný
+homeless - bezdomovný
+publicity - publicita, pozornosť médií
+marathon - maratón
+badge - odznak, známka
+wrist - zápästie
+civilization - civilizácia
+helmet - prilba
+tsunami - tsunami, prílivová vlna
+scholar - učenec, vedec
+accomplish - dosiahnuť, vykonať
+myth - mýtus, báj
+gig - koncert, vystúpenie
+accent - prízvuk, akcent
+fare - cestovné, tarifa
+herb - bylina, bylinka
+cliff - útes, skalnatý útes
+ballet - balet
+distant - vzdialený, ďaleký, odľahlý
+worm - červ
+deadly - smrteľný, veľmi nebezpečný
+necessity - nevyhnutnosť, potreba
+obesity - obezita
+survivor - preživší, osoba, ktorá prežila
+undertake - prevziať, podniknúť, podujať sa
+tear - slza, trhať, roztrhnúť, pretrhnúť
+tragedy - tragédia
+lately - v poslednom čase, nedávno
+likewise - rovnako, tiež, podobne
+charming - pôvabný, očarujúci, príťažlivý
+restrict - obmedziť, limitovať, zúžiť
+beside - vedľa, pri
+ladder - rebrík
+dramatically - dramaticky, výrazne, náhle
+negotiation - vyjednávanie, rokovanie
+controversial - kontroverzný, sporný
+blanket - deka, prikrývka
+pursuit - snaha, usilovanie, pátranie
+greenhouse - skleník
+colony - kolónia, osada
+temporarily - dočasne, prechodne
+transmit - prenášať, vysielať, odovzdávať
+hunger - hlad
+surgeon - chirurg
+magnificent - nádherný, veľkolepý
+norm - norma, štandard
+fossil - fosília
+therapist - terapeut, psychoterapeut
+promising - sľubný, perspektívny
+thorough - dôkladný, precízny
+cope - zvládať, vyrovnať sa
+controversy - kontroverzia, spor
+choir - zbor, spevácky zbor
+spokesman - hovorca, zástupca
+sufficiently - dostatočne
+racism - rasizmus
+modest - skromný, nenápadný
+clarify - objasniť, vysvetliť
+activate - aktivovať, spustiť
+depart - odísť, odchádzať
+considerably - výrazne, podstatne
+useless - nepoužiteľný, zbytočný
+enjoyable - príjemný, zábavný
+negotiate - rokovať, vyjednávať
+exploit - využívať, vykorisťovať
+permanently - natrvalo, navždy
+distinguish - rozoznať, rozlíšiť
+patience - trpezlivosť
+sometime - niekedy
+alongside - vedľa, popri, spolu s
+probable - pravdepodobný
+appropriately - primerane, vhodne
+withdraw - vybrať, stiahnuť sa, odstúpiť
+pause - pauza, prestávka, pozastaviť (sa)
+globalization - globalizácia
+corridor - chodba
+rebuild - postaviť znovu, obnoviť, prestavať
+memorable - nezabudnuteľný, pamätný
+monument - památník, pomník, monument
+loyal - verný, lojálny
+spite - zášť, zloba
+guideline - smernica, odporúčanie, pokyn
+tendency - tendencia, sklon
+embrace - prijať, objímať
+purely - len, čisto, výhradne
+skull - lebka
+adequately - dostatočne
+fragment - úlomok, fragment, kúsoček
+recruit - nábor, nováčik, najímať
+ambulance - sanitka, záchranné vozidlo
+scandal - škandál
+rival - súper, rival, konkurenčný
+accountant - účtovník, účtovníčka
+offender - páchateľ
+refugee - utečenec, utečenka
+mechanic - mechanik, automechanik
+firmly - pevne, silno
+outfit - oblečenie, súprava oblečenia, odev
+altogether - úplne, celkovo, dokopy
+equip - vybaviť, vybavovať, zaopatriť
+compulsory - povinný, záväzný
+severely - vážne, ťažko, prudko
+whoever - ktokoľvek, ktokoľvek
+regulate - regulovať, riadiť, upravovať
+shortage - nedostatok, manko
+spill - rozliať, vyliať, vysypať
+goodness - dobrota, štedrosť, ó
+bombing - bombardovanie, nálet
+inevitable - nevyhnutný, neodvratný
+swallow - prehltnúť, prehĺtať
+cue - signál, podnet, náznak
+drought - sucho, obdobie sucha
+heal - vyliečiť, uzdraviť
+passionate - vášnivý, zanietený
+economist - ekonóm
+litter - odpadky, smeti
+viewpoint - uhol pohľadu, názor
+cheer - jásot, povzbudenie, povzbudiť
+extensively - rozsiahlo, dôkladne
+ridiculous - smiešny, absurdný
+elbow - lakeť
+specialize - špecializovať sa, venovať sa
+stimulate - stimulovať, podnietiť
+hilarious - veľmi vtipný
+unfortunate - nešťastný, smutný
+defender - obranca, ochranca
+racist - rasistický, rasista
+convey - sprostredkovať, vyjadriť, preniesť
+fond - náklonný, mať rád
+prohibit - zakázať, zabrániť
+suspend - pozastaviť, prerušiť, zavesiť
+illusion - ilúzia, dojem, klam
+tragic - tragický, smutný
+stance - postoj, stanovisko
+derive - pochádzať, získavať, odvodiť sa
+dull - nudný, mdlý, tupý
+critically - kriticky
+fortunate - šťastný, majúci šťastie
+unacceptable - neprijateľný, neprípustný
+honesty - čestnosť, úprimnosť
+suburb - predmestie,satelitné mesto
+relieve - uľaviť,zmierniť
+evolve - vyvíjať sa,meniť sa,vzniknúť
+scare - strach,vydesiť,vystrašiť
+historian - historik
+comprise - zahŕňať,pozostávať
+referee - rozhodca,arbiter
+broadly - vo všeobecnosti,zhruba
+speculation - špekulácia,domnienka,dohady
+shocking - šokujúci,otrasný
+anticipate - očakávať,predvídať,pripraviť sa
+unite - spojiť,zjednotiť,zjednocovať
+ruin - skaza,zničenie,zničiť
+openly - otvorene,verejne,úprimne
+convincing - presvedčivý,dôveryhodný
+optimistic - optimistický
+certainty - istota
+cheek - líc, líčko, zadok
+predictable - predvídateľný
+pity - ľútosť, škoda
+accidentally - omylom, náhodou
+steadily - stále, stabilne
+undergo - podstúpiť, prejsť
+troop - oddiel, skupina, jednotka
+inevitably - nevyhnutne
+nowadays - v súčasnosti, dnes
+perceive - vnímať, považovať
+disappointment - sklamanie
+robbery - lúpež
+amusing - zábavný, vtipný
+risky - rizikový, riskantný
+desperately - zúfalo, naliehavo
+reinforce - posilniť, upevniť
+emotionally - emocionálne, citovo
+absorb - vstrebávať, absorbovať
+occupy - zaberať, obsadiť
+chop - sekať, krájať
+compose - vytvoriť, komponovať
+miner - baník, horník
+spectator - divák, pozorovateľ
+obstacle - prekážka, bariéra
+gesture - gesto, pohyb
+litre - liter
+fundamentally - základne, zásadne
+metaphor - metafora, obrazné prirovnanie
+furious - rozhorčený, nahnevaný, zúrivý
+sympathetic - súcitný, chápavý, empatický
+isolate - izolovať, odlúčiť, oddeliť
+remarkably - pozoruhodne, mimoriadne
+stall - stánok, oneskorenie, zastavenie
+miserable - nešťastný, ubohý, žalostný
+trillion - bilión
+apology - ospravedlnenie, prepáčenie
+awkward - nešikovný, trápny, ťažkopádny
+wander - blúdiť, túlať sa, potulovať sa
+relieved - odľahčený, uvoľnený
+ancestor - predok, predchodca
+mosque - mešita
+terribly - strašne, hrozne, veľmi
+implication - implikácia, dôsledok, naznačenie
+sibling - súrodenec, brat, sestra
+genuinely - úprimne, skutočne, naozaj
+flavour - chuť, vôňa
+motivate - motivovať, povzbudiť, podnietiť
+coincidence - náhoda, zhoda okolností
+confess - priznať, vyznať
+fulfil - splniť, spĺňať, naplniť
+disagreement - nezhoda, spor
+firefighter - hasič, požiarnik
+slogan - slogan, heslo
+classify - triediť, klasifikovať
+leaflet - leták, brožúrka
+trait - vlastnosť, črta
+spokesperson - hovorca, hovorkyňa
+resign - odstúpiť, rezignovať
+recession - recesia, ekonomický pokles
+astonishing - ohromujúci, úžasný, prekvapivý
+devote - venovať, obetovať
+discourage - odradiť, znechutiť
+colourful - farebný, pestrofarebný, živý
+novelist - spisovateľ, románopisec
+inherit - zdediť, dediť
+spoil - pokaziť, zničiť, rozmaznať
+invade - vtrhnúť, napadnúť, obsadiť
+ethic - etika, morálne zásady
+spokeswoman - hovorkyňa, zástupkyňa
+broadcaster - vysielateľ, rozhlasová spoločnosť
+disturb - rušiť, vyrušovať, znepokojovať
+forbid - zakázať, brániť
+reckon - domnievať sa, myslieť, predpokladať
+infer - usudzovať, odvodiť
+unfold - rozložiť, rozvinúť
+speculate - špekulovať, domnievať sa
+tonne - tona
+distract - rozptyľovať, odviesť pozornosť
+disappoint - sklamať, zarmútiť
+precede - predchádzať, byť pred
+settler - osadník, usadník
+starve - hladovať, zomierať od hladu
+firework - ohňostroj, pyrotechnika
+erupt - vybuchnúť, vypuknúť
+inhabitant - obyvateľ
+protester - protestujúci, demonstrant
+terrify - vydesiť, strašiť
+full-time - na plný úväzok, celý pracovný čas
+make-up - líčenie, make-up, kozmetika
+part-time - na čiastočný úväzok, čiastočný
+short-term - krátkodobý, na krátky čas
+so-called - takzvaný, tzv.
+rock - kameň, skala, hojdať, kolísať
+lead - viesť, vedenie, náskok
+ring - prsteň, zvoniť
+rest - odpočinok, odpočívať, prestávka
+race - závod, pretek, súťažiť
+wind - vietor, navinúť, obtočiť
+bear - medveď, zniesť, vydržať
+mine - baňa, moja
+refuse - odmietnuť, zamietnuť
+copyright - autorské právo, copyright
+shipping - doprava, zasielanie, preprava
+directory - adresár, zoznam
+listing - zoznam, inzerát
+thread - vlákno, niť
+archive - archív
+log - záznam, denník
+auto - auto, automobil, automatický
+newsletter - spravodaj, bulletin
+domain - oblasť, doména
+license - licencovať, udeliť licenciu, povoliť
+hardware - hardvér, vybavenie
+kingdom - kráľovstvo
+storage - úložisko, skladovanie, pamäť
+availability - dostupnosť, voľnosť
+bay - záliv
+casino - kasíno
+mature - zrelý,dospelý
+rental - prenájom,nájomné
+browser - prehliadač,internetový prehliadač
+interface - rozhranie,používateľské rozhranie
+enterprise - podnik,projekt,firma
+processing - spracovanie,úprava
+republic - republika
+filter - filter,filtrovať
+default - predvolené,prednastavenie
+faculty - fakulta,pedagogický zbor
+maintenance - údržba,servis
+desktop - pracovná plocha,plocha,desktop
+implementation - zavedenie,realizácia,implementácia
+respective - príslušný,individuálny
+suite - suita,súbor,apartmán
+skip - vynechať,preskočiť
+gear - ozubené koleso,prevod,vybavenie
+documentation - dokumentácia,manuál,písomné pokyny
+clinical - klinický
+commerce - obchod,obchodovanie
+amateur - amatér,neprofesionálny
+oral - ústny
+functional - funkčný,použiteľný
+patch - záplata,škvrna,náplasť
+saint - svätec,svätý
+premium - prémium,prémiová platba,prémiový
+attorney - advokát,právnik
+upgrade - vylepšenie,aktualizácia,upgrade
+administrative - administratívny,správny
+integrated - integrovaný,zabudovaný,spojený
+configuration - konfigurácia, nastavenie
+merchant - obchodník, trhovec, kupec
+compliance - dodržiavanie, súlad, zhoda
+marine - morský, námorný
+acceptance - prijatie, akceptovanie
+abuse - zneužívanie, týranie, zneužívať
+interactive - interaktívny, vzájomný
+offering - ponuka, dar, ponúknutie
+variable - premenný, premenlivý, variabilný
+applicable - použiteľný, uplatniteľný, vzťahujúci sa
+laser - laser
+dedicated - oddaný, venovaný, vyhradený
+assembly - zhromaždenie, montáž, snem
+personnel - personál, pracovníci, zamestnanci
+anonymous - anonymný, bezmenný, neznámy
+alert - bdelý, upozornenie, upozorniť, ostražitý
+integration - integrácia, zjednotenie, začlenenie
+vice - zlozvyk, nešvár
+ray - lúč, röntgen
+eligible - oprávnený, spôsobilý, vhodný
+handling - zaobchádzanie, manipulácia, ovládateľnosť
+residential - obytný, rezidenčný, bytový
+protocol - protokol, postup, pravidlá
+query - dotaz, dopyt, otázka
+replacement - náhrada, náhradník, zástupca
+strategic - strategický, plánovaný, taktický
+spam - spam, nevyžiadaná pošta
+ministry - ministerstvo, rezort
+legislation - legislatíva, zákony, právne predpisy
+administrator - administrátor, správca, manažér
+dual - dvojitý,dvojfunkčný
+crystal - krištáľ,kryštál
+academy - akadémia,špecializovaná škola,inštitút
+portfolio - portfólio,súbor prác
+exclusive - exkluzívny,výlučný
+toll - mýto,poplatok
+prevention - prevencia,predchádzanie
+utility - užitočnosť,služba,pomôcka
+amendment - dodatok,zmena,novela
+standing - stojaci,vo vzpriamenej polohe
+bonus - bonus,odmena,prémia
+subscription - predplatné,abonmán
+gambling - hazard,hry na peniaze,stávkovanie
+provision - opatrenie,zásoba,zabezpečenie
+removal - odstránenie,vybratie,odsun
+trademark - ochranná známka, ochranné označenie
+interior - vnútro, interiér, vnútorná časť
+optical - optický
+conversion - premena, konverzia
+serial - seriálny, sériový, seriálový
+broadband - širokopásmové pripojenie, širokopásmový internet
+ratio - pomer
+bass - bas, basová linka, okoun
+prescription - predpis, lekársky predpis, recept
+marketplace - trh, trhovisko, online trh
+remains - zvyšky, pozostatky, zvyšok
+generic - všeobecný, generický, nešpecifický
+peak - vrchol, špička, maximum
+transit - tranzit, preprava, prechod
+angel - anjel, anjelská bytosť, dobrý človek
+accordance - súlad, v súlade
+width - šírka
+array - pole, usporiadaný zoznam
+compensation - odškodnenie, kompenzácia, náhrada
+backup - záloha, kópia
+heritage - dedičstvo, kultúrne dedičstvo
+agricultural - poľnohospodársky
+plug - zástrčka, zátka, zastrčiť, upchať
+transmission - prenos, šírenie
+logic - logika
+identification - identifikácia, preukaz totožnosti
+guidance - usmernenie, poradenstvo, vedenie
+trail - chodník, stopa, nasledovať
+enforcement - presadzovanie, vynucovanie
+buddy - kamarát, kamoš, parťák
+poll - prieskum, anketa
+notify - upovedomiť, oznámiť, informovať
+scope - rozsah, pôsobnosť
+pregnancy - tehotenstvo
+biography - biografia, životopis
+upcoming - nadchádzajúci, blížiaci sa
+efficiency - efektivita, účinnosť
+linear - lineárny, priamy
+reform - reforma, zmena
+alliance - spojenectvo, aliancia
+suck - ssávať, cmúľať, (hovor.) byť hrozný
+rear - zadný, zadná časť
+parameter - parameter, kritérium
+processor - procesor, čip
+supreme - najvyšší, vrcholný
+submission - predloženie,podanie,prihláška
+regulatory - regulačný,kontrolný
+inspection - inšpekcia,kontrola,prehliadka
+transaction - transakcia,obchod,prevod
+outlet - predajňa,médium,ventil
+execution - vykonanie,realizácia,poprava
+contractor - dodávateľ,zhotoviteľ,kontraktor
+patent - patent,výhradné právo
+slot - štrbina,miesto,termín
+catalogue - katalóg,zoznam
+behalf - v mene,zastupovanie,prospech
+loop - smyčka,kruh,cyklus
+resume - pokračovať,obnoviť,znova začať
+premier - prvý,najdôležitejší,popredný
+consent - súhlas,povolenie,povolenie na konanie
+audit - audit, kontrola
+chamber - komora, miestnosť
+province - kraj, provincia
+formula - vzorec, formula
+constitution - ústava, konštitúcia
+consultation - konzultácia, porada
+resistance - odpor, rezistencia
+memorial - pamätník, pamiatka
+forth - ďalej, vpred
+spy - špión, špeh
+classification - klasifikácia, triedenie
+physician - lekár, doktor
+cutting - rez, krájanie, výstrižok
+superior - lepší, nadradený
+magnetic - magnetický
+outlook - výhľad, postoj, pohľad
+echo - ozvena, odraz
+grid - mriežka, sieť
+experimental - experimentálny, skúšobný
+earnings - príjmy, výnosy, zárobok
+banner - transparent, banner, vlajka
+charter - charta, štatút, zakladajúca listina
+acquisition - získanie, nadobudnutie, akvizícia
+reverse - opačný, spätný, zvrátiť
+pulse - pulz, tep
+strip - pásik, odstrániť
+specification - špecifikácia, technická špecifikácia
+accessible - prístupný, dostupný, zrozumiteľný
+representation - zobrazenie, zastúpenie, reprezentácia
+pump - čerpadlo, pumpa, pumpovať
+legislative - zákonodarný, legislatívny
+trailer - príves, upútavka
+residence - rezidencia, bydlisko
+density - hustota
+statistical - štatistický
+bulk - väčšina, objem
+sin - hriech
+adoption - osvojenie, adopcia
+grace - pôvab, milosť
+collaboration - spolupráca, kooperácia
+detection - odhalenie, zistenie
+entity - entita, subjekt
+settlement - dohoda, osada
+operational - prevádzkový, funkčný
+liberal - liberálny, otvorený
+corresponding - zodpovedajúci, príslušný
+excess - prebytok, nadbytok, nadmerný
+mining - ťažba, baníctvo
+liberty - sloboda, voľnosť
+commissioner - komisár, komisárka
+reliability - spoľahlivosť
+respectively - v uvedenom poradí, postupne
+productivity - produktivita, výkonnosť
+crown - koruna, vrchol
+diagnosis - diagnóza
+gross - nechutný, hnusný, hrubý
+admission - vstup, prijatie, priznanie
+seal - tuleň, zapečatiť, utesniť
+structural - štrukturálny, konštrukčný
+municipal - mestský, municipálny
+simulation - simulácia, model, nácvik
+layout - rozloženie, usporiadanie
+cabinet - skrinka, skriňa
+dose - dávka
+composition - zloženie, skladba, kompozícia
+nationwide - celonárodný, celoslovenský
+buffer - pufor, tlmič
+commentary - komentár, komentovanie
+mutual - vzájomný, spoločný
+pipeline - systém, potrubie
+attribute - vlastnosť, pripisovať
+coordinator - koordinátor, organizátor
+summit - vrchol, summit
+substantial - značný, podstatný
+glance - letmý pohľad, pozrieť sa
+foster - pestovať, podporovať, vychovávať
+passing - prechod, plynutie
+spectrum - spektrum, škála, rozsah
+venture - podnik, riskovať, vydávať sa
+involvement - zapojenie, účasť, angažovanosť
+disclosure - zverejnenie, odhalenie
+establishment - zariadenie, inštitúcia
+senator - senátor
+yield - výnos, priniesť, ustúpiť
+radar - radar
+undergraduate - bakalársky študent, vysokoškolský študent
+combat - boj, bojovať
+effectiveness - účinnosť, efektívnosť
+ward - oddelenie, obvod
+beast - zviera, šelma, príšera
+absence - neprítomnosť, absencia
+cluster - zhluk, skupina, zoskupenie
+partial - čiastočný, neúplný
+ranking - poradie, rebríček, umiestnenie
+verify - overiť, skontrolovať, potvrdiť
+copper - meď, medený kov
+warehouse - sklad, veľký sklad
+violation - porušenie, priestupok
+stability - stabilita, stálosť
+institutional - inštitucionálny, ústavný, organizačný
+solo - sólový, sólo, sám
+excellence - výnimočnosť, vynikajúca kvalita
+vacuum - vysávač, vákuum
+quest - hľadanie, pátranie, výprava
+pioneer - priekopník, priekopníčka, pionier
+coastal - pobrežný, prímorský
+segment - segment, úsek, časť
+regardless - bez ohľadu, aj tak
+latter - druhý, posledný
+syndrome - syndróm, súbor príznakov
+attendance - dochádzka, účasť
+ease - ľahkosť, uľaviť, pohodlie
+arena - aréna, štadión
+deputy - zástupca, námestník
+governance - riadenie, správa
+mill - mlyn, prevádzka
+chronic - chronický, dlhodobý
+tobacco - tabak
+worship - uctievanie, uctievať
+capability - schopnosť, kapacita
+precision - presnosť, precíznosť, dôkladnosť
+reproduction - reprodukcia, rozmnožovanie, kópia
+sole - jediný, výlučný, exkluzívny
+franchise - franšíza, licencia
+rehabilitation - rehabilitácia, obnovenie, zotavovanie
+odds - šanca, pravdepodobnosť
+insider - zasvätenec, vnútorný člen
+integrity - integrita, poctivosť, čestnosť
+discrimination - diskriminácia, predsudok
+legacy - odkaz, dedičstvo, pozostalosť
+intermediate - stredný, medzi, stredne pokročilý
+pad - podložka, vankúšik, tampón
+glory - sláva, česť, uznanie
+versus - proti, oproti
+rod - tyč, prút, tyčka
+preliminary - predbežný, úvodný
+suspension - pozastavenie, prerušenie
+correction - oprava, korekcia
+supplement - doplnok, príloha, suplement
+infant - bábätko, dojča, novorodenec
+fluid - kvapalina, tekutina
+machinery - stroje, zariadenie
+equation - rovnica
+dimension - rozmer, veľkosť, aspekt
+devil - diabol, čert
+comply - dodržiavať, vyhovieť, splniť
+funeral - pohreb, smútočný obrad
+orientation - orientácia, úvodné školenie
+swing - hojdať sa, hojdačka, kývať
+flexibility - flexibilita, ohybnosť, prispôsobivosť
+boundary - hranica, obmedzenie
+elite - elita, špička
+spin - otočenie, rotácia, točiť sa
+jurisdiction - jurisdikcia, právomoc
+declaration - vyhlásenie, deklarácia
+noble - ušľachtilý, vznešený
+recipient - príjemca, adresát
+migration - migrácia, presun
+judicial - súdny, justičný
+adjustment - úprava, prispôsobenie
+collective - kolektívny, spoločný
+coalition - koalícia, spojenectvo
+dawn - úsvit, svitanie, zora
+torture - mučenie, týranie, trápenie
+restoration - obnova, reštaurovanie, renovácia
+confirmation - potvrdenie, overenie
+supervisor - nadriadený, vedúci
+liver - pečeň
+liable - zodpovedný, pravdepodobný
+petition - petícia, žiadosť
+literacy - gramotnosť
+intervention - zásah, intervencia
+modification - úprava, zmena
+moderate - mierny, umiernený
+assurance - istota, uistenie
+beam - greda, lúč
+minimal - minimálny, zanedbateľný
+allocation - pridelenie, alokácia
+disposal - likvidácia, odstránenie
+mask - maska, kryt
+intent - zámer, úmysel
+engagement - záväzok, angažovanosť, zapojenie
+blade - čepeľ, ostrie
+merely - len, iba
+cooperative - ochotný spolupracovať, kooperatívny
+transformation - premena, transformácia, zmena
+facilitate - uľahčiť, umožniť
+subscriber - predplatiteľ, odberateľ
+organizational - organizačný
+dispute - spor, spochybniť, namietať
+adverse - nepriaznivý, škodlivý, nežiaduci
+discharge - prepustiť, vypustiť, uvoľniť
+acute - akútny, ostrý
+methodology - metodika, metodológia
+sue - žalovať
+creator - tvorca, tvorkyňa, autor, autorka
+underlying - podkladový, základný, skrytý
+suicide - sebevražda
+gathering - stretnutie, zhromaždenie
+projection - projekcia, odhad, prognóza
+mathematical - matematický
+specialized - špecializovaný, špecifický
+courtesy - zdvorilosť, slušnosť
+injection - injekcia, vpich
+protective - ochranný
+indicator - indikátor, ukazovateľ, znak
+canvas - plátno
+threshold - práh, hranica
+parish - farnosť, farský (príd.)
+cemetery - cintorín, pohrebisko
+stem - stonka, stvol
+opt - rozhodnúť sa, zvoliť
+bishop - biskup
+constitutional - ústavný
+mobility - mobilita, pohyblivosť
+prospective - potenciálny, budúci
+coordination - koordinácia
+activation - aktivácia, spustenie
+charm - pôvab, šarm
+lawn - trávnik
+complexity - zložitosť
+presidential - prezidentský
+legislature - zákonodarný zbor, legislatíva
+fleet - flotila, vozový park
+theoretical - teoretický
+surveillance - sledovanie, dohľad, monitoring
+substitute - náhrada, zástupca, nahradiť
+inclusion - inklúzia, začlenenie, zaradenie
+civic - mestský, občiansky
+authentic - pravý, autentický, skutočný
+regime - režim, vláda, systém
+architectural - architektonický, stavebný
+situated - situovaný, umiestnený, nachádzajúci sa
+expenditure - výdavok, výdavky, náklad
+solely - iba, výlučne, len
+spotlight - reflektor, pozornosť, svetlo
+assault - útok, napadnutie, násilie
+junction - križovatka, spojenie, uzol
+intensive - intenzívny, náročný, dôkladný
+noon - poludnie, dvanásta, 12:00
+correspondence - korešpondencia, listy, komunikácia
+supervision - dohľad, kontrola, vedenie
+separation - oddelenie, rozdelenie, separácia
+testimony - svedectvo, výpoveď, svedectvá
+mandatory - povinný, záväzný, nevyhnutný
+adjacent - susedný, priľahlý, vedľajší
+tuition - školné, poplatky, školné poplatky
+spouse - manžel, manželka, partner
+surgical - chirurgický, operačný
+deployment - nasadenie, rozmiestnenie, uvedenie do prevádzky
+cargo - náklad, tovar, zásielka
+burden - bremeno, záťaž, povinnosť
+blend - zmes, miešať, miešanina
+bow - mašľa, smyčec, pokloniť sa
+probe - sonda, prešetrenie, skúmať, pátrať
+timely - včasný, načas, vhodný
+explicit - explicitný, jasný, zrozumiteľný
+calculation - výpočet, kalkulácia, ráta
+exceptional - výnimočný, mimoriadny, výborný
+whilst - kým, zatiaľ čo
+sensitivity - citlivosť, vnímavosť
+preservation - zachovanie, uchovanie, ochrana
+interim - dočasný, prechodný
+divine - božský, boženský, nádherný
+intensity - intenzita, sila
+abortion - potrat, interrupcia
+blast - výbuch, náraz, tlaková vlna
+pole - tyč, stĺp, stožiar
+harvest - sklizeň, žatva, úroda
+constitute - tvoriť, predstavovať, pozostávať
+sacred - posvätný, svätý
+synthesis - syntéza, zlučovanie, spojenie
+pond - rybník, jazierko
+dam - priehrada, hrádza
+warrant - súdny príkaz, zatykač, opodstatnenie
+rally - zhromaždenie, mítink, dať sa dokopy
+strain - napätie, zaťaženie, tlak
+provincial - provinčný, krajský, vidiecky
+treaty - dohoda, zmluva, traktát
+vocal - hlasný, otvorený, výrečný
+toxic - toxický, jedovatý, škodlivý
+span - rozsah, rozpätie, premostiť, siahať
+vulnerability - zraniteľnosť, citlivosť
+accountability - zodpovednosť, zúčtovateľnosť
+bench - lavica, pracovný stôl, pracovná lavička
+accordingly - podľa toho, primerane
+nursery - jasle, škôlka
+ash - popol
+tender - jemný, mäkký, citlivý
+discretion - diskrétnosť, rozvaha
+veteran - veterán, skúsenec, bývalý vojak
+integral - neoddeliteľný, nevyhnutný
+congressional - kongresový
+sword - meč
+absent - neprítomný, chýbajúci
+contrary - opačný, protikladný
+vessel - plavidlo, nádoba
+equality - rovnosť
+companion - spoločník, spoločníčka
+squad - oddiel, družstvo
+execute - vykonať, uskutočniť, realizovať
+chaos - chaos, zmätok
+accused - obžalovaný, obvinený
+indigenous - domorodý, pôvodný
+anchor - kotva, opora
+corruption - korupcia, zneužívanie moci
+transcript - prepis, záznam
+bare - holý, nahý, bosý
+cattle - dobytek, hospodársky dobytok
+radical - radikálny, zásadný
+pit - jama, priehlbina
+coordinate - koordinovať, zladiť
+exclusively - výlučne, len
+compile - zhromaždiť, zostaviť
+inspiration - inšpirácia, podnet
+tribal - kmeňový, tribálny
+tribute - pocta
+thereby - tým, tým pádom
+circulation - cirkulácia, obeh
+cognitive - kognitívny
+closure - uzavretie, zatvorenie
+raid - prepadnutie, razia
+timber - stavebné drevo, drevo, guľatina
+ruling - rozhodnutie, verdikt
+withdrawal - výber, stiahnutie, odstúpenie
+screw - skrutka, priskrutkovať, prišróbovať
+intake - príjem, vdych
+relevance - súvislosť, relevancia
+reflection - úvaha, odraz, reflexia
+grip - úchop, uchopenie, pevný stisk
+naval - námorný
+medieval - stredoveký
+warrior - bojovník, vojak
+consensus - zhoda, konsenzus
+horn - roh, trúbka, klaksón
+hazard - nebezpečenstvo, riziko, hrozba
+mainland - pevnina, pevninská časť
+snap - zlomiť sa, prasknúť, zaklapnúť
+substantially - podstatne, výrazne, zásadne
+bizarre - bizarný, zvláštny, podivný
+handy - praktický, užitočný, poruke
+correlation - korelácia, súvislosť, vzťah
+superb - vynikajúci, skvelý, výborný
+transparent - priehľadný, transparentný, otvorený
+boom - hlučný výbuch, rozmach
+inappropriate - nevhodný, neslušný
+harmony - harmónia, súlad
+rip - roztrhnúť, pretrhnúť
+amend - upravovať, pozmeniť, opraviť
+hydrogen - vodík
+comparable - porovnateľný, podobný
+advocate - obhajca, zástanca, podporovať
+vulnerable - zraniteľný, citlivý, ohrozený
+breed - plemeno, chovať
+mainstream - hlavný prúd, bežný, populárny
+colonial - koloniálny
+embassy - veľvyslanectvo
+proceeds - výnosy, výťažok, príjmy
+horizon - horizont, obzor
+tolerance - tolerancia, trpezlivosť, zhovievavosť
+reminder - pripomienka, upomienka
+simultaneously - súčasne, zároveň, naraz
+kidney - oblička, obličky
+verse - verš, sloka
+custody - opatrovníctvo, starostlivosť
+alignment - zarovnanie, súlad
+consciousness - vedomie
+beneath - pod, nižšie
+mere - len, iba
+surplus - prebytok, nadbytok
+appreciation - ocenenie, vďačnosť
+gravity - gravitácia, tiaž
+essence - podstata, jadro
+humanity - ľudstvo, ľudskosť
+twist - zvrat,otočiť,krútiť
+partially - čiastočne
+minimize - minimalizovať,zmenšiť
+debut - debut,prvé vystúpenie
+trio - trojica,trio
+proceeding - konanie,pojednávanie
+breakdown - porucha,rozpis,zrútenie
+reconstruction - rekonštrukcia,obnovenie
+clarity - jasnosť,zrozumiteľnosť
+encouraging - povzbudivý,povzbudzujúci
+fate - osud
+robust - odolný,pevný
+battlefield - bojisko
+ecological - ekologický
+donor - darca
+homeland - vlasť,domovina
+eternal - večný
+rotation - rotácia, otáčanie
+productive - produktívny, plodný
+varied - rôznorodý, pestrý
+isolation - izolácia, odlúčenie
+rational - racionálny, rozumný
+grave - vážny, hrob
+legitimate - legitímny, zákonný, oprávnený
+investigator - vyšetrovateľ
+footage - záber, záznam, nahrávka
+worthy - hodný, zaslúžiaci si
+duo - dvojica, duo, pár
+lobby - hala, vstupná hala, lobovať
+punch - úder päsťou, úder, udrieť
+distinction - rozdiel, odlíšenie
+tenant - nájomca, nájomník
+mercy - milosť, zľutovanie
+readily - ochotne, ľahko, rýchlo
+revolutionary - revolučný, prevratný
+civilian - civil, civilista, nevojenský
+fatal - smrteľný, fatálny
+remedy - liek, prostriedok, náprava
+meaningful - zmysluplný, významný
+flesh - dužina, mäso, telesné tkanivo
+retreat - ústup, útočisko, stiahnuť sa, ustúpiť
+meditation - meditácia
+instrumental - nápomocný, zásadný
+shed - zhadzovať, línat, strácať
+memo - interná poznámka, memorandum, poznámka
+tide - príliv, odliv
+invisible - neviditeľný
+sheer - strmý, čistý, úplný
+commodity - komodita, tovar
+bind - viazať, zviazať, zaväzovať
+buck - jeleň, dolár
+acre - akr
+revenge - pomsta
+patrol - hliadka, patrulovať
+consecutive - po sebe nasledujúci, za sebou
+parliamentary - parlamentný
+barrel - sud
+deficit - deficit, schodok
+renew - obnoviť, predĺžiť
+texture - textúra, štruktúra
+caution - opatrnosť, varovanie
+namely - totiž, konkrétne
+rebel - vzbúrenec, rebel
+systematic - systematický, usporiadaný
+magnitude - rozsah, veľkosť, magnitúda
+fundraising - zbieranie peňazí, fundraising
+theology - teológia
+sake - dôvod, dobro
+merit - zásluhy, hodnota, prednosť
+arbitrary - ľubovoľný, náhodný, arbitrálny
+prominent - výrazný, významný, prominentný
+retrieve - vyhľadať, získať späť, vyzdvihnúť
+occasional - občasný, príležitostný
+drain - odtiecť, odčerpať, scediť
+explicitly - výslovne, explicitne
+citizenship - občianstvo
+strand - prameň,vlákno,pásik
+lawsuit - žaloba,súdny spor
+hierarchy - hierarchia
+complement - doplniť,dopĺňať,zvýrazniť
+cult - kult,kultový
+passive - pasívny
+lap - lono,kolená
+doctrine - doktrína,učenie
+consistency - dôslednosť,stálosť
+rage - zúrivosť,hnev
+incidence - výskyt,incidencia
+alike - podobný,rovnaký,rovnako
+interference - rušenie,interferencia
+parental - rodičovský
+lesser - menší,menej dôležitý
+proposition - návrh, ponuka
+allowance - vreckové, príspevok, prídel
+denial - popretie, odmietnutie
+tremendous - obrovský, nesmierny, úžasný
+ballot - hlasovací lístok, hlasovací papier
+validity - platnosť, oprávnenosť
+trustee - správca, poverený
+realm - kráľovstvo, oblasť, sféra
+ambassador - veľvyslanec, ambasádor
+striking - nápadný, pozoruhodný, úderný
+weed - burina, plevel
+utilize - využiť, vyžívať, použiť
+pledge - záväzok, sľub, prísaha
+merger - fúzia, zlúčenie
+hint - nápoveda, naznačenie, stopa
+reasoning - usudzovanie, uvažovanie, odôvodnenie
+merge - zlúčiť, spojiť, zjednotiť
+privilege - privilégium, výsada
+breach - porušenie, narušenie, prielom, porušiť
+benchmark - meradlo, referencia, štandard, kritérium
+competent - kompetentný, schopný, spôsobilý
+momentum - hybnosť, rozbeh, hyb
+pastor - pastor, farár, kazateľ
+contributor - prispievateľ, dárca, prispievateľka
+desirable - žiaduci, žiadaný, príťažlivý
+dip - ponoriť, namočiť, namáčať
+magical - magický, čarovný, zázračný
+miracle - zázrak
+conviction - presvedčenie, odsúdenie
+apparatus - prístroj, zariadenie, aparát
+terrain - terén,reliéf
+nomination - nominácia, návrh
+empirical - empirický, skúsenostný
+dependence - závislosť, odkázanosť
+remainder - zvyšok,zostávajúca časť
+intimate - intímny, blízky
+exclusion - vylúčenie, vynímanie
+brutal - krutý, brutálny
+selective - selektívny, vyberavý
+sacrifice - obeta, obetovanie, obetovať
+suburban - predmestský, prímestský
+humanitarian - humanitárny
+nest - hniezdo
+tribunal - tribunál,súd
+cop - policajt, policajný dôstojník
+adolescent - dospievajúci, tínedžer
+occurrence - udalosť, výskyt, príhoda
+disclose - prezradiť, zverejniť, odhaliť
+mentor - mentor, rádca
+sphere - guľa, sféra
+maximize - maximalizovať, zväčšiť, zvýšiť na maximum
+workout - tréning, cvičenie
+likelihood - pravdepodobnosť, možnosť
+compromise - kompromis, dohoda
+align - zarovnať, zosúladiť, vyrovnať
+bless - požehnať, žehnať
+engaging - pútavý, zaujímavý
+triumph - víťazstvo, triumf, úspech
+electoral - volebné, volebno-
+surge - prudký nárast, nával, vlna
+trauma - trauma, psychická rana, psychická ujma
+defensive - obranný, defenzívny, brániaci sa
+practitioner - praktik, odborník, odborný pracovník
+dumb - hlúpy, nemý
+revelation - odhalenie, zistenie, zjavenie
+delegation - delegácia, delegovanie, poverenie
+backing - podpora, opora, financovanie
+transparency - transparentnosť, priehľadnosť, otvorenosť
+endless - nekonečný, bez konca, nekončiaci
+spine - chrbtica, stĺp chrbtových stavcov
+feat - úspech, výkon, čin
+endorsement - podpora, schválenie, odporúčanie
+missile - raketa, projektil, strela
+persistent - vytrvalý, trvalý, neústupný
+adaptation - adaptácia, prispôsobenie, úprava
+continually - neustále, stále, opakovane
+communist - komunistický, komunist
+verbal - verbálny, slovný
+presently - čoskoro, momentálne
+render - spôsobiť, poskytnúť
+thereafter - potom, následne, odvtedy
+forge - vytvoriť, sfalšovať
+dense - hustý, zhutnený
+harassment - obťažovanie, šikana
+aluminium - hliník
+subtle - jemný, nenápadný
+legendary - legendárny, slávny
+wit - dôvtip, bystrý humor
+virtue - ctnosť, prednosť
+burst - prasknúť, vybuchnúť
+mandate - nariadenie, mandát, poverenie
+fibre - vlákno, vláknina
+reproduce - reprodukovať, rozmnožovať, kopírovať
+crude - surový, hrubý
+compute - vypočítať, počítať, zrátať
+insertion - vloženie, vsunutie, vložka
+constraint - obmedzenie, limit
+asylum - azyl, útočisko
+stake - stávka, podiel
+cocktail - kokteil, miešaný nápoj
+costly - drahý, nákladný
+rifle - puška, guľovnica
+notable - pozoruhodný, významný
+warfare - vojnové operácie, vojnové boje
+forthcoming - nadchádzajúci, ochotný
+detention - zadržanie, väzba, zostávanie po vyučovaní
+gallon - galón
+psychiatric - psychiatrický
+distinctive - výrazný, charakteristický, odlišný
+supportive - podporný, povzbudivý
+enforce - vynútiť, presadzovať
+landlord - prenajímateľ, majiteľ bytu
+leak - únik, netesnosť, presakovanie
+compelling - pútavý, presvedčivý
+turnover - obrat, fluktuácia (zamestnancov)
+imagery - obraznosť, obrazové predstavy
+competence - schopnosť, spôsobilosť, kompetencia
+inadequate - nedostatočný, neadekvátny
+scattered - roztrúsený, rozptýlený
+abundance - hojnosť, prebytok, množstvo
+insufficient - nedostatočný, nepostačujúci
+spark - vyvolať, zapáliť
+pathway - chodník, cesta, postup
+stir - miešať, zamiešať
+tactical - taktický, premyslený
+prosecution - obžaloba, trestné stíhanie
+viable - uskutočniteľný, životaschopný
+defect - vada, chyba
+loyalty - vernosť, lojalita
+beloved - milovaný, obľúbený
+whatsoever - vôbec, nijak
+leap - skok, skočiť, preskočiť
+manipulation - manipulácia, ovládanie
+trophy - trofej, pohár
+profitable - ziskový, výnosný
+prejudice - predsudok, zaujatosť
+evolutionary - evolučný, vývojový
+tenure - pôsobenie, funkčné obdobie, mandát
+regulator - regulátor, orgán dohľadu, kontrolný orgán
+carriage - koč, vozík, nosič
+terminate - ukončiť, skončiť, zrušiť, prerušiť
+landmark - orientačný bod, pamätihodnosť, míľnik
+idiot - idiot, hlupák, blbec
+symbolic - symbolický, znakový
+demon - démon, príšera, zlo
+renowned - renomovaný, preslávený, známy
+philosophical - filozofický, premýšľavý
+justification - ospravedlnenie, zdôvodnenie, obhajoba
+manuscript - rukopis, písaný text, kópia
+inherent - vrodený, neoddeliteľný, vnútorný
+grief - smútok, zármutok
+taxpayer - daňovník, platič daní
+deficiency - nedostatok, deficit
+wholly - úplne, celkom
+initiate - iniciovať, zahájiť
+critique - kritika, recenzia
+prevalence - výskyt, rozšírenosť
+authorize - povoliť, oprávniť, autorizovať
+bounce - odraziť sa, hojdať, poskakovať
+dedication - oddanosť, odhodlanie, venovanie
+marginal - marginalný, okrajový, nepatrný
+collision - zrážka, kolízia
+pirate - pirát, korsár
+propaganda - propaganda, agitácia
+melody - melódia, piesňová linka
+burial - pohreb
+neglect - zanedbanie, zanedbávať, zanedbať
+discourse - diskurz, rozprava, diskusia
+socialist - socialistický
+slavery - otroctvo
+credibility - dôveryhodnosť, vierohodnosť
+deed - čin, skutok
+sustain - udržiavať, podporovať
+rejection - odmietnutie
+shareholder - akcionár
+eager - nadšený, nedočkavý, dychtivý
+counselling - poradenstvo, psychologické poradenstvo
+profound - hlboký, zásadný
+strive - snažiť sa, usilovať sa
+sketch - náčrt, skica
+harsh - drsný, prísny, tvrdý
+substitution - nahradenie, náhrada, striedanie
+cease - prestať, skončiť, ustáť
+overwhelming - ohromný, zdrcujúci
+dignity - dôstojnosť
+accumulation - nahromadenie, hromadenie, akumulácia
+activist - aktivista, aktivistka
+exploitation - využívanie, zneužívanie
+surrender - vzdávať sa, kapitulovať, vzdať sa
+dub - nazvať, pomenovať
+niche - niša, výklenok, špecializovaná oblasť
+nonetheless - napriek tomu, predsa
+liberation - oslobodenie, oslobodzovanie
+blessing - požehnanie, dar
+presidency - prezidentúra, funkcia prezidenta
+delicate - krehký, jemný, citlivý
+intact - nepoškodený, neporušený, celý
+delegate - delegát, zástupca
+refuge - útočisko, úkryt, azyl
+prestigious - prestížny, renomovaný, vážený
+deploy - rozmiestniť, nasadiť, zaviesť
+drift - unášať sa, odplávať
+inability - neschopnosť, nemožnosť
+theatrical - divadelný, teatrálny, prehnaný
+ritual - rituál, obrad, zvyk
+slam - prásknuť, tresknúť, zabuchnúť
+correspond - zodpovedať, korešpondovať
+straightforward - jednoduchý, jasný, priamočiary
+monopoly - monopol, výhradné ovládanie, dominancia
+debris - trosky, sutina, úlomky
+widow - vdova, pozostalá
+troubled - znepokojený, trápený, s problémami
+vibrant - živý, pulzujúci, farebný
+corrupt - korumpovaný, skorumpovaný
+correspondent - spravodajca, korešpondent, reportér
+ignorance - nevedomosť
+explosive - výbušný, explozívny, výbušnina
+prosperity - prosperita, blahobyt
+seemingly - zdánlivo, navonok
+breakthrough - prielom, prelom
+administer - podávať, spravovať, riadiť
+glorious - nádherný, slávny
+bail - kaucia, záloha
+endorse - podporiť, schváliť, odporučiť
+objection - námitka, odpor
+appoint - vymenovať, menovať
+humble - skromný, pokorný
+hostile - nepriateľský, nevraživý
+diplomatic - diplomatický, taktný
+ego - ego, sebavedomie
+conception - predstava, koncepcia
+willingness - ochota, pripravenosť
+terrific - skvelý, úžasný, silný
+congregation - zbor, zhromaždenie
+misleading - zavádzajúci, klamlivý
+predator - predátor, dravec
+whereby - podľa ktorého, ktorým, pomocou ktorého
+capitalism - kapitalizmus
+inequality - nerovnosť, nerovnoprávnosť
+educator - učiteľ, pedagóg
+interfere - zasahovať, miešať sa
+guilt - vina, pocit viny
+fade - vyblednúť, zoslabnúť
+scrutiny - dôkladné skúmanie, kontrola
+nonsense - nezmysel, hlúposť
+mob - dav, horda
+monk - mních
+conscience - svedomie
+crush - rozdrviť, poraziť
+enthusiast - nadšenec, nadšenka
+meantime - medzitým, medzičasom
+revival - oživenie, obnova
+specimen - vzorka, exemplár
+councillor - poslanec, člen rady
+influential - vplyvný
+beneficiary - príjemca, obdarovaný
+offspring - potomstvo, mláďa
+clash - konflikt, zrážka, stret
+emergence - objavenie sa, vznik
+feminist - feministický, feministka, feminist
+compassion - súcit, sústrasť
+pronounced - výrazný, zreteľný
+reign - panovanie, vláda, panovať
+accountable - zodpovedný
+appealing - lákavý, príťažlivý
+stark - výrazný, drsný, ostrý
+consolidate - zjednotiť, zlučiť, upevniť
+refusal - odmietnutie, zamietnutie
+secular - svetský, sekulárny
+distress - utrpenie, zúfalstvo, núdza
+notably - pozoruhodne, obzvlášť, najmä
+presumably - pravdepodobne, predpokladane
+plea - prosba, žiadosť
+prey - korisť
+violate - porušiť, narušiť
+whip - šľahať, bičovať, švihnúť
+lifelong - celoživotný, doživotný
+handful - hrsť, pár
+expire - vypršať, skončiť
+midst - uprostred, v strede
+appetite - chuť do jedla, apetít
+sensation - pocit, vnem
+morality - morálka, mravnosť
+successor - nástupca
+prosecutor - prokurátor, žalobca
+aide - asistent, pomocník
+columnist - stĺpčekár, publicista
+elaborate - podrobný, rozsiahly, zložitý
+descent - zostup, pôvod, klesanie
+disturbing - znepokojujúci, znepokojivý
+notorious - notorický, preslávny (v zlom)
+residue - zvyšok, nános, depozitum
+assert - tvrdiť
+inspect - skontrolovať, prezrieť, inšpektovať
+casualty - obeť, zranený
+designate - určiť, vymenovať, označiť
+grasp - pochopenie, uchopenie, zvládnutie
+irrelevant - nerelevantný, nepodstatný
+shrink - zmenšiť sa, zmrštiť sa, zmenšiť
+fairness - spravodlivosť, férovosť
+quota - kvóta, podiel
+unprecedented - bezprecedentný, neslýchaný
+frustration - frustrácia, rozčarovanie
+ally - spojenec, spojenkyňa
+solidarity - solidarita, spolupatričnosť
+frustrated - frustrovaný, sklamaný
+verdict - verdikt, rozhodnutie
+nominee - nominant, kandidát
+allegedly - údajne, podľa tvrdení
+rhetoric - rétorika, rečníctvo
+accelerate - zrýchliť, urýchliť
+hatred - nenávisť, zášť
+manifest - prejaviť sa, ukázať sa
+smash - rozbiť, rozmlátiť
+destructive - ničivý, deštruktívny
+countless - nespočetný, nespočetné
+sigh - vzdych, vzdychnúť
+frankly - úprimne, otvorene
+encouragement - povzbudenie, podpora
+cooperate - spolupracovať, kooperovať
+premise - predpoklad, východisko
+epidemic - epidémia
+realization - uvedomenie, realizácia
+reportedly - údajne, podľa správ
+dilemma - dilema
+aesthetic - estetický, estetika
+outbreak - vypuknutie
+vein - žila, žilka
+lethal - smrteľný, smrtonosný
+succession - séria, postupnosť
+allocate - prideliť, vyhradiť
+aftermath - následok, dôsledok, následné obdobie
+squeeze - stlačiť, vyžmýkať, natlačiť sa
+amid - uprostred, medzi, uprostred
+worthwhile - stojí za to, užitočný
+ideology - ideológia, presvedčenie
+gut - brucho, vnútornosti, inštinkt
+suspicious - podozrivý, nedôverčivý
+imprisonment - väzenie, trest odňatia slobody
+halt - zastavenie, zastaviť, prerušiť
+autonomy - autonómia, samostatnosť, nezávislosť
+slash - seknúť, prerezať, znížiť (ceny)
+assertion - tvrdenie, prehlásenie
+dismissal - prepustenie, zamietnutie, ukončenie
+supposedly - údajne, vraj
+patron - mecén, sponzor, zákazník, patrón
+induce - vyvolať, spôsobiť, podnietiť
+sovereignty - suverenita, nezávislosť, štátna samostatnosť
+credible - vierohodný, dôveryhodný, presvedčivý
+crawl - plaziť sa, liezť
+rotate - otáčať sa, rotovať, striedať
+fragile - krehký, ľahko rozbitný
+wipe - utrieť, zotrieť, vyčistiť
+referendum - referendum, ľudové hlasovanie
+subsidy - dotácia, subvencia, príspevok
+exile - vyhnanstvo, exil
+reside - bydlieť, žiť, prebývať
+hail - chváliť, oslavovať, pozdraviť
+genocide - genocída, vyhladzovanie
+seldom - zriedka, málokedy, takmer nikdy
+vague - nejasný, neurčitý, vágný
+diagnose - diagnostikovať, stanoviť diagnózu
+curiosity - zvedavosť, túžba po poznaní
+thoughtful - starostlivý, ohľaduplný, premyslený
+damaging - škodlivý, poškodzujúci
+successive - po sebe nasledujúci, postupný
+philosopher - filozof
+lengthy - dlhý, zdĺhavý
+undoubtedly - nepochybne, určite
+reluctant - neochotný, zdráhavý
+inclined - naklonený, náchylný
+utterly - úplne, absolútne
+solicitor - právnik, advokát
+glimpse - letmý pohľad, záblesk
+attain - dosiahnuť, získať
+riot - výtržnosť, nepokoj, vzbura
+adhere - prilipnúť, držať sa, dodržiavať
+enquire - pýtať sa, informovať sa, zistiť
+toss - hodiť, mrštiť, odhodiť
+aspire - túžiť, usilovať sa, ambíciou
+fixture - pevné zariadenie, pevná súčiastka, stála udalosť
+massacre - masaker, hromadné zabitie
+problematic - problematický, sporný, náročný
+assemble - zostaviť, zhromaždiť, poskladať
+predominantly - predovšetkým, prevažne, najmä
+restraint - zdržanlivosť, kontrola, obmedzenie
+disruption - prerušenie, narušenie, rušenie
+manipulate - manipulovať, ovplyvňovať, zneužívať
+collaborate - spolupracovať, kooperovať, pracovať spoločne
+fierce - divoký, prudký, zúrivý
+resignation - rezignácia, odstúpenie
+sack - zabaliť do vriec, prepustiť
+aggression - agresia, agresivita, násilie
+halfway - v polovici cesty, napoly
+compensate - odškodniť, kompenzovať, nahradiť
+suspicion - podozrenie
+privatization - privatizácia
+peculiar - zvláštny, osobitý, neobvyklý
+commence - začať, začínať, spustiť
+obsession - posadnutosť, obsesia
+grind - mletie, melieť, pracovať tvrdo
+albeit - hoci, aj keď
+rebellion - povstanie, vzbura, rebelia
+misery - utrpenie, bieda, muka
+sentiment - názor, cit, nálada
+frustrating - frustrujúci, rozčuľujúci
+coup - prevrat, puč
+dominance - dominancia, prevaha
+overly - príliš, nadmerne
+chunk - kus, kúsok
+limb - končatina
+immense - obrovský, nesmierny
+capitalist - kapitalistický
+affection - náklonnosť, láska
+vicious - krutý, agresívny, zlomyseľný
+stimulus - podnet, stimul
+constituency - volebné obvody, voliči
+invoke - odvolať sa na, využiť, uplatniť
+memoir - memoár, spomienky
+dispose - zbaviť sa, likvidovať, vyhodiť
+intriguing - zaujímavý,záhadný
+flaw - chyba,vada,nedostatok
+conquer - dobyť,prekonať,zvíťaziť
+testify - svedčiť,potvrdzovať
+analogy - analógia,prirovnanie,podobnosť
+irony - irónia,paradox
+concession - ústupok,koncesia
+nod - prikývnuť,kývnuť hlavou
+suppress - potlačiť,zastaviť
+precedent - precedens,predchádzajúci prípad
+steer - riadiť,viesť,smerovať
+confession - priznanie,vyznanie
+absurd - absurdný,nelogický,smiešny
+motive - motív,dôvod,pohnútka
+infamous - neslávny,notoricky známy
+gaze - upretý pohľad, zízať, hľadiť
+assassination - atentát, vražda
+lad - chlapec, chalan, mladík
+characterize - charakterizovať, opísať, vyznačovať
+hostage - rukojemník
+contention - spor, rozpor, hádka
+cater - zabezpečovať stravu, caterovať
+simulate - simulovať, napodobňovať, modelovať
+grin - úsmev, široký úsmev, usmievať sa
+contempt - pohrdanie
+erect - postaviť, vztyčiť
+confront - čeliť, konfrontovať, postaviť sa
+inmate - väzeň, obyvateľ ústavu
+thrilled - nadšený, veľmi šťastný
+indictment - obžaloba, obvinenie
+flawed - chybný,nedokonalý
+imminent - blížiaci sa,neodvratný
+injustice - nespravodlivosť
+slap - plácnuť,udrieť
+prescribe - predpísať,predpisovať
+nominate - navrhnúť,nominovať
+firearm - strelná zbraň,zbraň
+ideological - ideologický,názorový
+bleed - krvácať,strácať krv
+incur - privodiť si,spôsobiť si
+hopeful - plný nádeje,optimistický
+predecessor - predchodca,predchodkyňa
+discard - zahodiť,vyhodiť,odstrániť
+weave - tkať,preplietať
+insult - urážka,uraziť
+differentiate - rozlíšiť, rozlišovať
+instinct - inštinkt, pud
+empower - posilniť, zmocniť
+prevail - prevažiť, zvíťaziť, prevládať
+undermine - podkopať, oslabiť
+endure - vydržať, znášať
+inhibit - brzdiť, brániť
+oversee - dohliadať, riadiť
+contradiction - rozpor, protirečenie
+tolerate - tolerovať, znášať
+neighbouring - susedný, susediaci
+seize - uchopiť, zmocniť sa, zabaviť
+decisive - rozhodný, rozhodujúci
+accomplishment - úspech, dosiahnutie
+cautious - opatrný, obozretný
+counterpart - náprotivok, ekvivalent
+militia - domobrana, milícia
+formulate - formulovať, sformulovať
+arguably - možno, azda, pravdepodobne
+endeavour - úsilie, snaha, pokus
+thrive - prosperovať, rozkvitať
+turnout - účasť, počet prítomných
+persist - pretrvávať, zotrvávať, pokračovať
+creep - plížiť sa, pomaly stúpať
+supervise - dohliadať, dozerať, riadiť
+confrontation - konfrontácia, spor, stret
+backdrop - pozadie, kulisa
+articulate - jasne vyjadriť, formulovať
+ironic - irónický, sarkastický
+await - čakať, očakávať
+soar - vznášať sa, prudko stúpať
+flee - utekať, zdrhať sa
+favourable - priaznivý, vhodný
+optimism - optimizmus, nádej
+accumulate - zhromažďovať, hromadiť
+ironically - irónicky, ironicky
+regain - získať späť, znovu získať
+soak - namočiť, namáčať
+infect - nakaziť, infikovať
+outing - výlet, krátka exkurzia
+instruct - inštruovať, poučiť
+plunge - ponoriť sa, prudko klesnúť
+resemble - podobať sa, pripomínať
+yell - kričať, zakričať
+intervene - zasiahnuť, zasahovať
+tactic - taktika, stratégia
+stab - bodnúť, pichnúť
+sanction - povolenie, sankcia
+magistrate - sudca, miestny sudca
+faction - frakcia, skupina
+bureaucracy - byrokracia, úradníctvo
+conserve - šetriť, zachovať
+overlook - prehliadnuť, prehliadať
+militant - bojovný, militantný, radikálny
+outrage - pobúrenie, rozhorčenie
+encompass - zahŕňať, obsahovať
+contend - tvrdiť, obhajovať
+indulge - dopriať si, oddať sa
+coincide - zbiehať sa, zhodovať sa
+enrich - obohatiť, vylepšiť
+preach - kázať, hlásať
+thankfully - našťastie, vďaka tomu
+depict - zobraziť, vykresliť, opísať
+confer - poradiť sa, konzultovať
+dictate - diktovať, nariadiť, určiť
+condemn - odsúdiť, kritizovať
+cynical - cynický, skeptický, nedôverčivý
+diminish - znížiť, ubrať, oslabiť
+originate - pochádzať, vzniknúť, mať pôvod
+peasant - sedliak, roľník
+spectacle - podívaná, veľkoleposť, pútavá scéna
+hostility - nepriateľstvo, nevraživosť
+tighten - utiahnuť, sprísniť, zovrieť
+dictator - diktátor, tyran
+disrupt - narušiť, prerušiť, znefunkčniť
+deem - považovať za, pokladať za
+guerrilla - partizán, guerrilla
+diplomat - diplomat
+loom - objavovať sa, priblížiť sa, hroziť
+devise - vymyslieť, navrhnúť, zostaviť
+uphold - potvrdiť, dodržiavať, zachovávať
+dissolve - rozpustiť sa, rozpustiť, zrušiť
+allegation - obvinenie, tvrdenie
+conceive - predstaviť si, otehotnieť, vymyslieť
+disastrous - katastrofálny, katastrofický
+presume - predpokladať, domnievať sa
+enact - uzákoniť, prijať
+revive - oživiť, vzkriesiť
+embarrassment - trápnosť, hanba, nepríjemnosť
+boast - chváliť sa, pýšiť sa, vychvaľovať sa
+embed - vložiť, vsadiť, zakomponovať
+flourish - prosperovať, rozkvitať, vzkvetať
+stabilize - stabilizovať, upevniť
+inject - vpichnúť, vstreknúť
+widen - rozšíriť, zväčšiť
+outsider - outsider, nepríslušník, cudzinec
+drown - utopiť sa, zaplaviť
+aspiration - ambícia, túžba, cieľ
+cultivate - pestovať, rozvíjať, kultivovať
+plead - prosiť, žiadať
+vow - prisahať, sľúbiť
+commentator - komentátor, komentátorka
+conceal - skryť, zatajiť, ukryť
+congratulate - blahoželať, gratulovať
+stumble - potknúť sa, zakopnúť, zakoktávať sa
+exert - vyvíjať, uplatňovať, používať
+portray - zobrazovať, vykresľovať, opísať
+prosecute - trestne stíhať, stíhať, súdiť
+embark - začať, vydať sa, podnikať
+descend - klesať, zostupovať, schádzať
+contender - uchádzač, kandidát, súper
+correlate - súvisieť, korelovať, byť prepojený
+weaken - oslabiť, znížiť silu, oslabiť sa
+complication - komplikácia, problém, zložitosť
+stun - ohromiť, šokovať, omráčiť
+compel - prinútiť, donútiť, nútiť
+divert - odkloniť, odvrátiť, presmerovať
+proclaim - vyhlásiť, oznámiť, proklamovať
+haunt - strašiť, prenasledovať, navštevovať
+circulate - obiehať, kolovať, šíriť sa
+provoke - vyvolať, provokovať, podnecovať
+carve - vyrezávať, rezať, sochať
+cling - priľnúť, držať sa, pritisnúť sa
+rumour - fáma, klebeta, chýr
+foreigner - cudzinec, zahraničný občan
+extremist - extremista, radikál, fanatik
+contemplate - uvažovať, premýšľať, zvažovať
+applaud - tlieskať, zatlieskať, vyjadriť uznanie
+abolish - zrušiť, zrušovať, zlikvidovať
+counsellor - poradca, poradkyňa, terapeut
+vanish - zmiznúť, vypariť sa, zmizávať
+postpone - odložiť, preložiť, posunúť
+enrol - zapísať sa, prihlásiť sa, zaregistrovať sa
+mobilize - zmobilizovať, mobilizovať, zhromaždiť
+stereotype - stereotyp, predsudok
+accusation - obvinenie, obžaloba
+convict - usvedčiť, odsúdiť
+recount - rozprávať, vyrozprávať, opísať
+evoke - vyvolať, pripomenúť
+elevate - pozdvihnúť, zvýšiť, povýšiť
+defy - vzdorovať, odmietať poslúchať, vzpierať sa
+unveil - odhaliť, predstaviť
+concede - priznať, uznať
+intensify - zintenzívniť, zosilniť, posilniť
+shrug - pokrčiť plecami, krčiť plecami
+deprive - zbaviť, pripraviť o, odobrať
+evacuate - evakuovať, vysídliť
+linger - zdržiavať sa, zotrvávať, pretrvávať
+distort - skresliť, zdeformovať
+inflict - spôsobiť, privodiť, uvaliť
+allege - tvrdiť, obviniť
+unify - zjednotiť, spojiť
+motorist - vodič, motorista
+overturn - prevrátiť, zrušiť
+reassure - upokojiť, uistiť
+embody - stelesniť, reprezentovať
+confine - obmedziť, udržať
+betray - zradiť, prezradiť
+villager - dedinčan, obyvateľ dediny
+deteriorate - zhoršovať sa, zhoršiť sa
+youngster - mladík, mladý človek
+kidnap - uniesť
+escalate - eskalovať, vyostriť
+shatter - rozbiť, roztrieštiť
+overwhelm - zahltiť, ohromiť
+preside - predsedávať, viesť
+tempt - pokúšať, lákať
+displace - presunúť, nahradiť, vytlačiť
+detain - zadržať, zadržať na mieste
+denounce - odsúdiť, verejne kritizovať
+entitle - oprávniť, dať nárok na
+sceptical - skeptický, pochybujúci
+oblige - nútiť, zaväzovať, vyhovieť
+heighten - zvýšiť, zosilniť
+ensue - nastať, nasledovať
+atrocity - zverstvá, ohavnosti
+exaggerate - preháňať, zveličovať
+imprison - uväzniť, uväzniť
+devastate - zdevastovať, zničiť
+obsess - posadnúť sa, obsesiť
+decision-making - rozhodovanie, prijímanie rozhodnutí
+film-maker - filmový tvorca, filmár, režisér
+high-profile - veľmi sledovaný, s veľkou publicitou, prominentný
+large-scale - rozsiahly, veľkého rozsahu, masívny
+line-up - zostava, program, obsadenie
+long-standing - dlhotrvajúci, dlhoročný, dlhodobý
+long-time - dlholetý, dlhodobý, dlhoročný
+non-profit - neziskový, nezisková organizácia
+post-war - povojnový
+set-up - nastavenie, usporiadanie, príprava
+thought-provoking - podnetný, vyvolávajúci zamyslenie
+well-being - pohoda, blaho, blahobyt
+used - použitý, z druhej ruky, ojazdený
+set - sada, súprava, položiť, nastaviť
+content - obsah, spokojný
+plus - plus, navyše
+row - rad, riadok
+stick - palica, prútik, prilepiť

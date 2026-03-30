@@ -1,0 +1,5312 @@
+the - el, la, els, les
+of - de
+and - i
+to - a, cap a
+a - un, una
+in - a, dins
+for - per, per a
+on - sobre, damunt de
+that - aquell, aquella
+by - per, al costat de
+this - aquest, aquesta
+with - amb
+I - jo
+you - tu, vostè, vosaltres
+it - això, ho
+not - no
+or - o
+be - ser, estar
+from - de, des de
+at - a, en
+as - com, com a
+your - el teu, la teva
+all - tot, tota
+have - tenir
+new - nou, nova
+more - més
+an - un, una
+we - nosaltres
+will - auxiliar de futur, futur
+home - casa, llar, a casa
+us - ens
+about - sobre, aproximadament
+if - si
+page - pàgina
+my - el meu, la meva
+free - gratis, lliure
+but - però
+our - nostre, nostra
+other - altre, altra
+no - no, cap
+information - informació
+time - hora, temps
+they - ells, elles
+he - ell
+up - amunt, cap amunt, dempeus
+May - maig
+what - què, quin
+which - quin, quina
+their - seu, seva
+news - notícies
+out - fora, a l'exterior
+use - utilitzar, fer servir
+any - alguna, qualsevol, cap
+there - allà, hi
+see - veure
+only - només, únic
+so - tan, així que
+his - seu, seva (d'ell)
+when - quan
+here - aquí
+business - negoci, empresa
+who - qui
+also - també
+now - ara
+help - ajudar, ajuda
+get - rebre, obtenir, aconseguir
+online - en línia, online
+first - primer, primera
+would - condicional, voldria
+how - com
+me - em, a mi
+some - alguns, una mica de
+its - seu, seva
+than - que
+find - trobar, descobrir
+price - preu
+date - data, cita
+back - esquena, enrere
+people - gent, persones
+list - llista, llistat
+name - nom, anomenar
+just - fa poc, justament, només
+over - sobre, acabat
+year - any
+day - dia
+into - dins, a dins de
+email - correu electrònic, e-mail
+two - dos
+health - salut
+world - món, planeta
+next - següent, proper
+go - anar, marxar
+work - treballar, treball
+most - la majoria, la major part
+music - música
+buy - comprar
+make - fer, crear
+them - ells, els
+should - hauries de, hauríem de
+product - producte
+post - publicació, penjar, enviar
+her - la, a ella, seva
+city - ciutat
+add - afegir
+number - número
+please - si us plau
+message - missatge
+after - després
+best - el millor
+then - llavors
+good - bo,bé
+video - vídeo
+well - bé
+where - on
+high - alt
+school - escola
+through - a través
+each - cada
+she - ella
+order - comanda,demanar
+very - molt
+book - llibre
+company - empresa, companyia
+read - llegir
+group - grup
+need - necessitar
+many - molts, moltes
+under - sota, per sota de
+university - universitat
+January - gener
+full - ple, plena
+map - mapa
+life - vida
+know - saber, conèixer
+way - manera, camí
+part - part,secció,porció
+could - podia,podria,podries
+great - genial,excel·lent,gran
+hotel - hotel,hostal
+real - real,veritable
+must - cal,ha de
+travel - viatjar,viatge
+report - informe,report
+off - apagat,fora,de
+member - membre,soci
+line - línia,cua
+before - abans,abans de
+send - enviar,mandar
+right - correcte,dreta,exactament
+type - tipus,classe
+because - perquè, ja que, com que
+local - local
+office - oficina
+car - cotxe, automòbil
+design - disseny, dissenyar
+take - agafar, portar, prendre
+internet - internet, la xarxa
+address - adreça
+area - àrea, zona
+want - voler
+phone - telèfon, telefonar
+DVD - DVD
+subject - assignatura, tema
+between - entre
+family - família, nucli familiar
+show - mostrar, espectacle, programa
+even - fins i tot, exactament
+black - negre
+check - comprovar, revisar, verificar
+special - especial, particular
+website - lloc web, pàgina web
+much - molt, molta
+open - obert, obrir
+today - avui, el dia d'avui
+south - sud
+project - projecte
+same - mateix, igual
+section - secció, apartat
+own - pròpi, propi
+house - casa, habitatge
+both - ambdós, tots dos
+photo - foto, fotografia
+game - joc
+down - avall, cap avall
+computer - ordinador
+three - tres
+place - lloc, espai
+end - final, fi, acabar
+him - ell, el
+without - sense
+think - pensar
+north - nord
+big - gran, gros
+water - aigua
+history - història
+art - art
+personal - personal
+shop - botiga, comprar
+change - canviar, canvi
+white - blanc
+text - text
+small - petit
+during - durant
+return - tornar, retorn
+shopping - compres
+form - formulari, formar
+love - amor, estimar
+old - vell
+main - principal
+call - trucar, trucada, cridar
+title - títol
+description - descripció
+another - un altre, una altra
+why - per què
+class - classe
+CD - CD, disc
+still - encara
+money - diners
+every - cada
+country - país
+little - petit, poc
+visit - visitar, visita
+customer - client, clienta
+December - desembre
+compare - comparar
+include - incloure,comprendre
+college - universitat,col·legi
+article - article,text
+man - home
+card - targeta,fitxa
+food - menjar,aliments
+different - diferent,distint
+learn - aprendre,estudiar
+around - al voltant de,a tot arreu
+course - curs,assignatura
+job - feina,treball
+room - habitació,espai
+too - massa,també
+point - punt,idea
+join - unir-se,afegir-se
+science - ciència
+west - oest, occident
+look - mirar, observar
+left - esquerra, a l'esquerra
+team - equip
+box - caixa
+week - setmana
+note - nota, apunt
+large - gran, enorme
+table - taula
+however - tanmateix, però
+June - juny
+October - octubre
+November - novembre
+market - mercat
+library - biblioteca
+really - realment,de debò
+action - acció
+start - començar,iniciar
+model - model
+air - aire
+plan - pla,planificar
+TV - televisió,televisor
+yes - sí
+hot - calent,calor
+cost - cost,costar
+movie - pel·lícula
+March - març
+September - setembre
+better - millor
+say - dir
+July - juliol
+test - prova, examen
+friend - amic, amiga
+come - venir
+study - estudi, estudiar
+again - de nou, una altra vegada
+play - jugar, obra
+April - abril
+never - mai
+complete - complet, completar
+street - carrer
+topic - tema
+person - persona
+below - a sota, per sota, més avall
+blog - bloc, blog
+party - festa, celebració
+student - estudiant, alumne
+let - deixar, permetre
+above - a sobre, per sobre, a dalt, més amunt
+park - parc, aparcar
+problem - problema
+red - vermell, color vermell
+give - donar, regalar
+August - agost
+language - llengua, idioma
+story - història, conte
+sell - vendre
+create - crear
+key - clau, clau mestra
+body - cos
+young - jove
+important - important, fonamental
+few - poc, pocs, poca, poques
+east - est
+paper - paper, full
+age - edat
+club - club, discoteca
+example - exemple
+something - alguna cosa, quelcom
+road - carretera, camí
+question - pregunta
+night - nit
+hard - difícil, dur, intensament
+pay - pagar,abonar,remunerar
+four - quatre
+building - edifici,construcció
+February - febrer
+always - sempre
+result - resultat,conseqüència
+write - escriure,redactar
+blue - blau,blava
+easy - fàcil
+event - esdeveniment,acte
+picture - imatge,foto,dibuix
+possible - possible,factible
+month - mes
+star - estrella
+future - futur
+space - espai, lloc
+hand - mà
+sun - sol
+meeting - reunió, trobada
+become - esdevenir, convertir-se, fer-se
+interest - interès, interessar
+child - nen, nena, infant
+keep - guardar, mantenir
+share - compartir, repartir
+similar - semblant, similar
+garden - jardí
+million - milió
+baby - nadó, bebè
+run - córrer
+popular - popular, conegut
+film - pel·lícula, film
+put - posar, col·locar
+try - intentar, provar
+welcome - benvingut, donar la benvinguda, acollir
+head - cap, crani
+radio - ràdio
+until - fins a, fins que
+away - lluny, fora
+once - una vegada, un cop
+sure - segur, segura
+tell - dir, explicar
+fun - diversió, divertit
+green - verd
+common - comú, habitual
+drive - conduir, manejar
+short - curt, breu
+lot - molt, molts, molta quantitat
+ask - preguntar, demanar
+beach - platja
+past - passat, més enllà de
+natural - natural
+five - cinc
+period - període, temps
+weather - temps, temps atmosfèric
+land - terra, terreny
+window - finestra
+island - illa
+style - estil, manera
+front - davant, part frontal, façana
+statement - declaració, afirmació
+ever - alguna vegada, mai
+early - primer, primerenc, d'hora
+sound - so, sonar
+present - present, regal
+ago - fa
+word - paraula
+bill - factura, compte
+talk - parlar, conversar
+final - final
+adult - adult
+thing - cosa
+centre - centre
+cheap - barat
+true - cert, veritable
+else - més, altra
+third - tercer, tercera
+reading - lectura, llegir
+bad - dolent, dolenta, malament
+usually - normalment, habitualment, generalment
+together - junts, juntes, plegats
+fast - ràpid, ràpidament, veloç
+fact - fet, dada
+meet - conèixer, trobar-se amb, reunir-se amb
+far - lluny, llunyà
+player - jugador, jugadora, participant
+often - sovint, freqüentment
+watch - mirar, veure, rellotge
+feel - sentir, notar
+thanks - gràcies, agraïment
+everything - tot, totes les coses
+town - poble, vila, ciutat petita
+choose - triar, escollir
+magazine - revista
+camera - càmera
+girl - noia, nena
+half - meitat
+quick - ràpid, veloç
+Friday - divendres
+later - més tard, després
+practice - pràctica, entrenament
+fire - foc
+holiday - vacances, dia festiu
+enough - suficient, prou
+writing - escriptura, redacció
+face - cara
+remember - recordar
+yellow - groc, groga
+near - prop, a prop
+oh - oh, ai
+stay - quedar-se, quedar, romandre, estar
+turn - girar, tornar, torn
+mean - voler dir, significar
+Monday - dilluns
+activity - activitat
+river - riu
+stop - parar, aturar-se, parada
+dog - gos
+build - construir, edificar
+soon - aviat, d'aquí a poc
+across - a través de, travessant, a l'altra banda
+someone - algú
+anything - alguna cosa, cap cosa
+believe - creure
+Sunday - diumenge
+menu - menú
+anyone - algú
+hope - esperar
+nothing - res
+fine - bé
+hour - hora
+six - sis
+advice - consell, consells
+career - carrera, carrera professional
+leave - sortir, marxar
+woman - dona
+move - moure, desplaçar-se
+Tuesday - dimarts
+object - objecte,cosa
+machine - màquina,aparell
+nice - agradable,amable,bo
+OK - d'acord,bé,correcte
+capital - capital,majúscula
+follow - seguir,anar darrere
+Saturday - dissabte
+culture - cultura
+band - banda,grup musical
+Thursday - dijous
+hi - hola
+airport - aeroport
+artist - artista
+outside - fora,a l'exterior
+letter - carta, missatge
+Wednesday - dimecres
+summer - estiu
+song - cançó
+late - tard, amb retard
+fall - caure
+idea - idea, pensament
+win - guanyar, vèncer
+reason - raó, motiu
+spring - primavera
+answer - resposta, contestació
+friendly - amistós, amable
+bed - llit
+police - policia, forces policials
+everyone - tothom
+brown - marró, castany
+glass - vidre, got
+happy - feliç, content
+thank - agrair, donar les gràcies
+telephone - telèfon, telefonar, trucar
+sport - esport
+ready - llest, preparat
+animal - animal, bèstia
+station - estació, parada
+understand - entendre, comprendre
+probably - probablement, possiblement
+sea - mar
+cut - tallar
+improve - millorar
+kitchen - cuina
+strong - fort,poderós
+hospital - hospital,centre mèdic
+perfect - perfecte,impecable
+hair - cabell,pèl
+tree - arbre
+wall - paret,mur
+extra - extra,addicional
+success - èxit,triomf
+quite - molt,bastant,força
+boy - noi,nen
+beautiful - bell,bonic,preciós
+wine - vi
+horse - cavall
+useful - útil,pràctic
+son - fill
+rule - norma, regla
+bring - portar, dur
+mother - mare, mamà
+traffic - trànsit, circulació
+programme - programa, emissió
+modern - modern, contemporani
+door - porta
+cool - genial, fresc
+positive - positiu, optimista
+opinion - opinió
+football - futbol
+vacation - vacances
+century - segle
+mountain - muntanya
+behind - darrere, enrere
+floor - sòl
+morning - matí
+plant - planta
+pool - piscina
+partner - parella, company, soci
+fish - peix
+eye - ull
+born - néixer
+maybe - potser
+pretty - bonic, bastant
+yourself - tu mateix, tu mateixa
+winter - hivern
+television - televisió, tele
+interested - interessat
+break - trencar, trencament, descans
+dance - ball, dansa, ballar
+reader - lector, lectora
+dark - fosc, obscur
+apple - poma
+enjoy - gaudir de, gaudir
+wrong - equivocat, erroni
+beginning - inici, començament, principi
+fat - gros, gras
+father - pare
+driver - conductor, xòfer
+restaurant - restaurant
+trip - viatge, excursió
+poor - pobre, de mala qualitat, dolent
+teacher - professor, professora, mestre, mestra
+farm - granja, masia, finca agrícola
+agree - estar d'acord, acceptar
+hear - sentir, escoltar
+sometimes - de vegades, a vegades
+museum - museu
+interesting - interessant, captivador
+wife - esposa, dona
+ten - deu
+cat - gat, gata
+die - morir
+flat - pis, apartament
+parent - pare, mare, progenitor
+stand - estar dempeus, aguantar
+detail - detall, particularitat
+begin - començar, iniciar
+clean - net, netejar
+cup - tassa, got
+diet - dieta, alimentació
+difference - diferència
+correct - correcte, encertat
+piece - tros, peça, fragment
+seven - set
+ball - pilota
+listen - escoltar, sentir
+discuss - discutir, parlar sobre
+situation - situació
+difficult - difícil
+village - poble
+coffee - cafè
+ice - gel
+pink - rosa
+bus - autobús,bus
+dictionary - diccionari
+cold - fred,refredat
+chair - cadira
+bag - bossa
+shirt - camisa,samarreta
+foot - peu
+quickly - ràpidament,de pressa
+miss - trobar a faltar,perdre
+doctor - metge,mèdic
+exercise - exercici,fer exercici
+flight - vol
+walk - caminar,passeig
+wait - esperar
+orange - taronja
+rich - ric, adinerat
+guitar - guitarra
+quarter - quart, moneda de 25 cèntims
+breakfast - esmorzar
+moment - moment, instant
+sorry - perdó, ho sento
+snow - neu, nevar
+weekend - cap de setmana
+dollar - dòlar
+fill - omplir
+chart - gràfic, diagrama
+yesterday - ahir
+funny - graciós, divertit
+brother - germà
+boat - barca, vaixell
+theatre - teatre, sala
+evening - vespre, tarda
+mouse - ratolí
+false - fals, incorrecte
+flower - flor
+carry - portar, dur
+hello - hola
+eight - vuit
+interview - entrevista, entrevistar
+desk - escriptori, taula
+festival - festival, festa
+train - tren
+speak - parlar, dir
+cent - cèntim, cent
+apartment - apartament, pis
+bath - bany,banyera
+negative - negatiu
+healthy - sa,saludable
+married - casat,casada
+birthday - aniversari
+wear - dur,portar,vestir
+finish - acabar,finalitzar,completar
+sleep - dormir,descansar
+bird - ocell
+famous - famós,cèlebre
+writer - escriptor,escriptora,autor
+drink - beure,beguda
+eat - menjar
+colour - color
+meaning - significat,sentit
+wonderful - meravellós,fantàstic
+ticket - bitllet,entrada,tiquet
+guess - endevinar,suposició,suposar
+fly - volar
+daughter - filla
+hey - ei,hola
+tea - te
+dress - vestit,vestir
+happen - passar,succeir
+clothes - roba,vestimenta
+newspaper - diari,periòdic
+slow - lent,pausat
+nine - nou,9
+spend - gastar,passar
+grow - créixer,cultivar,fer créixer
+amazing - increïble,meravellós,sorprenent
+clock - rellotge
+feeling - sentiment,sensació
+rain - pluja,ploure
+tennis - tennis
+bedroom - dormitori,habitació
+ride - anar amb,muntar
+pair - parell,parella
+dinner - sopar
+cream - nata,crema
+yeah - sí,clar
+fourth - quart,quarta
+euro - euro,euros
+salt - sal
+forget - oblidar,oblidar-se
+sister - germana
+explain - explicar
+paragraph - paràgraf
+describe - descriure
+cook - cuinar
+hat - barret
+bike - bicicleta, bici
+blonde - ros, rossa
+favourite - preferit, preferida
+lose - perdre
+cooking - cuinar, cuina
+arm - braç
+chocolate - xocolata
+husband - marit
+concert - concert
+mouth - boca
+fruit - fruita
+draw - dibuixar, fer un dibuix
+warm - càlid, calent
+sugar - sucre
+mile - milla
+paint - pintar, pintura
+dish - plat
+painting - pintura, quadre
+hate - odiar, detestar
+rice - arròs
+twenty - vint
+prepare - preparar
+tomorrow - demà
+milk - llet
+decide - decidir
+boot - bota,botes
+lunch - dinar
+chicken - pollastre
+shower - dutxa
+tonight - aquesta nit,avui a la nit
+dear - estimat,estimada
+beer - cervesa
+swimming - natació
+classroom - aula
+visitor - visitant
+twice - dues vegades
+sit - seure,asseure's
+piano - piano
+journey - viatge
+teach - ensenyar, donar classes
+afternoon - tarda
+exam - examen, prova
+hundred - cent
+grey - gris
+bathroom - bany, lavabo
+lesson - lliçó, classe
+cinema - cinema, sala de cinema
+expensive - car, costós
+plane - avió
+bottle - ampolla
+thousand - mil
+meat - carn
+busy - ocupat, enfeinat
+fantastic - fantàstic, genial
+imagine - imaginar,imaginar-se
+leg - cama
+jacket - jaqueta,americana
+dangerous - perillós,arriscat
+exciting - emocionant,apassionant
+nurse - infermera,infermer
+quiet - silenciós,tranquil
+cheese - formatge
+cake - pastís
+cafe - cafè,cafeteria
+pen - bolígraf,ploma
+shoe - sabata
+actor - actor,actriu
+fifth - cinquè,cinquena
+dirty - brut,bruta
+worker - treballador,treballadora,empleat,obrer
+prefer - preferir,tenir preferència per
+sick - malalt,malalta,enferme
+purple - porpra,púrpura,lila
+skill - habilitat,destresa,talent
+dad - pare,papà
+tourist - turista
+ear - orella
+everybody - tothom
+nobody - ningú
+sentence - frase,oració
+tall - alt,alta,elevat
+dancing - ballar,ball
+wake - despertar-se,despertar
+repeat - repetir,dir de nou
+pound - lliura, cop
+bread - pa
+conversation - conversació, conversa
+geography - geografia
+phrase - frase, locució
+introduce - presentar, introduir
+sad - trist
+meal - àpat
+egg - ou
+wash - rentar
+routine - rutina
+coat - abric
+singer - cantant
+thirty - trenta
+opposite - oposat, contrari, enfront de, al contrari
+jeans - vaquers,pantalons texans
+arrive - arribar,llegar
+dialogue - diàleg,conversa
+midnight - mitjanit
+lion - lleó
+twelve - dotze
+tired - cansat,esgotat
+sing - cantar
+somebody - algú
+photograph - fotografia,foto
+juice - suc
+afraid - tenir por,por,espantat
+mistake - error,errada,equivocació
+farmer - pagès,agricultor
+soup - sopa
+nose - nas
+skirt - falda
+gym - gimnàs
+laugh - riure, rialla
+butter - mantega
+pepper - pebrot, pebre
+autumn - tardor
+toilet - vàter
+excited - emocionat, emocionada
+angry - enfadat, enfadada
+passport - passaport
+homework - deures
+sheep - ovella
+salad - amanida
+relax - relaxar-se, descansar
+swim - nedar,banyar-se
+terrible - terrible,espantós
+scientist - científic,científica
+spell - deletrejar,lletrejar
+bicycle - bicicleta
+cow - vaca
+hobby - passatemps,afició
+fifty - cinquanta
+uncle - oncle
+snake - serp
+delicious - deliciós
+vegetable - verdura,hortalissa
+forty - quaranta
+spelling - deletreig,ortografia
+taxi - taxi
+pig - porc
+actress - actriu
+boring - avorrit
+bye - adéu
+potato - patata
+onion - ceba
+sandwich - entrepà
+girlfriend - nòvia
+fifteen - quinze
+hungry - afamat
+elephant - elefant
+eleven - onze
+climb - escalar, pujar
+tomato - tomàquet
+banana - plàtan
+tooth - dent
+pencil - llapis
+bored - avorrit, avorrida
+sixty - seixanta
+boyfriend - nuvi
+goodbye - adéu
+aunt - tia
+cousin - cosí, cosina
+umbrella - paraigua
+dancer - ballarí, ballarina
+grandfather - avi
+trousers - pantalons
+sweater - jersei
+mum - mare
+grandmother - àvia
+sixteen - setze
+thirteen - tretze
+eighteen - divuit
+fourteen - catorze
+teenager - adolescent
+supermarket - supermercat
+seventy - setanta
+ninety - noranta
+upstairs - a dalt
+eighty - vuitanta
+metre - metre
+seventeen - disset
+carrot - pastanaga
+neighbour - veí, veïna
+downstairs - a baix
+practise - practicar, assajar
+nineteen - dinou
+waiter - cambrer, cambrera
+policeman - agent de policia, policia
+thirsty - set, amb set
+grandparent - avi, àvia
+kilometre - quilòmetre, km
+cannot - no poder, no puc
+bank - banc
+can - poder
+close - tancar, tancar-se
+do - fer
+have to - haver de
+ice cream - gelat
+kind - tipus, mena
+last - últim,darrer
+lie - estirar-se,estar estirat,estar
+light - llum,lleuger
+like - com,semblant a
+like - agradar
+live - viure
+long - llarg
+match - partit,coincidir,combinar
+minute - minut
+next to - al costat de,prop de
+no one - ningú
+o’clock - en punt
+one - un,una
+second - segon
+second - segon
+T-shirt - samarreta
+as - com, mentre
+all - tot, completament, totalment
+have - haver, tenir
+home - de casa, local
+search - cerca, recerca, buscar
+free - gratis, lliure
+site - lloc, emplaçament
+may - pot, podria
+use - ús, utilitzar
+any - cap, qualsevol, algun
+his - seu, d'ell
+web - tela d'aranya, web, internet
+view - vista, panoràmica
+first - primer, primera
+service - servei, atenció
+back - darrere, posterior
+top - cim, superior, millor
+state - estat, condició
+data - dades
+system - sistema
+number - numerar, assignar números
+such - tal, tan, d'aquest tipus, aquests
+please - complaure
+available - disponible
+support - donar suport, recolzar, suport
+after - després, després de
+best - millor, el millor
+good - bé, benefici
+public - públic
+high - alt, elevat
+review - revisar, ressenya
+book - reservar, fer una reserva
+need - necessitat
+user - usuari, usuària
+general - general
+research - recerca, investigar
+mail - correu, enviar
+program - programa, aplicació
+united - unit, unificat
+item - article, element
+international - internacional
+store - botiga, magatzem
+report - informar, comunicar
+before - abans, abans de, abans que
+education - educació, ensenyament
+national - nacional
+community - comunitat
+between - entre
+based - basat
+code - codi
+check - comprovació, revisió
+sign - senyal, rètol, signar
+link - enllaç, vincle, enllaçar
+technology - tecnologia
+case - cas, funda
+own - posseir, tenir
+power - poder, energia
+while - mentre
+care - cura, atenció, preocupar-se
+network - xarxa, xarxa informàtica
+following - següent
+download - descarregar, descàrrega
+per - per
+media - mitjans, mitjans de comunicació
+law - llei
+control - control, controlar
+size - mida
+since - des de, ja que, perquè
+including - incloent, incloent-hi
+guide - guia, guiar
+board - tauler, taula
+text - enviar un missatge, enviar un SMS
+rate - taxa, ritme
+government - govern
+level - nivell, pla
+digital - digital, electrònic
+profile - perfil, fitxa
+image - imatge, fotografia
+department - departament, secció
+shall - cal, ha de
+quality - qualitat
+little - poc, una mica
+save - guardar, estalviar
+low - baix, poc
+reply - respondre, resposta
+provide - proporcionar, subministrar
+source - font, origen
+author - autor, autora
+sale - venda, rebaixa
+print - imprimir
+process - procés
+training - formació, entrenament
+credit - crèdit, reconeixement
+look - ullada, mirada
+gallery - galeria
+start - començar, iniciar
+series - sèrie
+industry - indústria, sector
+human - humà, ésser humà
+better - millor
+medical - mèdic
+comment - comentari, observació
+working - treballant
+against - contra, en contra (de)
+mobile - mòbil
+less - menys
+equipment - equipament, equip
+recent - recent
+side - costat, lateral
+act - actuar, fer
+memory - memòria, record
+social - social
+experience - experiència
+field - camp
+single - senzill, solter, single
+gift - regal
+question - preguntar, pregunta
+pay - sou, pagament
+war - guerra
+offer - oferir, oferta
+request - petició, sol·licitud
+might - podria, potser
+professional - professional, expert
+yet - encara, fins ara
+major - important, gran
+star - protagonitzar, fer de protagonista
+future - futur, vinent
+enter - entrar
+learning - aprenentatge
+energy - energia
+run - cursa, córrer
+term - terme, període
+film - rodar, gravar
+welcome - benvinguda, acollida
+president - president, presidenta
+notice - notar, adonar-se, avís
+god - déu
+original - original
+track - camí, pista, via
+discussion - discussió, debat
+least - menys, mínim
+society - societat
+sure - segur
+further - més, addicional
+able - capaç, poder
+fun - divertit
+already - ja
+drive - passeig, trajecte
+specific - específic, concret
+several - varis,diversos,alguns
+gold - or,daurat
+director - director,directora
+daily - diari,quotidià
+past - passat,davant
+land - aterrar,caure a terra
+average - mitjà,promig
+region - regió,zona
+record - registre,registrar,expedient
+direct - directe,recte
+conference - conferència,congrés
+environment - medi ambient,entorn
+present - presentar,entregar
+either - un dels dos,qualsevol dels dos,tampoc
+document - document,paper
+material - material, teixit
+talk - xerrada, conversa
+final - final, examen final
+adult - adult
+mark - marcar, marca
+third - tercer, terç
+individual - individu, individual
+cover - cobrir, tapar
+unit - unitat
+amount - quantitat
+included - inclòs
+weight - pes
+heart - cor
+advertising - publicitat
+knowledge - coneixement
+error - error, errada
+clear - clar
+golf - golf
+receive - rebre
+wide - ample
+manager - gerent, responsable
+position - posició, lloc
+sort - tipus, mena, classe
+half - mig, meitat
+step - pas
+simple - simple, fàcil
+none - cap
+lake - llac
+whole - sencer, enter
+later - més tard, després
+church - església
+method - mètode
+active - actiu, activa
+response - resposta, contestació
+figure - figura, persona
+chat - xerrar, xat, xerrada
+along - al llarg de, amb, endavant
+among - entre
+death - mort, defunció
+speed - velocitat
+oil - oli
+bit - una mica, tros
+increase - augmentar, augment
+advertise - anunciar, publicitar
+thought - pensament
+stay - estada
+nature - natura
+king - rei
+copy - còpia, copiar
+although - tot i que
+drug - medicament, droga
+cash - efectiu, diners en efectiu
+engine - motor
+bar - bar, barra
+double - doble, duplicar
+screen - pantalla
+electronic - electrònic
+continue - continuar, seguir
+season - estació, temporada
+apply - sol·licitar, aplicar
+printer - impressora
+condition - condició, estat
+organization - organització, entitat
+effect - efecte
+mind - ment, importar
+lost - perdut, extraviat
+tour - visita, recorregut
+cross - creuar, travessar, creu
+hope - esperança, esperança
+silver - plata, platejat
+wish - desitjar, desig
+inside - dins, a dins, interior
+solution - solució, resposta
+role - paper, rol, funció
+rather - més aviat, bastant, preferiblement
+certain - segur, cert, concret
+running - córrer, cursa
+necessary - necessari, imprescindible
+clothing - roba, vestits, indumentària
+particular - particular, concret, específic
+gas - gas, gas natural
+decision - decisió, elecció
+huge - enorme, gegant, immens
+middle - mig, centre, mitjà
+actually - en realitat, de fet
+score - marcar, anotar, puntuació, resultat
+choice - elecció, opció, selecció
+foreign - estranger, forà
+outside - fora, exterior, a l'exterior
+furniture - mobles, mobiliari
+structure - estructura
+allow - permetre, deixar
+degree - grau, titulació
+button - botó
+male - masculí, home
+matter - assumpte, importar
+almost - gairebé
+cause - causa, provocar
+focus - concentrar-se, enfocament
+fall - tardor
+female - femení, dona
+tool - eina
+voice - veu
+schedule - horari, programa
+purpose - propòsit, finalitat
+feature - característica, tret
+independent - independent, autònom
+physical - físic, corporal
+hill - turó, colina
+medicine - medicament, medicina
+deal - tractar, negociar, ocupar-se (de)
+hold - sostenir, agafar, subjectar
+safe - segur, protegit
+survey - enquesta, sondeig
+feed - alimentar, donar de menjar
+population - població
+regular - regular, habitual, freqüent
+evidence - evidència, prova
+round - rodó, circular, al voltant
+option - opció, alternativa
+valley - vall
+recently - recentment, fa poc
+blood - sang
+hall - vestíbul, sala
+earth - terra, planeta Terra
+introduction - introducció, presentació
+wedding - casament, noces
+ground - terra, sòl
+ship - vaixell, nau
+disease - malaltia
+excellent - excel·lent
+opportunity - oportunitat, ocasió
+express - expressar, manifestar
+award - premi, guardó
+distance - distància, separació
+especially - especialment,sobretot
+forward - endavant,cap endavant
+owner - propietari,propietària
+strategy - estratègia,pla
+bin - contenidor,paperera
+teaching - ensenyament,docència
+instead - en lloc de,en comptes de
+normal - normal,habitual
+metal - metal,ferro
+likely - probable,probablement
+develop - desenvolupar,créixer
+alternative - alternativa,opció
+guest - invitat,hoste
+pass - passar,donar
+van - furgoneta,furgó
+skin - pell
+pop - pet, pop
+vehicle - vehicle, vehicle motoritzat
+consider - considerar, tenir en compte, pensar
+deep - profund
+plant - plantar, sembrar
+hit - colpejar, pegar, impactar
+fish - pescar
+sense - sentit, sensació
+pack - empaquetar, fer la maleta
+stage - etapa, escenari
+background - fons, antecedents
+target - objectiu, diana, meta
+except - excepte, menys
+character - personatge, caràcter
+ability - habilitat, capacitat, aptitud
+wood - fusta, llenya
+itself - si mateix, si mateixa, sola
+device - dispositiu, aparell, eina
+dark - foscor, obscuritat, ombra
+remove - treure, eliminar, apartar
+variety - varietat, diversitat, gamma
+repair - reparar, arreglar, restaurar
+fair - just, equitatiu, raonable
+understanding - comprensió, enteniment, coneixement
+finally - finalment, al final, per fi
+fat - greix, gras
+electric - elèctric, elèctrica
+officer - oficial, agent
+dead - mort, sense vida
+relationship - relació, vincle
+farm - conrear, criar animals, cultivar
+peace - pau, tranquil·litat
+traditional - tradicional
+creative - creatiu, imaginatiu
+coast - costa, litoral
+benefit - benefici, avantatge
+progress - progrés, avanç
+fiction - ficció, literatura de ficció
+themselves - ells mateixos, elles mateixes
+fan - aficionat, ventilador
+transport - transport, transport públic
+flat - pla, llis
+helpful - servicial, útil
+musical - musical
+secretary - secretari, secretària
+employee - empleat, empleada, treballador
+bottom - fons, inferior, baix
+pet - mascota, animal domèstic
+guy - home, tipus, noi
+connect - connectar, unir, enllaçar
+square - quadrada, quadrat
+attention - atenció
+army - exèrcit
+sheet - llençol, full
+jump - saltar, bot
+fashion - moda
+forest - bosc
+whose - de qui
+couple - parella, un parell
+chance - oportunitat,possibilitat
+ending - final,desenllaç
+accept - acceptar,admetre,rebre
+goal - objectiu,meta,propòsit
+successful - exitós,reeixit
+appear - aparèixer,sembla
+temperature - temperatura
+patient - pacient
+stone - pedra,roca
+perhaps - potser,pot ser
+fit - encaixar,ajustar,estar en forma
+pain - dolor
+easily - fàcilment,amb facilitat
+poster - cartell,pòster
+closed - tancat
+architecture - arquitectura
+thinking - pensament,pensar
+recommend - recomanar,aconsellar
+fishing - pesca,a pescar
+professor - professor,professora
+context - context
+crime - delicte,crim
+count - comptar,calcular
+driving - conducció,conduir
+permission - permís,autorització
+heat - calor,escalfar
+wild - salvatge
+task - tasca,feina
+reduce - reduir,disminuir
+himself - si mateix,ell mateix
+leader - líder, cap, dirigent
+soft - suau, tou
+alone - sol, sola, aïllat
+wait - espera
+pocket - butxaca
+argument - discussió, argument, raonament
+competition - competició, concurs
+fresh - fresc, nou
+factor - factor, element
+pick - triar, escollir, agafar
+serious - seriós, greu
+quantity - quantitat, volum
+myself - jo mateix, a mi mateix
+platform - andana, plataforma
+immediately - immediatament, de seguida
+heavy - pesat,pesant
+expert - expert,especialista
+protect - protegir,defensar
+drop - deixar caure,caure,fer caure
+prevent - prevenir,impedir,evitar
+seem - semblar,aparentar
+touch - tocar,palpar
+towards - cap a,vers
+suggest - suggerir,proposar
+serve - servir,atendre
+avoid - evitar,eludir
+manage - gestionar,dirigir
+corner - racó,cantonada
+birth - naixement,part
+virus - virus
+separate - separat, diferent
+column - columna
+identify - identificar, reconèixer
+missing - perdut, que falta, absent
+reach - arribar, aconseguir, tocar
+attack - atacar, atac
+lab - laboratori, lab
+plastic - plàstic, de plàstic
+produce - produir, fabricar, cultivar
+camp - campament, acampar
+bridge - pont
+movement - moviment, desplaçament
+baseball - bèisbol
+adventure - aventura
+assistant - assistent, adjunt
+advertisement - anunci, publicitat
+expect - esperar
+parking - aparcament
+completely - completament, totalment
+electrical - elèctric, elèctrica
+pattern - patró
+classical - clàssic, clàssica
+direction - direcció, rumb
+basketball - bàsquet, bàsquetbol
+criminal - criminal, delinqüent
+brain - cervell
+dream - somni
+advantage - avantatge
+tourism - turisme
+straight - recte, recta, directament
+queen - reina
+clearly - clarament, amb claredat
+fix - arreglar, reparar
+sweet - dolç, amable, caramella
+truck - camió
+ocean - oceà
+laptop - portàtil, ordinador portàtil
+train - entrenar, formar
+exactly - exactament, precisament
+dry - sec, eixut
+nearly - gairebé
+billion - mil milions
+route - ruta, camí
+broken - trencat, espatllat
+blow - bufar
+expression - expressió, gest, mirada
+speech - parla, discurs
+fight - barallar-se, lluitar, discutir, baralla
+height - alçada, altura
+zero - zero, cap
+speaker - orador, altaveu, ponent
+designer - dissenyador, dissenyadora
+secret - secret, ocult
+perform - realitzar, actuar, interpretar
+injury - lesió, ferida, dany
+lawyer - advocat, advocada, lletrat
+fail - suspendre, fracassar, fallar, no aconseguir
+jazz - jazz
+finish - final, fi, acabament
+physics - física
+extreme - extrem
+cycle - cicle, repetir-se
+contain - contenir, incloure
+rise - pujar, ascendir, sorgir
+sleep - son
+scene - escena
+lady - senyora, dama
+seat - seient, plaça
+recording - gravació, enregistrament
+tip - consell, propina
+ski - esquiar, esquí, d'esquí
+soccer - futbol
+connected - connectat, connectada
+moon - lluna
+fly - mosca
+manner - manera, forma
+fear - por, temor
+beat - colpejar, batre, vèncer
+smoking - fumar, consum de tabac
+achieve - aconseguir, assolir
+sky - cel, firmament
+hide - amagar, ocultar-se
+refer - referir-se, remetre, derivar
+certainly - certament, segur
+toy - joguina, de joguina
+mostly - principalment, sobretot
+factory - fàbrica
+onto - damunt de, sobre
+planet - planeta
+recipe - recepta
+empty - buit, buida
+hole - forat
+ride - passeig, viatge
+ideal - ideal
+stress - estrès, subratllar
+discover - descobrir, trobar
+shape - forma
+exist - existir
+wheel - roda
+noise - soroll
+climate - clima
+instruction - instrucció, indicació
+kill - matar
+mathematics - matemàtiques
+employer - empleador, empresa
+trouble - problema, dificultat
+coach - entrenador, entrenador/a
+audience - audiència, públic
+cook - preparar, cuinar, cuiner, cuinera
+affect - afectar, influir
+plate - plat
+extremely - extremadament, molt
+chemistry - química
+anyway - de totes maneres, igualment
+circle - cercle, girar al voltant
+anywhere - en qualsevol lloc, a qualsevol lloc
+wet - moll, humit
+respond - respondre, contestar
+wave - ona, onada
+symbol - símbol, senyal
+celebrity - celebritat, persona famosa
+pub - pub, bar
+biology - biologia
+ancient - antic, molt antic
+crazy - boig, fora de si
+comedy - comèdia
+gun - arma, pistola
+discovery - descobriment
+neither - cap dels dos, cap de les dues
+engineer - enginyer, enginyera
+lifestyle - estil de vida, manera de viure
+replace - substituir, reemplaçar
+exact - exacte, precís
+formal - formal, protocol·lari
+lock - tancar amb clau, pany
+hockey - hoquei
+storm - tempesta
+bowl - bol
+kid - nen, nena
+pilot - pilot
+novel - novel·la
+winner - guanyador, guanyadora
+mirror - mirall
+salary - sou
+raise - aixecar, alçar
+drama - drama
+push - empenyar
+typical - típic, típica
+tower - torre
+yours - teu, teva, vostre, vostra
+attend - assistir, anar a, acudir
+dear - ai, oh
+catch - agafar, atrapar, enxampar
+sir - senyor
+earn - guanyar
+twin - bessó, geminat
+drawing - dibuix, esbós
+instrument - instrument, aparell
+normally - normalment, habitualment
+suit - vestit, conjunt
+chip - tros, patata fregida
+wow - uau, wow
+cartoon - dibuix animat, vinyeta
+comfortable - còmode, confortable
+bright - lluminós, viu
+pull - tirar, arrossegar
+accident - accident
+airline - companyia aèria, aerolínia
+narrow - estret, angost
+castle - castell
+strange - estrany, rar
+mention - mencionar, esmentar
+blank - en blanc, buit
+flying - volar, volant, volador
+camping - acampada, acampar
+jewellery - joieria, joies
+bone - os
+gate - porta, cancela
+neck - coll
+taste - gust, sabor, tastar, provar
+gap - bretxa, espai
+belt - cinturó, corretja
+disaster - desastre
+instructor - instructor, monitor, professor
+usual - habitual, normal, de costum
+worst - pitjor
+possibility - possibilitat, opció
+unfortunately - per desgràcia, lamentablement
+pants - pantalons
+luck - sort, fortuna
+carefully - curosament, amb cura
+underground - subterrani, sota terra, metro
+appearance - aparença, aspecte
+smoke - fum, fumar
+prize - premi, recompensa
+lecture - conferència,classe
+ill - malalt,enferme
+alive - viu
+promise - prometre,promesa
+thin - prim,fi
+collect - col·leccionar,recollir
+definitely - definitivament,sense dubte
+prison - presó
+everyday - diari,cotidià
+throw - llançar,tirar
+desert - desert
+worse - pitjor
+impossible - impossible
+explanation - explicació
+electricity - electricitat
+lift - aixecar, alçar, aventó
+motorcycle - moto, motocicleta
+diary - diari, quadern personal
+pollution - contaminació
+abroad - a l'estranger
+tie - lligar, corbata
+roof - teulada, sostre
+experiment - experiment, prova
+surprise - sorpresa, sorprendre
+lamp - làmpada, llàntia
+palace - palau
+ordinary - ordinari, normal, comú
+boss - cap, superior
+reporter - reporter, periodista
+uniform - uniforme
+somewhere - en algun lloc,a algun lloc,alguna part
+recognize - reconèixer,identificar
+publish - publicar,editar
+behaviour - comportament,conducta
+charity - caritat,organització benèfica,beneficència
+intelligent - intel·ligent
+stupid - estúpid,tonto
+realize - adonar-se (de),assabentar-se
+lucky - afortunat,sort
+thick - espès,gruixut
+lovely - preciós,encantador
+smile - somriure
+tradition - tradició
+finger - dit
+burn - cremar,cremar-se
+ourselves - nosaltres mateixos, nosaltres mateixes, ens mateixos
+wooden - de fusta, fustós
+herself - ella mateixa, a ella mateixa
+solve - resoldre, solucionar, resoldre (problemes)
+ah - ah, ai, ahà
+weak - feble, dèbil, fluix
+reception - recepció, mostrador, oficina d'acollida
+correctly - correctament, bé
+worry - preocupar-se, preocupar
+pleased - satisfet, content, satisfeta
+danger - perill, risc
+slowly - lentament
+communicate - comunicar, comunicar-se
+hurt - fer mal, fer-se mal, ferit
+grass - herba, gespa
+passenger - passatger, passatgera
+wash - rentat
+illness - malaltia, afecció
+teenage - adolescent, d'adolescència
+soap - sabó
+jam - melmelada
+unusual - insòlit, inusual, poc habitual
+hero - heroi, heroïna
+carpet - catifa, moqueta
+app - aplicació, app
+shoulder - espatlla
+invite - convidar, invitar
+suppose - suposar, pensar
+involve - implicar, incloure
+attractive - atractiu, atractiva
+careful - cuidadós, atent
+essay - assaig, redacció
+shut - tancar, tancat
+cry - plorar
+suddenly - de sobte, sobtadament
+arrangement - acord, organització, disposició
+beef - vedella, carn de boví
+crowd - multitud, gent, gentada
+personality - personalitat, caràcter
+skiing - esquí
+cloud - núvol
+knife - ganivet
+incredible - increïble, impressionant, extraordinari
+everywhere - arreu, a tot arreu, per tot arreu
+photograph - fotografiar, fer fotos
+sauce - salsa
+railway - ferrocarril, via fèrria
+flu - gripe
+tablet - tauleta, pastilla
+anybody - algú, qualsevol persona
+singing - cant, cantar
+brilliant - brillant, genial
+depend - dependre
+surprised - sorprès, sorpresa
+suggestion - suggeriment, proposta
+soldier - soldat, militar
+brush - raspallar, raspall, pinzell, pentinar
+monkey - mico
+oven - forn
+destroy - destruir, arrasar
+stamp - segell, segell postal
+chef - xef, cuiner professional
+spider - aranya
+sailing - vela, navegació a vela
+compete - competir
+belong - pertànyer, ser de
+possession - possessió, propietat
+trainer - entrenador, formador, monitor
+lemon - llimona
+joke - acudit, broma
+celebrate - celebrar
+architect - arquitecte
+bean - fesol, mongeta
+loud - fort, sorollós
+knee - genoll
+argue - discutir, argumentar
+invention - invenció, invent
+washing - rentat, bugada
+informal - informal, relaxat, col·loquial
+invitation - invitació
+frog - granota
+disagree - discrepar, no estar d'acord
+nervous - nerviós, inquiet, ansiós
+farming - agricultura, conreu, ramaderia
+fork - forquilla
+organize - organitzar, coordinar, arreglar
+arrange - organitzar, concertar, arreglar
+succeed - tenir èxit, triomfar
+runner - corredor, corredora, atleta
+stomach - estómac, ventre
+penny - penic,cèntim
+cigarette - cigarreta
+enormous - enorme,gegantí,colossal
+shake - sacsejar,agitar
+smell - oler,olor,sentir
+worried - preocupat,ansiós,intranquil
+nut - nou,fruit sec
+steal - robar,sostreure,furtar
+predict - predir,preveure,pronosticar
+differently - diferentment,d'una manera diferent
+musician - músic,música,intèrpret
+researcher - investigador,recercador
+traveller - viatger,viatgera
+journalist - periodista,reporter
+employ - emplear,contractar,donar feina
+lazy - mandrós, mandrosa
+nowhere - enlloc
+scary - espantós, esgarrifós
+surprising - sorprenent
+fridge - nevera, frigorífic
+detective - detectiu, detectiva
+colleague - col·lega, company de feina
+badly - malament, molt
+sail - navegar, anar a vela
+awful - horrible, fatal
+knock - tocar, picar, colpejar
+continent - continent
+scared - assustat, espantat
+athlete - atleta, esportista
+towel - tovallola
+habit - hàbit, costum
+clever - llest, intel·ligent, enginyós
+dentist - dentista
+complain - queixar-se, queixar
+insect - insecte
+marry - casar-se, casar
+headache - mal de cap
+smartphone - telèfon intel·ligent, smartphone
+painter - pintor, pintora
+cooker - fogó, olla
+ankle - turmell,articulació del turmell
+borrow - reaccionar, respondre
+react - respondre, reaccionar
+spoon - cullera, cullereta
+fortunately - afortunadament, per sort
+asleep - adormit,dormint
+shout - cridar,crit
+sadly - tristament,malauradament
+quietly - silenciosament,en veu baixa
+laughter - rialla,riure
+sock - mitjó
+noisy - sorollós
+petrol - benzina
+rude - maleducat,descortès
+disappear - desaparèixer
+listener - oient
+secondly - en segon lloc,segonament
+happily - feliçment,alegrament
+crowded - atapeït,ple de gent
+maths - matemàtiques
+behave - comportar-se,portar-se
+thief - lladre
+lend - prestar,deixar
+unhappy - infeliç,trist,descontent
+recycle - reciclar,reutilitzar
+rubbish - escombraries,brossa
+upstairs - a dalt,al pis superior
+firstly - en primer lloc,primerament
+divorced - divorciat,divorciada
+boil - bullir,coure
+curly - arrissat,encaracolat
+polite - cortès,educat,amable
+hers - seva,d'ella
+stair - graó,esglaó
+greet - saludar, donar la benvinguda
+tidy - endreçat, net, ordenat
+businessman - home de negocis, empresari
+biscuit - galeta, bescuit
+downstairs - a baix, a la planta de sota
+loudly - fort, en veu alta
+invent - inventar, crear
+cupboard - armari, armariet
+pronounce - pronunciar, articular
+lorry - camió
+according to - segons, d'acord amb
+all right - bé, d'acord, està bé
+any more - ja no
+bear - ós
+can - llauna
+close - a prop, proper
+last - últim, final, al final
+last - durar, persistir
+lead - durar
+light - conduir, dirigir, liderar
+light - lleuger
+mine - meu, meva
+per cent - per cent, percentatge
+race - cursa, competició
+refuse - cursa, córrer, competir
+rest - resta, restant, demés
+rest - descans, repòs, pausa
+ring - descans, descansar
+ring - trucar, telefonar
+rock - pedra, roca
+rock - roca, pedra
+second - segon,en segon lloc
+used to - soler,solia,abans
+wind - vent
+that - tan
+by - al costat de,per
+this - això,tant,aquest
+IT - TI,tecnologia de la informació
+will - voluntat,desig,decisió
+contact - contacte,contactar
+now - ara,ara mateix
+view - veure,observar,visió
+click - fer clic,clicar,clic
+state - declarar,establir,fixe,establert
+next - següent,proper
+go - intent,torn,prova
+policy - política, norma
+software - programari, software
+need - necessitar, cal
+program - programar
+management - gestió, direcció
+store - guardar, emmagatzemar
+development - desenvolupament
+type - teclejar, escriure
+local - local
+within - dins de, en un termini de
+file - fitxer, expedient
+version - versió
+related - relacionat
+security - seguretat
+while - estona,període
+total - total,complet,global
+place - posar,col·locar
+following - seguidors
+access - accés
+current - actual,present
+water - regar,donar aigua
+since - des de
+board - pujar,embarcar
+location - ubicació,lloc
+account - compte,relat
+level - pla,serè
+previous - anterior,previ
+property - propietat
+still - immòbil,quiet
+private - privat, reservat, personal
+value - valor, importància
+press - premsa, prémer, pressionar
+point - assenyalar, indicar
+advanced - avançat, d'alt nivell
+category - categoria, classe
+note - anotar, apuntar
+market - comercialitzar, vendre
+better - millor, superior
+application - sol·licitud, aplicació, programa
+staff - personal, equip
+comment - comentar, fer un comentari
+financial - financer, econòmic
+standard - estàndard, norma, habitual
+tax - impost, taxa, gravar
+payment - pagament
+legal - legal, jurídic
+act - acte, acció
+performance - actuació, rendiment
+quote - citar, cita
+experience - experimentar, viure
+key - teclejar, introduir
+young - jove
+age - envellir, fer-se gran
+latest - més recent, últim
+issue - problema, qüestió
+range - gamma, interval
+court - jutjat, tribunal
+result - resultar, derivar
+release - alliberar, publicar, alliberament, estrena
+analysis - anàlisi, estudi
+request - demanar, sol·licitar
+hand - donar, passar
+share - part, porció
+reference - referència, consulta
+net - xarxa, malla
+journal - diari, quadern
+central - central, principal
+original - original
+head - liderar, dirigir
+once - un cop
+entertainment - entreteniment, diversió
+agreement - acord, conveni
+safety - seguretat, protecció
+trade - comerç, fer comerç, intercanvi
+marketing - màrqueting, comercialització
+further - més enllà, més
+living - viu, vivent, mitjà de vida
+collection - col·lecció, recopilació
+daily - diari, cada dia
+whether - si
+due - previst, degut
+upon - sobre, en arribar
+planning - planificació, planificant
+official - oficial, autoritzat
+average - mitjana, de mitjana
+technical - tècnic, tecnològic
+direct - dirigir, directe, directament
+update - actualitzar, actualització
+resource - recurs, font
+written - escrit,per escrit
+centre - centrar,posar al centre
+cheap - barat,baratament
+cover - coberta,funda
+function - funció,propòsit
+global - global,mundial
+far - lluny,llunyà
+economic - econòmic
+though - tot i que,encara que,tanmateix
+risk - risc,arriscar
+various - diversos,variats
+production - producció,fabricació
+commercial - comercial,anunci
+treatment - tractament,atenció mèdica
+currently - actualment,en l'actualitat
+clear - netejar, clar, lliure
+chapter - capítol
+beauty - bellesa
+sort - classificar, ordenar
+engineering - enginyeria
+whole - sencer, complet, tot
+basic - bàsic, fonamental
+fire - encendre, disparar, arrencar
+loss - pèrdua
+face - enfrontar-se, encarar
+brand - marca, marcar
+discount - descompte
+political - polític
+base - base, fundació, basar
+environmental - mediambiental
+stuff - coses, material
+entry - entrada, registre
+summary - resum
+growth - creixement, augment
+western - occidental
+force - força, obligar
+employment - ocupació, treball
+ad - anunci
+package - paquet
+port - port
+album - àlbum
+double - doble
+exchange - intercanvi, canviar
+effective - efectiu, eficaç
+tour - recórrer, visitar
+addition - ampliació, afegit, addició
+supply - subministrament, provisió, estoc
+union - sindicat, unió, associació
+move - trasllat, moviment, jugada
+length - longitud, llargada
+client - client, clienta, clientela
+sample - mostra, exemplar
+consumer - consumidor, consumidora
+channel - canal, via, cadena (TV)
+custom - costum, costumança
+located - situat, ubicat, localitzat
+editor - editor, redactor, corrector
+responsible - responsable
+win - victòria, triomf
+primary - principal, primari, fonamental
+spring - saltar, botar
+communication - comunicació
+feature - presentar, incloure, tenir com a característica
+deal - acord, tracte
+therefore - per tant, per això
+simply - simplement, només
+cut - tall, ferida
+worldwide - mundial, arreu del món
+connection - connexió, relació, vincle
+impact - impacte, afectar
+accommodation - allotjament
+basis - base, fonament
+award - atorgar, premiar
+involved - involucrat, implicat
+extra - extra, addicional, suplementari
+operation - operació, procediment
+warning - avís, advertència
+vote - vot, votar
+directly - directament
+rule - governar, manar
+authority - autoritat, potestat
+agent - agent, representant
+charge - càrrec, cobrar
+cool - refredar, refredar-se
+normal - normal, normalitat
+educational - educatiu, pedagògic
+leading - capdavanter, principal
+fitness - forma física, aptitud
+alternative - alternatiu, altra opció
+responsibility - responsabilitat
+pass - passar, passi, abonament
+photography - fotografia, foto
+academic - acadèmic, escolar
+expected - esperat, previst
+grade - nota, qualificació
+northern - del nord, septentrional
+require - requerir, necessitar, exigir
+outdoor - a l'aire lliure, exterior
+deep - profund, profundament, a fons
+politics - política
+string - corda, fil
+pack - paquet, lot, manada
+goods - mercaderies, béns
+unless - a menys que, si no
+except - excepte, tret de
+southern - meridional, del sud
+battery - bateria
+youth - joventut, joves
+pressure - pressió
+medium - mitjà, mitjana
+throughout - arreu, durant
+studio - estudi
+rent - lloguer, llogar
+remote - remot, llunyà
+theory - teoria
+surface - superfície
+host - amfitrió, presentador
+block - bloc, bloquejar
+repair - reparació
+fixed - fixe, fixat
+wrong - malament,incorrecte
+respect - respecte,respectar
+worth - val,que val la pena
+campus - campus,recinte universitari
+benefit - beneficiar-se,treure profit
+transport - transportar,traslladar
+complex - complex,complicat
+flow - fluir,flux
+literature - literatura
+setting - escenari,ambient
+economy - economia
+frame - marc,emmarcar
+musical - musical
+definition - definició
+path - camí,senda
+royal - reial, de la reialesa
+switch - canviar, commutar, alternar
+nation - nació, país
+highly - altament, molt, extremadament
+emergency - emergència, urgència
+currency - moneda, divisa
+leather - cuir, pell
+determine - determinar, decidir, esbrinar
+historical - històric
+scientific - científic
+particularly - particularment, especialment
+cultural - cultural, de cultura
+edge - vora, marge, cantó
+balance - equilibri, balança, equilibrar
+graduate - graduar-se, graduat, llicenciat
+label - etiqueta, rètol, etiquetar
+waste - residu, malgastar, malbaratament, d'escombraries
+effort - esforç, intent
+generally - generalment, normalment
+count - comptatge, recompte, nombre
+religion - religió, fe
+claim - afirmar, reclamar, afirmació, reclamació
+generation - generació
+chemical - químic, substància química
+nor - ni, tampoc
+diamond - diamant
+fuel - combustible, carburant
+eastern - oriental, de l'est
+limit - límit, limitar
+essential - essencial, fonamental, indispensable
+covered - cobert, protegit
+drop - gota
+solid - sòlid, ferm
+presentation - presentació
+theme - tema
+campaign - campanya
+improvement - millora
+spirit - esperit, ànim
+challenge - repte, desafiament
+touch - toc, contacte
+hire - contractar
+election - elecció, votació
+branch - branca, sucursal
+magic - màgia, màgic, màgica
+smart - intel·ligent, llest, espavilat
+element - element, component, part
+separate - separar, dividir, apartar
+define - definir, explicar
+racing - carreres, competició
+religious - religiós, devot
+chain - cadena, sèrie
+approximately - aproximadament, al voltant de, més o menys
+comparison - comparació, contrast
+mental - mental, psicològic
+damage - dany, danyar, perjudici
+truth - veritat, realitat
+native - nadiu, nadiua, originari
+printing - impressió, imprimir
+equal - igual, equivalent
+profit - benefici, guany, profit
+determined - decidit, resolt, determinat
+nuclear - nuclear, atòmic
+signal - senyal, senyalar, indicar
+criminal - criminal, delinqüent
+powerful - poderós, potent
+promote - promoure, promocionar, impulsar
+flag - bandera, estendard
+iron - ferro, planxar
+script - guió, text
+prepared - preparat, llest
+mix - barrejar, barreja
+frequently - freqüentment, sovint
+measure - mesurar, mesura
+duty - deure, obligació
+laboratory - laboratori
+lack - falta,carència,absència
+whatever - qualsevol,qualsevol cosa,el que
+explore - explorar,investigar,descobrir
+reality - realitat
+destination - destinació,destí
+intelligence - intel·ligència,enginy
+battle - batalla,combat
+tape - cinta,cinta adhesiva,cinta de vídeo
+judge - jutge,jutjar,valorar
+remain - restar,romandre,quedar
+marriage - matrimoni,casament
+roll - rodolar,rotlle,panet,tomb
+translation - traducció
+slightly - lleugerament,una mica
+assist - ajudar,assistir,col·laborar
+rare - rar, estrany, escàs
+rise - pujar, augment, pujada
+practical - pràctic, útil
+originally - originalment, inicialment, al principi
+aim - apuntar, aspirar, objectiu
+tip - donar propina, propina, deixar propina
+secondary - secundari, menys important
+import - importar, importació, importacions
+ahead - al davant, per endavant, endavant
+despite - malgrat, tot i
+strength - força, fortalesa, resistència
+proper - adequat, correcte, apropiat
+fear - temer, tenir por, por
+previously - prèviament, anteriorment, abans
+outdoors - a l'aire lliure, a fora, exterior
+luxury - luxe, opulència
+indeed - de fet, en efecte
+layer - capa, estrat
+slow - frenar, alentir, reduir la velocitat
+spot - taca, lloc
+relative - relatiu, parent
+identity - identitat
+influence - influència, influir
+importance - importància
+empty - buidar
+specifically - específicament, concretament
+represent - representar, simbolitzar
+cream - crema, color crema
+aware - conscient, assabentat
+cap - gorra, tapa
+competitive - competitiu,amb esperit de competició
+poetry - poesia,poemes
+bell - campana,timbre
+pin - alfiler,agulla,fixar
+alcohol - alcohol,beguda alcohòlica
+sharp - afilat,punxant
+export - exportació,exportar
+occur - ocórrer,succeir,passar
+percentage - percentatge
+immediate - immediat,instantani
+spread - estendre,escampar,untar
+coach - entrenar,guiar
+expand - expandir,ampliar
+participate - participar,prendre part
+experienced - experimentat,amb experiència
+totally - totalment, completament
+indicate - indicar, senyalar, mostrar
+prince - príncep
+soil - terra, sòl
+wave - saludar, fer senyal
+cotton - cotó
+border - frontera, límit
+leisure - temps lliure, oci
+historic - històric
+reflect - reflectir, reflexionar
+deliver - entregar, lliurar, repartir
+wonder - preguntar-se, meravella
+qualified - qualificat, apte
+confirm - confirmar, verificar
+warm - escalfar, escalfar-se
+neither - ni,tampoc,cap dels dos
+relation - relació,vincle
+volunteer - voluntari,voluntària,oferir-se,fer-se voluntari
+encourage - animar,encoratjar
+continuous - continu,constant
+pan - paella,cassola
+episode - episodi,capítol
+candidate - candidat,candidata
+hate - odi,odiar
+liquid - líquid,fluid
+reservation - reserva
+guard - guàrdia,vigilant,protegir
+properly - correctament,adequadament,com cal
+illegal - il·legal,prohibit
+keyboard - teclat
+suitable - adequat, apropiat, adient
+absolutely - absolutament, completament
+push - empènyer, empenta
+muscle - múscul
+shell - closca, petxina
+reliable - fiable, de confiança, segur
+doubt - dubte, dubtar
+unable - incapaç, no capaç
+fighting - lluita, enfrontament, combat
+suit - convenir, anar bé, servir
+shift - canvi, torn
+spending - despesa, despeses
+effectively - efectivament, eficaçment
+treat - tractar, convidar
+poverty - pobresa, misèria
+mystery - misteri,enigma
+pull - estirada,tirada
+technique - tècnica,mètode
+plot - argument,trama
+possibly - possiblement,potser
+typically - típicament,normalment
+smooth - suau,llis
+mention - esment,menció
+scan - repassar,escannejar
+reaction - reacció,resposta
+aged - d'edat,envellit
+successfully - amb èxit
+tight - apretat,estricte
+contrast - contrast,contrastar
+recommendation - recomanació,consell
+organized - organitzat, ordenat
+seed - llavor
+eventually - finalment, al final
+conclusion - conclusió
+valuable - valiós, preciós
+forever - per sempre, eternament
+captain - capità, cap
+heating - calefacció, escalfament
+wing - ala
+commit - comprometre's, cometre
+tiny - minúscul, molt petit
+tube - tub
+proud - orgullós, orgullosa
+giant - gegant, enorme
+alarm - alarma
+worst - pitjor
+garage - garatge, taller
+pleasure - plaer
+prayer - pregària
+appointment - cita
+hurricane - huracà
+producer - productor, productora
+apart - separat, a part
+mad - enfadat, enfadada
+strongly - fermament, amb força
+horror - horror, terror
+familiar - familiar, conegut
+till - fins que, fins a
+sand - sorra
+mainly - principalment, sobretot
+substance - substància, matèria
+pipe - tub, canonada
+lay - posar, col·locar
+donate - donar, fer donació
+prove - demostrar, provar
+exhibition - exposició, mostra
+necessarily - necessàriament
+trend - tendència
+obviously - òbviament, clarament
+worse - pitjor
+escape - escapar-se, escapada, sortida
+obvious - obvi, evident
+folk - gent, folklòric
+arrival - arribada
+princess - princesa
+mall - centre comercial, galeria
+yard - pati, jardí
+murder - assassinament, matar
+pour - abocar, vessar
+dust - pols
+seriously - seriosament, de debò
+atmosphere - atmosfera, ambient
+kiss - besar, petó
+experiment - experimentar, experiment
+assignment - tasca, exercici, feina
+glad - content, satisfet, feliç
+receipt - rebut
+ghost - esperit, fantasma
+champion - campió, defensor, vencedor
+personally - personalment
+plenty - molt,abundància,de sobres,suficient
+throat - gola,coll
+ignore - ignorar,fer cas omís
+toe - dit del peu,dit
+whenever - sempre que,quan sigui,en qualsevol moment que
+fairly - bastant,raonablement
+enemy - enemic,enemiga
+repeat - repetició,repetir
+drum - tambor,percussió
+flood - inundació,inundar
+announcement - anunci,comunicat,avís
+appreciate - agrair,apreciar
+clause - clàusula,oració
+indoor - d'interior,interior
+regularly - regularment,de manera regular
+tend - tenir tendència a, soler
+hunt - caçar, buscar
+complaint - queixa, reclamació
+locate - localitzar, ubicar, situar
+chest - pit, cofre
+passion - passió, entusiasme
+sight - vista, visió, espectacle
+worry - preocupació, inquietud
+leaf - fulla
+combine - combinar, barrejar, unir
+romantic - romàntic
+examine - examinar, inspeccionar, revisar
+rugby - rugbi
+kick - patejar, puntada, donar una puntada
+unlike - a diferència de, diferent de
+pot - olla, cassola
+achievement - aconseguiment, èxit
+convenient - pràctic, còmode
+silent - silenciós, callat
+childhood - infància, infantesa
+talent - talent, do
+shoot - disparar, xutar, llançar
+robot - robot
+powder - pols, pols fina
+entrance - entrada, accés
+attitude - actitud, postura
+engaged - ocupat, implicat
+difficulty - dificultat, problema
+container - recipient, contenidor
+departure - sortida, partida
+belief - creença, convicció
+killing - assassinat, homicidi
+attraction - atracció
+ban - prohibir, prohibició
+odd - estrany, rar
+mood - ànim, estat d'ànim
+occasion - ocasió, esdeveniment
+victim - víctima
+photographer - fotògraf, fotògrafa
+coal - carbó
+pleasant - agradable
+announce - anunciar
+rough - àsper, dur
+shelf - prestatge
+decade - dècada
+honest - honest, honesta
+hang - penjar
+retired - retirat, retirada
+stadium - estadi
+translate - traduir
+costume - disfressa
+perfectly - perfectament
+tin - estany, llauna
+portrait - retrat
+equally - igualment, per igual
+guilty - culpable
+naturally - naturalment
+tail - cua
+violent - violent, violenta
+underwear - roba interior, llenceria
+cottage - casa de camp,cabana
+drunk - embriagat,borratxo
+documentary - documental
+ceiling - sostre
+afford - poder pagar,permetre's
+quit - deixar,renunciar
+highlight - destacar,punt culminant
+spoken - parlat
+grain - gra,granet
+breath - alè,respiració
+similarly - de manera similar,igualment
+coin - moneda
+bomb - bomba,bombardejar
+investigate - investigar,examinar
+repeated - repetit,reiterat
+tongue - llengua
+invest - invertir
+cheat - fer trampes, enganyar, trampós
+celebration - celebració
+viewer - espectador, telespectador, observador
+cloth - tela, drap
+weapon - arma
+fold - doblegar, plegar
+qualify - reunir els requisits, qualificar-se, optar
+diagram - diagrama, esquema, gràfic
+attach - adjuntar, fixar, enganxar
+bend - doblegar, corbar, corba
+unemployment - atur, desocupació
+profession - professió, ocupació
+friendship - amistat
+frozen - congelat, congelada
+ceremony - cerimònia
+nail - clau, ungla
+mixture - mescla, barreja
+impressive - impressionant, imponent
+poem - poema
+hardly - gairebé no, amb prou feines
+bubble - bombolla
+admit - admetre, reconèixer
+fancy - tenir ganes de, voler, elegant, sofisticat
+relate - identificar-se amb, entendre
+swim - bany, natació
+suffer - patir
+confused - confós, desconcertat
+bee - abel·la
+bride - núvia
+surely - segurament
+pray - pregar
+injured - ferit, lesionat
+unlikely - poc probable, improbable
+rarely - rara vegada, gairebé mai
+advise - aconsellar, recomanar
+survive - sobreviure, resistir
+protest - protesta, manifestació
+trick - truc, engany
+dirt - terra, brutícia
+heavily - fortament, amb força
+sink - s'enfonsar
+meanwhile - mentrestant, mentre tant
+innocent - innocent, sense culpa
+intention - intenció, propòsit
+happiness - felicitat
+impression - impressió
+calm - calma, calmar, tranquil
+lip - llavi
+gather - reunir, recollir, ajuntar
+indirect - indirecte
+wool - llana
+arrest - detenir, arrestar, detenció
+attract - atraure
+lonely - sol, solitari
+confident - segur, confiat
+ought - hauries de, hauríem de
+ugly - lleig
+priest - sacerdot
+queue - cua, fer cua
+sculpture - escultura, estàtua
+punishment - càstig
+prediction - predicció, previsió
+mess - desordre, embolic
+sudden - sobtat, inesperat
+rope - corda, cordill
+gentle - suau, tendre
+headline - titular, títol
+narrative - narrativa, relat
+consist - consistir, estar format per
+shake - sacsejada, tremolor
+silly - ximple, ridícul
+mild - suau, lleu
+fur - pelatge, pell
+fence - tanca, reixa
+breathing - respiració
+divide - dividir, separar, repartir
+tent - tenda, tenda de campanya
+qualification - qualificació, titulació, acreditació
+consequence - conseqüència, resultat, efecte
+earthquake - terratrèmol
+poet - poeta
+organizer - organitzador, coordinador
+reject - rebutjar, refusar
+peaceful - tranquil, pacífic
+conclude - concloure, acabar, decidir
+talented - talentós, dotat
+horrible - horrible, espantós, terrible
+dressed - vestit, vestida
+intend - tenir la intenció,preveure,planificar
+bite - mossegar,mossegada
+mud - fang
+grateful - agraït,agraïda
+shine - brillar,lluir
+explosion - explosió
+concentrate - concentrar-se,centrar-se
+keen - apassionat,desitjós
+needle - agulla
+generous - generós,generosa
+climb - escalada,pujada
+fascinating - fascinant,apassionant
+educated - ben format,format
+pale - pàlid,pàl·lid
+stranger - desconegut,persona desconeguda
+painful - dolorós, penós
+remind - recordar, fer recordar
+annoying - molest, irritant
+upset - trist, enfadat, preocupat
+helicopter - helicòpter
+freeze - congelar, congelar-se
+unnecessary - innecessari, no necessari
+disappointed - decebut, desil·lusionat
+excitement - emoció, il·lusió, entusiasme
+sail - passeig en vaixell, navegació
+brave - valent, valenta
+favour - favor, servei, ajuda
+knock - cop, toc
+ours - nostre, nostra, nostres
+flour - farina
+gentleman - cavaller, senyor
+prisoner - presoner
+bother - molestar, incomodar
+poison - verí, enverinar
+countryside - camp, zona rural
+incredibly - increïblement, molt
+similarity - semblança, similitud
+ingredient - ingredient, component
+curtain - cortina
+expedition - expedició
+sailor - mariner, marí
+statue - estàtua
+quotation - cita, citació
+relaxing - relaxant, que relaxa
+emotion - emoció
+educate - educar, formar, instruir
+glove - guant, manopla
+slice - llesca, rodanxa, tall
+relaxed - relaxat, tranquil
+unfair - injust, desigual
+fry - fregir
+servant - servent, criat, empleat domèstic
+clue - pista, indici, senyal
+shy - tímid, vergonyós
+cruel - cruel
+warn - advertir, avisar
+convince - convèncer, persuadir
+alcoholic - alcohòlic, amb alcohol
+breathe - respirar
+coloured - de color, acolorit, colorit
+bake - enfornar, coure al forn
+symptom - símptoma, senyal
+unemployed - aturat, a l'atur, sense feina
+definite - definit, clar, segur
+immigrant - immigrant, immigrat
+neighbourhood - barri, veïnat
+weigh - pesar, mesurar el pes
+hurry - pressa, afany, afanyar-se
+retire - jubilar-se, retirar-se
+sensible - sensat, raonable, assenyat
+revise - revisar, repassar, corregir
+backwards - cap enrere, endarrere, al revés
+competitor - competidor, rival
+analyse - analitzar, examinar, estudiar
+ambitious - ambiciós, ambiciosa, aspirant
+pretend - fingir, fer veure
+shiny - brillant, lluent
+spicy - picant, especiat
+consume - consumir, gastar
+amazed - meravellat, sorprès
+uncomfortable - incòmode, desconcertat
+bury - enterrar, sepultar, soterrar
+entertain - entretenir, divertir
+supporter - seguidor, partidari, defensor
+ambition - ambició, aspiració
+apologize - disculpar-se, demanar perdó
+politician - polític, política
+disadvantage - desavantatge, inconvenient
+indoors - a dins, a l'interior
+disappointing - decepcionant, desil·lusionant
+statistic - estadística
+imaginary - imaginari, fictici
+fashionable - de moda, elegant
+admire - admirar, estimar
+summarize - resumir
+theirs - d'ells/d'elles
+decorate - decorar, adornar
+dislike - no agradar, desagradar
+punish - castigar
+persuade - convèncer, persuadir
+tyre - pneumàtic
+explode - explotar
+unpleasant - desagradable
+cheerful - alegre, animat
+embarrassing - vergonyós, embarassós
+annoyed - irritat, molest, enfadat
+confuse - confondre, desconcertar
+frightened - espantat, atemorit
+embarrassed - avergonyit, vergonyós
+frightening - espantós, aterridor
+annoy - molestar, irritar, enfadar
+poisonous - verinós, tòxic
+careless - descuidat, negligent, imprudent
+injure - ferir, lesionar, fer mal
+fasten - abrotxar-se, subjectar, tancar
+frighten - espantar, fer por, assustar
+bank - riba, marge, ribera
+close - a prop, proper, a prop de
+content - contingut, material, informació
+kind - amable, atent, generós
+lead - plom
+lie - mentir,mentida
+like - gust,preferència
+live - en directe,en viu
+mine - mina
+old-fashioned - passat de moda,antic
+plus - més,a més de
+race - raça
+ring - anell
+row - fila
+set - posar,col·locar
+set - conjunt
+stick - enganxar,clavar
+stick - pal
+used - acostumat,acostumada
+used - acostumat, acostumada
+free - alliberar
+but - excepte
+time - programar
+price - fixar, establir
+date - sortir amb
+back - recolzar, donar suport
+make - marca
+high - màxim, eufòria
+very - mateix, precisament
+privacy - privacitat, intimitat
+map - cartografiar
+way - molt, excessivament
+line - fer fila, alinear, flanquejar
+national - ciutadà
+address - adreçar-se a, dirigir-se a, parlar a
+subject - subjecte a, sotmès a
+even - pla, uniforme, igual
+being - ésser, ésser viu, criatura
+file - arxivar, fitxar, guardar
+project - planificar, projectar, desenvolupar
+found - fundar, crear, constituir
+house - albergar, acollir, allotjar
+county - comtat, districte
+power - alimentar, subministrar energia a, fer funcionar
+following - després de, a continuació de
+current - corrent, corrent elèctric
+rate - valorar, classificar, qualificar
+account - explicar, justificar, donar compte de
+level - nivellar, planar, igualar
+title - titular, anomenar, posar títol, intitular
+insurance - assegurança, pòlissa
+low - baix, punt baix, mínim, moment difícil
+value - valorar, apreciar, estimar
+print - impressió, còpia
+process - processar, tractar, elaborar
+stock - estoc, existències, inventari
+credit - donar crèdit, atribuir, reconèixer
+estate - finca, patrimoni, propietat
+select - seleccionar, escollir, triar
+register - registrar, inscriure, registre, llista
+model - modelar, servir de model, exemplificar
+feedback - retroacció, comentaris, retorn
+additional - addicional, suplementari, extra
+latest - més recent, últimes notícies, novetat
+status - estat,situació,posició,estatus
+issue - emetre,publicar,expedir
+range - variar,abastar,oscil·lar
+picture - imaginar,descriure,representar
+professional - professional,expert,especialista
+yet - però,tanmateix,no obstant això
+committee - comitè,comissió,junta
+delivery - entrega,lliurament,repartiment
+term - anomenar,denominar,titular
+try - intent,prova,assaig
+cell - cel·la,cèl·lula
+self - si mateix,jo,identitat
+council - consell,ajuntament,junta
+track - seguir,rastrejar,controlar
+edition - edició,tirada,versió
+association - associació,vinculació,relació
+display - mostrar,exposar,pantalla
+limited - limitad,restringit,escàs
+means - mitjà,manera,recurs
+official - funcionari,autoritat,responsable
+district - districte,barri,zona
+document - documentar,registrar,anotar
+material - material,físic,tangible
+bill - facturar,cobrar
+via - mitjançant,via,per mitjà de
+finance - finances,finançar,finançament
+edit - editar,corregir,revisar
+function - funcionar,servir
+submit - presentar,enviar,sotmetre
+amount - ascendir,equivaler,sumar
+feel - sensació, sentiment, impressió
+construction - construcció, obra
+protection - protecció, defensa
+loan - préstec, crèdit
+position - col·locar, posar, situar, posicionar
+step - fer un pas, entrar
+annual - anual, de cada any
+corporate - d'empresa, corporatiu, empresarial
+purchase - comprar, compra, adquisició
+figure - esbrinar, calcular, deduir
+speed - anar massa ràpid, accelerar
+discount - descomptar, rebaixar
+stuff - omplir, encabir, amuntegar
+agency - agència, organisme, oficina
+income - ingressos, renda
+overall - en conjunt, en general, global
+commission - comissió, encàrrec, encarregar
+package - empaquetar, embalar
+regional - regional, de la regió
+administration - administració, gestió
+bar - impedir, prohibir, excloure
+institute - institut, institut d'investigació
+screen - filtrar, examinar, seleccionar
+selection - selecció, tria, assortiment
+volume - volum, mida, capacitat
+executive - executiu, directiu
+lower - baixar, reduir
+bush - arbust
+military - militar, exèrcit, forces armades
+leave - permís, excedència
+cable - cable
+division - divisió,secció
+object - objectar,oposar-se
+appropriate - apropiat,adequat
+sample - provar,tastar
+investment - inversió
+flash - destell,mostrar
+structure - estructurar,organitzar
+fund - fons,finançar
+contract - contracte,contractar
+multiple - múltiple,divers
+distribution - distribució
+industrial - industrial
+potential - potencial,possible
+associated - associat,relacionat
+cancer - càncer
+schedule - programar, planificar, agendar
+approach - apropar-se, enfocament, mètode
+hold - presa, agafada
+unique - únic, singular, incomparable
+survey - sondejar, fer una enquesta
+feed - pinso, aliment per animals
+secure - assegurar, protegir, segur
+round - ronda, volta
+master - amo, expert, dominar
+transfer - transferir, transferència, traslladar, trasllat
+ship - enviar, remetre, transportar
+classic - clàssic
+command - ordenar, ordre, comandar
+assessment - avaluació, valoració, prova
+ensure - assegurar, garantir, assegurar-se
+thus - així, per tant, d'aquesta manera
+budget - pressupost, pla de despeses
+maximum - màxim, màxima
+forward - endavant, cap endavant
+significant - significatiu, important, notable
+housing - habitatge, vivenda
+senior - sènior, superior, més gran
+grand - grandiós, majestuós, esplèndid
+trial - assaig, judici, prova
+entire - sencer, total, complet
+positive - positiu, favorable, bo
+publication - publicació, edició, revista
+trust - confiança, confiar, fiar-se
+session - sessió, reunió, sessió de treball
+academic - acadèmic, acadèmica
+grade - qualificar, avaluar
+panel - panell, tauler, comitè
+otherwise - altrament, si no
+mission - missió, tasca
+sense - notar, intuir, percebre
+stage - muntar, organitzar, representar
+internal - intern, interna
+detailed - detallat, minuciós
+target - apuntar a, dirigir-se a
+debt - deute
+medium - mitjà, suport
+core - nucli, central, essencial
+fee - quota, comissió, tarifa
+virtual - virtual, en línia
+external - extern, exterior
+aid - ajuda, assistència
+minimum - mínim
+visual - visual
+host - organitzar, acollir, presentar
+civil - civil
+steel - acer
+wrong - injustícia, errada
+sector - sector
+capacity - capacitat
+fully - completament, totalment
+unknown - desconegut
+trip - ensopegar, tropeçar
+worth - valor
+progress - progredir, avançar
+funding - finançament, fons
+lord - senyor
+grant - concedir, subvenció, ajut
+beyond - més enllà, a més de
+former - antic, anterior
+zone - zona, àrea
+complex - complex, conjunt d'edificis
+scale - escala, mesura
+stand - parada, estand
+critical - crític, fonamental
+chief - principal, cap
+detail - detallar, detall
+switch - interruptor, commutador
+relevant - rellevant, pertinent
+justice - justícia, equitat
+demand - demanda, exigir
+advance - avanç, avançar, anticipat, pagament anticipat
+firm - empresa, firma
+species - espècie
+resort - complex turístic, recurs
+facility - instal·lació, servei, equipament
+minister - ministre
+monitor - monitor, pantalla, vigilar
+vision - visió, vista
+patient - pacient
+actual - real, veritable
+satellite - satèl·lit
+root - arrel
+shot - tir, glop
+initial - inicial, primer
+league - lliga
+chair - presidir, dirigir
+phase - fase, etapa
+motor - motor, motoritzat
+install - instal·lar
+mass - massa, massiu
+breast - pit
+surgery - cirurgia, operació
+component - component, element
+enable - permetre, possibilitar
+guarantee - garantir, garantia
+fuel - alimentar, combustible
+freedom - llibertat
+stream - rial, corrent
+pick - elecció, tria
+hearing - oïda, audiència
+therapy - teràpia, tractament
+upper - superior, de la part superior
+prime - de primera qualitat, principal
+urban - urbà
+load - carregar, càrrega
+finding - descobriment, resultat
+challenge - desafiar, qüestionar
+intended - destinat, pensat
+hire - lloguer, contractació
+mount - pujar, augmentar
+rank - rang, classificar
+procedure - procediment
+leadership - lideratge, direcció
+faith - fe, confiança
+chain - encadenar, lligar
+domestic - domèstic, intern
+reach - abast
+sequence - seqüència
+inch - polzada
+opening - inici, plaça vacant
+reserve - reservar, reserva
+produce - productes agrícoles, fruita i verdura
+failure - fracàs
+approval - aprovació
+draft - esborrany, redactar
+chart - representar (en gràfic), fer un gràfic
+equal - igual
+matching - coordinat, que fa joc
+disc - disc
+sponsor - patrocinar, patrocinador, mecenas
+cast - repartiment, tirar, escollir actors
+soul - ànima, esperit
+maintain - mantenir, conservar
+priority - prioritat
+brief - breu, curt
+fix - reparació, solució
+handle - manegar, tractar, mànec
+associate - associar, relacionar-se
+gain - guanyar, obtenir, augment
+depth - profunditat
+concept - concepte, idea
+origin - origen, procedència
+battle - lluitar, batallar
+wire - filferro, cable, fil
+rural - rural
+obtain - obtenir, aconseguir
+negative - negatiu, negativa
+proposal - proposta
+conduct - conduir, dur a terme, comportament
+representative - representant, representatiu
+frequency - freqüència
+minor - menor
+extreme - extrem
+creation - creació
+chairman - president, presidenta
+violence - violència
+permanent - permanent
+seat - fer seure, asseure
+philosophy - filosofia
+regulation - reglament, norma
+reduction - reducció, disminució
+junior - júnior, menys experimentat
+whom - a qui, qui (objecte)
+presence - presència
+majority - majoria
+scheme - pla, esquema
+combination - combinació, mescla
+comfort - comoditat, consol, consolar
+appeal - apel·lació, petició, atracció
+beat - ritme, compàs
+household - llar, nucli familiar
+arms - armes
+contemporary - contemporani, modern, actual
+spot - veure, detectar, notar
+reasonable - raonable, sensat
+relief - alleujament, alleugeriment
+permit - permetre, permís
+proof - prova, evidència
+instance - exemple, cas
+ideal - ideal
+evil - malvat, mal
+shape - donar forma, modelar
+concerned - preocupat, preocupada, inquiet
+mixed - mixt, barrejat
+preparation - preparació, preparatius
+attempt - intentar, intent
+accurate - precís, exacte
+raw - cru, no cuit
+establish - establir, crear
+extent - abast, extensió, grau
+aircraft - aeronau, avió, helicòpter
+conflict - conflicte, enfrontament, desacord
+concern - preocupació, preocupar
+trouble - molestar, causar problemes
+spread - propagació, difusió, extensió
+specialist - especialista, expert
+investigation - investigació, recerca, indagació
+institution - institució, organisme, entitat
+seek - buscar, cercar, intentar obtenir
+agenda - agenda, ordre del dia
+psychology - psicologia
+wildlife - fauna salvatge, vida salvatge
+plain - senzill, simple, sense decoració
+launch - llançar, llançament, iniciar
+holy - sant,sagrat
+bond - vincle,llaç
+requirement - requisit,exigència
+border - limitar,fer frontera amb
+debate - debat,debatre
+efficient - eficient
+commitment - compromís,dedicació
+constant - constant,continu
+pure - pur,net
+hell - infern
+assume - assumir,suposar
+confidence - confiança,seguretat
+consistent - consistent,coherent
+objective - objectiu,imparcial
+crew - tripulació,equip
+genre - gènere
+slide - lliscar, lliscament
+enhance - millorar, potenciar
+contribute - contribuir, aportar
+tank - dipòsit, tanc
+estimate - estimar, estimació
+cancel - cancel·lar, anul·lar
+delay - retardar, retard, demora
+initiative - iniciativa
+examination - examen, exploració
+modify - modificar, canviar
+truly - veritablement, realment
+universe - univers
+perspective - perspectiva, punt de vista
+consideration - consideració, reflexió
+broad - ample, extens
+labour - mà d'obra, treball
+saving - estalvi
+vary - variar, diferir
+contest - concurs, competició, competir
+sum - suma, total
+significantly - significativament, considerablement
+temporary - temporal, provisional
+contribution - contribució, aportació
+measurement - mesura, mesurament
+solar - solar
+catch - atrapada, captura
+transition - transició, pas
+split - dividir, divisió, bifurcació
+heaven - cel, paradís
+pregnant - embarassada, encinta
+spiritual - espiritual, religiós, interior
+hunting - caça, cacera
+shift - desplaçar, canviar, traslladar
+flexible - flexible, adaptable, elàstic
+numerous - nombreós, molt, innombrable
+relatively - relativament, força
+crisis - crisi
+massive - massiu, enorme, gran
+revolution - revolució
+landscape - paisatge, panorama
+rapid - ràpid, accelerat, veloç
+sensitive - sensible, delicat
+calculate - calcular, comptar, fer càlculs
+broadcast - transmetre, difondre, emetre, emissió
+anniversary - aniversari
+resident - resident,habitant
+plot - tramar,planificar
+regard - considerar,respecte,atenció
+strike - colpejar,fer vaga
+narrow - redueix,estretnir
+threat - amença
+willing - disposat
+operate - operar,funcionar
+stable - estable
+severe - greu,sever
+generate - generar,produir
+capture - capturar,agafar
+desire - desig,desitjar
+rubber - goma,de goma
+inner - interior, intern
+tone - to
+alarm - alarmar, preocupar
+angle - angle
+worst - pitjor, el pitjor
+convert - convertir, transformar
+principle - principi, norma
+gang - banda, grup
+fellow - company, col·lega
+blind - cec
+capable - capaç, apte
+victory - victòria
+joy - alegria, goig
+parliament - parlament
+citizen - ciutadà
+absolute - absolut, absoluta
+concentration - concentració
+evaluate - avaluar, valorar
+tropical - tropical
+bet - apostar, aposta
+existence - existència
+apparently - aparentment
+surrounding - envoltant, al voltant
+popularity - popularitat
+desert - abandonar, desertar
+worse - pitjor
+fundamental - fonamental, bàsic
+somewhat - una mica
+emphasis - èmfasi
+aspect - aspecte
+crash - xoc, accident, xocar
+shadow - ombra
+infection - infecció
+expense - despesa, cost
+extend - estendre, allargar, prolongar
+entirely - completament, totalment
+rescue - rescatar, salvar, rescat
+closely - atentament, de prop
+shooting - dispar, tiroteig, rodatge
+elsewhere - en un altre lloc, enlloc més
+conservative - conservador, tradicional
+shock - xoc, commoció, sorprendre
+demonstrate - demostrar, mostrar
+rush - afanyar-se, pressa, correria, emoció
+whereas - mentre que, en canvi
+acceptable - acceptable, admissible
+satisfied - satisfet, content
+sentence - condenar
+wealth - riquesa, fortuna
+venue - lloc, recinte, sala
+vital - vital, essencial, crucial
+obligation - obligació, deure
+insight - entesa, perspicàcia, visió
+outcome - resultat, conseqüència
+armed - armat, amb armes
+partly - parcialment, en part
+hunt - cacera, caça
+moral - moral, ètic, moraleja
+burn - cremada
+tough - dur, resistent, difícil
+incident - incident, succés
+decrease - disminuir, reduir
+minority - minoria
+defence - defensa, protecció
+wise - assenyat, savi, prudent
+vitamin - vitamina
+widely - ampliament
+emotional - emocional
+fault - culpa, fallada, defecte
+silk - seta
+hurt - dolor, ferida, mal
+slip - relliscar, colar
+witness - testimoni, presenciar
+assess - avaluar, valorar
+loose - fluix, sol, ample
+increasingly - cada cop més, progressivament
+routine - rutinari, habitual
+basically - bàsicament, essencialment
+pace - ritme, pas
+wage - sou, salari
+observation - observació, comentari
+opposition - oposició, resistència
+recall - recordar, rememorar
+rapidly - ràpidament, amb rapidesa
+vast - immens, vast
+outline - esbós, esquema, resum
+wrap - embolicar, enrotllar, envoltar
+licence - llicència, permís
+discipline - disciplina, autocontrol
+commonly - habitualment, comunament
+inform - informar, comunicar, notificar
+cry - plor, crit, plorar
+largely - principalment, en gran part, majoritàriament
+stretch - estirar, estendre, tram, període
+furthermore - a més, a més a més
+decline - rebutjar, declinar, disminuir, disminució
+adopt - adoptar, acollir
+outer - exterior, extern
+crop - collita, cultiu, conreu
+reputation - reputació, fama
+curve - corba, corbar, girar
+passage - passatge, pas, fragment
+logical - lògic, raonable
+criticism - crítica, censura
+initially - inicialment, al principi, primerament
+pointed - puntiagut,punxegut
+mistake - confondre,equivocar-se
+mineral - mineral
+fortune - sort,fortuna,riqueza
+exploration - exploració,investigació
+tune - melodia,cançó
+slave - esclau
+ethical - ètic,moral
+struggle - lluitar,esforçar-se
+ultimately - finalment,al cap i a la fi
+artificial - artificial,sintètic
+constantly - constantment,continüament
+resolve - solucionar,resoldre,decidir
+bunch - grup,manoll,ramell
+lung - pulmó,pulmons
+tale - conte,relat,faula
+opposed - en contra,oposat
+cure - curar,tractament,remedi
+harm - danyar,perjudici,mal
+engage - participar,involucrar-se,comprometre's
+suspect - sospitar,sospitós
+crucial - crucial,fundamental,essencial
+pitch - to,llançament,altura
+offensive - ofensiu,insultant,injuriòs
+dozen - dotzena
+occasionally - ocasionalment,de tant en tant,de vegades
+apparent - evident,clar,apparent
+recover - recuperar-se,recuperar,restablir-se
+fold - plec,plegar
+approve - aprovar,acceptar
+desperate - desesperat, desesperada
+participant - participant
+drag - arrossegar
+rely - dependre, confiar (en)
+silence - silenci
+organ - òrgan
+satisfy - satisfer, complaure
+shelter - refugi, protegir, aixopluc
+preserve - preservar, conservar
+praise - elogi, elogiar, lloar
+realistic - realista
+float - surar, flotar
+acquire - adquirir, obtenir
+retain - mantenir, conservar, retenir
+tunnel - túnel
+distribute - distribuir, repartir
+dramatic - dramàtic, intens
+nevertheless - tanmateix, no obstant això, malgrat això
+flame - flama, llengua de foc
+elderly - gent gran, gran, de la tercera edat
+extraordinary - extraordinari, excepcional, sorprenent
+illustration - il·lustració, dibuix, exemple gràfic
+construct - construir, edificar, muntar
+detect - detectar, notar, descobrir
+complicated - complicat, complex, enrevessat
+collapse - col·lapsar, enfonsar-se, col·lapse
+barrier - barrera, obstacle, impediment
+arise - sorgir, aparèixer
+reveal - revelar, mostrar, donar a conèixer
+strict - estricte, sever, rigorós
+enquiry - consulta, pregunta
+intense - intens, fort
+steady - estable, constant
+blame - culpar, culpa
+decent - decent, acceptable
+anger - ira, enuig
+rid - alliberar, desfer-se de
+alter - canviar, modificar
+reward - recompensa, premi, recompensar
+artistic - artístic, creatiu
+slight - lleu, lleuger
+deeply - profundament, intensament
+pursue - perseguir, seguir, buscar
+grab - agafar, atrapar
+observe - observar, notar
+bacteria - bacteris
+transform - transformar
+bullet - bala
+encounter - trobar-se amb, encontre
+notion - noció, idea
+defend - protegir
+aggressive - agressiu
+dig - cavar
+deny - negar
+folding - plegable
+prospect - perspectiva, possibilitat
+cite - citar
+imagination - imaginació
+shade - ombra
+rhythm - ritme
+unexpected - inesperat, inesperada
+characteristic - característica, tret
+defeat - derrotar, derrota
+shame - vergonya
+wherever - on, on vulguis, allà on
+surround - envoltar, rodejar
+divide - divisió, bretxa
+deserve - mereixer
+nerve - nervi, coratge
+acknowledge - reconèixer, admetre
+impressed - impressionat, impressionada
+slope - pendent, inclinació
+lean - inclinar-se, recolzar-se
+excuse - excusa, disculpa, disculpar
+courage - coratge, valentia
+settle - assentar-se,solucionar,decidir,calmar-se
+propose - proposar,suggerir
+criterion - criteri
+phenomenon - fenomen
+conscious - conscient,despert
+remark - comentari,observació,fer notar
+convinced - convençut,segur
+gradually - gradualment,a poc a poc,progressivament
+afterwards - després,posteriorment
+opponent - oponent,adversari
+wound - ferida,lesionar
+elect - elegir,escollir
+sticky - enganxós,pegajós
+delight - delícia,encantar,alegrar
+declare - declarar,anunciar
+affair - assumpte, afer, aventura amorosa
+heel - taló
+justify - justificar
+possess - posseir, tenir
+hollow - buit, buida per dins
+harmful - nociu, perjudicial
+mysterious - misteriós, enigmàtic
+pose - posar, plantejar
+nightmare - malson
+impose - imposar, establir
+favour - afavorir, preferir
+urge - instar, encoratjar
+creature - criatura, ésser
+sympathy - compassió, simpatia
+resist - resistir, oposar-se
+bent - doblat, corbat, tort
+interpret - interpretar, traduir, explicar
+bitter - amarg, amargat
+honour - honor, respecte, honorar
+illustrate - il·lustrar, mostrar, exemplificar
+shallow - poc profund, superficial
+pile - pila, munt, apilar, amuntegar
+humour - humor, sentit de l'humor, gràcia
+offence - ofensa, delicte, falta
+decoration - decoració, ornament, adorn
+adapt - adaptar, ajustar, adaptar-se
+neat - ordenat, net, acurat
+imply - imlicar, suggerir, donar a entendre
+critic - crític, crític/a
+enthusiasm - entusiasme, il·lusió
+confusing - confús, desconcertant
+weakness - debilitat, punt feble
+scream - cridar, crit
+emerge - sorgir, aparèixer
+pupil - alumne, pupil·la
+expectation - expectativa
+interrupt - interrompre
+shocked - sorprès, xocat
+delighted - encantat, molt content
+judgement - judici, criteri
+regret - penediment, lamentar
+oppose - oposar-se, estar en contra
+lively - animat, viu
+sweep - escombrar, barrer
+expose - exposar, revelar, posar al descobert
+inspire - inspirar, estimular
+stiff - tens, dur, rígid, tiesa
+accompany - acompanyar, anar amb
+hesitate - vacil·lar, dubtar
+rub - fregar, fregar amb la mà
+emphasize - emfatitzar, subratllar, destacar
+steep - empinat, abrupte, pronunciat
+forgive - perdonar, disculpar
+depressed - deprimit, molt trist
+wealthy - ric, adinerat, afluent
+govern - governar, dirigir, administrar
+feather - ploma
+owe - deure, estar en deute
+melt - fondre, fondre's
+curved - corbat, corb, arrodonit
+swear - jurar, maleir, renegar
+threaten - amenaçar
+enthusiastic - entusiasta, apassionat
+anxious - ansiós, preocupat, inquiet
+insist - insistir
+deliberately - deliberadament, a propòsit
+obey - obeir, acatar
+multiply - multiplicar, augmentar
+humorous - humorístic, divertit, graciós
+dominate - dominar, controlar, predominar
+abandon - abandonar, deixar, deixar enrere
+psychologist - psicòleg, psicòloga
+beg - suplicar, demanar
+sincere - sincer, franc
+dismiss - acabar, rebutjar, fer fora
+deliberate - deliberat, intencionat
+impress - impressionar, causar impressió
+circumstance - circumstància, situació
+whisper - xiuxiuejar, xiuxiueig
+unconscious - inconscient, desmaiat
+ashamed - avergonyit, penedit
+stare - mirar fixament, escrutar
+upwards - cap amunt, cap a dalt
+depressing - depriment, trist
+offend - ofendre, ferir
+criticize - criticar, censurar
+accuse - acusar, imputar
+dishonest - deshonest, poc honrat
+impatient - impacient, que no sap esperar
+downwards - cap avall, cap a baix
+bear - aguantar, suportar
+close - final, tancament, cloenda
+long-term - a llarg termini, de llarg termini
+pension - pensió
+plus - més, a més, addicional, acompanyant
+tear - esquinçar, arrencar, estrip
+tear - llàgrima
+wind - serpentejar, enrotllar-se
+can - llauna, poder, pot
+one - un, una
+do - fer
+like - agradar, com, gust
+last - últim, al final, durar
+long - llarg
+live - viure, habitar, viu, en directe
+second - segon, segona
+light - lleuger, lleugera, llum, encendre
+close - prop, pròxim, tancar, final
+bank - banc, entitat bancària
+kind - amable, gentil, tipus
+match - partit, combinar, correspondre
+minute - minut, minúscul
+lie - mentir, mentida
+o'clock - en punt
+info - info, informació
+terms - termes, condicions
+forum - fòrum
+index - índex
+rating - valoració, classificació
+password - contrasenya, paraula de pas, clau d'accés
+audio - àudio, sonor
+making - creació, elaboració
+id - id, instint
+format - format, disposició
+electronics - electrònica, aparells electrònics
+database - base de dades
+federal - federal
+mortgage - hipoteca
+corporation - corporació, empresa
+teens - adolescència, adolescents
+bid - oferta, licitar
+logo - logotip, logo
+registration - inscripció, registre
+mode - mode, manera
+super - super, excel·lent
+foundation - fonament, cimentació, base, fundació
+prior - prèvi, anterior
+navigation - navegació, orientació
+kit - kit, conjunt, equip
+retail - venda al detall, comerç minorista
+input - entrada, aportació, contribució
+valid - vàlid, acceptable, legítim
+testing - proves, testatge, assaig
+abstract - abstracte, abstracció
+output - producció, sortida, resultat
+resolution - resolució, decisió, solució
+assistance - assistència, ajuda, suport
+graphics - gràfics, imatges, visuals
+protein - proteïna, proteïnes
+transportation - transport, transport públic
+membership - membresia, afiliació
+moving - emocionant, commovedor, emotiu
+programming - programació, codificació
+evaluation - avaluació, valoració
+monthly - mensual, cada mes
+basket - cistella, cistell
+weekly - setmanal, cada setmana
+installation - instal·lació, muntatge
+auction - subhasta, venda a l'asta
+random - aleatori, a l'atzar
+certificate - certificat, diploma
+motion - moviment, moció
+trading - comerç, negociació
+coverage - cobertura, abast
+naked - despullat, nu
+publishing - publicació,editorial
+palm - palma,palmell
+manufacturing - fabricació,manufactura
+fantasy - fantasia
+bug - insecte,error,fallada
+rose - rosa
+joint - conjunt,comú,articulació,unió
+reporting - reportatge,informació,periodisme
+nursing - infermeria,cures
+recovery - recuperació
+comprehensive - complet,ampli,exhaustiu
+universal - universal,general
+counter - taulell,comptador,rebatre,contrarestar
+automatically - automàticament
+workshop - taller,seminari
+extension - extensió, pròrroga
+golden - daurat, d'or, valuós
+lighting - il·luminació, llum
+gene - gen
+icon - icona, símbol
+delete - esborrar, eliminar, suprimir
+aids - ajuts, ajuda, eines d'ajuda
+graphic - gràfic, explícit
+tag - etiqueta, etiquetar, marcar
+framework - marc, estructura
+disk - disc, disc dur
+revenue - ingressos
+gaming - videojocs, jocs
+clip - clip, pinça
+partnership - col·laboració, associació, partenariat
+editorial - editorial, d'opinió
+economics - economia, ciències econòmiques
+acid - àcid, àcids
+failed - fallit, fracassat
+ultimate - últim, definitiu, final, suprem
+forecast - previsió, pronòstic, preveure
+accuracy - precisió, exactitud
+dynamic - dinàmic, enèrgic, canviant
+gender - gènere, sexe
+agriculture - agricultura, ramaderia, explotació agrícola
+infrastructure - infraestructura, serveis bàsics, xarxa
+nutrition - nutrició, alimentació
+instant - instantani, immediat, instant
+automatic - automàtic, automàtica
+healthcare - assistència sanitària, atenció mèdica, sistema de salut
+participation - participació
+convention - convenció, congrés
+principal - principal, director, cap
+cruise - creuer, navegar
+dealer - venedor, traficant
+nearby - proper, a prop
+exposure - exposició
+signature - firma, signatura
+circuit - circuit, recorregut
+hip - maluc
+promotion - promoció, ascens
+dot - punt, puntet
+hidden - amagat, ocult
+revision - revisió
+conservation - conservació
+evolution - evolució, desenvolupament
+operator - operador, empresa operadora
+usage - ús, utilització, consum
+ink - tinta
+lane - carril, via estreta
+sporting - esportiu, just, lleial
+organic - orgànic, ecològic, natural
+equivalent - equivalent, igual, comparable
+curriculum - currículum, pla d'estudis, programa
+investor - inversor, inversora
+elementary - elemental, bàsic, inicial
+exit - sortida, sortir
+highway - autopista, carretera
+booking - reserva, reserva prèvia
+portion - porció, part, ració
+notebook - quadern, bloc de notes
+disabled - desactivat, amb discapacitat, inhabilitat
+retirement - jubilació
+visa - visat
+lens - lent, objectiu
+democratic - democràtic
+bound - lligat, obligat, limitat
+recognition - reconeixement
+territory - territori
+disability - discapacitat
+extensive - extens, ampli
+affordable - assequible, a bon preu
+outstanding - excel·lent, excepcional
+tournament - torneig
+terminal - terminal, final, estació
+empire - imperi
+newly - recentment
+expansion - expansió
+downtown - centre (de la ciutat), al centre
+implement - implementar, aplicar, dur a terme
+sufficient - suficient
+awareness - consciència, conscienciació
+governor - governador
+democracy - democràcia
+insert - inserir, introduir, posar
+biological - biològic
+romance - història d'amor, romanç, relació amorosa
+bargain - ganga, oferta, negoci
+satisfaction - satisfacció
+intellectual - intel·lectual
+carbon - carboni, carbó
+interaction - interacció
+dependent - dependent, depenent
+mechanical - mecànic, mecànica
+applicant - sol·licitant, candidat
+diversity - diversitat
+deposit - dipòsit, fiança, ingrés
+seminar - seminari
+specify - especificar, indicar
+concrete - concret, formigó
+completion - finalització, acabament
+voting - votació
+consumption - consum
+consultant - consultor, assessor
+ownership - propietat, titularitat
+sustainable - sostenible
+innovation - innovació, novetat
+parallel - paral·lel, similar
+bold - atrevit, valent
+opera - òpera
+asset - actiu, recurs, avantatge
+exception - excepció
+duration - durada, duració
+fabric - teixit, tela, estructura
+primarily - principalment, sobretot
+recruitment - reclutament, contractació
+cute - adorable, bonic, encantador
+expertise - expertesa, perícia, coneixement especialitzat
+mechanism - mecanisme, sistema, procediment
+welfare - benestar, assistència, protecció
+peer - coetani, igual
+innovative - innovador, original
+legend - llegenda, mite
+monster - monstre, bèstia
+formation - formació, configuració, estructura
+rail - via fèrria, barana
+determination - determinació, perseverança
+animation - animació, dibuixos animats
+rob - robar, assaltar
+ongoing - en curs, continu
+era - era, època, període
+analyst - analista
+attachment - adjunt, vincle, arxiu adjunt
+comic - còmic, historieta, divertit
+jet - avió a reacció, jet
+crack - esquerda,fissura,trencar,esquerdar
+craft - artesania,ofici,elaborar,crear
+terrorism - terrorisme
+ethnic - ètnic
+vertical - vertical
+interpretation - interpretació
+deck - coberta,terrassa
+temple - temple
+genetic - genètic
+immigration - immigració
+inquiry - consulta,pregunta
+exhibit - exposició,objecte exposat,exposar,mostrar
+visible - visible
+receiver - receptor,destinatari
+progressive - progressista,progressiu
+championship - campionat
+depression - depressió
+tissue - mocador de paper, tovalloleta
+fraud - frau, estafa
+workplace - lloc de treball
+clinic - clínica
+packet - paquet, sobre
+placement - col·locació, posicionament
+subsequent - posterior, subseqüent
+mayor - alcalde, alcaldessa
+adequate - adequat, suficient
+hence - per això, per tant
+occupation - ocupació, professió
+radiation - radiació
+overseas - a l'estranger, a l'ultramar, estranger/a
+globe - globus, globus terraqüi, la Terra
+medication - medicació, medicament, tractament
+pride - orgull
+independence - independència
+survival - supervivència
+screening - cribratge, control, detecció
+lifetime - vida, durada de vida, vida útil
+puzzle - trencaclosques, enigma, puzle
+penalty - penalització, multa, sanció
+casual - informal, relaxat, casual
+divorce - divorci, divorciar-se
+boost - impuls, augment, potenciar
+scholarship - beca
+pension - pensió
+diverse - divers, variat, heterogeni
+genuine - autèntic, genuí, veritable
+overnight - durant la nit, d'un dia per l'altre
+exceed - superar, excedir
+probability - probabilitat, possibilitat
+literary - literari, de literatura
+pill - comprimit, pastilla
+theft - robatori, furt
+seeker - buscador, aspirant, buscador
+wisdom - saviesa, prudència
+deadline - data límit, termini
+shore - riba, costa
+destruction - destrucció, devastació
+disorder - trastorn, desordre
+conventional - convencional, tradicional
+habitat - hàbitat, hàbitat natural
+punk - punk
+besides - a més, a més a més, a part de
+collector - col·leccionista, col·lector
+convenience - comoditat, conveniència
+terror - terror, espant
+clerk - empleat, dependent
+orchestra - orquestra
+moreover - a més, a més a més
+lottery - loteria
+aside - a banda, a part, al costat
+trace - rastre, rastre, traçar, rastrejar
+voluntary - voluntari, voluntària
+consult - consultar
+greatly - molt, enormement, en gran mesura
+arrow - fletxa, sageta
+weird - estrany, rar
+oxygen - oxigen
+stroke - cop, toc, ictus
+headquarters - seu, seu central
+hook - ganxo, enganxar
+proceed - continuar, procedir
+timing - moment, sincronització
+donation - donació, contribució
+workforce - força de treball, plantilla
+founder - fundador, fundadora
+steam - vapor
+restore - restaurar, recuperar
+variation - variació, canvi
+chase - persecució, perseguir
+fame - fama, renom
+extract - extreure, extracte, treure
+eliminate - eliminar, eradicar, suprimir
+preference - preferència, gust
+shaped - en forma de, amb forma de, modelat
+instantly - immediatament, instàntament, de seguida
+artwork - obra d'art, obra, il·lustració
+terrorist - terrorista
+suffering - sof riment, patiment, sofriment
+neutral - neutre, imparcial
+rat - rata, rosegador
+spectacular - espectacular, impressionant
+jury - jurat
+potentially - potencialment, possiblement
+considerable - considerable, important, significatiu
+alien - alienígena, estranger, foraster
+thesis - tesi
+frequent - freqüent
+distinct - diferent
+hopefully - esperem, amb sort, amb esperança
+differ - diferir, ser diferent
+candle - espelma, vela
+formerly - anteriorment, abans
+comparative - comparatiu
+strictly - estrictament
+psychological - psicològic
+elegant - elegant
+margin - marge
+fake - fals
+commander - comandant
+interval - interval
+spare - de recanvi, sobrant, extra, lliure
+proportion - proporció, percentatge, part
+significance - importància, rellevància, significat
+scenario - escenari, situació, supòsit
+exotic - exòtic, estranger, inusual
+mate - amic, company, parella
+grocery - botiga d'alimentació, supermercat, botiga
+emission - emissió, expulsió, alliberament
+balanced - equilibrat, equilibrada, mesurat, en equilibri
+exclude - excloure, deixar fora, no incloure
+anxiety - ansietat, angoixa, inquietud
+prompt - provocar, incitar, estimular, suggerir
+precious - preciós, valuós, estimat
+annually - anualment, cada any
+essentially - essencialment, bàsicament, fonamentalment
+isolated - aïllat, separat, solitari
+compound - composat, barreja
+technological - tecnològic, tècnic
+demonstration - manifestació, protesta
+addiction - addicció, dependència, vici
+identical - idèntic, igual, exacte
+observer - observador, espectador, testimoni
+somehow - d'alguna manera, d'alguna forma, en algun sentit
+adjust - ajustar, adaptar, regular
+sophisticated - sofisticat, avançat, refinat
+darkness - foscor, obscuritat
+manufacture - fabricar, produir, manufacturar
+challenging - desafiant, exigent, difícil
+landing - aterratge, replà, arribada
+composer - compositor, autor musical
+bias - biaix
+dairy - làctic, producte làctic
+tap - aixeta, tocar
+additionally - a més,addicionalment
+martial - marcial,militar
+wheat - blat
+unity - unitat
+parade - desfilada,cercavila
+trigger - desencadenant,disparador
+fever - febre
+inflation - inflació
+reasonably - raonablement
+treasure - tresor
+limitation - limitació,límit,restricció
+curious - curiós,intrigat
+stunning - espectacular, impressionant, preciós
+ton - tona, tonelada
+immune - immune, immunitzat
+incorrect - incorrecte, equivocat
+perception - percepció, visió
+canal - canal
+dive - capbussada, submergir-se, salt
+assumption - assumpció, supòsit, pressuposició
+incentive - incentiu, motivació, estímul
+assure - assegurar, garantir
+brick - maó, totxana
+shortly - aviat, en breu
+cabin - cabana, cabina, refugi
+journalism - periodisme
+interact - interactuar, relacionar-se
+gorgeous - preciós, magnífic, esplèndid, meravellós
+tribe - tribu, clan, poble
+skilled - hàbil, qualificat, expert
+confusion - confusió, desconcert
+medal - medalla, insígnia
+harbour - port, refugi, badia
+bat - ratpenat, bat, pal
+precise - precís, exacte, concret
+cave - cova, cavitat, caverna
+creativity - creativitat, imaginació, inventiva
+overcome - superar, vèncer, superar-se
+inspector - inspector, examinador, revisor
+trap - trampa, parany, emboscada
+fool - ximple, ruc, imbècil
+racial - racial, ètnic, per raça
+integrate - integrar, incorporar
+jail - presó, calabós, presó preventiva
+scratch - esgarrapada, rascada, ratlla
+rocket - coet, coet espacial
+nasty - desagradable, nociu, dolent
+invasion - invasió, incursió
+strengthen - enfortir, reforçar, fer més fort
+motivation - motivació, impuls, incentiu
+consistently - constantment, de manera constant, regularment
+subsequently - subsequentment, posteriorment, després
+thumb - polze
+restriction - restricció, limitació, prohibició
+incorporate - incorporar, integrar, incloure
+dominant - dominant, predominant
+sponsorship - patrocini, mecenatge, patrocinador
+fraction - fracció, part
+uncertainty - incertesa, dubte
+marker - retolador, marcador, rotulador
+beneficial - beneficiós, útil
+fabulous - fabulós, fantàstic, meravellós
+literally - literalment
+spice - espècia, condiment
+tension - tensió, estrès
+envelope - sobre
+remarkable - remarcable, notable, extraordinari
+assign - assignar, encarregar, atorgar
+accommodate - allotjar, acollir, adaptar
+lyric - lletra, lletres
+dump - abocar, llençar, tirar
+warming - escalfament
+entrepreneur - emprenedor, empresari
+excessive - excessiu, desmesurat
+consequently - conseqüentment, per tant
+freely - lliurement, amb llibertat
+briefly - breument, en poques paraules
+genius - geni, prodigi
+barely - amb prou feines, gairebé no
+balloon - globus
+urgent - urgent, pressant
+indication - indicació, senyal
+roughly - aproximadament, més o menys
+accurately - amb precisió, exactament
+thoroughly - a fons, completament
+questionnaire - questionari, formulari
+dare - atrevir-se, desafiar
+conspiracy - conspiració, complot
+evident - evident, clar
+tackle - afrontar, abordar, placatge, entrada
+panic - pànic
+basement - soterrani, semisoterrani
+efficiently - eficientment, eficaçment
+textbook - llibre de text, manual
+entertaining - entretingut, divertit, amè
+hypothesis - hipòtesi
+precisely - precisament, exactament
+widespread - estès, generalitzat
+homeless - sense llar, sense sostre
+publicity - publicitat, difusió
+marathon - marató
+badge - insígnia, distintiu, xapa
+wrist - canell
+civilization - civilització
+helmet - casc
+tsunami - tsunami, maremot
+scholar - erudit, erudita
+accomplish - aconseguir, dur a terme
+myth - mítol, llegenda
+gig - actuació, concert
+accent - accent
+fare - tarifa, preu
+herb - herba, planta aromàtica
+cliff - penya-segat, cingle
+ballet - ballet, dansa clàssica
+distant - llunyà, allunyat
+worm - cuc, lombriga
+deadly - mortal, letal
+necessity - necessitat, necessitat bàsica
+obesity - obesitat
+survivor - supervivent
+undertake - assumir, emprendre
+tear - llàgrima, esquinçar, rasgar
+tragedy - tragèdia
+lately - recentment, darrerament
+likewise - igualment, de la mateixa manera
+charming - encantador, atractiu
+restrict - restringir, limitar
+beside - al costat de, a prop de
+ladder - escala
+dramatically - dràsticament, notablement
+negotiation - negociació
+controversial - polèmic, controvertit
+blanket - manta, coberta
+pursuit - persecució, recerca, afany
+greenhouse - hivernacle
+colony - colònia
+temporarily - temporalment, provisionalment
+transmit - transmetre, enviar
+hunger - fam
+surgeon - cirurgià, cirurgiana
+magnificent - magnífic, esplèndid
+norm - norma, estàndard, costum
+fossil - fòssil
+therapist - terapeuta, psicoterapeuta
+promising - prometedor, esperançador
+thorough - complet, exhaustiu, minuciós
+cope - fer front, afrontar
+controversy - controvèrsia, polèmica
+choir - cor, coral
+spokesman - portaveu
+sufficiently - suficientment
+racism - racisme
+modest - modest, humil
+clarify - esclarir, aclarir
+activate - activar, engegar
+depart - partir, marxar
+considerably - considerablement
+useless - inútil
+enjoyable - agradable, plaent
+negotiate - negociar, pactar
+exploit - explotar, aprofitar-se (de)
+permanently - permanentment, per sempre
+distinguish - distingir, diferenciar
+patience - paciència
+sometime - en algun moment, algun dia
+alongside - al costat de, junt a
+probable - probable, factible
+appropriately - adequadament, apropiadament
+withdraw - retirar, treure, retirar-se
+pause - pausa, aturar-se
+globalization - globalització
+corridor - passadís, corredor
+rebuild - reconstruir, tornar a construir
+memorable - memorable, inoblidable
+monument - monument, estàtua
+loyal - lleial, fidel
+spite - rencor, malícia
+guideline - directriu, pauta, recomanació
+tendency - tendència, inclinació, costum
+embrace - acceptar, abraçar, acollir
+purely - només, purament, únicament
+skull - crani, calavera
+adequately - adequadament, prou bé
+fragment - fragment, tros, peça
+recruit - reclutar, recluta, nou membre
+ambulance - ambulància
+scandal - escàndol
+rival - rival, competidor
+accountant - comptable, assessor comptable
+offender - infractor, delinqüent, culpable
+refugee - refugiat, persona refugiada
+mechanic - mecànic, mecànica
+firmly - fermament
+outfit - conjunt, vestuari
+altogether - completament, en total
+equip - equipar, dotar
+compulsory - obligatori, obligatòria
+severely - greument, severament
+whoever - qui sigui, qualsevol que
+regulate - regular, controlar
+shortage - escassetat, manca
+spill - vessar, derramar
+goodness - bondat
+bombing - bombardeig, atac amb bombes
+inevitable - inevitable
+swallow - empassar, engolir
+cue - senyal,pista,indici
+drought - sequera,període de sequera
+heal - curar,guarir
+passionate - apassionat,entusiasta
+economist - economista
+litter - brossa,escombraries
+viewpoint - punt de vista,opinió,parer
+cheer - alegria,ovació,animar,aclamar
+extensively - ampliament,detalladament
+ridiculous - ridícul,absurd
+elbow - colze
+specialize - especialitzar-se,especialitzar
+stimulate - estimular,animar
+hilarious - hilarant,molt divertit
+unfortunate - desafortunat,lamentable
+defender - defensor, defensora, protector
+racist - racista
+convey - transmetre, comunicar, expressar
+fond - tenir afecte, apassionat, aficionat
+prohibit - prohibir, vetar, impedir
+suspend - suspendre, penjar, aturar temporalment
+illusion - il·lusió, engany, aparentació
+tragic - tràgic
+stance - postura, posició, actitud
+derive - derivar, provenir, obtenir
+dull - avorrit, apagat, sense fil
+critically - críticament
+fortunate - afortunat, amb sort
+unacceptable - inacceptable, intolerable, inadmissible
+honesty - honradesa, sinceritat
+suburb - suburbi, perifèria
+relieve - alleujar, calmar, alleugerir
+evolve - evolucionar, desenvolupar-se, canviar gradualment
+scare - espant, por, espantar
+historian - historiador, historiadora
+comprise - comprèn, consistir en, incloure
+referee - àrbitre
+broadly - amplament, en general, de manera general
+speculation - especulació, conjectura, supòsit
+shocking - xocant, esfereïdor, esgarrifós
+anticipate - preveure, anticipar, esperar
+unite - unir, unir-se, aglutinar
+ruin - ruïna, destrossa, arruïnar
+openly - obertament, públicament, francament
+convincing - convinçent, persuasor
+optimistic - optimista, esperançat
+certainty - certesa, seguretat
+cheek - galta, natja
+predictable - previsible, fàcil de preveure
+pity - pena, compassió
+accidentally - accidentalment, per error
+steadily - constantment, de manera regular
+undergo - sotmetre's a, patir, passar per
+troop - tropa, grup
+inevitably - inevitablement, irremeiablement
+nowadays - actualment, avui dia
+perceive - percebre, notar, entendre
+disappointment - decepció, desencís
+robbery - robatori, assalt
+amusing - divertit, entretingut
+risky - arriscat, perillós
+desperately - desesperadament, amb urgència
+reinforce - reforçar, enfortir
+emotionally - emocionalment
+absorb - absorbir, captar
+occupy - ocupar, ocupar-se
+chop - tallar, picar
+compose - compondre, redactar
+miner - miner
+spectator - espectador, espectadora
+obstacle - obstacle, impediment
+gesture - gest, gesticulació
+litre - litre
+fundamentally - fonamentalment, essencialment
+metaphor - metàfora
+furious - furiós, enfurismat, enfadat
+sympathetic - comprensiu, empàtic, compassiu
+isolate - aïllar, separar, apartar
+remarkably - notablement, extraordinàriament, sorprenentment
+stall - parada, estand, aturada
+miserable - miserable, molt infeliç, desgraciat
+trillion - bilió
+apology - disculpa, disculpes, disculpació
+awkward - incòmode, embarassós, estrany
+wander - vagar, deambular, passejar sense rumb
+relieved - alleujat, alleugerit
+ancestor - avantpassat, antecessor
+mosque - mesquita
+terribly - terriblement, molt, fatalment
+implication - implicació, conseqüència, suggeriment
+sibling - germà, germana
+genuinely - sincerament, de debò, realment, de veritat
+flavour - gust, sabor, aroma
+motivate - motivar, animar, incentivar
+coincidence - coincidència
+confess - confessar, admetre
+fulfil - complir, realitzar, satisfer
+disagreement - desacord, discrepància
+firefighter - bomber, bombers, bomber/a
+slogan - eslògan, lema
+classify - classificar, categoritzar, ordenar
+leaflet - fullet, fulletó
+trait - tret, característica
+spokesperson - portaveu
+resign - dimitir, presentar la dimissió, renunciar
+recession - recessió, crisi econòmica
+astonishing - sorprenent, impressionant
+devote - dedicar, consagrar
+discourage - desanimar, dissuadir
+colourful - colorit, de colors
+novelist - novel·lista, escriptor de novel·les
+inherit - heretar
+spoil - espatllar, mimar
+invade - envair, invadir, ocupar
+ethic - ètica, moral
+spokeswoman - portaveu (femenina), portaveu
+broadcaster - emissora, radiodifusor, difusor
+disturb - molestar, interrompre, inquietar
+forbid - prohibir, no permetre
+reckon - pensar, creure, calcular
+infer - inferir,deduir,concloure
+unfold - desplegar,obrir,desenvolupar
+speculate - especular,suposar
+tonne - tona,tonelada
+distract - distreure,distraure
+disappoint - decepcionar,decebre
+precede - precedir,anar abans
+settler - colono,pioner
+starve - morir de fam,passar gana
+firework - foc d'artifici,petard
+erupt - entrar en erupció,esclatar,erupcionar
+inhabitant - habitant,resident,veí
+protester - manifestant,protestant
+terrify - atemorir,espantar,terroritzar
+full-time - a temps complet, a jornada completa
+make-up - maquillatge,cosmètics
+part-time - a temps parcial,parcial
+short-term - a curt termini,de curta durada
+so-called - anomenat,dit
+rock - roca,pedra,bressar,balancejar
+lead - lideratge,guiar,dirigir,avantatge
+ring - anell,sonar
+rest - descans,repos
+race - cursa,competir,córrer
+wind - vent,enrotllar,embolicar
+bear - ós,aguantar,suportar
+mine - mina,meu,meva
+refuse - rebutjar,negar,denegar
+copyright - drets d'autor,copyright
+shipping - enviament,transport,despeses d'enviament
+directory - directori, llistat, índex
+listing - llistat, anunci
+thread - fil, fil de missatges
+archive - arxiu, arxiu històric
+log - registre, registrar
+auto - cotxe, automòbil, automàtic
+newsletter - butlletí, butlletí informatiu
+domain - domini, àmbit, territori
+license - autoritzar, llicenciar
+hardware - maquinari, equipament
+kingdom - regne, monarquia
+storage - emmagatzematge, espai d'emmagatzematge
+availability - disponibilitat
+bay - badia, golfet
+casino - casino, casa de jocs
+mature - madur,madurar
+rental - lloguer
+browser - navegador
+interface - interfície
+enterprise - empresa,projecte
+processing - processament
+republic - república
+filter - filtre,filtrar
+default - opció predeterminada,per defecte
+faculty - professorat,plantilla docent
+maintenance - manteniment
+desktop - escriptori
+implementation - implementació,aplicació
+respective - respectiu
+suite - suite,conjunt
+skip - saltar-se, ometre
+gear - engranatge, equip, marxa
+documentation - documentació, instruccions
+clinical - clínic, clínica
+commerce - comerç, negoci
+amateur - aficionat, aficionada, no professional, amateur
+oral - oral, de boca
+functional - funcional, útil
+patch - pegat, taca, peça
+saint - sant, santa
+premium - premium, suplement, prima
+attorney - advocat, advocada, lletrat
+upgrade - actualitzar, millorar, actualització
+administrative - administratiu, de gestió
+integrated - integrat, fusionat
+configuration - configuració, disposició
+merchant - comerciant, venedor, mercader
+compliance - compliment, conformitat, compliança
+marine - marí, marítim
+acceptance - acceptació, aprovació
+abuse - abús, maltractament, abusar, maltractar
+interactive - interactiu, interactiva
+offering - oferta, oferiment
+variable - variable, canviant
+applicable - aplicable, vàlid
+laser - làser
+dedicated - dedicat, entregat
+assembly - assemblea, muntatge, reunió
+personnel - personal, plantilla
+anonymous - anònim, sense nom
+alert - alerta, atent, alertar
+integration - integració
+vice - vici
+ray - raig
+eligible - elegible, apte
+handling - maneig, manipulació
+residential - residencial
+protocol - protocol
+query - consulta, pregunta
+replacement - substitut, recanvi
+strategic - estratègic
+spam - correu brossa, spam
+ministry - ministeri
+legislation - legislació
+administrator - administrador, administradora
+dual - dual,doble
+crystal - cristall
+academy - acadèmia
+portfolio - portafoli,cartera
+exclusive - exclusiu,privat
+toll - peatge
+prevention - prevenció
+utility - servei,utilitat
+amendment - esmena,modificació
+standing - dempeus,dret
+bonus - prima,bonificació,bonus
+subscription - subscripció,assinatura
+gambling - apostes,joc d'apostes
+provision - subministrament,provisions
+removal - retirada,eliminació
+trademark - marca registrada, marca comercial
+interior - interior, part interior
+optical - òptic
+conversion - conversió, transformació
+serial - serial, per entregues
+broadband - ample de banda
+ratio - proporció, ràtio
+bass - baix, llobarro
+prescription - recepta, prescripció
+marketplace - mercat, mercat en línia
+remains - restes, sobrants
+generic - genèric, sense marca
+peak - pic, cim
+transit - trànsit, transport públic
+angel - àngel
+accordance - conformitat, d'acord
+width - amplada
+array - matriu, llista, conjunt
+compensation - compensació, indemnització
+backup - còpia de seguretat, còpia de reserva
+heritage - patrimoni, herència
+agricultural - agrícola, agropecuari
+plug - endoll, tap, endollar, connectar
+transmission - transmissió, enviament
+logic - lògica, raonament
+identification - identificació, document d'identitat
+guidance - orientació, consell, guia
+trail - sender, rastre, seguir
+enforcement - aplicació, execució
+buddy - amic, company
+poll - enquesta, sondeig
+notify - notificar, avisar
+scope - abast, àmbit
+pregnancy - embaràs
+biography - biografia
+upcoming - proper, imminent
+efficiency - eficiència
+linear - lineal
+reform - reforma, reformar
+alliance - aliança
+suck - xupar, fer pena
+rear - posterior, darrere, part posterior
+parameter - paràmetre
+processor - processador
+supreme - suprem
+submission - presentació, entrega
+regulatory - regulador, normatiu, regulatori
+inspection - inspecció, revisió
+transaction - transacció, operació
+outlet - mitjà, punt de venda, sortida
+execution - execució, realització
+contractor - contractista, empresari
+patent - patent
+slot - ranura, franja horària, espai
+catalogue - catàleg, llista
+behalf - nom, representació
+loop - bucle, llaç, cercle
+resume - reprendre, continuar
+premier - principal, capdavanter, de primera
+consent - consentiment, permís, aprovació
+audit - auditoria, revisió
+chamber - cambra, sala
+province - província, regió
+formula - fórmula, mètode
+constitution - constitució, estatuts
+consultation - consulta, reunió
+resistance - resistència, oposició
+memorial - memorial, monument commemoratiu
+forth - endavant, en endavant
+spy - espia, espiar
+classification - classificació, agrupament
+physician - metge, mèdic
+cutting - tall, retall
+superior - superior, millor
+magnetic - magnètic, imantat
+outlook - perspectiva, actitud, expectatives
+echo - eco, ressò, ressonar
+grid - quadrícula, retícula, graella
+experimental - experimental
+earnings - ingressos, guanys
+banner - pancarta, bandera
+charter - estatuts, carta, conveni
+acquisition - adquisició, compra
+reverse - contrari, revers, marxa enrere, revertir
+pulse - pols, ritme
+strip - tira, treure, despullar
+specification - especificació, detall
+accessible - accessible, a l'abast
+representation - representació, imatge
+pump - bomba, bombar
+legislative - legislatiu
+trailer - remolc, tràiler
+residence - residència, domicili
+density - densitat
+statistical - estadístic
+bulk - major part, gran quantitat, granel
+sin - pecat
+adoption - adopció
+grace - gràcia
+collaboration - col·laboració
+detection - detecció
+entity - entitat
+settlement - acord, assentament
+operational - operatiu, en funcionament
+liberal - liberal, obert, progressista
+corresponding - corresponent, equivalent
+excess - excés, sobrant, excessiu
+mining - mineria
+liberty - llibertat
+commissioner - comissari, comissionat
+reliability - fiabilitat, confiabilitat
+respectively - respectivament
+productivity - productivitat
+crown - corona
+diagnosis - diagnòstic
+gross - fastigós, brut
+admission - entrada, accés, confessió
+seal - foca, segellar
+structural - estructural
+municipal - municipal
+simulation - simulació
+layout - disseny,disposició
+cabinet - armari,calaixera
+dose - dosi
+composition - composició
+nationwide - a nivell nacional,nacional
+buffer - amortidor,coixí
+commentary - comentari
+mutual - mutu,recíproc
+pipeline - procés,canonada
+attribute - atribut,atribuir
+coordinator - coordinador,coordinadora
+summit - cim,cimera
+substantial - substancial,considerable
+glance - ullada, mirada ràpida, cop d'ull
+foster - fomentar, acollir
+passing - pas, trànsit
+spectrum - espectre, gamma
+venture - empresa, aventura, arriscar-se, aventurar-se
+involvement - participació, implicació
+disclosure - divulgació, revelació
+establishment - estableixement, institució
+senator - senador, senadora
+yield - produir, rendiment, cedir
+radar - radar
+undergraduate - estudiant de grau, estudiant universitari
+combat - combat, lluita, combatre
+effectiveness - eficàcia, efectivitat
+ward - ala, districte
+beast - fera, bèstia
+absence - absència
+cluster - grup, conjunt, feix
+partial - parcial
+ranking - classificació, rànquing, posició
+verify - verificar, comprovar, confirmar
+copper - coure
+warehouse - magatzem, dipòsit
+violation - infracció, violació, incompliment
+stability - estabilitat
+institutional - institucional
+solo - sol, en solitari
+excellence - excel·lència
+vacuum - aspiradora
+quest - recerca, missió, cerca
+pioneer - pioner, pionera, obrir camí
+coastal - costaner, de la costa
+segment - segment, porció, tros
+regardless - malgrat, independentment
+latter - últim, segon (de dos)
+syndrome - síndrome, conjunt de símptomes
+attendance - assistència, presència
+ease - facilitat, comoditat, alleujar
+arena - recinte, estadi, pavelló
+deputy - substitut, adjunt
+governance - governança, gestió
+mill - molí, fàbrica
+chronic - crònic
+tobacco - tabac
+worship - adoració, veneració, adorar
+capability - capacitat, habilitat, aptitud
+precision - precisió, exactitud
+reproduction - reproducció, còpia
+sole - únic, exclusiu
+franchise - franquícia, concessió
+rehabilitation - rehabilitació, recuperació
+odds - probabilitats, possibilitats
+insider - membre intern, persona interna
+integrity - integritat, honestedat
+discrimination - discriminació, tracte discriminatori
+legacy - llegat, herència
+intermediate - intermedi, intermig
+pad - coixinet, coixí
+glory - glòria, fama
+versus - contra, enfront de
+rod - barreta, vareta, barra
+preliminary - preliminar
+suspension - suspensió
+correction - correcció
+supplement - suplement, complement
+infant - nadó, bebè
+fluid - fluïd, líquid
+machinery - maquinària
+equation - equació
+dimension - dimensió
+devil - diable
+comply - complir
+funeral - funeral
+orientation - orientació
+swing - gronxador, balancejar
+flexibility - flexibilitat
+boundary - límits, frontera, límit
+elite - elit, selecte
+spin - girar, rotació, volta
+jurisdiction - jurisdicció, competència
+declaration - declaració, anunci
+noble - noble, honorable, aristocràtic
+recipient - destinatari, receptor, beneficiari
+migration - migració, desplaçament
+judicial - judicial, jurisdiccional
+adjustment - ajust, ajustament, modificació
+collective - col·lectiu, conjunt, comú
+coalition - coalició, aliança, pacte
+dawn - albada, aurora, matinada
+torture - tortura, torturar, suplici
+restoration - restauració, recuperació, restitució
+confirmation - confirmació
+supervisor - supervisor, cap
+liver - fetge
+liable - responsable, probable
+petition - petició, sol·licitud
+literacy - alfabetització
+intervention - intervenció
+modification - modificació, canvi
+moderate - moderat, mitjà
+assurance - seguretat, garantia
+beam - biga, raig
+minimal - mínim
+allocation - assignació, distribució
+disposal - eliminació
+mask - màscara
+intent - intenció, propòsit, finalitat
+engagement - compromís, cita, implicació
+blade - fulla, ganivet
+merely - només, simplement
+cooperative - cooperatiu, col·laborador, cooperador
+transformation - transformació, canvi radical
+facilitate - facilitar, afavorir
+subscriber - subscriptor, subscriptora, abonat, abonada
+organizational - organitzatiu, d'organització, organitzacional
+dispute - disputa, desacord, conflicte
+adverse - advers, perjudicial, desfavorable
+discharge - donar l'alta, abocar, alliberar
+acute - agut, intens
+methodology - metodologia, mètode
+sue - demandar, portar a judici, denunciar
+creator - creador, creadora, autor, autora
+underlying - subjacent, fonamental
+suicide - suïcidi
+gathering - reunió, trobada
+projection - projecció, previsió, estimació
+mathematical - matemàtic, matemàtica
+specialized - especialitzat, especialitzada
+courtesy - cortesia
+injection - injecció
+protective - protectiu, protectora
+indicator - indicador, senyal
+canvas - llenç, lona
+threshold - llindar
+parish - parròquia
+cemetery - cementiri
+stem - tija, arrel, aturar, frenar
+opt - optar, triar, decidir
+bishop - bisbe
+constitutional - constitucional, de la constitució
+mobility - mobilitat, desplaçament
+prospective - potencial, futur, prospectiu
+coordination - coordinació, col·laboració
+activation - activació, posada en marxa
+charm - encant, carisma, atracció
+lawn - gespa, prat
+complexity - complexitat, complicació
+presidential - presidencial, del president
+legislature - legislatura, parlament, assemblea legislativa
+fleet - flota, conjunt de vehicles
+theoretical - teòric, teòrica
+surveillance - vigilància, control
+substitute - substitut, reemplaçament, substituir
+inclusion - inclusió, integració
+civic - cívic, municipal
+authentic - autèntic, genuí
+regime - règim, govern
+architectural - arquitectònic, d'arquitectura
+situated - situat, ubicat
+expenditure - despesa, desemborsament
+solely - exclusivament, només, únicament
+spotlight - reflector, focus
+assault - assalt, agressió, assaltar
+junction - encreuament, cruïlla
+intensive - intens, intensiu
+noon - migdia
+correspondence - correspondència, cartes, correu
+supervision - supervisió, control, vigilància
+separation - separació, separament, distanciament
+testimony - testimoni, declaració
+mandatory - obligatori, obligatòria
+adjacent - adjacent, contigu, al costat
+tuition - matrícula, taxa d'estudis, quota
+spouse - cònjuge, espòs, espòsa
+surgical - quirúrgic, quirúrgica
+deployment - desplegament, implantació, enviament
+cargo - càrrega, mercaderia, mercaderies
+burden - càrrega, pes, responsabilitat
+blend - barreja, mescla, combinació
+bow - llacet, llaç, inclinar-se, reverència
+probe - sonda, investigació, sondejar, explorar
+timely - oportú, a temps, puntual
+explicit - explícit, clar
+calculation - càlcul, operació
+exceptional - excepcional, extraordinari
+whilst - mentre, mentre que
+sensitivity - sensibilitat
+preservation - preservació, conservació
+interim - interí, provisional, temporal
+divine - diví, sagrat
+intensity - intensitat
+abortion - avortament
+blast - explosió, esclat, fer esclatar
+pole - pal, màstil
+harvest - collita, recollida
+constitute - constituir, formar
+sacred - sagrat, consagrat
+synthesis - síntesi
+pond - estany, bassal
+dam - presa, embassament
+warrant - autorització, ordre judicial, justificació
+rally - manifestació, concentració, reagrupar-se, recuperar-se
+strain - tensió, pressió, estrès
+provincial - provincial, regional, de província
+treaty - tractat, acord
+vocal - vocal, expressiu
+toxic - tòxic, verinós, perjudicial
+span - abast, durada, travessar, abarcar
+vulnerability - vulnerabilitat, debilitat
+accountability - responsabilitat, rendició de comptes
+bench - banc, banc de treball, bancada
+accordingly - en conseqüència,corresponentment,així doncs
+nursery - guarderia,llar d'infants
+ash - cendra
+tender - tendre,suau,delicat
+discretion - discreció,prudència
+veteran - veterà,veterana,excombatent
+integral - integral,essencial,indispensable
+congressional - del Congrés,congressual
+sword - espasa
+absent - absent,no present,faltant
+contrary - contrari,oposat
+vessel - vaixell,embarcació,recipient
+equality - igualtat,paritat
+companion - company,companya,company de viatge
+squad - escamot,equip
+execute - executar, dur a terme, realitzar
+chaos - caos
+accused - acusat, imputat
+indigenous - indígena, autòcton
+anchor - àncora, suport
+corruption - corrupció
+transcript - transcripció, text
+bare - nu, descobert, sense cobrir
+cattle - bestiar, vaques
+radical - radical, extrem, profund
+pit - forat, fossat, pou
+coordinate - coordinar, organitzar
+exclusively - exclusivament, només
+compile - compilar, recopilar, recollir
+inspiration - inspiració, estímul
+tribal - tribal,de tribu
+tribute - tribut,homenatge
+thereby - així,amb la qual cosa
+circulation - circulació,flux
+cognitive - cognitiu
+closure - tancament,clausura
+raid - assalt,incursió,razzia
+timber - fusta,fusta de construcció
+ruling - decisió,sentència,resolució
+withdrawal - retirada,abandonament,extracció
+screw - cargol,cargol metàl·lic
+intake - ingesta,consum,entrada
+relevance - rellevància,importància
+reflection - reflexió,reflex
+grip - presa, agafament, agafar, subjectar
+naval - naval, de la marina
+medieval - medieval, de l'Edat Mitjana
+warrior - guerrer, guerrera
+consensus - consens, acord general
+horn - banya, clàxon
+hazard - risc, perill
+mainland - terra ferma, continent
+snap - trencar, fer un cop sec
+substantially - substancialment, considerablement
+bizarre - estrany, insòlit
+handy - útil, pràctic
+correlation - correlació, relació
+superb - excel·lent, magnífic
+transparent - transparent, clar
+boom - estrèpit, auge
+inappropriate - inadequat, inapropiat
+harmony - harmonia
+rip - esquinçar, arrencar, rasgar
+amend - modificar, esmenar, corregir
+hydrogen - hidrogen
+comparable - comparable, semblant
+advocate - defensor, defensar, advocar
+vulnerable - vulnerable
+breed - raça, criar, reproduir
+mainstream - dominant, corrent, convencional
+colonial - colonial
+embassy - ambaixada
+proceeds - ingressos, recaptació
+horizon - horitzó
+tolerance - tolerància, respecte
+reminder - recordatori, nota
+simultaneously - simultàniament, al mateix temps
+kidney - ronyó
+verse - estrofa, vers
+custody - custòdia
+alignment - alineament, alineació
+consciousness - consciència
+beneath - sota, per sota de
+mere - només, mera
+surplus - excedent, superàvit
+appreciation - agraïment, apreciació
+gravity - gravetat
+essence - essència
+humanity - humanitat
+twist - gir, gir inesperat, girar, torçar
+partially - parcialment
+minimize - minimitzar,reduir al mínim
+debut - debut,estrena
+trio - trio,grup de tres
+proceeding - procediment,acte
+breakdown - averia,desglossament,fallada
+reconstruction - reconstrucció
+clarity - claritat
+encouraging - encoratjador,esperançador
+fate - destí
+robust - robust,resistent,fort
+battlefield - camp de batalla
+ecological - ecològic,ambiental
+donor - donant,donador
+homeland - terra natal,pàtria,país natal
+eternal - etern, perpetu
+rotation - rotació, gir
+productive - productiu, profitós
+varied - variat, divers
+isolation - aïllament
+rational - racional, raonable
+grave - greu, seriós
+legitimate - legítim, legal
+investigator - investigador, detectiu
+footage - metratge, gravació, imatges
+worthy - digne, meritori
+duo - duet, duo, parella
+lobby - vestíbul, hall; fer pressió
+punch - cop, cop de puny; colpejar
+distinction - distinció, diferència
+tenant - llogater,llogatera,arrendatari
+mercy - misericòrdia,clemència
+readily - fàcilment,de bon grat,amb facilitat
+revolutionary - revolucionari,innovador
+civilian - civil,persona civil
+fatal - fatal,letal,mortal
+remedy - remedi,tractament,solució
+meaningful - significatiu,important,amb sentit
+flesh - carn,polpa,teixit
+retreat - retir,refugi,retiro
+meditation - meditació
+instrumental - instrumental,clau,decisiu
+shed - perdre,deixar caure
+memo - memoràndum,nota
+tide - marea,flux
+invisible - invisible
+sheer - abrupt, pur, complet
+commodity - mercaderia, producte bàsic
+bind - lligar, obligar, unir
+buck - cérvol, dòlar (informal)
+acre - acre
+revenge - venjança
+patrol - patrulla, patrullar, ronda
+consecutive - consecutiu, seguit
+parliamentary - parlamentari
+barrel - barril
+deficit - dèficit
+renew - renovar, prorrogar
+texture - textura, tacte
+caution - precaució, cura
+namely - concretament, és a dir, o sigui
+rebel - rebel, insurgent, dissident
+systematic - sistemàtic, metòdic, ordenat
+magnitude - magnitud, grandària, importància
+fundraising - recaptació de fons, captació de fons, recollida de fons
+theology - teologia, estudis teològics
+sake - bé, motiu, causa
+merit - mèrit, valor, mèrits
+arbitrary - arbitrari, aleatori, capriciós
+prominent - prominent, destacat, notable
+retrieve - recuperar, recollir
+occasional - ocasional, esporàdic, puntual
+drain - escórrer, desguassar, drenar
+explicitly - explícitament, clarament, de manera explícita
+citizenship - ciutadania, nacionalitat, condició de ciutadà
+strand - fil, meça, bocí
+lawsuit - demanda, procés judicial
+hierarchy - jerarquia, ordenació
+complement - complementar, afegir-se a
+cult - secta, culte
+passive - passiu, inactiu
+lap - regaç, falda, cuixes
+doctrine - doctrina, ensenyament
+consistency - consistència, coherència, constància
+rage - ràbia, fúria, enuig
+incidence - incidència, freqüència, taxa
+alike - semblant, igual
+interference - interferència, obstacle
+parental - parental, dels pares
+lesser - menor, inferior
+proposition - proposta, proposició
+allowance - mesada, assignació
+denial - negació, rebuig
+tremendous - enorme, extraordinari
+ballot - butlleta, paper de vot
+validity - validesa
+trustee - fideïcomissari, administrador
+realm - regne, àmbit
+ambassador - ambaixador, representant
+striking - impressionant, cridaner
+weed - mala herba, planta no desitjada
+utilize - utilitzar, fer servir, emprar
+pledge - promesa, compromís, prometre
+merger - fusió, integració
+hint - pista, suggeriment, insinuar
+reasoning - raonament
+merge - fusionar, unir, combinar
+privilege - privilegi, avantatge
+breach - incompliment, violació, trencament
+benchmark - referència, criteri
+competent - competent, capaç
+momentum - impuls, dinamisme
+pastor - pastor, ministre
+contributor - contribuïdor, col·laborador
+desirable - desitjable, desitjat
+dip - mullar, submergir, banyar
+magical - màgic, meravellós
+miracle - miracle
+conviction - convicció, condemna
+apparatus - aparell, equipament, aparellatge
+terrain - terreny, relleu, orografia
+nomination - nominació, candidatura
+empirical - empíric, experimental
+dependence - dependència
+remainder - resta, residu
+intimate - íntim, proper
+exclusion - exclusió
+brutal - brutal, ferotge
+selective - selectiu, exigent
+sacrifice - sacrifici, sacrificar
+suburban - suburbà, de les afores
+humanitarian - humanitari, de solidaritat
+nest - niu
+tribunal - tribunal, jutjat
+cop - policia, agent
+adolescent - adolescent, adolescenta, jove
+occurrence - esdeveniment, fet
+disclose - revelar, divulgar, desvelar
+mentor - mentor, mentora, guia
+sphere - esfera, bola
+maximize - maximitzar, optimitzar, augmentar al màxim
+workout - entrenament, sessió d'exercici
+likelihood - probabilitat, possibilitat
+compromise - compromís, acord, cedir
+align - alinear, ajustar, posar en línia
+bless - beneir, donar la benedicció
+engaging - captivant, atractiu, interessant
+triumph - triomf, victòria, èxit
+electoral - electoral, de les eleccions
+surge - augment sobtat, auge, pujada
+trauma - trauma, xoc emocional, ferida emocional
+defensive - defensiu, a la defensiva
+practitioner - professional, practicant
+dumb - mut, estúpid, ximple
+revelation - revelació, descobriment
+delegation - delegació, representació
+backing - suport, recolzament, aval
+transparency - transparència, claredat, obertura
+endless - infinit, sense fi, interminable
+spine - columna vertebral, espina dorsal
+feat - gesta, proesa, fita
+endorsement - suport públic, aval, recolzament
+missile - míssil, projectil
+persistent - persistent, perseverant, constant
+adaptation - adaptació, ajust, versió adaptada
+continually - constantment, continuadament
+communist - comunista, del comunisme
+verbal - verbal, oral
+presently - aviat, actualment
+render - fer, provocar, proporcionar
+thereafter - després d'això, a partir d'aleshores
+forge - forjar, fabricar, falsificar
+dense - dens, espès, compacte
+harassment - assetjament
+aluminium - alumini
+subtle - subtil, delicat
+legendary - legendari, mític
+wit - enginy, agudesa
+virtue - virtut, qualitat moral
+burst - esclatar, rebentar
+mandate - mandat, ordre
+fibre - fibra, fil
+reproduce - reproduir, copiar, replicar
+crude - tosc, groller
+compute - calcular, computar
+insertion - inserció, introducció
+constraint - restricció, limitació
+asylum - asil, refugi, protecció
+stake - en joc, participació, interès
+cocktail - còctel, combinat
+costly - costós, car
+rifle - fusell, rifle
+notable - notable, destacat, remarcable
+warfare - guerra, hostilitats
+forthcoming - proper, obert, disponible, sincer
+detention - detenció, hora de càstig
+gallon - galó
+psychiatric - psiquiàtric
+distinctive - distintiu, característic
+supportive - solidari, comprensiu, de suport
+enforce - fer complir, aplicar
+landlord - propietari, arrendador
+leak - fuita, gotera, filtrar
+compelling - persuasiu, apassionant
+turnover - facturació, rotació (de personal)
+imagery - imatgeria, imatges
+competence - competència, capacitat
+inadequate - inadequat, insuficient
+scattered - escampat, dispers
+abundance - abundància, profusió
+insufficient - insuficient, escàs
+spark - provocar, encendre, suscitar
+pathway - camí, via, trajectòria
+stir - remenar, remoure
+tactical - tàctic, estratègic
+prosecution - acusació, fiscalia
+viable - viable, factible, possible
+defect - defecte, fallada, manca
+loyalty - lleialtat, fidelitat
+beloved - estimat, estimada, molt estimat
+whatsoever - en absolut, gens, cap
+leap - salt, saltar, bot
+manipulation - manipulació, control
+trophy - trofeu, premi
+profitable - rendible, lucratiu, profitós
+prejudice - prejudici, biaix
+evolutionary - evolutiu, evolutiva
+tenure - permanència, durada del càrrec
+regulator - regulador, organisme regulador
+carriage - carruatge, carro
+terminate - terminar, acabar, finalitzar
+landmark - punt de referència, monument, fita
+idiot - idiota, estúpid
+symbolic - simbòlic, simbòlica
+demon - dimoni, esperit maligne
+renowned - renomat, reconegut, famós
+philosophical - filosòfic, filosòfica
+justification - justificació, raó
+manuscript - manuscrit
+inherent - inerent, intrínsec
+grief - dol,tristesa
+taxpayer - contribuent,pagador d'impostos
+deficiency - deficiència,falta
+wholly - completament,totalment
+initiate - iniciar,començar,posar en marxa
+critique - crítica,anàlisi crítica
+prevalence - prevalença,freqüència
+authorize - autoritzar,permetre
+bounce - botar,rebotar
+dedication - dedicació,compromís
+marginal - marginal,mínim
+collision - col·lisió,xoc
+pirate - pirata,lladre marí
+propaganda - propaganda
+melody - melodia,tornada
+burial - enterrament, soterrament
+neglect - negligència, desatenció, descuidar
+discourse - discurs, debat
+socialist - socialista
+slavery - esclavitud
+credibility - credibilitat
+deed - acció, fet, acte
+sustain - mantenir, sostenir, sostenir-se
+rejection - rebuig, refusament
+shareholder - accionista
+eager - impacient, desitjós, il·lusionat
+counselling - assessorament, teràpia, consell
+profound - profund, intens
+strive - esforçar-se, lluitar, intentar molt
+sketch - esbós, esborrany, croquis
+harsh - sever, dur, ásper
+substitution - substitució, reemplaçament
+cease - cessar, aturar, parar
+overwhelming - aclaparador, abrumador, esgotador
+dignity - dignitat, respecte
+accumulation - acumulació, acumulament
+activist - activista, militant
+exploitation - explotació, abús
+surrender - entregar-se, donar-se per vençut
+dub - anomenar, batejar, considerar
+niche - nínxol, segment especialitzat
+nonetheless - tanmateix, no obstant això, malgrat això
+liberation - alliberament, liberació
+blessing - benedicció, benefici, avantatge
+presidency - presidència, mandat
+delicate - delicat, fràgil, sensible
+intact - intacte, sencer
+delegate - delegat, representant
+refuge - refugi, asil
+prestigious - prestigiós, reconegut, distingit
+deploy - desplegar, enviar, destinar
+drift - deixar-se portar, derivar, vagar
+inability - incapacitat, impossibilitat, falta de capacitat
+theatrical - teatral, histriònic
+ritual - ritual, cerimònia, costum
+slam - tancar de cop, colpejar, deixar caure
+correspond - correspon, coincidir, comunicar-se per escrit
+straightforward - senzill, clar, directe
+monopoly - monopoli, domini
+debris - restes, deixalles, runa
+widow - vídua
+troubled - preocupat,amb problemes,turbat
+vibrant - vibrant,viu,ple de vida
+corrupt - corrupt,corromput
+correspondent - corresponsal,periodista
+ignorance - ignorància,desconeixement
+explosive - explosiu
+prosperity - prosperitat,benestar
+seemingly - aparentment, sembla que
+breakthrough - avenç,descobriment important
+administer - administrar,gestionar,subministrar
+glorious - gloriós,magnífic,esplèndid
+bail - fiança
+endorse - avalar,donar suport,recomanar
+objection - objecció,oposició
+appoint - designar,nomenar,assignar
+humble - humil,senzill
+hostile - hostil,antagònic
+diplomatic - diplomàtic,cautelós
+ego - ego,amor propi
+conception - concepció,idea,plantejament
+willingness - disposició,voluntat
+terrific - fantàstic,fort
+congregation - congregació,comunitat
+misleading - enganyós,que confon
+predator - depredador,caçador
+whereby - pel qual,mitjançant el qual
+capitalism - capitalisme
+inequality - desigualtat
+educator - educador,docent,mestre
+interfere - entrometer-se, interferir, intervenir
+guilt - culpa, remordiment
+fade - esvair-se, decolorar-se, minvar
+scrutiny - escrutini, examen minuciós, control
+nonsense - disbarat, ximpleria, tonteria
+mob - multitud, gentada, massa
+monk - monjo
+conscience - consciència, veu interior
+crush - aixafar, esclafar, esmicolar, derrotar
+enthusiast - entusiasta, apassionat, aficionat
+meantime - mentrestant, mentre tant, entre tant
+revival - renaixement, ressorgiment, revifada
+specimen - exemplar, mostra, mostreig
+councillor - regidor, conseller municipal
+influential - influent, amb influència, poderós
+beneficiary - beneficiari, beneficiària
+offspring - fills, cria
+clash - enfrontament, xoc, conflicte
+emergence - aparició, sorgiment
+feminist - feminista
+compassion - compassió
+pronounced - pronunciat, marcat, evident
+reign - regnat, regnar
+accountable - responsable
+appealing - atractiu, atractiva
+stark - marcat, cru
+consolidate - consolidar, unir, fusionar
+refusal - negativa, rebuig
+secular - laic, secular
+distress - angoixa, aflicció, malestar
+notably - notablement, especialment, sobretot
+presumably - presumiblement, probablement
+plea - súplica, petició, imploració
+prey - presa
+violate - violar, incomplir, transgredir
+whip - colpejar amb un fuet, fustigar, sacsejar
+lifelong - de tota la vida, per tota la vida, vitalici
+handful - un grapat, poca quantitat, grapat
+expire - caducar, expirar, vèncer
+midst - enmig, mig, entre
+appetite - apetit, gana, ganes de menjar
+sensation - sensació, sentiment
+morality - moralitat, ètica
+successor - successor, substitut, relleu
+prosecutor - fiscal, acusador, representant de l'acusació
+aide - assistent,ajudant
+columnist - columnista,col·laborador
+elaborate - elaborat,detallat
+descent - descens,ascendència
+disturbing - inquietant,perturbador
+notorious - notori,famós per mala fama
+residue - residu,restes
+assert - afirmar,sostenir
+inspect - inspeccionar,revisar
+casualty - víctima,ferit
+designate - designar,assignar,nomenar
+grasp - agafar,comprendre,comprensió
+irrelevant - irrellevant,no rellevant
+shrink - encollir,reduir-se
+fairness - equitat,justícia,imparcialitat
+quota - quota, límit
+unprecedented - sense precedents, inèdit
+frustration - frustració, desànim
+ally - aliat, aliada, soci
+solidarity - solidaritat, unitat
+frustrated - frustrat, frustrada
+verdict - veredicte, decisió
+nominee - nominat, nominada, candidat
+allegedly - suposadament, al·legadament
+rhetoric - retòrica, discurs
+accelerate - accelerar, augmentar la velocitat
+hatred - odi, rancor
+manifest - manifestar, mostrar, evidenciar
+smash - esclafar, trencar, destrossar
+destructive - destructiu, nociu, perjudicial
+countless - innombrables,moltíssims
+sigh - sospir,sospirar
+frankly - francament,sincerament
+encouragement - encoratjament,ànim,estímul
+cooperate - col·laborar,cooperar,treballar conjuntament
+premise - premissa,suposició,idea bàsica
+epidemic - epidèmia
+realization - presa de consciència, comprensió, realització
+reportedly - segons diuen, suposadament, segons informacions
+dilemma - dilema, tria difícil, situació difícil
+aesthetic - estètic, estètica
+outbreak - vena
+vein - vena, veta
+lethal - letal, mortal
+succession - successió, seqüència
+allocate - destinar, assignar, repartir
+aftermath - conseqüència, seqüela
+squeeze - esprémer, estrènyer, prémer
+amid - enmig de, entre, al mig de
+worthwhile - útil, que val la pena, profitós
+ideology - ideologia, corrent ideològic
+gut - ventre, budell, instint
+suspicious - sospitós, dubtós
+imprisonment - presó, empresonament, pena de presó
+halt - aturada, aturar, parar
+autonomy - autonomia, independència
+slash - tallar, retallar, fer un tall
+assertion - afirmació, declaració
+dismissal - acomiadament, desestimació, destitució
+supposedly - suposadament, segons diuen, presumptament
+patron - mecenes, patrocinador, client habitual
+induce - induïr, provocar, causar
+sovereignty - sobirania, autogovern
+credible - creïble, fiable, versemblant
+crawl - gatejar, arrossegar-se, avançar molt lentament
+rotate - girar, rotar, alternar
+fragile - fràgil, delicat, trencadís
+wipe - netejar, eixugar, esborrar
+referendum - referèndum, votació popular
+subsidy - subvenció, subsidi, ajut econòmic
+exile - exili, desterrament
+reside - residir, habitar, viure
+hail - aclamar, saludar, elogiar
+genocide - genocidi
+seldom - rara vegada, poc sovint
+vague - vag, imprecís
+diagnose - diagnosticar, determinar
+curiosity - curiositat
+thoughtful - considerat, atent
+damaging - nociu, perjudicial
+successive - successiu, consecutiu
+philosopher - filòsof
+lengthy - llarg, extens
+undoubtedly - sens dubte, indubtablement
+reluctant - reticent, poc disposat
+inclined - inclinat, propens
+utterly - completament, absolutament
+solicitor - advocat, assessor legal
+glimpse - cop d'ull, mirada ràpida
+attain - aconseguir, assolir
+riot - motí,disturbis,alborot
+adhere - adherir-se,enganxar-se,seguir
+enquire - preguntar,informar-se,consultar
+toss - llançar,tirar
+aspire - aspirar (a),aspirar
+fixture - instal·lació,element fix,esdeveniment fix
+massacre - massacre,matança
+problematic - problemàtic,complicat,dificultós
+assemble - muntar,reunir
+predominantly - principalment,bàsicament,majoritàriament
+restraint - contenció,moderació,restricció
+disruption - disrupció,alteració
+manipulate - manipular,controlar
+collaborate - col·laborar,cooperar
+fierce - ferotge,intens
+resignation - dimissió, renúncia
+sack - posar en un sac, acomiadar
+aggression - agressió, agressivitat
+halfway - a mig camí, mig
+compensate - compensar, indemnitzar
+suspicion - sospita
+privatization - privatització
+peculiar - estrany, peculiar
+commence - començar, iniciar
+obsession - obsessió
+grind - moldre, triturar, treballar dur
+albeit - si bé, encara que
+rebellion - rebel·lió
+misery - misèria, sofriment
+sentiment - sentiment, opinió
+frustrating - frustrant, que frustra
+coup - cop d'estat
+dominance - dominància, domini
+overly - massa, excessivament
+chunk - tros, bocí, trossa
+limb - membre, extremitat
+immense - immens, enorme
+capitalist - capitalista
+affection - afecte, carinyo
+vicious - ferotge, cruel
+stimulus - estímul
+constituency - circumscripció, electorat
+invoke - invocar, recórrer a, al·legar
+memoir - memòries, autobiografia
+dispose - llençar, desfer-se de
+intriguing - intrigant, fascinant
+flaw - defecte, falla, imperfecció
+conquer - conquerir, vèncer, dominar
+testify - testificar, declarar
+analogy - analogia, comparació
+irony - ironia
+concession - concessió, cediment
+nod - assentir, fer un signe amb el cap
+suppress - suprimir, reprimir, controlar
+precedent - precedent, exemple previ
+steer - dirigir, conduir, guiar
+confession - confessió, declaració
+absurd - absurd, ridícul, insensat
+motive - motiu, raó
+infamous - infame, cèlebre negativament
+gaze - mirada,mirar fixament
+assassination - assassinat,magnicidi
+lad - noi,jove
+characterize - caracteritzar,descriure
+hostage - ostatge
+contention - disputa,controvèrsia
+cater - serveixen,subministrar menjar
+simulate - simular,reproduir
+grin - somriure,somriure ample
+contempt - menyspreu,desdeny
+erect - construir,alçar
+confront - enfrontar,enfrontar-se a
+inmate - pres,reclus
+thrilled - emocionat,entusiasmada
+indictment - acte d'acusació,acusació formal
+flawed - defectuós,amb defectes,imperfecte
+imminent - imminent,a punt de passar
+injustice - injustícia
+slap - donar una bufetada,colpejar amb la mà oberta
+prescribe - prescriure
+nominate - nomenar,nominar,proposar
+firearm - arma de foc
+ideological - ideològic,ideològica
+bleed - sagnar
+incur - incórrer en,afrontar
+hopeful - esperançat,optimista
+predecessor - predecessor,antecessor
+discard - descartar,llençar,tirar
+weave - teixir,moure's entre
+insult - insult,ofensa,insultar
+differentiate - distingir, diferenciar
+instinct - instint
+empower - empoderar, enfortir, donar poder
+prevail - imposar-se, triomfar
+undermine - socavar, minar, debilitar
+endure - aguantar, suportar, endurar
+inhibit - inhibir, impedir, frenar
+oversee - supervisar, dirigir, vigilar
+contradiction - contradicció
+tolerate - tolerar, suportar, aguantar
+neighbouring - veí, adjacent, pròxim
+seize - agafar, apoderar-se, confiscar
+decisive - decisiu, resolutiu
+accomplishment - aconseguiment, èxit, realització
+cautious - cautelós, prudent
+counterpart - homòleg, contrapartida
+militia - milícia, cos armat civil
+formulate - formular, elaborar, plantejar
+arguably - probablement, es podria dir
+endeavour - esforç, intent
+thrive - prosperar, créixer, florir
+turnout - assistència, participació, afluència
+persist - persistir, mantenir-se
+creep - arrossegar-se, pujar a poc a poc, avançar sigil·losament
+supervise - supervisar, dirigir, vigilar
+confrontation - confrontació, enfrontament
+backdrop - fons, teló de fons, escenari
+articulate - expressar, articular, dir
+ironic - irònic
+await - esperar, aguardar
+soar - enlairar-se, elevar-se
+flee - fugir, escapar
+favourable - favorable, propici
+optimism - optimisme
+accumulate - acumular, amuntegar
+ironically - irònicament
+regain - recuperar, tornar a tenir
+soak - remullar, mullar a fons
+infect - infectar
+outing - excursió, sortida
+instruct - indicar, instruir
+plunge - llençar-se, submergir-se, desplomar-se
+resemble - semblar-se a, semblar
+yell - cridar
+intervene - intervenir, s'interposar
+tactic - tàctica, estratègia
+stab - apunyal·lar, punxar, clavar
+sanction - sanció, aprovació, autorització
+magistrate - magistrat, jutge
+faction - facció, grup
+bureaucracy - burocràcia, administració
+conserve - conservar, estalviar
+overlook - passar per alt, obviar, perdonar
+militant - militant, combatiu
+outrage - indignació, escàndol
+encompass - abarcar, incloure, comprendre
+contend - afirmar, sostenir, disputar
+indulge - consentir-se, permetre's, donar-se un gust
+coincide - coincidir, succeir al mateix temps
+enrich - enriquir, millorar
+preach - predicar
+thankfully - afortunadament, per sort
+depict - representar, descriure, mostrar
+confer - consultar, reunir-se, debatre
+dictate - dictar, imposar
+condemn - condemnar
+cynical - cínic
+diminish - disminuir, minvar
+originate - originar-se, provenir
+peasant - pagès, camperol
+spectacle - espectacle
+hostility - hostilitat, enemistat
+tighten - estrènyer, apretar
+dictator - dictador
+disrupt - interrompre, alterar
+deem - considerar, jutjar
+guerrilla - guerriller, membre d'una guerrilla
+diplomat - diplòmat
+loom - apareixer (amenaçador), albirar amenaçador
+devise - dissenyar, idear, planificar
+uphold - mantenir, defensar, fer complir
+dissolve - dissoldre's, dissoldre, liquidar
+allegation - al·legació, acusació
+conceive - concebre, imaginar, quedar embarassada
+disastrous - desastrós, catastròfic
+presume - suposar, donar per fet
+enact - aprovar, promulgar
+revive - reanimar, revifar, recuperar
+embarrassment - vergonya, incomoditat
+boast - presumir, alardegar
+embed - inserir, incrustar
+flourish - prosperar, florir
+stabilize - estabilitzar
+inject - injectar
+widen - eixamplar, ampliar
+outsider - foraster, estrany
+drown - ofegar
+aspiration - aspiració, ambició
+cultivate - cultivar, fomentar
+plead - suplicar, demanar amb insistència
+vow - prometre, jurar
+commentator - comentarista
+conceal - amagar, ocultar
+congratulate - felicitar, donar l'enhorabona
+stumble - ensopegar, titubejar
+exert - exercir, aplicar
+portray - retratar, descriure, representar
+prosecute - processar, enjudiciar
+embark - embarcar-se, iniciar, començar
+descend - baixar, descendre
+contender - aspirant, candidat, competidor
+correlate - correlacionar, estar relacionat
+weaken - afeblir, debilitar
+complication - complicació, problema
+stun - aturdir, deixar atordit, sorprendre
+compel - forçar, obligar, compeler
+divert - desviar, distreure
+proclaim - proclamar, declarar, anunciar
+haunt - obsedir, rondar, aparèixer
+circulate - circular, difondre, distribuir
+provoke - provocar,suscitar
+carve - tallar,esculpir
+cling - agarrar-se,aferrar-se,s'enganxar
+rumour - rumor,notícia no confirmada
+foreigner - estranger,persona d'un altre país
+extremist - extremista,radical
+contemplate - contemplar,considerar,meditar
+applaud - aplaudir,ovacionar
+abolish - abolir,suprimir,derogar
+counsellor - conseller,orientador
+vanish - desaparèixer,esvair-se
+postpone - posposar,ajornar,retardar
+enrol - matricular-se,inscriure's
+mobilize - mobilitzar,reunir
+stereotype - estereotip,tòpic
+accusation - acusació, acusament
+convict - condemnar, declarar culpable
+recount - relatar, explicar, narrar
+evoke - evocar, provocar, suscitar
+elevate - elevar, alçar, enaltir
+defy - desobeir, desafiar, contradir
+unveil - revelar, desvelar, presentar
+concede - admetre, reconèixer, cedir
+intensify - intensificar, enfortir, augmentar
+shrug - encollir-se d'espatlles, fer un gest d'indiferència
+deprive - privar, desposseir, treure
+evacuate - evacuar, desallotjar, traslladar
+linger - allargar-se, romandre, perdurar
+distort - distorsionar, deformar, tergiversar
+inflict - infligir, causar, provocar
+allege - al·legar, afirmar
+unify - unificar, unir
+motorist - conductor, motorista
+overturn - capgirar, tombar, anul·lar
+reassure - tranquil·litzar, calmar
+embody - encarnar, representar, personificar
+confine - confinar, limitar
+betray - trair, delatar, traicionar
+villager - aldeà, vilatà
+deteriorate - empitjorar, deteriorar-se
+youngster - jove, noi, adolescent
+kidnap - sequestrar, segrestar
+escalate - intensificar, escalar, agreujar
+shatter - fer miques, trencar
+overwhelm - aclaparar, sobrepassar, abrumar
+preside - presidir
+tempt - temptar
+displace - desplaçar, substituir
+detain - detenir, retenir
+denounce - denunciar, condemnar
+entitle - donar dret (a), autoritzar
+sceptical - escèptic, incrèdul
+oblige - obligar, fer un favor
+heighten - augmentar, intensificar
+ensue - seguir, derivar-se
+atrocity - atrocitat
+exaggerate - exagerar
+imprison - empresonar, tancar
+devastate - devastar, destruir
+obsess - obsessionar, obsessionar-se
+decision-making - presa de decisions, presa de resolucions
+film-maker - cineasta, director, productor
+high-profile - d'alta visibilitat, molt conegut, destacat
+large-scale - a gran escala, de gran abast
+line-up - alineació, cartell, llista
+long-standing - de llarga data, de molta antiguitat
+long-time - de fa molt temps, de llarga durada
+non-profit - sense ànim de lucre, no lucratiu
+post-war - postbèl·lic, postguerra
+set-up - configuració, muntatge, estructura
+thought-provoking - que convida a la reflexió, que fa pensar
+well-being - benestar
+used - de segona mà, usat, utilitzat
+set - conjunt, joc, posar, col·locar
+content - satisfet, contingut, contingut (informació)
+plus - més, a més
+row - fila, filera
+stick - pal, enganxar

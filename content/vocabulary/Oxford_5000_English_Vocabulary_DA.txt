@@ -1,0 +1,5312 @@
+the - den, det, de
+of - af
+and - og
+to - til, mod, at
+a - en, et
+in - i, inde, indeni
+for - til, for, i
+on - på, tændt, i gang
+that - den, det, at
+by - af, ved, ved siden af
+this - denne, dette, disse
+with - med
+I - jeg
+you - du, I, jer
+it - det
+not - ikke
+or - eller
+be - være
+from - fra
+at - på, ved
+as - som
+your - din, dit, jeres
+all - alle, alt, hele
+have - have, spise
+new - ny
+more - mere, flere
+an - en, et
+we - vi
+will - vil
+home - hjem, hjemme
+us - os
+about - om, omkring
+if - hvis
+page - side
+my - min, mit, mine
+free - gratis, ledig, fri
+but - men
+our - vores
+other - anden, andet, andre
+no - nej, ingen
+information - information, oplysninger
+time - tid
+they - de
+he - han
+up - op, opad, oppe
+May - maj
+what - hvad,hvilken
+which - hvilken
+their - deres
+news - nyheder
+out - ude,ud
+use - bruge,benytte
+any - nogen,noget
+there - der
+see - se
+only - kun,alene
+so - så,sådan
+his - hans
+when - hvornår,når
+here - her
+business - forretning, virksomhed, handel, firma
+who - hvem
+also - også
+now - nu
+help - hjælpe, hjælp
+get - få, modtage, blive
+online - online, på nettet, netbaseret
+first - første
+would - ville
+how - hvordan
+me - mig
+some - nogle, noget
+its - sin
+than - end
+find - finde, opdage
+price - pris
+date - dato, aftale
+back - ryg, tilbage
+people - folk, mennesker
+list - liste, opremse
+name - navn, kalde
+just - lige, netop, præcis
+over - over, ovre
+year - år
+day - dag
+into - ind i, ind
+email - e-mail, maile
+two - to
+health - sundhed
+world - verden
+next - næste, herefter, derefter
+go - gå, tage hen
+work - arbejde, job
+most - fleste, mest
+music - musik
+buy - købe
+make - lave, skabe
+them - dem
+should - bør, skulle
+product - produkt, vare
+post - indlæg, poste
+her - hende, hendes
+city - by, storby
+add - tilføje, lægge til
+number - nummer, tal
+please - venligst, vær så venlig
+message - besked, meddelelse
+after - efter
+best - bedst
+then - så, dengang
+good - god
+video - video, optagelse
+well - godt, rask, nå
+where - hvor
+high - høj
+school - skole
+through - gennem, igennem
+each - hver, hver enkelt
+she - hun
+order - bestilling, bestille, ordre
+very - meget
+book - bog
+company - virksomhed, firma
+read - læse
+group - gruppe
+need - have brug for, behøve
+many - mange
+under - under
+university - universitet
+January - januar
+full - fuld, fyldt
+map - kort
+life - liv
+know - vide, kende
+way - vej, måde
+part - del
+could - kunne
+great - fantastisk, stor
+hotel - hotel
+real - ægte, virkelig
+must - skal
+travel - rejse
+report - rapport, beretning
+off - af, væk, slukket
+member - medlem
+line - linje, kø
+before - før
+send - sende
+right - rigtig, højre
+type - type, slags
+because - fordi, da
+local - lokal, nærliggende
+office - kontor
+car - bil
+design - design, udformning, tegning
+take - tage, tage med, bringe
+internet - internet, internettet
+address - adresse
+area - område, distrikt
+want - vil gerne have, ønske, ville
+phone - telefon, ringe (op)
+DVD - DVD, dvd
+subject - fag, emne
+between - mellem
+family - familie, slægt, husstand
+show - vise, forestilling, program
+even - endda, lige, jævnt
+black - sort
+check - tjekke, kontrollere, undersøge
+special - speciel, særlig
+website - hjemmeside, websted
+much - meget
+open - åben, åbne
+today - i dag
+south - syd, sydlig
+project - projekt
+same - samme
+section - afsnit, sektion
+own - egen
+house - hus
+both - begge
+photo - foto, billede
+game - spil
+down - ned
+computer - computer, pc
+three - tre
+place - sted
+end - ende, slutte
+him - ham
+without - uden
+think - tænke, synes
+north - nord
+big - stor
+water - vand
+history - historie
+art - kunst
+personal - personlig
+shop - butik, forretning
+change - ændre, forandre, ændring
+white - hvid
+text - tekst
+small - lille
+during - under, i løbet af
+return - vende tilbage, returnere, tilbagevenden
+shopping - shopping, indkøb
+form - formular, skema, danne
+love - kærlighed, elske
+old - gammel, ældre
+main - hoved, vigtigste
+call - ringe, kalde, opkald, kald
+title - titel, overskrift
+description - beskrivelse
+another - en anden, endnu en
+why - hvorfor
+class - klasse, time, hold
+CD - CD
+still - stadig, alligevel
+money - penge
+every - hver, alle
+country - land
+little - lille, lidt
+visit - besøge, besøg
+customer - kunde
+December - december
+compare - sammenligne
+include - inkludere, omfatte
+college - college, universitet
+article - artikel
+man - mand
+card - kort, betalingskort, spillekort
+food - mad
+different - forskellig, anderledes
+learn - lære, tilegne sig
+around - omkring, rundt om, rundt
+course - kursus
+job - job, arbejde, stilling
+room - rum, værelse
+too - for, også
+point - punkt, pointe
+join - slutte sig til, deltage i
+science - naturvidenskab,videnskab
+west - vest,vesten
+look - se,kigge
+left - venstre,til venstre
+team - hold,team
+box - kasse,boks
+week - uge
+note - note,seddel
+large - stor
+table - bord
+however - dog,men
+June - juni
+October - oktober
+November - november
+market - marked
+library - bibliotek
+really - virkelig
+action - handling, gerning
+start - begynde, starte
+model - model
+air - luft
+plan - plan, planlægge
+TV - fjernsyn, tv
+yes - ja
+hot - varm
+cost - pris, koste
+movie - film
+March - marts
+September - september
+better - bedre
+say - sige, fortælle
+July - juli
+test - test, prøve
+friend - ven, veninde
+come - komme, ankomme
+study - studie, studietid, studere
+again - igen
+play - lege, spille
+April - april
+never - aldrig
+complete - færdig, komplet, fuldføre
+street - gade
+topic - emne
+person - person, menneske
+below - under, nedenunder, nedenfor
+blog - blog
+party - fest
+student - studerende, elev
+let - lade, tillade
+above - over, ovenover, ovenfra
+park - park, parkere
+problem - problem, vanskelighed
+red - rød
+give - give
+August - august
+language - sprog
+story - historie, fortælling
+sell - sælge
+create - skabe, oprette
+key - nøgle, vigtig
+body - krop
+young - ung
+important - vigtig, betydningsfuld
+few - få, nogle få
+east - øst, østen
+paper - papir
+age - alder
+club - klub, diskotek
+example - eksempel
+something - noget
+road - vej
+question - spørgsmål
+night - nat
+hard - svær, hård
+pay - betale
+four - fire
+building - bygning
+February - februar
+always - altid
+result - resultat
+write - skrive
+blue - blå
+easy - let
+event - begivenhed, arrangement
+picture - billede, foto
+possible - mulig
+month - måned
+star - stjerne
+future - fremtid
+space - plads, rum
+hand - hånd,hænder
+sun - sol
+meeting - møde
+become - blive,bliver
+interest - interesse,interessere
+child - barn,børn
+keep - beholde,beholder
+share - dele,deler
+similar - lignende,ens
+garden - have,haven
+million - million
+baby - baby,spædbarn
+run - løbe,løber
+popular - populær
+film - film
+put - sætte, lægge, stille
+try - prøve, forsøge
+welcome - velkommen, byde velkommen
+head - hoved
+radio - radio, radioapparat
+until - indtil, til
+away - væk, borte
+once - engang, en gang
+sure - sikker
+tell - fortælle, sige
+fun - sjov, fornøjelse
+green - grøn
+common - almindelig, fælles
+drive - køre, køre bil
+short - kort
+lot - mange, meget, masse
+ask - spørge, bede (om)
+beach - strand
+past - fortid, tidligere, forbi
+natural - naturlig
+five - fem
+period - periode
+weather - vejr
+land - land, jord
+window - vindue
+island - ø
+style - stil
+front - forende, forside, foran
+statement - udsagn, erklæring
+ever - nogensinde, nogensinde
+early - tidlig, tidligt
+sound - lyd, lyde
+present - til stede, nuværende, give, gave
+ago - siden
+word - ord
+bill - regning
+talk - tale, snakke
+final - sidste, afsluttende
+adult - voksen
+thing - ting
+centre - centrum, midten
+cheap - billig
+true - sand
+else - andet, andre
+third - tredje
+reading - læsning
+bad - dårlig, slem
+usually - normalt, sædvanligvis
+together - sammen
+fast - hurtig, hurtigt
+fact - faktum, fakta, kendsgerning
+meet - møde, mødes
+far - langt
+player - spiller
+often - ofte, tit
+watch - se, se på, ur
+feel - føle
+thanks - tak, mange tak
+everything - alt, alle ting
+town - by
+choose - vælge
+magazine - magasin, blad
+camera - kamera
+girl - pige
+half - halv, halvdel
+quick - hurtig, kvik
+Friday - fredag
+later - senere
+practice - øvelse, træning
+fire - ild
+holiday - ferie, fridag
+enough - nok, tilstrækkelig
+writing - skrift, skrivning
+face - ansigt
+remember - huske
+yellow - gul
+near - tæt på, nær
+oh - åh, oj
+stay - blive, bo, opholde sig, overnatte
+turn - dreje, vende sig, tur
+mean - betyde, mene
+Monday - mandag
+activity - aktivitet, beskæftigelse
+river - flod
+stop - stoppe, standse, holde op, holde ind
+dog - hund
+build - bygge, konstruere
+soon - snart
+across - tværs over, på tværs af, over
+someone - nogen, en person
+anything - noget,noget som helst
+believe - tro,mene
+Sunday - søndag
+menu - menu,madkort
+anyone - nogen,nogen som helst
+hope - håbe
+nothing - intet,ingenting
+fine - fin,fint,godt
+hour - time
+six - seks,6
+advice - råd,vejledning
+career - karriere,erhvervskarriere
+leave - forlade,tage af sted
+woman - kvinde
+move - flytte,bevæge,rykke
+Tuesday - tirsdag
+object - genstand, objekt
+machine - maskine
+nice - hyggelig, rar, venlig
+OK - ok, okay
+capital - hovedstad, kapital, store bogstaver
+follow - følge
+Saturday - lørdag
+culture - kultur
+band - band, orkester
+Thursday - torsdag
+hi - hej
+airport - lufthavn
+artist - kunstner
+outside - udenfor, udendørs
+letter - brev
+Wednesday - onsdag
+summer - sommer
+song - sang
+late - sen, forsinket, sent
+fall - falde, falde ned
+idea - idé, tanke
+win - vinde
+reason - grund, årsag
+spring - forår
+answer - svar, svare, besvare
+friendly - venlig, imødekommende
+bed - seng
+police - politi
+everyone - alle, alle sammen
+brown - brun
+glass - glas
+happy - glad, lykkelig
+thank - takke
+telephone - telefon, ringe (op)
+sport - sport, idræt
+ready - klar, parat, færdig
+animal - dyr
+station - station
+understand - forstå
+probably - sandsynligvis, formentlig
+sea - hav
+cut - skære, klippe
+improve - forbedre
+kitchen - køkken
+strong - stærk
+hospital - hospital, sygehus
+perfect - perfekt
+hair - hår
+tree - træ
+wall - væg
+extra - ekstra, yderligere
+success - succes
+quite - temmelig, ganske
+boy - dreng
+beautiful - smuk
+wine - vin
+horse - hest
+useful - nyttig, brugbar
+son - søn
+rule - regel,forskrift
+bring - bringe,tage med,medbringe
+mother - mor,moder
+traffic - trafik,vejtrafik
+programme - program,programoversigt
+modern - moderne,nutidig
+door - dør
+cool - sej,kølig,cool
+positive - positiv
+opinion - mening,opfattelse
+football - fodbold
+vacation - ferie
+century - århundrede
+mountain - bjerg
+behind - bag,bagved,efter
+floor - gulv
+morning - morgen
+plant - plante
+pool - svømmebassin, pool
+partner - partner, makker
+fish - fisk
+eye - øje
+born - født, blive født
+maybe - måske
+pretty - pæn, temmelig
+yourself - dig selv
+winter - vinter
+television - fjernsyn, tv
+interested - interesseret
+break - bryde, pause
+dance - dans, danse
+reader - læser
+dark - mørk
+apple - æble
+enjoy - nyde
+wrong - forkert
+beginning - begyndelse, start
+fat - fed
+father - far
+driver - chauffør, fører
+restaurant - restaurant
+trip - tur, rejse
+poor - fattig, dårlig
+teacher - lærer
+farm - gård, farm
+agree - være enig, samtykke, acceptere
+hear - høre, lytte
+sometimes - nogle gange, sommetider
+museum - museum
+interesting - interessant, spændende
+wife - kone, hustru
+ten - ti, 10
+cat - kat
+die - dø
+flat - lejlighed, bolig
+parent - forælder, mor eller far
+stand - stå, stå op
+detail - detalje, oplysning
+begin - begynde, starte
+clean - ren, rengøre, gøre rent
+cup - kop,krus
+diet - kost
+difference - forskel
+correct - korrekt,rigtig,rette,korrigere
+piece - stykke
+seven - syv
+ball - bold
+listen - lytte,høre
+discuss - diskutere,tale om
+situation - situation,tilstand
+difficult - svær,besværlig
+village - landsby
+coffee - kaffe
+ice - is
+pink - lyserød,pink
+bus - bus
+dictionary - ordbog
+cold - kold, forkølelse
+chair - stol
+bag - taske
+shirt - skjorte
+foot - fod
+quickly - hurtigt
+miss - savne, gå glip af
+doctor - læge
+exercise - træning, øvelse, motion
+flight - fly, flyvning, flyrejse
+walk - gå, gåtur
+wait - vente
+orange - appelsin, orange
+rich - rig, velhavende
+guitar - guitar
+quarter - en fjerdedel, kvart, 25-cent-mønt
+breakfast - morgenmad
+moment - øjeblik
+sorry - undskyld, beklager, ked af det
+snow - sne
+weekend - weekend
+dollar - dollar, amerikansk dollar
+fill - fylde, fylde op
+chart - diagram, graf, skema
+yesterday - i går
+funny - sjov, morsom
+brother - bror
+boat - båd, skib
+theatre - teater, biograf
+evening - aften
+mouse - mus
+false - falsk, forkert
+flower - blomst
+carry - bære, transportere
+hello - hej, goddag
+eight - otte
+interview - interview, samtale
+desk - skrivebord, bord
+festival - festival, fest
+train - tog
+speak - tale, snakke
+cent - cent
+apartment - lejlighed, bolig
+bath - bad, badekar
+negative - negativ, afvisende, dårlig
+healthy - sund, rask
+married - gift
+birthday - fødselsdag
+wear - have på, bære, iføre sig
+finish - afslutte, færdiggøre, slutte
+sleep - sove
+bird - fugl
+famous - berømt, kendt
+writer - forfatter
+drink - drikke, drik
+eat - spise
+colour - farve
+meaning - betydning, mening
+wonderful - vidunderlig, fantastisk, herlig
+ticket - billet, adgangskort
+guess - gætte, formode, gæt
+fly - flyve, svæve
+daughter - datter
+hey - hej, hallo
+tea - te
+dress - kjole, klæde (på)
+happen - ske, forekomme
+clothes - tøj
+newspaper - avis, dagblad
+slow - langsom
+nine - ni
+spend - bruge, tilbringe
+grow - vokse, gro
+amazing - fantastisk, forbløffende, utrolig
+clock - ur, vækkeur
+feeling - følelse, fornemmelse
+rain - regn
+tennis - tennis
+bedroom - soveværelse
+ride - ride, cykle, køre
+pair - par
+dinner - aftensmad
+cream - fløde
+yeah - ja
+fourth - fjerde
+euro - euro
+salt - salt
+forget - glemme
+sister - søster
+explain - forklare
+paragraph - afsnit
+describe - beskrive
+cook - lave mad, tilberede
+hat - hat, hue
+bike - cykel
+blonde - blond
+favourite - yndlings, favorit
+lose - tabe, miste
+cooking - madlavning, kogning
+arm - arm
+chocolate - chokolade
+husband - ægtemand, mand
+concert - koncert
+mouth - mund
+fruit - frugt
+draw - tegne
+warm - varm
+sugar - sukker
+mile - mile
+paint - male, maling
+dish - tallerken, skål
+painting - maleri
+hate - hade
+rice - ris
+twenty - tyve
+prepare - forberede
+tomorrow - i morgen
+milk - mælk
+decide - bestemme, beslutte, træffe beslutning
+boot - støvle, gummistøvle
+lunch - frokost
+chicken - kylling, kyllingekød
+shower - brusebad, bruser
+tonight - i aften, i nat
+dear - kær, elsket
+beer - øl
+swimming - svømning
+classroom - klasseværelse, undervisningslokale
+visitor - besøgende, gæst
+twice - to gange, dobbelt
+sit - sidde
+piano - klaver
+journey - rejse, tur
+teach - undervise, lære
+afternoon - eftermiddag
+exam - eksamen, prøve
+hundred - hundrede
+grey - grå, grålig
+bathroom - badeværelse, toilet
+lesson - lektion, undervisningstime
+cinema - biograf, kino
+expensive - dyr, kostbar
+plane - fly, flyvemaskine
+bottle - flaske
+thousand - tusind
+meat - kød
+busy - travl, optaget
+fantastic - fantastisk, fremragende
+imagine - forestille (sig), indbille (sig)
+leg - ben
+jacket - jakke
+dangerous - farlig
+exciting - spændende
+nurse - sygeplejerske
+quiet - stille
+cheese - ost
+cake - kage
+cafe - café
+pen - pen, kuglepen
+shoe - sko
+actor - skuespiller
+fifth - femte
+dirty - beskidt, snavset
+worker - arbejder, medarbejder
+prefer - foretrække, lide bedre
+sick - syg
+purple - lilla, purpur
+skill - færdighed, evne, kunnen
+dad - far, pappa
+tourist - turist
+ear - øre
+everybody - alle
+nobody - ingen
+sentence - sætning
+tall - høj
+dancing - dans
+wake - vågne, vågne op
+repeat - gentage, repetere
+pound - pund, slag
+bread - brød
+conversation - samtale
+geography - geografi
+phrase - udtryk, frase
+introduce - introducere, præsentere
+sad - trist, ked af det
+meal - måltid
+egg - æg
+wash - vaske
+routine - rutine
+coat - frakke, jakke
+singer - sanger, sangerinde
+thirty - tredive
+opposite - modsat, modsætning
+jeans - jeans
+arrive - ankomme, komme frem
+dialogue - dialog, samtale
+midnight - midnat
+lion - løve
+twelve - tolv
+tired - træt
+sing - synge
+somebody - nogen, en eller anden
+photograph - fotografi, foto, billede
+juice - juice, frugtjuice
+afraid - bange, rædselsslagen
+mistake - fejl
+farmer - bonde
+soup - suppe
+nose - næse
+skirt - nederdel
+gym - fitnesscenter, træningscenter
+laugh - grine, latter
+butter - smør
+pepper - peber, peberfrugt
+autumn - efterår
+toilet - toilet, WC
+excited - spændt, begejstret
+angry - vred, sur
+passport - pas
+homework - lektier
+sheep - får
+salad - salat
+relax - slappe af
+swim - svømme
+terrible - frygtelig, forfærdelig
+scientist - forsker
+spell - stave
+bicycle - cykel
+cow - ko
+hobby - hobby
+fifty - halvtreds, femti
+uncle - onkel
+snake - slange
+delicious - lækker
+vegetable - grøntsag
+forty - fyrre
+spelling - stavemåde, stavning
+taxi - taxa
+pig - gris
+actress - skuespillerinde
+boring - kedelig
+bye - farvel, hej hej
+potato - kartoffel
+onion - løg
+sandwich - sandwich
+girlfriend - kæreste
+fifteen - femten
+hungry - sulten
+elephant - elefant
+eleven - elleve
+climb - klatre
+tomato - tomat
+banana - banan
+tooth - tand
+pencil - blyant
+bored - keder sig
+sixty - tres
+boyfriend - kæreste
+goodbye - farvel
+aunt - tante
+cousin - fætter, kusine
+umbrella - paraply
+dancer - danser
+grandfather - bedstefar
+trousers - bukser
+sweater - sweater, trøje
+mum - mor
+grandmother - bedstemor
+sixteen - seksten
+thirteen - tretten
+eighteen - atten
+fourteen - fjorten
+teenager - teenager, ung
+supermarket - supermarked
+seventy - halvfjerds, 70
+ninety - halvfems, 90
+upstairs - op, oppe
+eighty - firs, 80
+metre - meter
+seventeen - sytten
+carrot - gulerod
+neighbour - nabo
+downstairs - ned, nede
+practise - øve, træne
+nineteen - nitten
+waiter - tjener
+policeman - politimand, politibetjent
+thirsty - tørstig
+grandparent - bedsteforælder
+kilometre - kilometer
+cannot - kan ikke
+bank - bank
+can - kan
+close - lukke
+do - gøre, lave
+have to - skal, være nødt til
+ice cream - is
+kind - type, slags
+last - sidste
+lie - ligge
+light - lys, let
+like - som, ligesom
+like - kan lide, synes om
+live - bo, leve
+long - lang, længe
+match - kamp, matche
+minute - minut
+next to - ved siden af
+no one - ingen
+o’clock - klokken
+one - en, ét
+second - anden
+second - sekund
+T-shirt - T-shirt, t-shirt
+as - som, så
+all - helt, alt, alle
+have - have
+home - hjem, hjemme
+search - søge, eftersøgning, søgning
+free - gratis, fri
+site - sted, plads, lokalitet
+may - må, kan
+use - brug, anvendelse, anvendelser
+any - nogen, noget, enhver, når som helst
+his - hans
+web - spindelvæv, web, nettet
+view - udsigt, syn
+first - første, først
+service - service, betjening, serviceydelse
+back - bag, bagerst, bageste
+top - top, øverste, toppunkt
+state - tilstand, stat
+data - data, oplysninger, information
+system - system, ordning, anlæg
+number - nummerere, tælle
+such - sådan, sådan en, sådanne
+please - behage, glæde, gøre glad
+available - tilgængelig, til rådighed, ledig
+support - støtte, hjælpe, bakke op om
+after - efter, bagefter, senere
+best - bedst, bedste
+good - gode, gavn
+public - offentlig, alment, offentligheden
+high - højt,højt oppe
+review - gennemgang,anmeldelse,gennemgå
+book - bestille,reservere
+need - behov
+user - bruger
+general - generel,almen
+research - forskning,undersøge,forske
+mail - post,sende
+program - program
+united - forenet,samlet
+item - vare,punkt,genstand
+international - international,mellem lande
+store - butik,forretning
+report - rapportere,anmelde
+before - før,inden
+education - uddannelse, undervisning
+national - national, landsdækkende
+community - fællesskab, lokalsamfund
+between - mellem, imellem
+based - baseret (på), baseret
+code - kode, kodeord
+check - tjek, kontrol
+sign - tegn, skilt, underskrive
+link - forbindelse, sammenhæng, link
+technology - teknologi, teknik
+case - sag, tilfælde, etui
+own - eje, have
+power - magt, styrke, strøm
+while - mens, imens
+care - omsorg, pleje, bekymre sig
+network - netværk, forbindelse
+following - følgende, næste
+download - downloade, hente, download
+per - pr., per, for hver
+media - medier, presse
+law - lov, lovgivning
+control - kontrol, styre, beherske
+size - størrelse, mål
+since - siden, eftersom
+including - inklusive, herunder
+guide - guide, vejleder, vejviser
+board - tavle, bræt, plade
+text - sms'e, sende sms, skrive en besked
+rate - takt, sats, rate, puls
+government - regering, styre
+level - niveau, højde, trin
+digital - digital, elektronisk
+profile - profil, brugerprofil
+image - billede, foto
+department - afdeling, sektor
+shall - skal
+quality - kvalitet, standard
+little - lidt, en smule
+save - gemme, spare
+low - lav, lavt, lille
+reply - svare, svar
+provide - give, forsyne, levere
+source - kilde, oprindelse
+author - forfatter, skribent
+sale - udsalg, salg
+print - udskrive, printe
+process - proces, forløb, fremgangsmåde
+training - træning, uddannelse, oplæring
+credit - kredit, anerkendelse, ros
+look - kig, blik
+gallery - galleri, kunstgalleri
+start - start, begyndelse
+series - serie, række
+industry - industri, branche, erhverv
+human - menneskelig, menneske
+better - bedre
+medical - medicinsk, læge-
+comment - kommentar, bemærkning
+working - arbejdende, i arbejde, fungerende
+against - mod, imod, op ad
+mobile - flytbar, mobiltelefon, mobil
+less - mindre
+equipment - udstyr
+recent - nylig, for nylig
+side - side
+act - handle, optræde
+memory - hukommelse, erindring
+social - social
+experience - oplevelse, erfaring
+field - mark, bane
+single - single, enkelt, ugift
+gift - gave
+question - spørge, afhøre
+pay - løn
+war - krig
+offer - tilbyde, tilbud
+request - anmodning, forespørgsel
+might - kan, kunne, måske
+professional - professionel, faglig
+yet - endnu, stadig
+major - stor, væsentlig
+star - spille hovedrollen, være stjerne
+future - fremtid, kommende
+enter - gå ind, træde ind
+learning - læring
+energy - energi, kraft
+run - løbetur, løb
+term - udtryk, termin
+film - optage, filme
+welcome - velkomst, modtagelse
+president - præsident, formand
+notice - bemærke, lægge mærke til, meddelelse, varsel
+god - gud
+original - oprindelig, original
+track - spor, bane, sti
+discussion - diskussion, samtale, debat
+least - mindst
+society - samfund, selskab
+sure - sikker, bestemt
+further - yderligere, længere
+able - i stand til
+fun - sjov, underholdende
+already - allerede
+drive - køretur, biltur, kørsel
+specific - specifik, bestemt
+several - flere, adskillige
+gold - guld, gylden
+director - direktør, instruktør
+daily - daglig, dagligt
+past - tidligere, forbi
+land - lande
+average - gennemsnitlig, middeltal
+region - region, område
+record - optegnelse, optage, registrere
+direct - direkte
+conference - konference, møde
+environment - miljø, omgivelser
+present - give, overrække
+either - enten, heller
+document - dokument
+material - materiale, stof
+talk - samtale, snak, tale, foredrag
+final - afslutning, finale, afsluttende eksamen
+adult - voksen
+mark - markere, mærke, tegn
+third - tredje, tredjedel
+individual - individ, person, individuel, enkelt
+cover - dække
+unit - enhed, modul
+amount - mængde, beløb
+included - inkluderet, medregnet
+weight - vægt
+heart - hjerte
+advertising - reklame, annoncering
+knowledge - viden, kundskab
+error - fejl
+clear - klar, tydelig
+golf - golf
+receive - modtage, få
+wide - bred, vid
+manager - leder, chef, manager
+position - position, placering, stilling
+sort - type, slags
+half - halv, halvt
+step - trin, skridt
+simple - simpel, enkel
+none - ingen, intet
+lake - sø
+whole - hel, hele
+later - senere
+church - kirke
+method - metode, fremgangsmåde
+active - aktiv, livlig
+response - svar, reaktion
+figure - figur, person
+chat - snak, chatte, samtale
+along - langs, med, fremad
+among - blandt, imellem
+death - død, dødsfald
+speed - hastighed, fart
+oil - olie
+bit - lille smule, stykke, lidt
+increase - stige, øge, forøgelse
+advertise - annoncere, reklamere for
+thought - tanke, overvejelse
+stay - ophold
+nature - natur
+king - konge
+copy - kopi, kopiere
+although - selvom
+drug - medicin, stof
+cash - kontanter
+engine - motor
+bar - bar, værtshus
+double - dobbelt
+screen - skærm
+electronic - elektronisk
+continue - fortsætte
+season - sæson, årstid
+apply - ansøge, anvende
+printer - printer, udskriver
+condition - tilstand, betingelse
+organization - organisation, forening
+effect - effekt, virkning
+mind - sind, have noget imod
+lost - faret vild, tabt, mistet
+tour - tur, rundvisning
+cross - krydse, kryds, kors
+hope - håb
+silver - sølv, sølvfarvet
+wish - ønske
+inside - inde, indeni, indvendig
+solution - løsning, svar
+role - rolle, funktion
+rather - heller, ret, temmelig
+certain - sikker, bestemt, vis
+running - løb, løbetur
+necessary - nødvendig, påkrævet
+clothing - tøj, beklædning
+particular - særlig, bestemt, specifik
+gas - gas, gasformigt brændstof
+decision - beslutning, afgørelse
+huge - kæmpe, enorm, meget stor
+middle - midte, midten, midt
+actually - faktisk, i virkeligheden, egentlig
+score - score, resultat, point
+choice - valg, mulighed
+foreign - fremmed, udenlandsk
+outside - udenfor, udendørs, udvendig
+furniture - møbler, inventar
+structure - struktur, opbygning
+allow - tillade, give lov til
+degree - grad, uddannelsesgrad
+button - knap, trykknap
+male - mandlig, han
+matter - sag, betyde
+almost - næsten
+cause - årsag, forårsage
+focus - fokus, fokusere
+fall - efterår
+female - kvindelig, hun
+tool - værktøj, redskab
+voice - stemme
+schedule - tidsplan, skema
+purpose - formål, hensigt
+feature - funktion, egenskab
+independent - uafhængig, selvstændig
+physical - fysisk, kropslig
+hill - bakke
+medicine - medicin, lægemiddel
+deal - handle, håndtere, forhandle
+hold - holde, bære
+safe - sikker, tryg
+survey - undersøgelse, spørgeskemaundersøgelse
+feed - fodre, give mad
+population - befolkning, indbyggertal
+regular - regelmæssig, fast
+evidence - bevis, belæg
+round - rund, rundt, omkring
+option - mulighed, valg
+valley - dal
+recently - for nylig
+blood - blod
+hall - hal
+earth - jord, Jorden
+introduction - introduktion
+wedding - bryllup
+ground - jord
+ship - skib
+disease - sygdom
+excellent - fremragende
+opportunity - mulighed
+express - udtrykke
+award - pris
+distance - afstand
+especially - især, særlig
+forward - fremad, fremover
+owner - ejer
+strategy - strategi, plan
+bin - skraldespand, beholder
+teaching - undervisning
+instead - i stedet, i stedet for
+normal - normal, almindelig
+metal - metal
+likely - sandsynlig, sandsynligt, sandsynligvis
+develop - udvikle, udvikle sig
+alternative - alternativ, mulighed
+guest - gæst
+pass - gå forbi, give, passere
+van - kassevogn, varevogn
+skin - hud
+pop - pop,knald
+vehicle - køretøj
+consider - overveje
+deep - dyb
+plant - plante
+hit - ramme,slå
+fish - fiske
+sense - sans,mening,fornemmelse
+pack - pakke
+stage - scene,etape
+background - baggrund
+target - mål
+except - undtagen
+character - person,karakter
+ability - evne, færdighed
+wood - træ, brænde
+itself - sig selv
+device - apparat, enhed, redskab
+dark - mørke
+remove - fjerne, tage væk
+variety - variation, udvalg, mangfoldighed
+repair - reparere, udbedre
+fair - rimelig, retfærdig
+understanding - forståelse, indblik
+finally - endelig, til sidst
+fat - fedt
+electric - elektrisk
+officer - betjent, officer
+dead - død
+relationship - forhold, relation
+farm - dyrke, drive landbrug, opdrætte
+peace - fred
+traditional - traditionel
+creative - kreativ
+coast - kyst
+benefit - fordel, gavn
+progress - fremskridt, fremgang
+fiction - fiktion, opdigtet historie
+themselves - sig selv
+fan - fan, ventilator
+transport - transport, befordring
+flat - flad, jævn
+helpful - hjælpsom, nyttig
+musical - musikalsk, musical
+secretary - sekretær
+employee - ansat, medarbejder
+bottom - bund, nederste
+pet - kæledyr
+guy - fyr, mand
+connect - forbinde, tilslutte
+square - kvadratisk, kvadrat, firkantet
+attention - opmærksomhed
+army - hær
+sheet - lagen, ark
+jump - hoppe, spring
+fashion - mode
+forest - skov
+whose - hvis, hvems
+couple - par, et par
+chance - mulighed, chance
+ending - slutning, afslutning
+accept - acceptere, tage imod
+goal - mål, målsætning
+successful - vellykket, succesfuld
+appear - synes, dukke op
+temperature - temperatur
+patient - patient
+stone - sten
+perhaps - måske, muligvis
+fit - passe, i form
+pain - smerte, smerter
+easily - let, nemt
+poster - plakat, opslag
+closed - lukket
+architecture - arkitektur
+thinking - tænkning, overvejelse
+recommend - anbefale, foreslå
+fishing - fiskeri, fiskning
+professor - professor
+context - kontekst, sammenhæng
+crime - forbrydelse, kriminalitet
+count - tælle, regne
+driving - kørsel
+permission - tilladelse, samtykke
+heat - varme, opvarme
+wild - vild
+task - opgave
+reduce - reducere, mindske
+himself - sig selv, selv
+leader - leder,anfører
+soft - blød,blid
+alone - alene,ensom
+wait - ventetid
+pocket - lomme
+argument - diskussion,uenighed,argument
+competition - konkurrence
+fresh - frisk,ny
+factor - faktor,årsag
+pick - vælge,plukke
+serious - alvorlig,seriøs
+quantity - mængde,kvantitet
+myself - mig selv,selv
+platform - perron,platform
+immediately - straks,med det samme,øjeblikkeligt
+heavy - tung, vægtig
+expert - ekspert, specialist
+protect - beskytte, skærme
+drop - tabe, lade falde
+prevent - forhindre, modvirke
+seem - virke, synes
+touch - røre, berøre
+towards - mod, hen imod
+suggest - foreslå, anbefale
+serve - servere, betjene
+avoid - undgå, holde sig fra
+manage - håndtere, lede, klare
+corner - hjørne
+birth - fødsel
+virus - virus
+separate - adskilt, separat, forskellig
+column - søjle, kolonne
+identify - identificere, genkende
+missing - manglende, savnet
+reach - nå, række, nå frem til
+attack - angreb, angribe
+lab - laboratorium, lab
+plastic - plastik, plastikmateriale
+produce - producere, fremstille, dyrke
+camp - lejr, campere, slå lejr
+bridge - bro
+movement - bevægelse, flytning
+baseball - baseball
+adventure - eventyr, oplevelse
+assistant - assistent, hjælper
+advertisement - annonce, reklame
+expect - forvente
+parking - parkering
+completely - fuldstændig, helt
+electrical - elektrisk
+pattern - mønster
+classical - klassisk
+direction - retning
+basketball - basketball
+criminal - kriminel, gerningsmand
+brain - hjerne
+dream - drøm, drømme
+advantage - fordel
+tourism - turisme
+straight - lige, direkte
+queen - dronning
+clearly - tydeligt, klart
+fix - reparere, ordne
+sweet - sød, slik
+truck - lastbil
+ocean - ocean, hav
+laptop - bærbar, laptop
+train - træne, oplære
+exactly - præcis, nøjagtigt
+dry - tør, tørre
+nearly - næsten
+billion - milliard
+route - rute, vej
+broken - ødelagt, beskadiget
+blow - blæse, puste
+expression - udtryk
+speech - tale
+fight - slås, kæmpe, kamp
+height - højde
+zero - nul
+speaker - taler, højttaler, oplægsholder
+designer - designer, modedesigner
+secret - hemmelig, fortrolig
+perform - optræde, udføre, gennemføre
+injury - skade, kvæstelse
+lawyer - advokat
+fail - fejle, dumpe
+jazz - jazz
+finish - slut, mål, færdiggørelse
+physics - fysik
+extreme - ekstrem,yderst
+cycle - cyklus,omgang,periode
+contain - indeholde,rumme
+rise - stige,gå op
+sleep - søvn
+scene - scene,sceneri,sted
+lady - dame,kvinde,frue
+seat - sæde,plads
+recording - optagelse,indspilning
+tip - tip,drikkepenge,råd
+ski - stå på ski,ski-,ski
+soccer - fodbold
+connected - forbundet,tilsluttet
+moon - måne
+fly - flue
+manner - måde, stil, fremgangsmåde
+fear - frygt, angst
+beat - slå, besejre, piske
+smoking - rygning
+achieve - opnå, nå
+sky - himmel
+hide - gemme, skjule
+refer - henvise, referere
+certainly - bestemt, selvfølgelig, helt sikkert
+toy - legetøj, legetøjs-
+mostly - for det meste, hovedsageligt, mest
+factory - fabrik, fabriksanlæg
+onto - op på, på
+planet - planet, klode
+recipe - opskrift
+empty - tom
+hole - hul
+ride - tur
+ideal - ideel
+stress - stress, understrege
+discover - opdage
+shape - form
+exist - eksistere, findes
+wheel - hjul
+noise - støj
+climate - klima
+instruction - instruktion, vejledning
+kill - dræbe
+mathematics - matematik
+employer - arbejdsgiver
+trouble - problem, besvær, vanskelighed
+coach - træner, coach
+audience - publikum, tilhørere
+cook - kok, kokkeperson
+affect - påvirke, indvirke på
+plate - tallerken, fad
+extremely - ekstremt, yderst, meget
+chemistry - kemi
+anyway - under alle omstændigheder, alligevel, i hvert fald
+circle - cirkel, kredse (om)
+anywhere - hvor som helst, et sted
+wet - våd, fugtig
+respond - svare, reagere
+wave - bølge
+symbol - symbol, tegn
+celebrity - kendis, berømt person
+pub - pub, værtshus
+biology - biologi
+ancient - antik, oldgammel
+crazy - skør, vanvittig, vild
+comedy - komedie
+gun - pistol, gevær
+discovery - opdagelse, fund
+neither - hverken, ingen af de to
+engineer - ingeniør
+lifestyle - livsstil
+replace - erstatte, udskifte
+exact - præcis, nøjagtig
+formal - formel, officiel
+lock - låse, lås
+hockey - hockey
+storm - storm
+bowl - skål
+kid - barn, unge
+pilot - pilot
+novel - roman
+winner - vinder
+mirror - spejl
+salary - løn, månedsløn
+raise - løfte, hæve
+drama - drama
+push - skubbe
+typical - typisk
+tower - tårn
+yours - din, dit, dine
+attend - deltage i, gå til
+dear - åh, åh åh
+catch - gribe, fange
+sir - herre, hr.
+earn - tjener, optjene
+twin - tvilling, tvillinge-
+drawing - tegning
+instrument - instrument, redskab
+normally - normalt, sædvanligvis
+suit - jakkesæt, dragt
+chip - stykke, flis, chips
+wow - wow, wauw
+cartoon - tegneserie, tegnefilm
+comfortable - komfortabel, behagelig
+bright - lys, klar
+pull - trække, hive
+accident - ulykke
+airline - flyselskab
+narrow - smal, snæver
+castle - slot, borg
+strange - mærkelig, underlig
+mention - nævne, omtale
+blank - tom, ufyldt, felt
+flying - flyvning, flyvende
+camping - camping, telttur
+jewellery - smykker
+bone - knogle
+gate - port, låge
+neck - hals
+taste - smag, smage
+gap - hul, sprække, åbning
+belt - bælte, rem
+disaster - katastrofe, ulykke
+instructor - instruktør, underviser, lærer
+usual - sædvanlig, almindelig
+worst - værst, dårligst
+possibility - mulighed, sandsynlighed
+unfortunately - desværre
+pants - bukser
+luck - held, lykke
+carefully - forsigtigt, omhyggeligt
+underground - underjordisk, metro
+appearance - udseende, fremtoning
+smoke - røg, ryge
+prize - præmie, pris
+lecture - forelæsning, foredrag
+ill - syg, utilpas
+alive - levende
+promise - løfte, love
+thin - tynd, smal
+collect - samle, indsamle
+definitely - bestemt, helt sikkert
+prison - fængsel
+everyday - hverdagslig, daglig
+throw - kaste, smide
+desert - ørken
+worse - værre
+impossible - umulig, umuligt
+explanation - forklaring
+electricity - elektricitet, strøm
+lift - løfte, hejse, lift
+motorcycle - motorcykel, MC
+diary - dagbog
+pollution - forurening
+abroad - i udlandet, udenlands
+tie - binde, slips
+roof - tag
+experiment - eksperiment, forsøg
+surprise - overraskelse, overraske
+lamp - lampe
+palace - palads
+ordinary - almindelig, normal
+boss - chef
+reporter - reporter, journalist
+uniform - uniform
+somewhere - et sted, et eller andet sted
+recognize - genkende, kende igen
+publish - udgive, offentliggøre
+behaviour - adfærd, opførsel
+charity - velgørenhed, velgørende organisation
+intelligent - intelligent, klog
+stupid - dum, tåbelig
+realize - indse, blive klar over
+lucky - heldig
+thick - tyk, tæt
+lovely - dejlig, skøn
+smile - smile, smil
+tradition - tradition, skik
+finger - finger
+burn - brænde, sætte i brand
+ourselves - os selv, os
+wooden - af træ, træ
+herself - sig selv, hende selv
+solve - løse, finde svar på
+ah - åh, ah
+weak - svag
+reception - reception, modtagelse, receptionsskranke
+correctly - korrekt, rigtigt
+worry - bekymre (sig), være bekymret
+pleased - tilfreds, glad
+danger - fare, risiko
+slowly - langsomt
+communicate - kommunikere, formidle
+hurt - gøre ondt, såre, såret
+grass - græs
+passenger - passager, rejsende
+wash - vask, rengøring
+illness - sygdom, lidelse
+teenage - teenage, i teenagealderen, ung
+soap - sæbe
+jam - syltetøj, marmelade
+unusual - usædvanlig, anderledes
+hero - helt, heltinde
+carpet - tæppe, gulvtæppe
+app - app, program
+shoulder - skulder
+invite - invitere, indbyde
+suppose - antage, formode, tro
+involve - involvere, omfatte
+attractive - attraktiv, tiltalende
+careful - forsigtig, omhyggelig
+essay - opgave, essay, stil
+shut - lukke, lukket
+cry - græde, gråd
+suddenly - pludselig
+arrangement - arrangement, aftale, ordning
+beef - oksekød
+crowd - folkemængde, menneskemængde
+personality - personlighed, karakter
+skiing - skiløb
+cloud - sky
+knife - kniv
+incredible - utrolig, fantastisk
+everywhere - overalt, alle steder
+photograph - fotografere, tage et billede
+sauce - sovs, sauce
+railway - jernbane, bane
+flu - influenza
+tablet - tablet, tabletcomputer, pille
+anybody - nogen, hvem som helst
+singing - sang, synge
+brilliant - strålende, genial, fremragende
+depend - afhænge af, være afhængig af
+surprised - overrasket
+suggestion - forslag, anbefaling
+soldier - soldat
+brush - børste, pensel
+monkey - abe
+oven - ovn
+destroy - ødelægge, destruere
+stamp - frimærke
+chef - kok
+spider - edderkop
+sailing - sejlads
+compete - konkurrere
+belong - tilhøre
+possession - ejendel,besiddelse
+trainer - træner,instruktør
+lemon - citron
+joke - vittighed,spøge
+celebrate - fejre
+architect - arkitekt
+bean - bønne
+loud - høj,højt
+knee - knæ
+argue - diskutere, skændes
+invention - opfindelse
+washing - vask
+informal - uformel, afslappet
+invitation - invitation, indbydelse
+frog - frø
+disagree - være uenig
+nervous - nervøs
+farming - landbrug
+fork - gaffel
+organize - organisere, ordne
+arrange - arrangere, ordne
+succeed - lykkes, få succes
+runner - løber
+stomach - mave
+penny - cent, øre
+cigarette - cigaret
+enormous - enorm, kæmpestor
+shake - ryste
+smell - lugte, lugt
+worried - bekymret
+nut - nød
+steal - stjæle
+predict - forudsige, forudse
+differently - anderledes, forskelligt
+musician - musiker
+researcher - forsker
+traveller - rejsende
+journalist - journalist
+employ - ansætte, beskæftige
+lazy - doven, dorsk
+nowhere - ingen steder, intetsteds
+scary - skræmmende, uhyggelig
+surprising - overraskende, forbløffende
+fridge - køleskab
+detective - detektiv, efterforsker
+colleague - kollega, arbejdsfælle
+badly - dårligt, virkelig
+sail - sejle, navigere
+awful - frygtelig, forfærdelig
+knock - banke på, banke
+continent - kontinent, verdensdel
+scared - bange, skræmt
+athlete - atlet, sportsudøver
+towel - håndklæde, klud
+habit - vane, sædvane
+clever - klog, smart
+dentist - tandlæge
+complain - klage, brokke sig
+insect - insekt
+marry - gifte sig, indgå ægteskab med
+headache - hovedpine
+smartphone - smartphone, mobiltelefon
+painter - maler, kunstmaler
+cooker - komfur, kogeapparat
+ankle - ankel, ankelled
+borrow - låne
+react - reagere
+spoon - ske
+fortunately - heldigvis
+asleep - sovende, i søvn
+shout - råbe, råb
+sadly - trist, desværre
+quietly - stille
+laughter - latter
+sock - sok, strømpe
+noisy - støjende, larmende
+petrol - benzin
+rude - uhøflig
+disappear - forsvinde
+listener - lytter, tilhører
+secondly - for det andet
+happily - lykkeligt
+crowded - overfyldt, proppet
+maths - matematik
+behave - opføre sig, optræde
+thief - tyv
+lend - udlåne, låne ud
+unhappy - utilfreds, ulykkelig, ked af det
+recycle - genbruge, genanvende
+rubbish - skrald, affald
+upstairs - oppe, ovenpå
+firstly - for det første, først
+divorced - fraskilt
+boil - koge
+curly - krøllet
+polite - høflig, artig
+hers - hendes
+stair - trin, trappe
+greet - hilse, byde velkommen
+tidy - ryddelig, pæn, ordentlig
+businessman - forretningsmand, erhvervsmand
+biscuit - kiks, småkage
+downstairs - nedenunder, på nederste etage
+loudly - højt, larmende
+invent - opfinde, skabe
+cupboard - skab, køkkenskab
+pronounce - udtale
+lorry - lastbil, lastvogn
+according to - ifølge, i henhold til
+all right - i orden, fint, okay
+any more - længere, ikke længere
+bear - bjørn
+can - dåse
+close - tæt på, nær, tæt
+last - sidst, sidste
+last - vare, holde
+lead - vare, holde
+light - lede, føre
+light - let
+mine - min, mit, mine
+per cent - procent, pct.
+race - løb, kapløb
+refuse - løb, kapløb
+rest - rest, resterende del, det resterende
+rest - hvile, slappe af, pause
+ring - hvile, pause
+ring - ringe, telefonere
+rock - sten, klippe
+rock - sten, klippe
+second - anden,for det andet
+used to - plejede at
+wind - vind
+that - så
+by - ved,af
+this - så,denne
+IT - IT,IT-afdelingen
+will - vilje
+contact - kontakt,kontakte
+now - nu
+view - se,kigge på
+click - klikke,klik
+state - angive,fast
+next - næste
+go - forsøg, tur, prøve
+policy - politik, retningslinje
+software - software, computerprogram
+need - have brug for, behøve, være nødt til
+program - programmere, kode
+management - ledelse, styring
+store - opbevare, gemme, lagre
+development - udvikling
+type - taste, skrive
+local - lokal, indbygger
+within - inden for, inde i, indenfor
+file - fil, dokument
+version - version, udgave
+related - relateret, forbundet, tilknyttet
+security - sikkerhed, beskyttelse
+while - stund, periode
+total - total, samlet, i alt
+place - placere, sætte
+following - følgere, tilhængere, tilhængerskare
+access - adgang, tilgang
+current - nuværende, aktuel
+water - vande, give vand
+since - siden, sidenhen
+board - gå om bord, stige på
+location - beliggenhed, placering, sted
+account - konto, beretning
+level - jævn, i samme højde, rolig
+previous - tidligere, forrige
+property - ejendom, ejendel
+still - stille, rolig, ubevægelig
+private - privat, fortrolig
+value - værdi, betydning
+press - presse, trykke, pressen
+point - pege, vise
+advanced - avanceret, fremskreden
+category - kategori
+note - notere, skrive ned
+market - markedsføre, sælge
+better - bedre, forbedring
+application - ansøgning, program
+staff - personale, medarbejdere
+comment - kommentere, bemærke
+financial - finansiel, økonomisk
+standard - standard, norm
+tax - skat, beskatte
+payment - betaling, afregning
+legal - lovlig, juridisk
+act - gerning, handling, akt
+performance - præstation, optræden, forestilling
+quote - citere, citat
+experience - opleve, erfare
+key - indtaste, taste
+young - ung, unge, ungdom
+age - ældes, modnes
+latest - seneste, nyeste
+issue - problem, emne, sag
+range - udvalg, rækkevidde, spænd
+court - domstol, ret
+result - resultere, føre til
+release - frigive, udgive, løslade
+analysis - analyse
+request - anmode, bede om
+hand - række, give
+share - andel, del
+reference - reference, kilde
+net - net
+journal - dagbog, journal
+central - central, midt-
+original - original, oprindeligt eksemplar
+head - lede, være chef for
+once - når, så snart
+entertainment - underholdning
+agreement - aftale, enighed
+safety - sikkerhed
+trade - handel, bytte, handle
+marketing - markedsføring, marketing
+further - yderligere, længere, mere
+living - levende, levebrød, indtægt
+collection - samling, kollektion
+daily - daglig, dagligt, hver dag
+whether - om, hvorvidt
+due - forventet, forfalden
+upon - på, ved
+planning - planlægning
+official - officiel, formel
+average - gennemsnit, gennemsnitlig
+technical - teknisk
+direct - lede, instruere, direkte
+update - opdatere, opdatering
+resource - ressource, kilde
+written - skrevet, nedskrevet
+centre - centrere, midtstille
+cheap - billigt, til lav pris
+cover - betræk, overtræk, omslag
+function - funktion, opgave
+global - global, verdensomspændende
+far - langt, fjern
+economic - økonomisk, økonomi-
+though - selvom, dog
+risk - risiko, risikere
+various - forskellige, flere forskellige
+production - produktion, fremstilling
+commercial - kommerciel, reklame
+treatment - behandling
+currently - i øjeblikket, lige nu
+clear - rydde, fjerne, rydde op
+chapter - kapitel, afsnit
+beauty - skønhed, ynde
+sort - sortere, ordne
+engineering - ingeniørarbejde, ingeniørvidenskab, teknik
+whole - helhed, det hele
+basic - grundlæggende, basal, simpel
+fire - antænde, skyde
+loss - tab, underskud
+face - stå over for, konfrontere
+brand - mærke, brande, varemærke
+discount - rabat, nedsættelse
+political - politisk
+base - base, basis, basere
+environmental - miljømæssig, miljørelateret
+stuff - ting, grej, sager
+entry - indførsel, post, opslag
+summary - resumé, sammenfatning
+growth - vækst, tilvækst
+western - vestlig, fra Vesten
+force - kraft, magt, tvinge
+employment - beskæftigelse, ansættelse, arbejde
+ad - annonce, reklame
+package - pakke, forsendelse
+port - havn, havneby
+album - album, fotoalbum, plade
+double - dobbelt
+exchange - udveksling, bytte, veksling
+effective - effektiv, virkningsfuld
+tour - tage på rundtur, besøge, gå på rundtur
+addition - tilføjelse, tillæg
+supply - forsyning, leverance, lager
+union - sammenslutning, fagforening, forening
+move - flytning, bevægelse, træk
+length - længde
+client - kunde, klient
+sample - prøve, stikprøve, smagsprøve
+consumer - forbruger, kunde
+channel - kanal
+custom - skik, sædvane, tradition
+located - placeret, beliggende
+editor - redaktør, korrekturlæser
+responsible - ansvarlig
+win - sejr, gevinst
+primary - primær, vigtigst
+spring - springe, hoppe
+communication - kommunikation, formidling
+feature - have, indeholde, præsentere
+deal - aftale, handel
+therefore - derfor, dermed, altså
+simply - enkelt, simpelthen, blot
+cut - snit, sår
+worldwide - verdensomspændende, global
+connection - forbindelse, sammenhæng
+impact - påvirkning, indvirkning, effekt
+accommodation - indkvartering, overnatning, logi
+basis - grundlag, basis
+award - tildele, give
+involved - involveret, engageret, indblandet
+extra - ekstra, yderligere, mere
+operation - operation, indgreb
+warning - advarsel, varsling
+vote - stemme, afstemning
+directly - direkte
+rule - regere, styre
+authority - myndighed, autoritet
+agent - agent, repræsentant
+charge - gebyr, pris, opkræve
+cool - afkøle, køle ned
+normal - det normale, normalt
+educational - oplysende, lærerig
+leading - førende, ledende
+fitness - kondition, form
+alternative - alternativ, anden mulighed
+responsibility - ansvar
+pass - adgangskort, pas, billet
+photography - fotografi, fotografering, foto
+academic - akademisk, studie-
+expected - forventet, ventet
+grade - karakter, bedømmelse, niveau
+northern - nordlig, nordfra
+require - kræve, have brug for
+outdoor - udendørs, udenfor
+deep - dybt, kraftigt
+politics - politik, politiske anliggender
+string - snor, snøre, tråd
+pack - pakke, flok, sæt
+goods - varer, gods
+unless - medmindre, hvis ikke
+except - undtagen, bortset fra
+southern - sydlig
+battery - batteri
+youth - ungdom, unge
+pressure - tryk, pres
+medium - mellemstor, medium
+throughout - gennem hele, overalt i
+studio - studie, atelier
+rent - husleje, leje
+remote - fjern, afsidesliggende
+theory - teori
+surface - overflade
+host - vært, værtinde, programleder
+block - blok, spærre, blokere
+repair - reparation
+fixed - fast, fastsat
+wrong - forkert,galt
+respect - respekt,respektere
+worth - værd,det værd
+campus - campus,universitetsområde
+benefit - have gavn,drage fordel,gavne
+transport - transportere,fragte
+complex - kompleks,indviklet,sammensat
+flow - flyde,strømme,flow
+literature - litteratur
+setting - ramme,miljø
+economy - økonomi
+frame - ramme,stel,indramme
+musical - musical,musikalsk forestilling
+definition - definition,betydning,forklaring
+path - sti,vej,spor
+royal - kongelig, royal
+switch - skifte, skifte til
+nation - nation, land
+highly - meget, i høj grad, særdeles
+emergency - nødsituation, akut situation
+currency - valuta, møntfod
+leather - læder, skind
+determine - bestemme, afgøre, fastslå
+historical - historisk
+scientific - videnskabelig
+particularly - især, særligt, i særlig grad
+cultural - kulturel, kulturelt
+edge - kant, rand
+balance - balance, ligevægt
+graduate - dimittend, kandidat, dimittere
+label - etiket, mærkat
+waste - spilde, affald
+effort - indsats, anstrengelse
+generally - generelt, normalt
+count - tælle, optælling
+religion - religion, tro
+claim - påstå, krav, påstand
+generation - generation, aldersgruppe
+chemical - kemisk, kemikalie
+nor - heller ikke, eller
+diamond - diamant
+fuel - brændstof, brændsel
+eastern - østlig, øst
+limit - begrænsning, begrænse, grænse
+essential - nødvendig, væsentlig, essentiel
+covered - dækket, tildækket
+drop - dråbe
+solid - fast, solid, fast stof
+presentation - præsentation
+theme - tema
+campaign - kampagne, føre kampagne
+improvement - forbedring
+spirit - ånd, gejst
+challenge - udfordring
+touch - berøring
+hire - ansætte, hyre
+election - valg
+branch - gren, filial
+magic - magi, magisk
+smart - klog, intelligent
+element - element, bestanddel
+separate - adskille, separere, holde adskilt
+define - definere, forklare, beskrive
+racing - racerløb, løb, kapløb
+religious - religiøs, from
+chain - kæde, kædeforbindelse
+approximately - cirka, omtrent, ca.
+comparison - sammenligning, kontrast
+mental - mental, psykisk
+damage - skade, beskadigelse, beskadige
+truth - sandhed, sand
+native - indfødt, oprindelig, hjemmehørende
+printing - tryk, trykning, print
+equal - lig, lige, svare til
+profit - profit, overskud, gevinst
+determined - fast besluttet, beslutsom
+nuclear - nuklear, atomar
+signal - signal, tegn
+criminal - kriminel
+powerful - kraftfuld, stærk, magtfuld
+promote - fremme, promovere
+flag - flag
+iron - jern, stryge
+script - manuskript, script
+prepared - forberedt, klar
+mix - blande, blanding
+frequently - ofte, hyppigt
+measure - måle, måling
+duty - pligt, opgave
+laboratory - laboratorium
+lack - mangel, mangle
+whatever - hvad som helst, uanset hvilken, hvilken som helst
+explore - udforske, undersøge
+reality - virkelighed
+destination - rejsemål, destination
+intelligence - intelligens, begavelse
+battle - slag, kamp
+tape - tape, klæbebånd
+judge - dommer, dømme
+remain - forblive, blive
+marriage - ægteskab
+roll - rulle, trille, bolle, kast
+translation - oversættelse
+slightly - en smule, lidt
+assist - hjælpe, assistere
+rare - sjælden, sjældent, ualmindelig
+rise - stigning, opgang
+practical - praktisk, brugbar
+originally - oprindeligt, i udgangspunktet
+aim - sigte, mål
+tip - give drikkepenge
+secondary - sekundær, mindre vigtig
+import - import, importere
+ahead - foran, i forvejen, på forhånd
+despite - trods, på trods af
+strength - styrke, kraft
+proper - korrekt, passende, ordentlig
+fear - frygt, være bange for
+previously - tidligere, førhen
+outdoors - udendørs, i det fri
+luxury - luksus
+indeed - virkelig,faktisk
+layer - lag
+slow - sænke,gøre langsommere
+spot - plet,sted
+relative - slægtning,relativ
+identity - identitet
+influence - indflydelse,påvirke
+importance - vigtighed,betydning
+empty - tømme
+specifically - specifikt,nærmere bestemt
+represent - repræsentere,stå for
+cream - cremefarvet,flødefarvet
+aware - opmærksom,klar over
+cap - kasket,hætte
+competitive - konkurrencepræget, konkurrenceminded
+poetry - poesi, digtning
+bell - klokke, bjælde
+pin - knappenål, stift, nål
+alcohol - alkohol, spiritus
+sharp - skarp
+export - eksport, eksportvare, eksportere
+occur - ske, forekomme, opstå
+percentage - procentdel, procent
+immediate - øjeblikkelig, umiddelbar
+spread - sprede, smøre, brede ud
+coach - træne, coache, vejlede
+expand - udvide, ekspandere
+participate - deltage, medvirke
+experienced - erfaren, rutineret
+totally - helt, totalt, fuldstændig
+indicate - vise, antyde, angive
+prince - prins
+soil - jord, muld
+wave - vinke, svinge hånden
+cotton - bomuld
+border - grænse
+leisure - fritid
+historic - historisk, betydningsfuld
+reflect - afspejle, reflektere, tænke over
+deliver - levere, bringe
+wonder - undre (sig), undren
+qualified - kvalificeret
+confirm - bekræfte
+warm - varme (op), gøre varm
+neither - hverken, heller ikke
+relation - forbindelse, relation, forhold
+volunteer - frivillig, melde sig
+encourage - opmuntre, tilskynde, støtte
+continuous - kontinuerlig, uafbrudt
+pan - pande, stegepande
+episode - afsnit, episode
+candidate - kandidat, ansøger
+hate - had
+liquid - væske, flydende
+reservation - reservation, bordreservation
+guard - vagt, vogte, beskytte
+properly - ordentligt, korrekt
+illegal - ulovlig, ulovligt
+keyboard - tastatur, keyboard
+suitable - egnet, passende, velegnet
+absolutely - helt, fuldstændig, absolut
+push - skub, stød
+muscle - muskel, muskulatur
+shell - skal, skaldyrsskal
+reliable - pålidelig, troværdig
+doubt - tvivl, tvivle, betvivle
+unable - ude af stand, ikke i stand til
+fighting - slåskamp, kamp
+suit - passe til, klæde
+shift - skift, vagt
+spending - udgifter, forbrug
+effectively - effektivt, virkningsfuldt
+treat - behandle, forkæle
+poverty - fattigdom, armod
+mystery - mysterium,gåde
+pull - træk,ryk
+technique - teknik,metode
+plot - handling,plot
+possibly - muligvis,måske
+typically - typisk,sædvanligvis
+smooth - glat,jævn,rolig
+mention - omtale,nævnelse
+scan - skimme,scanne,gennemse
+reaction - reaktion,respons
+aged - aldrende,gammel,lagret
+successfully - succesfuldt,med succes
+tight - tæt,stram
+contrast - kontrast,modsætning
+recommendation - anbefaling,råd
+organized - organiseret, velordnet, velorganiseret
+seed - frø
+eventually - til sidst, i sidste ende, efterhånden
+conclusion - konklusion, slutning
+valuable - værdifuld, kostbar, nyttig
+forever - for evigt, altid
+captain - kaptajn, holdleder
+heating - opvarmning, varme, varmeanlæg
+wing - vinge, fløj
+commit - forpligte (sig), begå
+tiny - meget lille, lillebitte
+tube - rør, tube
+proud - stolt, stolt af
+giant - kæmpe, gigantisk, kæmpestor
+alarm - alarm, sirene
+worst - værst
+garage - garage, bilværksted
+pleasure - fornøjelse, glæde
+prayer - bøn
+appointment - aftale
+hurricane - orkan
+producer - producent
+apart - adskilt, hver for sig
+mad - vred, sur
+strongly - stærkt, kraftigt
+horror - rædsel, gyser
+familiar - kendt, velkendt
+till - til, indtil
+sand - sand
+mainly - hovedsageligt, primært
+substance - stof, materiale
+pipe - rør, ledning
+lay - lægge, placere
+donate - donere, give
+prove - bevise, påvise
+exhibition - udstilling
+necessarily - nødvendigvis
+trend - tendens, trend
+obviously - åbenlyst, tydeligvis
+worse - værre, dårligere
+escape - undslippe, flygte, slippe væk
+obvious - indlysende, åbenlys
+folk - folk, mennesker
+arrival - ankomst
+princess - prinsesse
+mall - indkøbscenter, shoppingcenter
+yard - gård, have, baghave
+murder - mord, drab
+pour - hælde, skænke
+dust - støv, støvpartikler
+seriously - seriøst, alvorligt
+atmosphere - atmosfære, stemning
+kiss - kys, give et kys
+experiment - eksperiment, forsøg
+assignment - opgave, arbejdsopgave, skoleopgave
+glad - glad, tilfreds, lykkelig
+receipt - kvittering, bon
+ghost - spøgelse, genfærd
+champion - mester, vinder, forkæmper
+personally - personligt
+plenty - rigeligt, masser (af)
+throat - hals, svælg
+ignore - ignorere, overse
+toe - tå
+whenever - når som helst, hver gang
+fairly - temmelig, ret
+enemy - fjende, modstander
+repeat - gentagelse, repetition
+drum - tromme
+flood - oversvømmelse, oversvømme
+announcement - meddelelse, bekendtgørelse
+appreciate - sætte pris på, værdsætte
+clause - sætning, klausul
+indoor - indendørs
+regularly - regelmæssigt, jævnligt
+tend - pleje, have tendens til
+hunt - jage, søge
+complaint - klage
+locate - lokalisere, finde
+chest - bryst, kiste
+passion - lidenskab
+sight - syn, synsindtryk
+worry - bekymring
+leaf - blad
+combine - kombinere, sætte sammen
+romantic - romantisk
+examine - undersøge, gennemgå
+rugby - rugby
+kick - sparke, spark
+unlike - i modsætning til, forskellig fra
+pot - gryde,kasserolle
+achievement - præstation,bedrift
+convenient - praktisk,bekvem
+silent - stille,lydløs
+childhood - barndom
+talent - talent,evne
+shoot - skyde,sparke,kaste
+robot - robot
+powder - pulver
+entrance - indgang,entre
+attitude - holdning,indstilling
+engaged - optaget,engageret
+difficulty - vanskelighed,besvær
+container - beholder,kar
+departure - afrejse,afgang
+belief - tro, overbevisning
+killing - drab, dræbning
+attraction - attraktion, tiltrækning
+ban - forbyde, forbud
+odd - mærkelig, underlig
+mood - humør, sindsstemning
+occasion - lejlighed, anledning, begivenhed
+victim - offer
+photographer - fotograf
+coal - kul
+pleasant - behagelig, rar
+announce - annoncere, meddele, offentliggøre
+rough - ru, ujævn, hård
+shelf - hylde
+decade - årti, dekade
+honest - ærlig, oprigtig
+hang - hænge, ophænge
+retired - pensioneret, på pension
+stadium - stadion, arena
+translate - oversætte
+costume - kostume, udklædning
+perfectly - perfekt, fuldstændig
+tin - tin, blik
+portrait - portræt
+equally - lige, ligeligt, lige meget
+guilty - skyldig
+naturally - naturligt
+tail - hale
+violent - voldelig, voldsom
+underwear - undertøj
+cottage - hytte, lille hus, feriehus
+drunk - fuld, beruset
+documentary - dokumentar, dokumentarfilm
+ceiling - loft
+afford - have råd til
+quit - holde op, sige op, stoppe
+highlight - fremhæve, understrege
+spoken - talt, mundtlig
+grain - korn, kornkerne
+breath - åndedræt, åndedrag, ånde
+similarly - på samme måde, ligeledes, tilsvarende
+coin - mønt
+bomb - bombe
+investigate - efterforske, undersøge
+repeated - gentagen, gentagende
+tongue - tunge, sprog
+invest - investere, placere
+cheat - snyde, bedrage
+celebration - fejring, fest
+viewer - seer, tilskuer
+cloth - stof, klud
+weapon - våben
+fold - folde
+qualify - kvalificere, opfylde betingelser
+diagram - diagram, skema, tegning
+attach - vedhæfte, fastgøre, sætte på
+bend - bøje, bøjning, sving
+unemployment - arbejdsløshed
+profession - erhverv, profession
+friendship - venskab
+frozen - frossen, iset
+ceremony - ceremoni, festlighed
+nail - søm, negl
+mixture - blanding
+impressive - imponerende
+poem - digt
+hardly - næppe, næsten ikke
+bubble - boble
+admit - tilstå, indrømme
+fancy - lyst til, fin
+relate - forholde sig til, forstå
+swim - svømme, svømning
+suffer - lide, gennemgå
+confused - forvirret
+bee - bi
+bride - brud, nygift
+surely - sikkert, vist
+pray - bede
+injured - såret, skadet, tilskadekommen
+unlikely - usandsynligt, ikke sandsynligt
+rarely - sjældent, næsten aldrig
+advise - rådgive, råde
+survive - overleve, klare sig
+protest - protest, demonstrere
+trick - trick, list, narrestreg
+dirt - jord, snavs, skidt
+heavily - kraftigt, i høj grad
+sink - synke, gå ned
+meanwhile - i mellemtiden, imens
+innocent - uskyldig
+intention - hensigt, intention, plan
+happiness - lykke, glæde
+impression - indtryk
+calm - rolig, ro, berolige
+lip - læbe
+gather - samle, samle sig
+indirect - indirekte
+wool - uld
+arrest - anholde, arrestere, anholdelse
+attract - tiltrække, lokke
+lonely - ensom
+confident - selvsikker, sikker
+ought - bør, burde
+ugly - grim
+priest - præst
+queue - kø, række
+sculpture - skulptur
+punishment - straf
+prediction - forudsigelse, prognose
+mess - rod, uorden
+sudden - pludselig
+rope - reb, tov
+gentle - blid, mild
+headline - overskrift, hovedoverskrift
+narrative - fortælling, narrativ
+consist - bestå af, bestå i
+shake - rystelse, ryst
+silly - fjollet, tåbelig
+mild - mild, svag
+fur - pels
+fence - hegn, gærde
+breathing - vejrtrækning, åndedræt
+divide - dele, opdele
+tent - telt
+qualification - kvalifikation, bevis
+consequence - konsekvens, følge
+earthquake - jordskælv
+poet - digter
+organizer - arrangør, organisator, planlægger
+reject - afvise, forkaste
+peaceful - fredelig, rolig
+conclude - afslutte, konkludere
+talented - talentfuld, begavet, dygtig
+horrible - forfærdelig, frygtelig
+dressed - påklædt, klædt
+intend - have til hensigt, planlægge, tænke at
+bite - bide, bid
+mud - mudder
+grateful - taknemmelig
+shine - skinne
+explosion - eksplosion
+concentrate - koncentrere (sig), fokusere
+keen - ivrig, interesseret
+needle - nål
+generous - generøs
+climb - bestigning, klatring
+fascinating - fascinerende
+educated - uddannet
+pale - bleg, lys
+stranger - fremmed
+painful - smertefuld
+remind - påminde,minde om
+annoying - irriterende
+upset - ked af det,oprevet
+helicopter - helikopter
+freeze - fryse,blive til is
+unnecessary - unødvendig
+disappointed - skuffet
+excitement - spænding,begejstring
+sail - sejltur,sejlads
+brave - modig
+favour - tjeneste,venlighed
+knock - bankning,bankelyd
+ours - vores
+flour - mel
+gentleman - herre, gentleman
+prisoner - fange
+bother - forstyrre, irritere, bekymre
+poison - gift, forgifte
+countryside - landet, landdistrikt, landskab
+incredibly - utroligt, ekstremt
+similarity - lighed, lighedstræk
+ingredient - ingrediens, bestanddel
+curtain - gardin, forhæng
+expedition - ekspedition, rejse
+sailor - sømand
+statue - statue, skulptur
+quotation - citat
+relaxing - afslappende, beroligende
+emotion - følelse, emotion
+educate - undervise, uddanne
+glove - handske
+slice - skive, stykke, skære i skiver
+relaxed - afslappet, rolig
+unfair - uretfærdig
+fry - stege, fritere
+servant - tjenestefolk, tjener
+clue - spor, ledetråd
+shy - genert, sky
+cruel - grusom, ondskabsfuld
+warn - advare
+convince - overtale, overbevise
+alcoholic - alkoholisk, alkoholiker
+breathe - trække vejret, ånde
+coloured - farvet, farverig
+bake - bage
+symptom - symptom, tegn
+unemployed - arbejdsløs
+definite - bestemt, klar
+immigrant - immigrant, indvandrer
+neighbourhood - kvarter, nabolag
+weigh - veje
+hurry - skynde sig, haste
+retire - gå på pension, pensionere
+sensible - fornuftig, rimelig
+revise - revidere, gennemgå
+backwards - baglæns
+competitor - konkurrent
+analyse - analysere
+ambitious - ambitiøs
+pretend - lade som om, foregive
+shiny - skinnende, blank
+spicy - krydret, stærk (i smagen)
+consume - forbruge, indtage, bruge
+amazed - forbløffet, imponeret
+uncomfortable - ubehagelig, utilpas
+bury - begrave, grave ned
+entertain - underholde, fornøje
+supporter - tilhænger, støtter
+ambition - ambition, målsætning
+apologize - undskylde, beklage
+politician - politiker
+disadvantage - ulempe, negativ side
+indoors - indendørs, inde
+disappointing - skuffende, ærgerlig
+statistic - statistik, statistiktal
+imaginary - opdigtet, imaginær
+fashionable - moderne, smart, på mode
+admire - beundre, respektere
+summarize - opsummere, sammenfatte
+theirs - deres
+decorate - pynte, dekorere
+dislike - ikke kunne lide, modvilje
+punish - straffe
+persuade - overtale, overbevise
+tyre - dæk
+explode - eksplodere
+unpleasant - ubehagelig, ubehagelig
+cheerful - munter, glad
+embarrassing - pinligt, flovt
+annoyed - irriteret, forarget
+confuse - forvirre, gøre forvirret
+frightened - bange, skræmt
+embarrassed - forlegen, flov
+frightening - skræmmende, uhyggelig
+annoy - irritere, genere
+poisonous - giftig
+careless - uforsigtig, sjusket
+injure - skade, såre
+fasten - fastgøre, spænde fast, lukke
+frighten - skrække, skræmme
+bank - flodbred, bredden, brink
+close - tæt på, i nærheden
+content - indhold, materiale
+kind - venlig, flink
+lead - bly
+lie - lyve, løgn
+like - smag, forkærlighed
+live - direkte
+mine - mine
+old-fashioned - gammeldags
+plus - plus
+race - race
+ring - ring
+row - række
+set - sætte, anbringe
+set - sæt
+stick - sætte fast, stikke
+stick - pind
+used - vant til
+used - vant til, vant
+free - befri, frigive
+but - undtagen
+time - tidsbestemme, time
+price - prissætte, fastsætte
+date - gå ud med, date
+back - støtte, bakke op om
+make - mærke, fabrikat
+high - højdepunkt, top
+very - meget, præcis, selve
+privacy - privatliv, privathed
+map - kortlægge, lave kort over
+way - alt for, langt
+line - stille op, sætte i række
+national - statsborger
+address - tale til, henvende sig til, tage fat på
+subject - underlagt, afhængig af
+even - jævn, lige, flad
+being - væsen, skabning
+file - arkivere, gemme
+project - planlægge, forudsige, beregne
+found - stifte, grundlægge, etablere
+house - huse, indkvartere, rumme
+county - amt, distrikt
+power - forsyne med energi, drive
+following - efter, i forlængelse af
+current - strøm, strømning
+rate - vurdere, bedømme, anmelde
+account - forklare, redegøre for, være årsag til
+level - udjævne, jævne, nivellere
+title - navngive,give titel,titulere
+insurance - forsikring
+low - lavpunkt,bund,lavt niveau
+value - sætte pris på,vurdere,værdsætte
+print - udskrift,tryk,aftryk
+process - behandle,forarbejde,processere
+stock - lager,varebeholdning
+credit - tilskrive,tro på,tilskrive æren
+estate - godseje,ejendom,bo
+select - vælge,udvælge
+register - registrere,tilmelde,register,fortegnelse
+model - vise,modellere
+feedback - tilbagemelding,feedback,respons
+additional - yderligere,ekstra
+latest - seneste,nyeste,sidste nyt
+status - status, stand
+issue - udstede, udsende, offentliggøre
+range - spænde fra, variere, omfatte
+picture - skildre, beskrive, forestille
+professional - professionel, fagperson, ekspert
+yet - dog, alligevel
+committee - komité, udvalg, råd
+delivery - levering, aflevering
+term - kalde, betegne, navngive
+try - forsøg, prøve
+cell - celle, lille rum
+self - selvet, identitet, selv
+council - råd, udvalg, komité
+track - spore, følge, registrere
+edition - udgave, version
+association - forening, forbindelse, sammenhæng, sammenslutning
+display - vise, udstille, skærm, udstilling
+limited - begrænset, sparsom, indskrænket
+means - middel, metode, måde, midler
+official - embedsmand, tjenestemand, officiel
+district - kvarter, distrikt, område
+document - dokumentere, registrere
+material - materiel, materielt, fysisk
+bill - fakturere, opkræve, sende regning
+via - via, gennem, ved hjælp af
+finance - finans, økonomi, finansiering, finansiere
+edit - redigere, rette
+function - fungere, virke
+submit - indsende, aflevere, indgive
+amount - udgøre, beløbe sig til
+feel - fornemmelse, følelse, stemning
+construction - byggeri, konstruktion, anlægsarbejde
+protection - beskyttelse, værn, sikring
+loan - lån, kredit
+position - placere, sætte, opstille
+step - træde, tage et skridt, gå
+annual - årlig, årligt, hvert år
+corporate - virksomheds-, selskabs-, erhvervs-
+purchase - køb, anskaffelse, købe
+figure - regne ud, finde ud af, antage
+speed - køre for stærkt, fremskynde
+discount - sætte ned i pris, give rabat, nedsætte
+stuff - stoppe, fylde, proppe
+agency - agentur, bureau, instans, handlefrihed
+income - indkomst, indtægt
+overall - overordnet, samlet set, alt i alt
+commission - provision, kommission
+package - pakke
+regional - regional, lokal
+administration - administration, ledelse, forvaltning
+bar - spærre, udelukke
+institute - institut, institution
+screen - screen(e), undersøge, teste
+selection - udvalg, valg, sortiment
+volume - rumfang, lydstyrke, volumen
+executive - direktør, leder, udøvende
+lower - sænke, reducere, nedsætte
+bush - busk
+military - militær, militæret, forsvar
+leave - orlov, fri, tilladelse
+cable - kabel, ledning
+division - opdeling, fordeling, afdeling
+object - modsætte sig, protestere
+appropriate - passende, hensigtsmæssig
+sample - prøve, smage på
+investment - investering, indsats
+flash - lysglimt, glimt, flash
+structure - strukturere, organisere, opbygge
+fund - fond, pulje, finansiere, støtte
+contract - kontrakt, aftale
+multiple - flere, mange
+distribution - fordeling, distribution
+industrial - industriel
+potential - potentiel, potentiale
+associated - forbundet, associeret, relateret
+cancer - kræft
+schedule - tidsplan, planlægge
+approach - tilgang, nærme sig
+hold - greb, fat
+unique - unik, enestående
+survey - undersøge, spørgeundersøgelse
+feed - foder
+secure - sikre, sikker
+round - runde
+master - mester, beherske, herre
+transfer - overføre, overførsel
+ship - sende, fragte
+classic - klassisk, klassiker
+command - befaling, kommandere
+assessment - vurdering, bedømmelse
+ensure - sikre, sørge for
+thus - dermed, således
+budget - budget, økonomisk plan
+maximum - maksimum, størst
+forward - fremad, fremadrettet
+significant - betydelig, væsentlig
+housing - boliger, boligbyggeri
+senior - senior, ældre, overordnet
+grand - storslået, imponerende
+trial - forsøg, retssag
+entire - hel, komplet
+positive - fordel, positiv
+publication - publikation, udgivelse
+trust - tillid, stole på
+session - session, møde
+academic - akademiker, universitetslærer, universitetsforsker
+grade - bedømme, vurdere, give karakter
+panel - panel, plade, komité
+otherwise - ellers, på anden måde, i modsat fald
+mission - mission, opgave
+sense - fornemme, mærke, opdage
+stage - iscenesætte, opføre, arrangere
+internal - intern, indre
+detailed - detaljeret, grundig
+target - målrette, rette mod, sigte mod
+debt - gæld, gældsforpligtelse
+medium - mellemstørrelse, medium, medie
+core - kerne, centrum, central
+fee - gebyr, takst, honorar
+virtual - virtuel, online
+external - ekstern, udvendig
+aid - hjælp, støtte, bistand
+minimum - mindste, minimum
+visual - visuel
+host - være vært for, afholde, arrangere
+civil - høflig, borgerlig, civil
+steel - stål
+wrong - uretfærdighed, fejl
+sector - sektor, område
+capacity - kapacitet
+fully - fuldstændig, helt
+unknown - ukendt
+trip - snuble, falde
+worth - værdi
+progress - gøre fremskridt, udvikle sig
+funding - finansiering, støtte
+lord - herre, adelsmand, Herren
+grant - tildele, give, tilskud
+beyond - på den anden side af, forbi, ud over
+former - tidligere, forhenværende
+zone - zone, område
+complex - kompleks, anlæg
+scale - skala, målestok, vægt
+stand - stå, bod, stand
+critical - kritisk, afgørende
+chief - hoved-, øverste, leder, chef
+detail - detalje, detaljere, beskrive i detaljer
+switch - kontakt, afbryder, knap
+relevant - relevant, vedkommende
+justice - retfærdighed, retssystem
+demand - krav, efterspørgsel
+advance - fremskridt, forskud, fremrykke, forud
+firm - firma, virksomhed
+species - art, arter
+resort - feriested, udvej
+facility - facilitet, anlæg
+minister - minister
+monitor - skærm, overvåge, følge med i
+vision - syn, vision
+patient - tålmodig
+actual - faktisk, egentlig
+satellite - satellit
+root - rod
+shot - skud, shot
+initial - indledende, oprindelig
+league - liga, forbund, alliance
+chair - lede, være formand for
+phase - fase, etape, stadium
+motor - motor, motordrevet
+install - installere, sætte op, montere
+mass - masse, stor mængde
+breast - bryst
+surgery - kirurgi, operation
+component - komponent, del, bestanddel
+enable - muliggøre, gøre muligt
+guarantee - garantere, sikre, garanti
+fuel - forsyne med brændstof, nære
+freedom - frihed, selvbestemmelse
+stream - bæk, strømning
+pick - valg, udvælgelse
+hearing - hørelse, høring
+therapy - terapi, behandling
+upper - øverste, øvre
+prime - fremragende, førsteklasses, vigtigst
+urban - bymæssig, urban
+load - læsse, last, fylde
+finding - fund, resultat, konstatering
+challenge - udfordre, anfægte
+intended - tiltænkt, beregnet, tilsigtet
+hire - leje, ansættelse, udlejning
+mount - bestige, stige, montere
+rank - rang, placering, rangere, placere
+procedure - procedure, fremgangsmåde
+leadership - lederskab, ledelse
+faith - tro, tillid
+chain - kæde, kæde sammen, forbinde
+domestic - huslig, indenlandsk, lokal
+reach - rækkevidde, armslængde, række
+sequence - sekvens, rækkefølge, forløb
+inch - tomme, tommer
+opening - åbning, mulighed, stilling
+reserve - reserve, forråd, reservere
+produce - afgrøder, frugt og grønt, landbrugsvarer
+failure - fiasko, fejl, svigt
+approval - godkendelse, tilladelse, accept
+draft - udkast, skitse, skrive udkast
+chart - kortlægge, diagrammatisere, tegne diagram
+equal - ligemand, lige, jævnbyrdig
+matching - matchende, ens, passer sammen
+disc - disk, skive, cd
+sponsor - sponsor, sponsorere
+cast - kaste, rollebesætning, besætte
+soul - sjæl
+maintain - vedligeholde, opretholde
+priority - prioritet, forrang
+brief - kort
+fix - reparation, løsning
+handle - håndtere, håndtag
+associate - forbinde, associere
+gain - opnå, få, gevinst
+depth - dybde
+concept - begreb, koncept
+origin - oprindelse, kilde
+battle - kæmpe, kamp
+wire - ledning, tråd
+rural - landlig
+obtain - få, skaffe
+negative - negativ, negativt svar
+proposal - forslag
+conduct - lede, gennemføre, opførsel, adfærd
+representative - repræsentant, repræsentativ
+frequency - frekvens, hyppighed
+minor - mindre, ubetydelig
+extreme - ekstrem, yderpunkt
+creation - skabelse, kreation
+chairman - formand, bestyrelsesformand
+violence - vold
+permanent - permanent, varig
+seat - sætte, placere
+philosophy - filosofi
+regulation - forskrift, regel
+reduction - reduktion, nedsættelse
+junior - junior, yngre, mindre erfaren
+whom - hvem
+presence - tilstedeværelse, nærvær
+majority - majoritet, flertal
+scheme - plan, ordning, skema
+combination - kombination, sammensætning, blanding
+comfort - komfort, trøst
+appeal - anmodning, anke, appel, tiltrækning
+beat - rytme, takt
+household - husstand, husholdning
+arms - våben
+contemporary - moderne, nutidig, samtidig
+spot - få øje på, opdage, spotte
+reasonable - rimelig, fornuftig
+relief - lettelse, lindring
+permit - tillade, tilladelse, tilladelsesbevis
+proof - bevis, bevismateriale
+instance - eksempel, tilfælde
+ideal - ideal
+evil - ond, ondskab
+shape - forme, præge
+concerned - bekymret, optaget af
+mixed - blandet, sammensat
+preparation - forberedelse, klargøring
+attempt - forsøg, forsøge
+accurate - nøjagtig, præcis
+raw - rå, ukogt
+establish - etablere, oprette, indføre
+extent - omfang, rækkevidde, grad
+aircraft - luftfartøj, fly
+conflict - konflikt, sammenstød, uoverensstemmelse
+concern - bekymring, anliggende, angå, bekymre
+trouble - forstyrre, volde problemer, besvære
+spread - sprede, spredning, udbredelse
+specialist - specialist, ekspert, fagperson, specialiseret
+investigation - efterforskning, undersøgelse, research
+institution - institution, organisation
+seek - søge, lede efter, forsøge at få
+agenda - psykologi
+psychology - dyreliv, vildt, natur
+wildlife - dyreliv, vilde dyr og planter
+plain - simpel, enkel, uden pynt
+launch - lancere, sætte i gang, iværksætte
+holy - hellig
+bond - bånd, forbindelse, relation
+requirement - krav, nødvendighed, forudsætning
+border - grænse op til, grænse til
+debate - debat, diskutere, debattere
+efficient - effektiv, rationel
+commitment - forpligtelse, engagement
+constant - konstant, vedvarende, stadigt
+pure - ren, ublandet
+hell - helvede
+assume - anta, formode, antage
+confidence - selvtillid, tillid
+consistent - konsekvent, ensartet, stabil
+objective - mål, objektiv
+crew - besætning, hold, team
+genre - genre, type
+slide - glide, skubbe, glid
+enhance - forbedre, forstærke
+contribute - bidrage, give, medvirke
+tank - tank, beholder
+estimate - anslå, skøn
+cancel - annullere, aflyse
+delay - forsinke, udsætte, forsinkelse
+initiative - initiativ, foretagsomhed
+examination - eksamen, undersøgelse
+modify - ændre, justere
+truly - virkelig, sandelig
+universe - univers, kosmos
+perspective - perspektiv, synsvinkel
+consideration - overvejelse, hensyn
+broad - bred,omfattende
+labour - arbejde,arbejdskraft
+saving - opsparing,sparepenge,besparelse
+vary - variere,ændre sig,afvige
+contest - konkurrence,konkurrere om,bestride
+sum - sum,beløb,total
+significantly - betydeligt,væsentligt,markant
+temporary - midlertidig,provisorisk,forbigående
+contribution - bidrag,indsats,tilskud
+measurement - måling,måltal
+solar - sol-,solenergi,solcelledrevet
+catch - fangst,greb
+transition - overgang,skift,forandring
+split - splitte,dele,splittelse,deling
+heaven - himmel,paradis,himlen
+pregnant - gravid
+spiritual - åndelig, spirituel
+hunting - jagt
+shift - skifte, flytte, ændre
+flexible - fleksibel, smidig
+numerous - talrige, mange, adskillige
+relatively - relativt, forholdsvis
+crisis - krise
+massive - massiv, enorm
+revolution - revolution, opstand
+landscape - landskab, terræn
+rapid - hurtig, rask
+sensitive - følsom, sensitiv
+calculate - beregne, regne ud
+broadcast - sende, udsende, udsendelse
+anniversary - jubilæum, årsdag
+resident - beboer, indbygger, bosiddende
+plot - planlægge, udtænke
+regard - anse, betragte, hensyn, respekt
+strike - slå, ramme, strejke
+narrow - indsnævre, gøre smallere
+threat - trussel, fare
+willing - villig, parat
+operate - betjene, drifte, operere
+stable - stabil, fast
+severe - alvorlig, streng, svær
+generate - frembringe, skabe, generere
+capture - fange, indfange, tilfangetagelse
+desire - ønske, begær, længsel
+rubber - gummi,naturgummi,gummimateriale
+inner - indre, inderste
+tone - tone, klang
+alarm - alarmere, advare, forskrække
+angle - vinkel, synsvinkel
+worst - værst, det værste
+convert - omdanne, konvertere
+principle - princip, regel, grundsætning
+gang - bande, gruppe
+fellow - medstuderende, kollega, kammerat
+blind - blind
+capable - i stand til, kapabel, dygtig
+victory - sejr, triumf
+joy - glæde, fryd
+parliament - parlament, folketinget
+citizen - borger, statsborger
+absolute - absolut, fuldstændig
+concentration - koncentration, fokus
+evaluate - vurdere, bedømme
+tropical - tropisk
+bet - vædde, væddemål, satse
+existence - eksistens, tilværelse
+apparently - tilsyneladende, åbenbart
+surrounding - omgivende, omkringliggende
+popularity - popularitet
+desert - forlade, svigte
+worse - det værste, værre
+fundamental - fundamental, grundlæggende, basal
+somewhat - en smule, noget, i nogen grad
+emphasis - vægt, fokus, betoning
+aspect - aspekt, synsvinkel, side
+crash - kollision, sammenstød, nedbrud, brag
+shadow - skygge
+infection - infektion
+expense - udgift, omkostning, rejseudgifter
+extend - forlænge, udvide
+entirely - helt, fuldstændigt
+rescue - redde, befri, redning
+closely - nøje, tæt, omhyggeligt
+shooting - skydning, optagelse
+elsewhere - et andet sted, andre steder
+conservative - konservativ, forsigtig
+shock - chok, stød
+demonstrate - demonstrere, vise, påvise
+rush - skynde sig, haste, travlhed
+whereas - hvorimod, mens
+acceptable - acceptabel, acceptable, godkendt
+satisfied - tilfreds, tilfredsstillet
+sentence - dømme, idømme, give en straf
+wealth - rigdom, formue
+venue - sted, spillested, arena
+vital - vigtig, livsvigtig, afgørende
+obligation - forpligtelse, pligt
+insight - indsigt, forståelse
+outcome - resultat, udfald
+armed - bevæbnet, udrustet
+partly - delvis, delvist
+hunt - jagt
+moral - moralsk, moral
+burn - forbrænding, brændmærke
+tough - robust, sej, vanskelig, hård
+incident - hændelse, episode
+decrease - falde, mindske, reduktion
+minority - minoritet, mindretal
+defence - forsvar, beskyttelse
+wise - klog, forstandig
+vitamin - vitamin, vitaminstof
+widely - bredt, i vid udstrækning
+emotional - følelsesladet, emotionel
+fault - fejl, skyld
+silk - silke
+hurt - smerte, såret følelse
+slip - glide, smutte, stikke
+witness - vidne, være vidne til
+assess - vurdere, bedømme
+loose - løs, løstsiddende
+increasingly - i stigende grad, mere og mere
+routine - rutine, sædvanlig
+basically - grundlæggende, i bund og grund
+pace - tempo, hastighed
+wage - løn, timeløn
+observation - iagttagelse, bemærkning
+opposition - modstand, opposition
+recall - huske, erindre
+rapidly - hurtigt, hastigt
+vast - enorm, vidtstrakt
+outline - oversigt, skitse, plan
+wrap - indpakke, pakke ind
+licence - licens, tilladelse, kørekort
+discipline - disciplin, selvkontrol
+commonly - almindeligvis, ofte
+inform - informere, underrette, oplyse
+cry - råb, skrig, gråd
+largely - stort set, i høj grad, hovedsagelig
+stretch - strække, strækning, udstrækning
+furthermore - desuden, endvidere, ydermere
+decline - afslå, afvise, falde, nedgang
+adopt - adoptere, tage til sig, indføre
+outer - ydre, yderste, udvendig
+crop - afgrøde, høst
+reputation - omdømme, ry
+curve - kurve, krumning, bøje
+passage - afsnit, passage, gang
+logical - logisk, fornuftig, rimelig
+criticism - kritik
+initially - oprindeligt, i starten, først
+pointed - spids, spidset
+mistake - forveksle, tage fejl
+mineral - mineral, mineralstof
+fortune - skæbne, formue, held
+exploration - udforskning, opdagelsesrejse
+tune - melodi, sang
+slave - slave, træl
+ethical - etisk, moralsk
+struggle - kæmpe, kamp
+ultimately - til sidst, i sidste ende
+artificial - kunstig, uægte
+constantly - konstant, hele tiden, stadigt
+resolve - løse, beslutte
+bunch - bundt, klase, gruppe
+lung - lunge, lunger
+tale - fortælling,historie
+opposed - imod,modsat
+cure - helbrede,kur
+harm - skade
+engage - deltage,engagere
+suspect - mistænke,mistænkt
+crucial - afgørende
+pitch - tonehøjde,kast
+offensive - stødende,krænkende
+dozen - dusin
+occasionally - lejlighedsvis,af og til
+apparent - tydelig,tilsyneladende
+recover - komme sig,genoprette
+fold - fold,bøjning
+approve - godkende
+desperate - desperat, fortvivlet
+participant - deltager, medvirkende
+drag - trække, slæbe
+rely - stole på, regne med
+silence - stilhed, tavshed
+organ - organ, kropsorgan
+satisfy - tilfredsstille, gøre tilfreds
+shelter - ly, husly, beskytte, søge ly
+preserve - bevare, beskytte
+praise - ros, rose, berømme
+realistic - realistisk, virkelighedsnær
+float - flyde, svæve
+acquire - skaffe, erhverve, få
+retain - beholde, bevare
+tunnel - tunnel, underjordisk passage
+distribute - uddele, distribuere, sende ud
+dramatic - dramatisk, følelsesladet
+nevertheless - alligevel, ikke desto mindre, dog
+flame - flamme, ildflamme
+elderly - ældre, ældre mennesker
+extraordinary - ekstraordinær, usædvanlig, enestående
+illustration - illustration, billede, tegning
+construct - bygge, konstruere, opbygge
+detect - opdage, registrere, finde
+complicated - kompliceret, indviklet, vanskelig
+collapse - falde sammen, styrte sammen, sammenbrud
+barrier - barriere, forhindring, spærring
+arise - opstå, forekomme
+reveal - afsløre, vise, røbe
+strict - streng, striks
+enquiry - forespørgsel, spørgsmål
+intense - intens,kraftig
+steady - stabil,jævn,fast
+blame - bebrejde,give skylden,skyld
+decent - anstændig,ordentlig
+anger - vrede,harm
+rid - befri,slippe af med
+alter - ændre,forandre
+reward - belønning,belønne
+artistic - kunstnerisk,kreativ
+slight - let,lille,svag
+deeply - dybt,inderligt
+pursue - forfølge,stræbe efter
+grab - gribe,snuppe,tage
+observe - observere,iagttage,bemærke
+bacteria - bakterie, bakterier
+transform - forvandle, omdanne, ændre
+bullet - kugle, projektil
+encounter - møde, støde på
+notion - idé, forestilling, opfattelse
+defend - forsvare, beskytte
+aggressive - aggressiv, pågående
+dig - grave
+deny - benægte, nægte, afvise
+folding - sammenklappelig, foldbar
+prospect - udsigt, mulighed, udsigter
+cite - citere, nævne, henvise til
+imagination - fantasi, forestillingsevne
+shade - skygge
+rhythm - rytme
+unexpected - uventet, overraskende
+characteristic - kendetegn, egenskab, træk
+defeat - besejre, slå, nederlag
+shame - skam
+wherever - hvor som helst, uanset hvor
+surround - omgive, omringe, indkredse
+divide - opdeling, skel, splittelse
+deserve - fortjene
+nerve - mod, nerve
+acknowledge - erkende, bekræfte
+impressed - imponeret, fascineret
+slope - skråning, hældning
+lean - læne (sig), bøje sig
+excuse - undskyldning, undskylde
+courage - mod, tapperhed
+settle - berolige, afgøre, ordne, slå sig ned
+propose - foreslå, fremsætte
+criterion - kriterium, målestok
+phenomenon - fænomen
+conscious - bevidst, ved bevidsthed
+remark - bemærkning, bemærke
+convinced - overbevist
+gradually - gradvis, efterhånden
+afterwards - bagefter, senere, derefter
+opponent - modstander
+wound - sår, såre
+elect - vælge
+sticky - klæbrig, klæbende
+delight - glæde, fornøjelse
+declare - erklære, meddele
+affair - affære, anliggende, sag
+heel - hæl
+justify - retfærdiggøre, begrunde
+possess - eje, besidde
+hollow - hul, tom indeni
+harmful - skadelig, skadeligt
+mysterious - mystisk, gådefuld
+pose - placere, skabe, udgøre
+nightmare - mareridt, skrækscenarie
+impose - pålægge, indføre, påtvinge
+favour - foretrække, støtte
+urge - opfordre, tilskynde
+creature - skabning, væsen
+sympathy - sympati, medfølelse
+resist - modstå, gøre modstand mod
+bent - bøjet, krum
+interpret - fortolke, tolke
+bitter - bitter
+honour - ære, hædre
+illustrate - illustrere, vise
+shallow - lav, overfladisk
+pile - bunke, stak
+humour - humor
+offence - forseelse, fornærmelse
+decoration - dekoration, pynt
+adapt - tilpasse, omstille
+neat - ryddelig, smart
+imply - antyde, implicere
+critic - kritiker
+enthusiasm - entusiasme, begejstring
+confusing - forvirrende, uklar
+weakness - svaghed, svagt punkt
+scream - skrige, skrig
+emerge - dukke op, fremkomme, opstå
+pupil - elev, pupille
+expectation - forventning
+interrupt - afbryde, forstyrre
+shocked - chokeret, rystet
+delighted - begejstret, henrykt
+judgement - vurdering, dømmekraft
+regret - fortryde, beklagelse
+oppose - være imod, modsætte sig
+lively - livlig, energisk
+sweep - feje
+expose - afsløre, udsætte
+inspire - inspirere, motivere
+stiff - stiv, hård
+accompany - ledsage, følge, medfølge
+hesitate - tøve, nøle
+rub - gnide, gnubbe
+emphasize - understrege, fremhæve, betone
+steep - stejl, brat
+forgive - tilgive
+depressed - deprimeret, nedtrykt
+wealthy - rig, velhavende, velstående
+govern - regere, styre, lede
+feather - fjer
+owe - skylde, være skyldig
+melt - smelte
+curved - buet, krum
+swear - sværge, bande
+threaten - true
+enthusiastic - entusiastisk, begejstret
+anxious - bekymret, ængstelig
+insist - insistere, fastholde
+deliberately - bevidst, med vilje
+obey - adlyde, følge
+multiply - gange, multiplicere, formere
+humorous - humoristisk, morsom
+dominate - dominere, beherske
+abandon - forlade, opgive
+psychologist - psykolog
+beg - bede, tigge
+sincere - oprigtig, ægte
+dismiss - bortvise, afvise
+deliberate - overlagt, bevidst, forsætlig
+impress - imponere, gøre indtryk på
+circumstance - omstændighed, forhold, situation
+whisper - hviske, hvisken, hvisle
+unconscious - bevidstløs, uden bevidsthed
+ashamed - skamfuld, flov
+stare - stirre, glo
+upwards - opad, opadtil, opadgående
+depressing - deprimerende, nedtrykkende
+offend - fornærme, såre, krænke
+criticize - kritikere, kritisere
+accuse - anklage, beskylde
+dishonest - uærlig, falsk
+impatient - utålmodig
+downwards - nedad, nedadtil, nedadgående
+bear - holde ud, tåle
+close - afslutning, slutning
+long-term - langsigtet, langvarig
+pension - pension
+plus - plus, ekstra, desuden
+tear - rive, flænge, rive i stykker, revne
+tear - tåre
+wind - sno, vikle
+can - dåse, kunne
+one - en, ét, én
+do - gøre, lave
+like - kan lide, som, favorit
+last - sidste, vare
+long - lang, længe
+live - bo, leve, direkte
+second - anden, sekund
+light - let, lys, tænde
+close - tæt, lukke, slutning
+bank - bank, pengeinstitut
+kind - venlig, slags, type
+match - kamp, matche, passe sammen
+minute - meget lille, minut
+lie - lygn, lyve, løgn
+o'clock - klokken
+info - info, oplysninger, information
+terms - vilkår, betingelser, termer
+forum - forum, diskussionsforum
+index - indeks, register
+rating - vurdering, bedømmelse, rating
+password - adgangskode, password
+audio - lyd,audio
+making - fremstilling,skabelse
+id - id,det
+format - format,udformning
+electronics - elektronik,elektroniske apparater
+database - database
+federal - føderal,forbunds-
+mortgage - boliglån,realkreditlån
+corporation - selskab,aktieselskab
+teens - teenageårene,teenageår
+bid - bud,byde
+logo - logo,varemærke
+registration - registrering,tilmelding
+mode - tilstand,indstilling,måde
+super - super,fantastisk
+foundation - fundament, grundlag
+prior - tidligere, forudgående
+navigation - navigation, rutevejledning
+kit - sæt, kit
+retail - detailhandel
+input - input, inddata, bidrag
+valid - gyldig, acceptabel
+testing - testning, afprøvning
+abstract - abstrakt, teoretisk
+output - output, resultat, produktion
+resolution - beslutning, løsning
+assistance - hjælp, bistand
+graphics - grafik, billeder, illustrationer
+protein - protein, proteiner
+transportation - transport, befordring
+membership - medlemskab, medlemsstatus
+moving - bevægende, rørende
+programming - programmering, kodning
+evaluation - evaluering, vurdering
+monthly - månedlig, hver måned
+basket - kurv, fletkurv
+weekly - ugentlig, hver uge
+installation - installation, opsætning
+auction - auktion
+random - tilfældig, vilkårlig
+certificate - certifikat, bevis
+motion - bevægelse, forslag
+trading - handel, køb og salg
+coverage - dækning, omfang
+naked - nøgen, blottet
+publishing - forlagsbranchen, udgivelse
+palm - håndflade
+manufacturing - fremstilling, produktion
+fantasy - fantasi, fantasy
+bug - insekt, fejl
+rose - rose
+joint - fælles, led
+reporting - rapportering, nyhedsformidling
+nursing - sygepleje
+recovery - bedring, genopretning
+comprehensive - omfattende, grundig
+universal - universel, alment gældende
+counter - disk, tæller, imødegå
+automatically - automatisk
+workshop - workshop, kursus
+extension - forlængelse,tillæg
+golden - gylden,guldfarvet
+lighting - belysning,lysopsætning
+gene - gen
+icon - ikon,symbol
+delete - slette,fjerne
+aids - hjælpemiddel,hjælp
+graphic - grafisk
+tag - mærkat,mærke
+framework - rammeværk,struktur
+disk - disk,skive
+revenue - indtægt,omsætning
+gaming - videospil,spil
+clip - klips,klemme
+partnership - partnerskab,samarbejde
+editorial - leder, redaktionel
+economics - økonomi, samfundsøkonomi
+acid - syre, sur
+failed - mislykket, fejlet
+ultimate - ultimativ, endelig
+forecast - forudsigelse, prognose, vejrudsigt
+accuracy - nøjagtighed, præcision
+dynamic - dynamisk, energisk
+gender - køn
+agriculture - landbrug, jordbrug
+infrastructure - infrastruktur
+nutrition - ernæring, næring
+instant - øjeblikkelig
+automatic - automatisk
+healthcare - sundhedspleje, sundhedsvæsen
+participation - deltagelse, medvirken
+convention - konference, kongres, møde
+principal - vigtigst, rektor, skoleleder
+cruise - krydstogt, sejle, krydse
+dealer - forhandler, sælger, narkohandler
+nearby - i nærheden, nærliggende, tæt på
+exposure - udsættelse, eksponering
+signature - underskrift, signatur
+circuit - kredsløb, kreds, rute
+hip - hofte
+promotion - forfremmelse, kampagne
+dot - prik, punkt, punktum
+hidden - skjult, gemt
+revision - revision, ændring, rettelse
+conservation - beskyttelse, bevarelse, naturbevarelse
+evolution - udvikling, evolution
+operator - operatør, rejsearrangør, virksomhed
+usage - brug, anvendelse, forbrug
+ink - blæk
+lane - vognbane, kørefelt, bane
+sporting - sportslig, fair
+organic - økologisk, organisk
+equivalent - ækvivalent, tilsvarende, ligeværdig
+curriculum - læreplan, pensum
+investor - investor, investeringsselskab
+elementary - elementær, grundlæggende
+exit - udgang, forlade, gå ud
+highway - motorvej, hovedvej
+booking - reservation, booking, bestilling
+portion - portion, del, andel
+notebook - notesbog, blok, noteshæfte
+disabled - handicappet, funktionsnedsat, deaktiveret
+retirement - pension, pensionering, tilbagetrækning
+visa - visum, indrejsetilladelse
+lens - linse, objektiv
+democratic - demokratisk, folkevalgt
+bound - bundet, forpligtet, fastbundet
+recognition - genkendelse, anerkendelse
+territory - territorium, område
+disability - handicap, funktionsnedsættelse, invaliditet
+extensive - omfattende, vidtgående
+affordable - overkommelig, prisbillig, billig
+outstanding - fremragende, enestående
+tournament - turnering, stævne
+terminal - terminal, terminalbygning, endelig
+empire - imperium, rige
+newly - nyligt, for nylig
+expansion - udvidelse, ekspansion
+downtown - bymidte, centrum
+implement - implementere, gennemføre
+sufficient - tilstrækkelig, nok
+awareness - bevidsthed, kendskab
+governor - guvernør, regionsleder
+democracy - demokrati
+insert - indsætte, indføre
+biological - biologisk
+romance - kærlighedshistorie, romance
+bargain - kup, tilbud
+satisfaction - tilfredshed
+intellectual - intellektuel
+carbon - kulstof
+interaction - interaktion, samspil
+dependent - afhængig
+mechanical - mekanisk
+applicant - ansøger
+diversity - mangfoldighed, diversitet
+deposit - depositum, indskud, indsætte, indbetale
+seminar - seminar, kursus
+specify - angive, specificere, præcisere
+concrete - konkret, beton
+completion - færdiggørelse, fuldførelse, afslutning
+voting - afstemning, stemmegivning
+consumption - forbrug
+consultant - konsulent
+ownership - ejerskab, ejendomsret, ansvar
+sustainable - bæredygtig, holdbar
+innovation - innovation, nyskabelse
+parallel - parallel, sideløbende
+bold - modig, dristig, vovet
+opera - opera, operaforestilling
+asset - aktiv, værdifuld ejendel
+exception - undtagelse
+duration - varighed, længde
+fabric - stof, tekstil, struktur
+primarily - primært, hovedsageligt
+recruitment - rekruttering, ansættelse
+cute - sød, nuttet, charmerende
+expertise - ekspertise, faglig viden
+mechanism - mekanisme, system, fremgangsmåde
+welfare - velfærd, velfærdsstøtte
+peer - jævnaldrende, ligestillet
+innovative - nyskabende, innovativ
+legend - legende, sagn
+monster - monster, uhyre
+formation - dannelse, formation, opbygning
+rail - skinne, gelænder, rækværk
+determination - beslutsomhed, viljestyrke, målbevidsthed
+animation - animation, tegnefilm
+rob - røve, stjæle fra, frarøve
+ongoing - igangværende, løbende, vedvarende
+era - æra, epoke, tidsalder
+analyst - analytiker, analysespecialist
+attachment - vedhæftning, bilag, vedhæftet fil
+comic - komisk, morsom, tegneserie
+jet - jetfly, passagerjet
+crack - revne, sprække
+craft - håndværk, håndarbejde, udforme
+terrorism - terrorisme
+ethnic - etnisk
+vertical - lodret
+interpretation - fortolkning
+deck - dæk, terrasse
+temple - tempel, tinding
+genetic - genetisk
+immigration - indvandring, immigration
+inquiry - forespørgsel, henvendelse
+exhibit - udstilling, udstille, udstillingsgenstand
+visible - synlig
+receiver - modtager, modtageren
+progressive - progressiv
+championship - mesterskab,titel
+depression - depression,nedtrykthed
+tissue - papirlommetørklæde,serviet
+fraud - bedrageri,svindel
+workplace - arbejdsplads,arbejdssted
+clinic - klinik,lægeklinik
+packet - pakke,pakning
+placement - placering,anbringelse,jobplacering
+subsequent - efterfølgende,senere
+mayor - borgmester
+adequate - tilstrækkelig,passende
+hence - derfor,følgelig,således
+occupation - erhverv,beskæftigelse,job
+radiation - stråling,radioaktivitet
+overseas - oversøisk,i udlandet,udenlandsk
+globe - jordklode, globus
+medication - medicin, lægemiddel
+pride - stolthed, ære
+independence - uafhængighed, selvstændighed
+survival - overlevelse
+screening - screening, kontrol, undersøgelse
+lifetime - levetid, livstid
+puzzle - puslespil, gåde
+penalty - straf, bøde
+casual - afslappet, uformel
+divorce - skilsmisse, skilles
+boost - løft, forøgelse, øge
+scholarship - stipendium, legat
+pension - pension, pensionsydelse
+diverse - forskelligartet, varieret, mangfoldig
+genuine - ægte, oprigtig
+overnight - natten over, til næste dag
+exceed - overskride, overstige
+probability - sandsynlighed, chance
+literary - litterær
+pill - pille, tablet
+theft - tyveri
+seeker - søger, jobsøger
+wisdom - visdom
+deadline - frist, deadline
+shore - kyst, bred
+destruction - ødelæggelse
+disorder - lidelse, forstyrrelse
+conventional - konventionel, traditionel, almindelig
+habitat - habitat, levested
+punk - punk, punker
+besides - udover, desuden, foruden
+collector - samler
+convenience - bekvemmelighed, praktisk fordel
+terror - terror, rædsel
+clerk - kontorassistent, ekspedient
+orchestra - orkester
+moreover - desuden, ydermere, endvidere
+lottery - lotteri
+aside - til side, for sig
+trace - spor, tegn, spore
+voluntary - frivillig, frivilligt
+consult - konsultere, rådføre sig
+greatly - meget, i høj grad, kraftigt
+arrow - pil
+weird - mærkelig, underlig
+oxygen - ilt
+stroke - slag, slagtilfælde
+headquarters - hovedkontor, hovedkvarter
+hook - krog, hægte
+proceed - fortsætte, gå videre
+timing - timing, tidspunkt
+donation - donation, gave
+workforce - arbejdsstyrke
+founder - grundlægger, stifter
+steam - damp
+restore - gendanne, genoprette, restaurere
+variation - variation, afvigelse
+chase - jage, forfølge, jagt
+fame - berømmelse, ry
+extract - uddrag, udtrække, udvinde
+eliminate - eliminere, fjerne
+preference - præference, fortrukne valg
+shaped - formet
+instantly - øjeblikkeligt, med det samme
+artwork - kunstværk, kunst
+terrorist - terrorist
+suffering - lidelse, smerte
+neutral - neutral, upartisk
+rat - rotte
+spectacular - spektakulær, imponerende
+jury - jury
+potentially - potentielt, muligvis
+considerable - betydelig, væsentlig
+alien - fremmed, udenlandsk, rumvæsen
+thesis - afhandling, speciale
+frequent - hyppig, ofte forekommende
+distinct - tydelig, forskellig
+hopefully - forhåbentlig
+differ - være forskellig, afvige
+candle - stearinlys, lys
+formerly - tidligere, engang
+comparative - sammenlignende, relativ
+strictly - strengt, nøje
+psychological - psykologisk
+elegant - elegant, stilfuld
+margin - margen, kant
+fake - falsk, forfalsket
+commander - kommandør, befalingsmand
+interval - interval, mellemrum, periode
+spare - ekstra, reserve, skåne, give
+proportion - andel, forhold
+significance - betydning, væsentlighed
+scenario - scenarie, situation, forløb
+exotic - eksotisk, fremmedartet
+mate - makker, ven, parre
+grocery - dagligvarer, købmand, købmandsforretning
+emission - udledning, emission
+balanced - afbalanceret, i balance
+exclude - udelukke, undtage
+anxiety - angst, ængstelse, bekymring
+prompt - få, fremkalde, opfordre
+precious - kostbar, værdifuld
+annually - årligt, hvert år
+essentially - i det væsentlige, grundlæggende, essentielt
+isolated - isoleret, afsondret
+compound - forbindelse, sammensætning, sammensat stof
+technological - teknologisk, teknisk
+demonstration - demonstration, protest
+addiction - afhængighed, misbrug
+identical - identisk, helt ens
+observer - observatør, iagttager
+somehow - på en eller anden måde, af en eller anden grund
+adjust - justere, tilpasse
+sophisticated - sofistikeret, avanceret, raffineret
+darkness - mørke
+manufacture - fremstille, producere
+challenging - udfordrende, krævende
+landing - landing, repos
+composer - komponist
+bias - skævhed, forudindtagethed, fordom
+dairy - mejeriprodukt, mælkeprodukt, mælkebaseret
+tap - vandhane, hane, trykke
+additionally - desuden, derudover, yderligere
+martial - militær, krigs-, kampsport
+wheat - hvede
+unity - sammenhold, enhed, samhørighed
+parade - optog, parade, procession
+trigger - udløser, udløse, årsag
+fever - feber
+inflation - inflation, prisstigning
+reasonably - forholdsvis, rimeligvis, nogenlunde
+treasure - skat, skatte, værdigenstand
+limitation - begrænsning, grænse, limit
+curious - nysgerrig, interesseret
+stunning - betagende, slående, overvældende
+ton - ton
+immune - immun, beskyttet
+incorrect - forkert, ukorrekt
+perception - opfattelse, indtryk
+canal - kanal, vandkanal
+dive - dykke, dyk
+assumption - antagelse, formodning
+incentive - incitament, tilskyndelse
+assure - forsikre, berolige, garantere
+brick - mursten, tegelsten
+shortly - snart, inden længe
+cabin - hytte, kabine
+journalism - journalistik, journalistik
+interact - interagere, samarbejde, være i kontakt
+gorgeous - pragtfuld, smuk, vidunderlig
+tribe - stamme, folk
+skilled - dygtig, kvalificeret, erfaren
+confusion - forvirring, uklarhed
+medal - medalje
+harbour - havn
+bat - flagermus, kølle
+precise - præcis, nøjagtig
+cave - hule, grotte
+creativity - kreativitet
+overcome - overvinde, besejre
+inspector - inspektør, kontrollør
+trap - fælde, snare
+fool - tåbe, fjols
+racial - racemæssig, race-
+integrate - integrere, indarbejde
+jail - fængsel, arrest
+scratch - ridse, skramme, kradse
+rocket - raket
+nasty - slem, ulækker, ondskabsfuld
+invasion - invasion, indtrængen
+strengthen - styrke, forstærke, gøre stærkere
+motivation - motivation, drivkraft, incitament
+consistently - konsekvent, jævnt, systematisk
+subsequently - efterfølgende, senere, derefter
+thumb - tommelfinger, tommelen
+restriction - begrænsning, restriktion
+incorporate - inkludere, indarbejde, indføre
+dominant - dominerende, herskende, fremherskende
+sponsorship - sponsorat, sponsorering, støtte
+fraction - brøk, andel
+uncertainty - usikkerhed
+marker - tusch, markerpen
+beneficial - gavnlig, fordelagtig
+fabulous - fantastisk, fabelagtig
+literally - bogstaveligt, bogstaveligt talt
+spice - krydderi
+tension - spænding, anspændthed
+envelope - kuvert, konvolut
+remarkable - bemærkelsesværdig, enestående
+assign - tildele, udpege
+accommodate - rumme, imødekomme
+lyric - sangtekst, tekst
+dump - smide væk, efterlade
+warming - opvarmning
+entrepreneur - iværksætter, entreprenør
+excessive - overdreven, for meget
+consequently - derfor, følgelig
+freely - frit, uden begrænsning
+briefly - kort, kortvarigt
+genius - geni
+barely - næppe, knap
+balloon - ballon
+urgent - presserende, akut
+indication - tegn, indikation
+roughly - omtrent, cirka
+accurately - nøjagtigt, præcist
+thoroughly - grundigt, omhyggeligt
+questionnaire - spørgeskema
+dare - vove, turde
+conspiracy - konspiration, sammensværgelse
+evident - åbenlys, tydelig
+tackle - tage fat på, takle, takling
+panic - panik, frygt
+basement - kælder, underetage
+efficiently - effektivt, økonomisk
+textbook - lærebog, skolebog
+entertaining - underholdende, fornøjelig
+hypothesis - hypotese, antagelse
+precisely - præcist, nøjagtigt
+widespread - udbredt, vidtgående
+homeless - hjemløs, uden tag over hovedet
+publicity - opmærksomhed, omtale, reklame
+marathon - maraton, langdistanceløb
+badge - mærke, navneskilt, badge
+wrist - håndled
+civilization - civilisation
+helmet - hjelm
+tsunami - tsunami, flodbølge
+scholar - forsker, akademiker, lærd
+accomplish - opnå, gennemføre
+myth - myte
+gig - optræden, job, koncert
+accent - accent, dialekt
+fare - takst, billetpris, pris
+herb - urt, krydderurt
+cliff - klippe, klippeskrænt
+ballet - ballet
+distant - fjern, fjernt
+worm - orm
+deadly - dødelig, livsfarlig
+necessity - nødvendighed, nødvendigt behov
+obesity - fedme
+survivor - overlevende, overlever
+undertake - påtage (sig), påbegynde
+tear - tåre, rive i stykker
+tragedy - tragedie, sørgelig begivenhed
+lately - for nylig, på det seneste
+likewise - ligeledes, på samme måde
+charming - charmerende, tiltalende
+restrict - begrænse, indskrænke
+beside - ved siden af, ved
+ladder - stige
+dramatically - dramatisk, markant
+negotiation - forhandling, forhandlinger
+controversial - omstridt, kontroversiel
+blanket - tæppe, uldtæppe
+pursuit - stræben, jagt, forfølgelse, bestræbelse
+greenhouse - drivhus
+colony - koloni, bosættelse
+temporarily - midlertidigt, for en kort tid
+transmit - sende, overføre
+hunger - sult
+surgeon - kirurg
+magnificent - storslået, pragtfuld, fantastisk
+norm - norm, standard, skik
+fossil - fossil
+therapist - terapeut, behandler
+promising - lovende, håbefuld
+thorough - grundig, omhyggelig
+cope - klare, håndtere
+controversy - kontrovers, strid
+choir - kor
+spokesman - talsmand, talsperson
+sufficiently - tilstrækkeligt
+racism - racisme
+modest - beskeden, ydmyg
+clarify - afklare, forklare
+activate - aktivere, sætte i gang
+depart - forlade, afgå, tage afsted
+considerably - betydeligt, i høj grad
+useless - ubrugelig, nytteløs
+enjoyable - fornøjelig, underholdende
+negotiate - forhandle
+exploit - udnytte
+permanently - permanent, for altid
+distinguish - skelne, adskille
+patience - tålmodighed
+sometime - engang, på et tidspunkt
+alongside - ved siden af, sammen med
+probable - sandsynlig, sandsynligt, formodentlig
+appropriately - passende, hensigtsmæssigt
+withdraw - hæv, trække sig, trække tilbage
+pause - pause, holde pause
+globalization - globalisering
+corridor - korridor, gang
+rebuild - genopbygge, bygge op igen
+memorable - mindeværdig, uforglemmelig
+monument - monument, mindesmærke
+loyal - loyal, trofast
+spite - ondskab, trods
+guideline - vejledning, retningslinje
+tendency - tendens, tilbøjelighed
+embrace - omfavne, omfavne/tage til sig, kramme
+purely - udelukkende, rent
+skull - kranium, hovedskal
+adequately - tilstrækkeligt, passende
+fragment - fragment, brudstykke
+recruit - rekrutt, nyansat, rekruttere, ansætte
+ambulance - ambulance
+scandal - skandale
+rival - rival, konkurrent
+accountant - revisor, bogholder
+offender - lovovertræder, gerningsmand
+refugee - flygtning
+mechanic - mekaniker, automekaniker
+firmly - fast, bestemt, stabilt
+outfit - outfit, påklædning, sæt tøj
+altogether - helt, totalt, i alt, alt i alt
+equip - udstyre, forsyne, ruste
+compulsory - obligatorisk, påkrævet
+severely - alvorligt, kraftigt, hårdt
+whoever - den der, hvem som helst, hvem du vil
+regulate - regulere, styre, kontrollere
+shortage - mangel, knaphed
+spill - spilde, vælte, løbe ud
+goodness - godhed, venlighed, åh Gud
+bombing - bombning, bombardement
+inevitable - uundgåelig, umulig at undgå
+swallow - sluge, synke
+cue - signal, tegn, vink
+drought - tørke
+heal - hele, helbrede
+passionate - lidenskabelig, passioneret
+economist - økonom
+litter - affald, skrald
+viewpoint - synspunkt, synsvinkel
+cheer - jubel, hep, heppe
+extensively - omfattende, grundigt
+ridiculous - latterlig, absurd
+elbow - albue
+specialize - specialisere sig i, fokusere på
+stimulate - stimulere, fremme
+hilarious - hylende morsom, meget morsom
+unfortunate - uheldig, beklagelig
+defender - forsvarer, forsvarsspiller, forkæmper
+racist - racist, racistisk
+convey - formidle, overbringe, udtrykke
+fond - glad for, holde af
+prohibit - forbyde, hindre
+suspend - suspendere, hænge, midlertidigt stoppe
+illusion - illusion, synsbedrag, falsk forestilling
+tragic - tragisk
+stance - holdning, kropsstilling, standpunkt
+derive - stamme fra, udlede, få
+dull - kedelig, sløv, mat
+critically - kritisk
+fortunate - heldig
+unacceptable - uacceptabel, uacceptabelt
+honesty - ærlighed, redelighed
+suburb - forstad
+relieve - lindre, afhjælpe
+evolve - udvikle sig
+scare - chok, skræmme
+historian - historiker
+comprise - omfatte, bestå af
+referee - dommer
+broadly - overordnet, i store træk
+speculation - spekulation, gætteri
+shocking - chokerende
+anticipate - forvente, forudse
+unite - forene, samle
+ruin - ruin, ødelægge
+openly - åbent, ærligt
+convincing - overbevisende
+optimistic - optimistisk, forhåbningsfuld
+certainty - sikkerhed, vished
+cheek - kind, balle
+predictable - forudsigelig
+pity - medlidenhed, medfølelse
+accidentally - ved et uheld, ved en fejl
+steadily - stabilt, jævnt
+undergo - undergå, gennemgå
+troop - trop, gruppe
+inevitably - uundgåeligt, nødvendigvis
+nowadays - nu om dage, i dag
+perceive - opfatte, fornemme
+disappointment - skuffelse
+robbery - røveri
+amusing - underholdende, morsom
+risky - risikabel, farlig, risikofyldt
+desperately - desperat, fortvivlet
+reinforce - forstærke, styrke, understøtte
+emotionally - følelsesmæssigt, emotionelt
+absorb - absorbere, suge op, optage
+occupy - optage, besætte, bruge
+chop - hakke, hugge, skære
+compose - sammensætte, komponere, skabe
+miner - minearbejder, gruvearbejder
+spectator - tilskuer, betragter
+obstacle - forhindring, hinder, barriere
+gesture - gestus, bevægelse, håndtegn
+litre - liter
+fundamentally - grundlæggende, fundamentalt
+metaphor - metafor, billedsprog
+furious - rasende, vred
+sympathetic - medfølende, forstående
+isolate - isolere, adskille
+remarkably - bemærkelsesværdigt, usædvanligt
+stall - bod, stand, stilstand
+miserable - elendig, ulykkelig, utilpas
+trillion - billion
+apology - undskyldning, beklagelse
+awkward - akavet, klodset
+wander - vandrer, gå uden mål
+relieved - lettet
+ancestor - forfader, stamfader
+mosque - moské
+terribly - forfærdeligt, meget
+implication - antydning, implikation
+sibling - søskende, bror eller søster
+genuinely - oprigtigt, virkelig
+flavour - smag, aroma
+motivate - motivere, inspirere
+coincidence - tilfældighed
+confess - tilstå, bekende
+fulfil - opfylde, efterkomme
+disagreement - uenighed, strid
+firefighter - brandmand, brandfolk
+slogan - slagord, slogan
+classify - klassificere, kategorisere
+leaflet - flyveblad, folder
+trait - træk, egenskab
+spokesperson - talsmand, talsperson
+resign - fratræde, sige op
+recession - recession, økonomisk nedgang
+astonishing - forbløffende, overraskende
+devote - afsætte, dedikere
+discourage - afskrække, modvirke
+colourful - farverig, kulørt
+novelist - romanforfatter, forfatter
+inherit - arve
+spoil - ødelægge, forkæle
+invade - invadere, trænge ind i
+ethic - etik, moral
+spokeswoman - talskvinde, talsperson (kvinde)
+broadcaster - kringkaster, udsender
+disturb - forstyrre, uroe
+forbid - forbyde
+reckon - mene, tro, regne med
+infer - konkludere, udlede
+unfold - folde ud, udfolde, udvikle sig
+speculate - spekulere, formode
+tonne - ton, tonne
+distract - aflede, distrahere
+disappoint - skuffe
+precede - gå forud for, foregå
+settler - bosætter, nybygger
+starve - sulte, sulte ihjel
+firework - fyrværkeri
+erupt - bryde ud, eksplodere
+inhabitant - beboer, indbygger
+protester - protesterende, demonstrant
+terrify - skræmme, skræmme meget
+full-time - fuldtids-, på fuldtid
+make-up - make-up, makeup, sminke
+part-time - deltid, på deltid
+short-term - kortvarig, kortsigtet
+so-called - såkaldt
+rock - sten, klippe, vugge
+lead - føre, føring
+ring - ring, ringe
+rest - hvile, pause
+race - kapløb, løb
+wind - vind, sno, vikle
+bear - bjørn, bære, udholde
+mine - min, mit, mine, mine
+refuse - afvise, nægte
+copyright - ophavsret, copyright
+shipping - forsendelse, fragt
+directory - katalog, mappe, telefonbog
+listing - liste, annonce
+thread - tråd, diskussionstråd
+archive - arkiv
+log - log, logbog, registrering
+auto - bil, auto
+newsletter - nyhedsbrev
+domain - domæne, område
+license - licens, tilladelse
+hardware - hardware, udstyr
+kingdom - kongerige
+storage - opbevaring, lagerplads, lager
+availability - tilgængelighed
+bay - bugt, vig
+casino - kasino
+mature - moden, fuldt udviklet
+rental - leje, udlejning
+browser - browser, webbrowser
+interface - grænseflade, interface
+enterprise - virksomhed, foretagende
+processing - behandling, bearbejdning
+republic - republik
+filter - filter, filtrere
+default - standard, standardindstilling
+faculty - fakultet, undervisere
+maintenance - vedligeholdelse
+desktop - skrivebord, desktop
+implementation - implementering, gennemførelse
+respective - henholdsvis, respektive
+suite - suite, svit, pakke
+skip - springe over, undlade
+gear - gear, udstyr, tandhjul
+documentation - dokumentation
+clinical - klinisk
+commerce - handel, kommerciel aktivitet
+amateur - amatør, hobbyudøver
+oral - mundtlig
+functional - funktionel, funktionsdygtig
+patch - lap, plet, patch
+saint - helgen
+premium - tillæg, præmie
+attorney - advokat
+upgrade - opgradering, opgradere
+administrative - administrativ
+integrated - integreret, sammensat
+configuration - konfiguration, opsætning
+merchant - købmand, handelsmand
+compliance - overholdelse, efterlevelse
+marine - marin, hav-
+acceptance - accept, anerkendelse
+abuse - misbrug, mishandling
+interactive - interaktiv
+offering - tilbud, bidrag
+variable - variabel, foranderlig
+applicable - anvendelig, gældende
+laser - laser
+dedicated - dedikeret, engageret
+assembly - forsamling, samling, montage
+personnel - personale, ansatte
+anonymous - anonym, navnløs
+alert - opmærksom, alarm, advare
+integration - integration, sammenføring, sammensmeltning
+vice - last, dårlig vane, synd
+ray - stråle, lysstråle, røntgenstråle
+eligible - berettiget, kvalificeret, egnet
+handling - håndtering, behandling, omgang
+residential - beboelses-, bolig-, boligområde
+protocol - protokol, procedure, regelsæt
+query - forespørgsel, spørgsmål, anmodning
+replacement - erstatning, udskiftning, afløser
+strategic - strategisk, taktisk, målrettet
+spam - spam, uønsket post, reklame
+ministry - ministerium, departement
+legislation - lovgivning, lov, retsforskrift
+administrator - administrator, forvalter, ansvarlig
+dual - dobbelt, to-
+crystal - krystal
+academy - akademi, skole
+portfolio - portefølje
+exclusive - eksklusiv, udelukket
+toll - vejafgift, bompenge
+prevention - forebyggelse
+utility - nytte, forsyning
+amendment - ændring, tillæg
+standing - stående, oprejst
+bonus - bonus, ekstra
+subscription - abonnement
+gambling - spil om penge, væddemål
+provision - forsyning, foranstaltning
+removal - fjernelse, borttagning
+trademark - varemærke, logo
+interior - indvendig, interiør, inderside
+optical - optisk
+conversion - omdannelse, konvertering
+serial - seriel, serie-
+broadband - bredbånd
+ratio - forhold, ratio
+bass - bas, aborre
+prescription - recept, ordination
+marketplace - marked, markedsplads
+remains - rester, levninger
+generic - generisk, almindelig
+peak - højdepunkt, top
+transit - transit, offentlig transport
+angel - engel, hjælper
+accordance - overensstemmelse, samsvar
+width - bredde, vidde
+array - array, række, tabel
+compensation - kompensation, erstatning, godtgørelse
+backup - backup, sikkerhedskopi
+heritage - arv, kulturarv, baggrund
+agricultural - landbrugsmæssig, landbrugs-
+plug - prop, stik, tilslutte, sætte i
+transmission - transmission, overførsel, smitte
+logic - logik, ræsonnement
+identification - identifikation, ID, identitetsbevis
+guidance - vejledning, rådgivning, anvisning
+trail - sti, spor, følge
+enforcement - håndhævelse
+buddy - ven, makker, kammerat
+poll - meningsmåling, undersøgelse
+notify - underrette, informere, give besked
+scope - omfang, rækkevidde
+pregnancy - graviditet, svangerskab
+biography - biografi, livshistorie
+upcoming - kommende, forestående
+efficiency - effektivitet, produktivitet
+linear - lineær, lige
+reform - reform, reformere, forbedring
+alliance - alliance, samarbejde
+suck - suge, sutte, være elendig (uformelt)
+rear - bageste, bagside, bag
+parameter - parameter, begrænsning, værdi
+processor - processor, chip, centralenhed
+supreme - øverste, højeste, suveræn
+submission - indsendelse, indlevering
+regulatory - regulatorisk, regulerende
+inspection - inspektion, kontrol
+transaction - transaktion, handel
+outlet - udløb, afsætningskanal, medie
+execution - udførelse, gennemførelse, henrettelse
+contractor - entreprenør, kontraktør, håndværker
+patent - patent, eneret
+slot - åbning, slids, tidsrum
+catalogue - katalog, varekatalog
+behalf - vegne, på vegne af
+loop - løkke, sløjfe, gentagelse
+resume - genoptage, fortsætte
+premier - førende, øverste, bedste
+consent - samtykke, tilladelse
+audit - revision, regnskabseftersyn
+chamber - kammer, sal, rum
+province - provins, region, område
+formula - formel, metode, opskrift
+constitution - forfatning, grundlov
+consultation - konsultation, rådgivning, samtale
+resistance - modstand, resistens, opposition
+memorial - mindesmærke, monument, minde
+forth - frem, fremad, fremover
+spy - spion, spionere, agent
+classification - klassifikation, inddeling, klassificering
+physician - læge, doktor, praktiserende læge
+cutting - skæring, udklip, afskæring, klip
+superior - overlegen, bedre, højere
+magnetic - magnetisk, tiltrækkende
+outlook - udsigt, perspektiv, holdning
+echo - ekko, efterklang, give genlyd
+grid - gitter, rutenet
+experimental - eksperimentel, forsøgsmæssig
+earnings - indtægter, indkomst, fortjeneste
+banner - charter, vedtægt
+charter - anskaffelse, erhvervelse, tilegnelse, køb
+acquisition - omvendt, modsatte, baglæns, bakgear
+reverse - omvende, omvendt, baglæns, modsat
+pulse - strimmel, afklæde, fjerne
+strip - strimmel, remse, fjerne
+specification - specifikation, kravspecifikation, teknisk beskrivelse
+accessible - tilgængelig, let at nå, forståelig
+representation - pumpe, pumpeapparat, pumpe (verb)
+pump - pumpe
+legislative - lovgivende, parlamentarisk
+trailer - påhængsvogn, trailer, filmtrailer
+residence - bopæl, bolig, residens
+density - tæthed, densitet
+statistical - statistisk
+bulk - hovedpart, størstedel, masse
+sin - synd
+adoption - adoption
+grace - nåde, ynde
+collaboration - samarbejde, kollaboration
+detection - opdagelse, detektion
+entity - enhed, juridisk enhed
+settlement - forlig, bosættelse
+operational - operationel, i drift, funktionsdygtig
+liberal - liberal, frisindet
+corresponding - tilsvarende, svarende
+excess - overskud, for meget, overskydende
+mining - minedrift, udvinding
+liberty - frihed
+commissioner - kommissær, direktør
+reliability - pålidelighed
+respectively - henholdsvis
+productivity - produktivitet, arbejdsevne
+crown - krone, top
+diagnosis - diagnose
+gross - ulækker, brutto
+admission - adgang, optagelse, indrømmelse
+seal - sæl, forsegle, forsegling
+structural - strukturel, bygningsmæssig
+municipal - kommunal
+simulation - simulering, model
+layout - layout, opstilling
+cabinet - skab, kabinet
+dose - dosis
+composition - sammensætning, komposition, opbygning
+nationwide - landsdækkende, national
+buffer - buffer, støddæmper
+commentary - kommentar, bemærkning
+mutual - gensidig, fælles
+pipeline - rørledning, pipeline
+attribute - egenskab, tilskrive
+coordinator - koordinator, samordner
+summit - top, topmøde
+substantial - væsentlig, betydelig
+glance - blik, kigge, kaste et blik
+foster - fremme, pleje, opfostre
+passing - forløb, forbikørsel, passage
+spectrum - spektrum, rækkevidde, skala
+venture - foretagende, satsning, begive sig ud
+involvement - involvering, deltagelse, medvirken
+disclosure - afsløring, oplysning, offentliggørelse
+establishment - institution, etablering, virksomhed
+senator - senator, medlem af senatet
+yield - udbytte, afkast, give
+radar - radar, radarsystem
+undergraduate - bachelorstuderende, universitetsstuderende
+combat - kamp, bekæmpelse, kampføre
+effectiveness - effektivitet, virkningsevne
+ward - afdeling, kvarter, valgkreds
+beast - uhyre, bæst, dyr
+absence - fravær, mangel
+cluster - klynge, gruppe
+partial - delvis, ufuldstændig
+ranking - rangering, placering
+verify - bekræfte, kontrollere
+copper - kobber
+warehouse - lager, varehus
+violation - overtrædelse, forseelse
+stability - stabilitet, fasthed
+institutional - institutionel, institutions-
+solo - solo, solonummer, alene
+excellence - fortrinlighed, fremragende kvalitet
+vacuum - støvsuger, vakuum
+quest - søgning, jagt, mission
+pioneer - pioner, banebryder, forgangsmand
+coastal - kystnær, kyst-
+segment - segment, del, afsnit
+regardless - uanset, uden hensyn til
+latter - sidstnævnte, den sidste
+syndrome - syndrom, sygdomsbillede
+attendance - fremmøde, tilstedeværelse
+ease - lethed, lettelse, lindre
+arena - arena, stadion
+deputy - stedfortræder, vice
+governance - styring, forvaltning, ledelse
+mill - mølle, fabrik
+chronic - kronisk, vedvarende
+tobacco - tobak
+worship - tilbedelse, dyrkelse, tilbede
+capability - evne, kapacitet
+precision - præcision, nøjagtighed
+reproduction - reproduktion, gengivelse, afkom
+sole - eneste
+franchise - franchise
+rehabilitation - rehabilitering
+odds - sandsynlighed, odds
+insider - insider
+integrity - integritet, ærlighed
+discrimination - diskrimination, forskelsbehandling
+legacy - arv, eftermæle
+intermediate - mellemniveau, mellem
+pad - pude, underlag, klud
+glory - ære, pragt, berømmelse
+versus - mod, versus
+rod - stav, stang
+preliminary - foreløbig, indledende
+suspension - midlertidig afbrydelse, suspension
+correction - rettelse, korrektion
+supplement - tillæg, supplement, supplere, tilskud
+infant - spædbarn, baby
+fluid - væske, flydende stof
+machinery - maskineri, maskiner
+equation - ligning
+dimension - dimension, mål
+devil - djævel
+comply - overholde, efterkomme, adlyde
+funeral - begravelse
+orientation - orientering, introduktion
+swing - huske, svinge, gynge
+flexibility - fleksibilitet, smidighed
+boundary - grænse, grænselinje
+elite - elite, top
+spin - drejning, spin
+jurisdiction - jurisdiktion, myndighed, kompetence
+declaration - erklæring, bekendtgørelse, meddelelse
+noble - ædel, ædelmodig, fornem
+recipient - modtager, recipient
+migration - migration, vandring, folkevandring
+judicial - retslig, juridisk, domstolsmæssig
+adjustment - justering, tilpasning, ændring
+collective - kollektiv, fælles, samlet
+coalition - koalition, alliance, sammenslutning
+dawn - daggry, morgengry
+torture - tortur, pinsel, mishandling
+restoration - restaurering, genoprettelse, istandsættelse
+confirmation - bekræftelse
+supervisor - overordnet, vejleder, tilsynsførende
+liver - lever
+liable - ansvarlig, sandsynlig
+petition - petition, underskriftindsamling
+literacy - læse- og skrivefærdigheder, læsefærdighed
+intervention - indgriben, intervention, indsats
+modification - ændring, tilpasning, modificering
+moderate - moderat
+assurance - forsikring, tryghed
+beam - bjælke, stråle
+minimal - minimal, ringe
+allocation - tildeling, allokering
+disposal - bortskaffelse, fjernelse
+mask - maske, ansigtsmaske, forklædning
+intent - hensigt,intention,formål
+engagement - aftale,engagement,deltagelse
+blade - klinge,blad
+merely - blot,kun,bare
+cooperative - samarbejdsvillig,kooperativ
+transformation - forvandling,transformation,ændring
+facilitate - fremme,gøre lettere,lette
+subscriber - abonnent,tilmelder
+organizational - organisatorisk,organisationsmæssig
+dispute - tvist,strid,uenighed
+adverse - skadelig,negativ,ugunstig
+discharge - udskrive,frigive,udlede
+acute - akut,skarp,intens
+methodology - metodologi,metode,fremgangsmåde
+sue - sagsøge,anlægge sag mod
+creator - skaber, skaberen, ophavsmand
+underlying - underliggende, grundlæggende
+suicide - selvmord
+gathering - sammenkomst, forsamling, møde
+projection - fremskrivning, prognose, forudsigelse
+mathematical - matematisk
+specialized - specialiseret, specialudviklet
+courtesy - høflighed, hensyn
+injection - injektion, sprøjte
+protective - beskyttende, beskyttelses-
+indicator - indikator, tegn, signal
+canvas - lærred, canvas
+threshold - tærskel, grænse, begyndelsespunkt
+parish - sogn, menighedssogn
+cemetery - kirkegård, gravplads
+stem - stængel, stilk, bremse, standse
+opt - vælge, beslutte
+bishop - biskop
+constitutional - forfatningsmæssig, konstitutionel
+mobility - mobilitet, bevægelighed
+prospective - potentiel, kommende
+coordination - koordination, koordinering
+activation - aktivering, ibrugtagning
+charm - charme, tiltrækningskraft
+lawn - græsplæne, plæne
+complexity - kompleksitet, indviklethed
+presidential - præsidentiel, præsident-
+legislature - lovgivende forsamling, parlament
+fleet - flåde, vognpark
+theoretical - teoretisk, hypotetisk
+surveillance - overvågning
+substitute - vikar, stedfortræder, erstatning, erstatte
+inclusion - inklusion, inkludering
+civic - kommunal, borger-
+authentic - ægte, autentisk
+regime - regime, styre
+architectural - arkitektonisk
+situated - beliggende, placeret
+expenditure - udgift, udgifter, forbrug
+solely - kun, alene, udelukkende
+spotlight - spotlys, fokus
+assault - overfald, angribe
+junction - kryds, krydsning, vejkryds
+intensive - intensiv
+noon - middag, kl. 12, middagstid
+correspondence - korrespondance, brevveksling, e-mails
+supervision - tilsyn, overvågning, vejledning
+separation - adskillelse, separation
+testimony - vidneudsagn, vidnesbyrd
+mandatory - obligatorisk, påkrævet
+adjacent - tilstødende, ved siden af
+tuition - undervisningsafgift, skolepenge, studieafgift
+spouse - ægtefælle, ægtepartner
+surgical - kirurgisk
+deployment - udrulning, indsættelse, implementering
+cargo - fragt, last, gods
+burden - byrde, belastning, ansvar
+blend - blanding, blande, mix
+bow - bue, sløjfe, bukke
+probe - undersøgelse, sonde, undersøge
+timely - rettidig, i god tid
+explicit - eksplicit, tydelig
+calculation - beregning, udregning
+exceptional - enestående, fremragende
+whilst - mens, imens
+sensitivity - følsomhed, sensitivitet
+preservation - bevarelse, konservering
+interim - midlertidig, interim
+divine - guddommelig, hellig, fantastisk
+intensity - intensitet, styrke
+abortion - abort, svangerskabsafbrydelse
+blast - eksplosion, sprænge, pumpe
+pole - stang, pind, pol
+harvest - høst, høste
+constitute - udgøre, danne
+sacred - hellig
+synthesis - syntese, sammenfatning
+pond - dam, lille sø
+dam - dæmning
+warrant - kendelse, ransagningskendelse
+rally - folkemøde, samling, samle sig, genvinde styrke
+strain - belastning, anstrengelse
+provincial - provinsiel
+treaty - traktat, aftale
+vocal - vokal, åbenmundet
+toxic - giftig, toksisk
+span - spændvidde, rækkevidde, varighed, spænde over
+vulnerability - sårbarhed
+accountability - ansvarlighed, ansvar
+bench - bænk, arbejdsbord
+accordingly - derfor,i overensstemmelse hermed
+nursery - vuggestue,daginstitution
+ash - aske
+tender - mørt,blid,øm
+discretion - diskretion,omhu,omtanke
+veteran - erfaren,veteran
+integral - væsentlig,uundværlig,integreret
+congressional - kongresrelateret,kongres-
+sword - sværd
+absent - fraværende,ikke til stede
+contrary - modsat,i modstrid med,det modsatte
+vessel - fartøj,skib,beholder
+equality - lighed,ligeberettigelse
+companion - følgesvend,ledsager,selskab
+squad - hold,enhed,gruppe
+execute - udføre, gennemføre, eksekvere
+chaos - kaos
+accused - anklaget, den anklagede
+indigenous - indfødt, oprindelig
+anchor - anker, støtte, forankring
+corruption - korruption
+transcript - udskrift, transkript, skriftlig gengivelse
+bare - bar, nøgen, blot
+cattle - kvæg, kreaturer
+radical - radikal, grundlæggende, gennemgribende
+pit - hul, grav, fordybning
+coordinate - koordinere, afstemme, samordne
+exclusively - eksklusivt, kun, udelukkende
+compile - samle, sammenstille, kompilere
+inspiration - inspiration, idé, motivation
+tribal - stamme-, stammebaseret
+tribute - hyldest, anerkendelse
+thereby - derved, dermed
+circulation - cirkulation, udbredelse
+cognitive - kognitiv
+closure - lukning, afslutning
+raid - razzia, angribe
+timber - tømmer, træ
+ruling - afgørelse, kendelse, dom
+withdrawal - tilbagetrækning, hævning
+screw - skrue
+intake - indtag, indtagelse
+relevance - relevans, betydning
+reflection - refleksion, eftertanke, spejlbillede
+grip - greb, gribe, fat
+naval - maritim, flåde-
+medieval - middelalderlig
+warrior - kriger
+consensus - enighed, konsensus
+horn - horn
+hazard - fare, risiko
+mainland - fastland
+snap - knække, smække
+substantially - væsentligt, betydeligt
+bizarre - underlig, mærkelig
+handy - praktisk, bekvem
+correlation - sammenhæng, korrelation
+superb - fremragende, udsøgt
+transparent - gennemsigtig, åben
+boom - brag, opsving
+inappropriate - upassende, uhensigtsmæssig
+harmony - harmoni, samklang
+rip - rive, flænse
+amend - ændre, rette, forbedre
+hydrogen - brint
+comparable - sammenlignelig, sammenlignbar
+advocate - fortaler, tilhænger; tale for, gå ind for
+vulnerable - sårbar, udsat
+breed - race, avle, opdrætte
+mainstream - mainstream, alment accepteret
+colonial - kolonial
+embassy - ambassade
+proceeds - indtægter, provenu
+horizon - horisont, udsyn
+tolerance - tolerance, accept
+reminder - påmindelse, notits
+simultaneously - samtidig, på samme tid
+kidney - nyre
+verse - vers, strofe
+custody - forældremyndighed, varetægt
+alignment - justering, tilpasning, overensstemmelse
+consciousness - bevidsthed, bevidst tilstand
+beneath - under, nedenfor
+mere - blot, kun
+surplus - overskud, rest
+appreciation - taknemmelighed, påskønnelse, anerkendelse
+gravity - tyngdekraft, gravitation
+essence - essens, kernen, det væsentlige
+humanity - menneskeheden, menneskelighed
+twist - vending, drejning, dreje, vride
+partially - delvis, i nogen grad
+minimize - minimere, gøre mindst mulig
+debut - debut, første optræden
+trio - trio, trekløver
+proceeding - forhandling, procedure, retsforhandling
+breakdown - nedbrud, sammenbrud, opdeling
+reconstruction - genopbygning, rekonstruktion
+clarity - klarhed, tydelighed
+encouraging - opmuntrende, opfordrende, opløftende
+fate - skæbne, skæbnens gang
+robust - robust, solid, stærk
+battlefield - slagmark
+ecological - økologisk, miljømæssig
+donor - donor, giver
+homeland - fædreland, hjemland
+eternal - evig
+rotation - rotation, omdrejning
+productive - produktiv
+varied - varieret, afvekslende
+isolation - isolation, isolering
+rational - rational, fornuftig
+grave - alvorlig, grav
+legitimate - legitim, lovlig, gyldig
+investigator - efterforsker, undersøger
+footage - optagelse, filmmateriale
+worthy - værdig, berettiget
+duo - duo, par
+lobby - lobby, forhal, lobbye
+punch - slag, slå
+distinction - skel, forskel, sondring
+tenant - lejer
+mercy - nåde, barmhjertighed
+readily - villigt, let
+revolutionary - revolutionær, nyskabende
+civilian - civil, ikke-militær, civilist
+fatal - dødelig, fatal
+remedy - middel, kur, løsning
+meaningful - meningsfuld, betydningsfuld
+flesh - kød, kødets væv
+retreat - trække sig tilbage, tilbagetrækning, fristed
+meditation - meditation, eftertanke
+instrumental - instrumentel, afgørende
+shed - fælde, smide, tabe
+memo - notat, memo
+tide - tidevand, tidevandet
+invisible - usynlig
+sheer - brat,tynd,ren,fuldstændig
+commodity - vare,råvare
+bind - binde,fastgøre,forpligte
+buck - hjort,dollar
+acre - acre
+revenge - hævn
+patrol - patrulje,patruljere
+consecutive - på hinanden følgende,sammenhængende
+parliamentary - parlamentarisk
+barrel - tønde,fad
+deficit - underskud,mangel
+renew - forny,forlænge,genoprette
+texture - struktur,tekstur,overfladestruktur
+caution - forsigtighed,varsomhed,advarsel
+namely - nemlig, nærmere bestemt
+rebel - oprører, rebel
+systematic - systematisk
+magnitude - størrelse, omfang, betydning
+fundraising - indsamling, fundraising
+theology - teologi
+sake - skyld, årsag
+merit - fortjeneste, meritter, værdi
+arbitrary - vilkårlig, tilfældig
+prominent - fremtrædende, markant
+retrieve - hente, genvinde, hente tilbage
+occasional - lejlighedsvis, sporadisk
+drain - tømme, dræne, afløbe
+explicitly - udtrykkeligt, eksplicit, klart
+citizenship - statsborgerskab
+strand - streng, tråd, hårtot
+lawsuit - retssag, sagsanlæg
+hierarchy - hierarki, rangorden
+complement - komplementere, supplere, fuldende
+cult - kult, sekt
+passive - passiv
+lap - skød
+doctrine - doktrin, lære
+consistency - konsekvens, konsistens, stabilitet
+rage - vrede, raseri
+incidence - forekomst, incidens, hyppighed
+alike - lignende, ens
+interference - forstyrrelse, interferens, indblanding
+parental - forældre-, forældremæssig
+lesser - mindre, mindre vigtig, underordnet, lavere
+proposition - forslag, tilbud
+allowance - lommepenge, godtgørelse
+denial - benægtelse, fornægtelse
+tremendous - enorm, kæmpestor, imponerende
+ballot - stemmeseddel
+validity - gyldighed, validitet
+trustee - forvalter, tillidsmand
+realm - rige, område
+ambassador - ambassadør
+striking - iøjnefaldende, slående
+weed - ukrudt
+utilize - anvende, bruge, benytte
+pledge - løfte, forpligte
+merger - fusion, sammenslutning
+hint - tip, antydning, antyde
+reasoning - resonnement, tankegang
+merge - fusionere, sammenlægge, slå sammen
+privilege - privilegium, fortrinsret
+breach - brud, overtrædelse, sikkerhedsbrud
+benchmark - benchmark, målestok, standard
+competent - kompetent, dygtig, kvalificeret
+momentum - momentum, fremdrift, fart
+pastor - præst, pastor
+contributor - bidragsyder, bidragyder, medvirkende
+desirable - ønskværdig, eftertragtet, ønsket
+dip - dyppe, nedsænke, dyp
+magical - magisk, fortryllende, tryllebindende
+miracle - mirakel, vidunder, undere
+conviction - overbevisning, domfældelse
+apparatus - apparat, udstyr, apparatur
+terrain - terræn, landskab
+nomination - nominering, indstilling
+empirical - empirisk
+dependence - afhængighed
+remainder - rest, rester
+intimate - intim, nær
+exclusion - udelukkelse, eksklusion
+brutal - brutal, barsk
+selective - selektiv, kræsen
+sacrifice - opofrelse, ofre
+suburban - forstads-, forstadsmæssig
+humanitarian - humanitær
+nest - rede
+tribunal - tribunal, domstol
+cop - betjent, politibetjent
+adolescent - ung, ung person, ungdom
+occurrence - begivenhed, hændelse, forekomst
+disclose - afsløre, oplyse, røbe
+mentor - mentor, vejleder, rådgiver
+sphere - kugle, sfære
+maximize - maksimere, optimere, forøge
+workout - træning, træningspas, træningssession
+likelihood - sandsynlighed, mulighed, chance
+compromise - kompromis, aftale, mægling
+align - justere, tilpasse, rette op
+bless - velsignе, velsigne
+engaging - engagerende, fængende, interessant
+triumph - sejr, triumf, succes
+electoral - valgrelateret, valgmæssig
+surge - stigning, bølge, stige, strømme
+trauma - traume, traumer
+defensive - defensiv, forsvarende
+practitioner - praktiker, udøver
+dumb - dum, stum
+revelation - åbenbaring, afsløring
+delegation - delegation, delegering
+backing - opbakning, støtte
+transparency - gennemsigtighed, åbenhed
+endless - endeløs, uendelig
+spine - rygsøjle, rygrad
+feat - bedrift, præstation
+endorsement - anbefaling, støtte, godkendelse
+missile - missil, raket
+persistent - vedholdende, vedvarende, ihærdig
+adaptation - tilpasning, filmatisering
+continually - stadigt, hele tiden, kontinuerligt
+communist - kommunistisk, kommunist
+verbal - mundtlig, verbal
+presently - snart, i øjeblikket
+render - gøre, forårsage, yde
+thereafter - derefter, efterfølgende
+forge - smede, skabe, forfalske
+dense - tæt, kompakt
+harassment - chikane, forfølgelse
+aluminium - aluminium
+subtle - subtil, svær at opdage
+legendary - legendarisk, berømt
+wit - fyndighed, vittighed, kvikhed
+virtue - dyd, god egenskab
+burst - briste, sprænge, bryde ud
+mandate - mandat, påbud
+fibre - fiber, kostfiber
+reproduce - gengive, formere (sig)
+crude - grov, rå, uforfinet
+compute - beregne, udregne, regne ud
+insertion - indsættelse, indsætning, indføjelse
+constraint - begrænsning, restriktion
+asylum - asyl, tilflugt, fristad
+stake - indsats, andel, på spil
+cocktail - cocktail, drink, blandet drink
+costly - dyr, kostbar, bekostelig
+rifle - riffel, gevær
+notable - bemærkelsesværdig, markant, betydelig
+warfare - krigsførelse, krig
+forthcoming - kommende, nært forestående, åben
+detention - eftersidning, tilbageholdelse, varetægt
+gallon - gallon
+psychiatric - psykiatrisk
+distinctive - karakteristisk, særpræget, markant
+supportive - støttende, opmuntrende
+enforce - håndhæve, gennemføre
+landlord - udlejer, boligejer
+leak - lækage, lække
+compelling - overbevisende, fængende, stærk
+turnover - omsætning, udskiftning (af personale)
+imagery - billedsprog, billeder
+competence - kompetence, dygtighed, evne
+inadequate - utilstrækkelig, mangelfuld
+scattered - spredt, udbredt
+abundance - overflod, rigdom
+insufficient - utilstrækkelig, ikke tilstrækkelig
+spark - udløse, fremkalde, antænde
+pathway - sti, vej, rute
+stir - røre rundt, blande, røre
+tactical - taktisk, strategisk
+prosecution - retsforfølgelse, anklagemyndighed, anklage
+viable - levedygtig, gennemførlig, realistisk
+defect - defekt, fejl, mangel
+loyalty - loyalitet, troskab
+beloved - elskede, kær, elsket
+whatsoever - overhovedet, på nogen måde
+leap - spring, hop, springe
+manipulation - manipulation, påvirkning, håndtering
+trophy - trofæ, pokal, pris
+profitable - profitabel, lønsom, indbringende
+prejudice - fordom, forudindtagethed
+evolutionary - evolutionær, udviklingsmæssig
+tenure - ansættelsestid, embedsperiode
+regulator - tilsynsmyndighed, regulator
+carriage - vogn, transportdel
+terminate - afslutte, opsige
+landmark - vartegn, landmærke
+idiot - idiot, tåbe
+symbolic - symbolsk
+demon - dæmon, djævel
+renowned - berømt, anerkendt
+philosophical - filosofisk
+justification - begrundelse, retfærdiggørelse
+manuscript - manuskript, håndskrift
+inherent - iboende, indbygget
+grief - sorg
+taxpayer - skatteyder, skattebetaler
+deficiency - mangel
+wholly - helt, fuldstændigt
+initiate - igangsætte, indlede, starte
+critique - kritik, anmeldelse, vurdering
+prevalence - forekomst, udbredelse
+authorize - autorisere, godkende, tillade
+bounce - sprette, hoppe, vugge
+dedication - dedikation, engagement, indsats
+marginal - marginal, lille, beskeden
+collision - sammenstød, kollision
+pirate - pirat, sørøver
+propaganda - propaganda, påvirkningskampagne
+melody - melodi, tone
+burial - begravelse,jordfæstelse
+neglect - forsømmelse,forsømme
+discourse - diskurs,samtale,afhandling
+socialist - socialistisk
+slavery - slaveri
+credibility - troværdighed
+deed - gerning,handling
+sustain - opretholde,forsørge,understøtte
+rejection - afvisning,forkastelse
+shareholder - aktionær,andelshaver
+eager - ivrig
+counselling - rådgivning,samtaleterapi
+profound - dyb,dybtgående
+strive - stræbe,bestræbe sig
+sketch - skitse,tegning
+harsh - hård, barsk, streng
+substitution - erstatning, udskiftning
+cease - ophøre, stoppe
+overwhelming - overvældende, overrumplende
+dignity - værdighed, anstændighed
+accumulation - ophobning, ansamling
+activist - aktivist
+exploitation - udnyttelse, eksploatering
+surrender - overgive sig, kapitulere, opgive
+dub - kalde, navngive, udnævne
+niche - nisje, niche, specialområde
+nonetheless - ikke desto mindre, alligevel
+liberation - befrielse, frigørelse
+blessing - velsignelse, gave
+presidency - præsidentskab, præsidentperiode
+delicate - sart, skrøbelig, følsom
+intact - intakt, uskadt
+delegate - repræsentant, delegeret, udsending
+refuge - tilflugt, tilflugtssted, skjulested
+prestigious - prestigefyldt, anset, fornem
+deploy - indsætte, udstationere, implementere
+drift - drifte, flyde, drive væk
+inability - manglende evne, ude af stand
+theatrical - teatralsk, dramatisk, scenisk
+ritual - ritual, ceremoni, ritus
+slam - smække, slå hårdt, lukke med et brag
+correspond - svare til, korrespondere, skrive
+straightforward - ligetil, enkel, ligefrem
+monopoly - monopol, eneret
+debris - vragrester, rester, affald
+widow - enke
+troubled - bekymret, urolig, i vanskeligheder
+vibrant - livlig, farverig, energisk
+corrupt - korrupt, fordærvet
+correspondent - korrespondent, udsendt reporter
+ignorance - uvidenhed, mangel på viden
+explosive - eksplosiv, sprængstof
+prosperity - velstand, fremgang
+seemingly - tilsyneladende
+breakthrough - gennembrud
+administer - administrere, give, føre tilsyn med
+glorious - pragtfuld, herlig, strålende
+bail - kaution, kautionspenge
+endorse - støtte, godkende, anbefale
+objection - indvending, protest, modsigelse
+appoint - udnævne, udpege, ansætte
+humble - ydmyg, beskeden
+hostile - fjendtlig, fjendsk
+diplomatic - diplomatisk, taktfuld
+ego - ego, selvopfattelse
+conception - opfattelse, idé, koncept
+willingness - villighed, beredvillighed
+terrific - fantastisk, kraftig, fremragende
+congregation - menighed, forsamling
+misleading - vildledende, misvisende
+predator - rovdyr, predator
+whereby - hvorved, hvorigennem
+capitalism - kapitalisme
+inequality - ulighed, forskelsbehandling
+educator - underviser, pædagog, lærer
+interfere - blande sig, forstyrre
+guilt - skyld, skyldfølelse
+fade - falme, svinde
+scrutiny - nøje undersøgelse, granskning
+nonsense - vrøvl, nonsens
+mob - pøbel, menneskemængde
+monk - munk
+conscience - samvittighed
+crush - knuse, mase
+enthusiast - entusiast, begejstret person
+meantime - i mellemtiden, imens
+revival - genoplivning, genopblomstring
+specimen - prøve, eksemplar
+councillor - rådmand, byrådsmedlem
+influential - indflydelsesrig, indflydelsesfuld
+beneficiary - modtager,begunstiget
+offspring - afkom,unge
+clash - konflikt,sammenstød,strid
+emergence - fremkomst,opståen
+feminist - feminist,feministisk
+compassion - medfølelse,medlidenhed
+pronounced - udtalt,tydelig,markant
+reign - regeringstid,regere
+accountable - ansvarlig
+appealing - tiltalende,attraktiv
+stark - markant,barsk
+consolidate - sammenlægge,konsolidere
+refusal - afvisning,nægtelse
+secular - sekulær,verdslig
+distress - bekymring, forurolige, angst, nød
+notably - især, bemærkelsesværdigt
+presumably - formodentlig, antageligvis
+plea - bøn, anmodning
+prey - bytte, byttedyr
+violate - krænke, overtræde
+whip - piske, svinge
+lifelong - livslang
+handful - en håndfuld, få
+expire - udløbe, ophøre
+midst - midt, midte, blandt
+appetite - appetit, lyst til at spise
+sensation - fornemmelse, følelse
+morality - moral, moralitet
+successor - efterfølger
+prosecutor - anklager, statsadvokat
+aide - assistent, hjælper
+columnist - kolumnist, spaltist
+elaborate - detaljeret, udførlig
+descent - nedstigning, afstamning
+disturbing - foruroligende, ubehageligt
+notorious - berygtet, notorisk
+residue - rest, rester, aflejringer
+assert - påstå, hævde
+inspect - undersøge, inspicere, tjekke
+casualty - offer, tilskadekomne
+designate - udpege, udnævne, betegne
+grasp - forståelse, greb
+irrelevant - irrelevant, uden betydning
+shrink - skrumpe, krympe
+fairness - retfærdighed, rimelighed
+quota - kvote
+unprecedented - hidtil uset, uden fortilfælde
+frustration - frustration
+ally - allieret, samarbejdspartner
+solidarity - solidaritet, fællesskab
+frustrated - frustreret
+verdict - dom, afgørelse
+nominee - nomineret, kandidat
+allegedly - angiveligt, påstået
+rhetoric - retorik
+accelerate - accelerere, fremskynde, øge hastigheden
+hatred - had, afsky
+manifest - manifesterer sig, vise
+smash - smadre, knuse, slå i stykker
+destructive - ødelæggende, destruktiv, skadelig
+countless - utallige,talrige
+sigh - suk,sukke
+frankly - åbenhjertigt,ærligt,frankt
+encouragement - opmuntring,opbakning
+cooperate - samarbejde,hjælpe hinanden
+premise - forudsætning,antagelse
+epidemic - epidemi,sygdomsudbrud
+realization - erkendelse,realisering
+reportedly - angiveligt,ifølge rapporter
+dilemma - dilemma,vanskeligt valg
+aesthetic - æstetisk,stilfuld,visuelt tiltalende
+outbreak - udbrud,udbrud af sygdom
+vein - åre,vene,blodåre
+lethal - dødelig,livsfarlig
+succession - række,rækkefølge,succession
+allocate - tildele, afsætte
+aftermath - eftervirkning, følgevirkning
+squeeze - klemme, presse
+amid - midt i, blandt
+worthwhile - besværet værd, umagen værd
+ideology - ideologi
+gut - mave, mavefornemmelse
+suspicious - mistænkelig, mistænksom
+imprisonment - fængsling, fængselsstraf
+halt - stop, standse
+autonomy - autonomi
+slash - skære, hugge, reducere kraftigt
+assertion - påstand
+dismissal - afskedigelse, afvisning
+supposedly - angiveligt, efter sigende
+patron - mecenat, beskytter, sponsor
+induce - fremkalde, forårsage
+sovereignty - suverænitet, selvstyre
+credible - troværdig, pålidelig
+crawl - kravle, krybe
+rotate - dreje, rotere, skifte
+fragile - skrøbelig, let at ødelægge
+wipe - tørre af, aftørre, rense
+referendum - folkeafstemning, referendum
+subsidy - tilskud, subsidie
+exile - eksil, forvisning
+reside - bo, opholde sig
+hail - hylde, prise
+genocide - folkedrab
+seldom - sjældent, sjælden gang
+vague - uklar, vag
+diagnose - diagnosticere, stille diagnose
+curiosity - nysgerrighed
+thoughtful - omsorgsfuld, betænksom
+damaging - skadelig, skadevoldende
+successive - på hinanden følgende, efterfølgende
+philosopher - filosof
+lengthy - langvarig, lang
+undoubtedly - utvivlsomt, uden tvivl
+reluctant - modvillig, tilbageholdende
+inclined - tilbøjelig, hældende
+utterly - fuldstændig, helt
+solicitor - advokat, juridisk rådgiver
+glimpse - glimt, kort kig
+attain - opnå, nå
+riot - optøje, optøjer
+adhere - klæbe, overholde
+enquire - spørge, forhøre, forespørge
+toss - kaste, smide
+aspire - stræbe efter, aspirere
+fixture - fast inventar, tilbagevendende begivenhed
+massacre - massakre
+problematic - problematisk, problemfyldt
+assemble - samle, montere
+predominantly - overvejende, hovedsageligt
+restraint - selvbeherskelse, begrænsning
+disruption - forstyrrelse, afbrydelse
+manipulate - manipulere, styre
+collaborate - samarbejde
+fierce - voldsom, intens
+resignation - opsigelse, fratrædelse
+sack - lægge i sæk, afskedige
+aggression - aggression, aggressivitet
+halfway - halvvejs, midtvejs
+compensate - kompensere, godtgøre, erstatte
+suspicion - mistanke, formodning
+privatization - privatisering
+peculiar - mærkelig, sær, særegen
+commence - begynde, påbegynde, indlede
+obsession - besættelse, optagethed, fixering
+grind - male, knuse, arbejde hårdt
+albeit - omend, skønt
+rebellion - oprør, opstand
+misery - elendighed, lidelse, nød
+sentiment - følelse, stemning, mening
+frustrating - frustrerende, irriterende
+coup - kup, statskup
+dominance - dominans, overlegenhed
+overly - overdrevent, for meget
+chunk - stykke, klump
+limb - lem, arm, ben
+immense - enorm, kolossal
+capitalist - kapitalistisk
+affection - hengivenhed, ømhed
+vicious - ondskabsfuld, brutal
+stimulus - stimulus, stimulans
+constituency - vælgerkreds, kreds
+invoke - påberåbe (sig), anvende
+memoir - memoarer, erindringer
+dispose - bortskaffe, smide ud
+intriguing - fascinerende, interessant, fængslende
+flaw - fejl,mangel,svaghed
+conquer - erobre,overvinde,besejre
+testify - vidne,afgive vidnesbyrd,bekræfte
+analogy - analogi,sammenligning,lighed
+irony - ironi,ironisk paradoks,sarkasme
+concession - indrømmelse,tilbud,eftergivelse
+nod - nikke
+suppress - undertrykke,holde nede,dæmpe
+precedent - præcedens,tidligere afgørelse,forbillede
+steer - styre,lede,føre
+confession - tilståelse,bekendelse
+absurd - absurd,latterlig,urimelig
+motive - motiv,bevæggrund,årsag
+infamous - berygtet,notorisk,infam
+gaze - blik, stirren, stirre
+assassination - attentat, politisk mord, mord
+lad - dreng, knægt, fyr
+characterize - karakterisere, beskrive
+hostage - gidsel, fange
+contention - uenighed, strid, uoverensstemmelse
+cater - levere mad, sørge for mad, cater
+simulate - simulere, efterligne
+grin - smil, grin, bredt smil
+contempt - foragt, ringeagt
+erect - opføre, rejse, opsætte
+confront - konfrontere, stå over for, tage fat på
+inmate - indsat, fange, fængselsfange
+thrilled - henrykt, begejstret, meget glad
+indictment - tiltale, anklageskrift, sigtelse
+flawed - fejlagtig, fejlbehæftet, mangelfuld
+imminent - overhængende, nært forestående, snarlig
+injustice - uretfærdighed, uret
+slap - give en lussing, slå med åben hånd
+prescribe - ordinere, foreskrive, ordinerer
+nominate - nominerer, foreslå
+firearm - skydevåben, ildvåben
+ideological - ideologisk
+bleed - bløde, tabe blod
+incur - pådrage sig, påføre sig
+hopeful - håbefuld, optimistisk
+predecessor - forgænger, forløber
+discard - kassere, smide væk, afvise
+weave - væve, sno sig, flette
+insult - fornærmelse, fornærme, krænkelse
+differentiate - skelne, adskille
+instinct - instinkt, medfødt fornemmelse
+empower - bemyndige, styrke
+prevail - sejre, vinde
+undermine - underminere, undergrave, svække
+endure - udholde, holde ud, bestå
+inhibit - hæmme, hindre, begrænse
+oversee - føre tilsyn med, overvåge, lede
+contradiction - modsigelse, selvmodsigelse
+tolerate - tåle, tolerere, acceptere
+neighbouring - nærliggende, tilstødende, nabo-
+seize - gribe, beslaglægge, tage fat i
+decisive - beslutsom, afgørende
+accomplishment - bedrift, præstation, opnåelse
+cautious - forsigtig, varsom
+counterpart - modstykke, ækvivalent, tilsvarende
+militia - milits, borgerstyrke, væbnet gruppe
+formulate - formulere, udforme, udarbejde
+arguably - sandsynligvis, muligvis, kan hævdes
+endeavour - indsats, bestræbelse, anstrengelse
+thrive - trives, blomstre, klare sig godt
+turnout - deltagelse, fremmøde, valgdeltagelse
+persist - fortsætte, blive ved, vare ved
+creep - smyge, snige sig, krybe
+supervise - lede, føre tilsyn med, overvåge
+confrontation - konfrontation, opgør, sammenstød
+backdrop - baggrund, kulisse, bagtæppe
+articulate - udtrykke klart, formulere, artikulere
+ironic - ironisk, sarkastisk
+await - vente på, afvente
+soar - svæve, stige
+flee - flygte, stikke af
+favourable - gunstig, fordelagtig
+optimism - optimisme, håb
+accumulate - ophobe, samle, akkumulere
+ironically - ironisk, ironisk nok
+regain - genvinde, få tilbage, generobre
+soak - gennemvæde, bløde op
+infect - smitte, inficere
+outing - udflugt, tur, ekskursion
+instruct - instruere, vejlede, give instrukser
+plunge - dykke, styrte ned, kaste sig
+resemble - ligne, minde om
+yell - råbe, skrige
+intervene - gribe ind, blande sig, intervenere
+tactic - taktik, metode
+stab - stikke, knivstikke
+sanction - godkendelse, sanktion
+magistrate - dommer, magistrat
+faction - fraktion, fløj
+bureaucracy - bureaukrati, administration
+conserve - spare, bevare
+overlook - overser, se bort fra
+militant - militant
+outrage - forargelse, vrede
+encompass - omfatte, inkludere
+contend - påstå, hævde
+indulge - forkæle sig, give efter
+coincide - falde sammen, stemme overens
+enrich - berige, forbedre
+preach - prædike, holde prædiken
+thankfully - heldigvis
+depict - skildre, afbilde, fremstille
+confer - drøfte, rådføre sig, konferere
+dictate - diktere, bestemme
+condemn - fordømme, kritisere, tage afstand fra
+cynical - kynisk, mistroisk
+diminish - formindske, mindske, reducere
+originate - stamme fra, opstå, udspringe
+peasant - bonde, landarbejder
+spectacle - spektakel, skue, imponerende syn
+hostility - fjendtlighed, had, modvilje
+tighten - stramme, spænde, stramme op
+dictator - diktator, enevelder
+disrupt - forstyrre, afbryde
+deem - anse, mene, betragte
+guerrilla - gerilja, geriljakæmper, partisan
+diplomat - diplomat, udsending, repræsentant
+loom - tårne op, dukke op, nærme sig truende
+devise - udtænke, opfinde, finde på
+uphold - opretholde, fastholde, støtte
+dissolve - opløse, afslutte
+allegation - påstand, anklage, beskyldning
+conceive - opfatte, forestille sig, blive gravid
+disastrous - katastrofal, ødelæggende, forfærdelig
+presume - antage, formode, gå ud fra
+enact - vedtage, indføre, lovgive
+revive - genoplive, genoplive, genopfriske
+embarrassment - pinlighed, forlegenhed, skam
+boast - prale, blære sig, rose sig
+embed - indlejre, indbygge, indsætte
+flourish - trives, blomstre
+stabilize - stabilisere, gøre stabil
+inject - indsprøjte, injicere
+widen - udvide, gøre bredere
+outsider - udenforstående, outsider
+drown - drukne, oversvømme
+aspiration - ambition, mål, håb
+cultivate - dyrke, udvikle, kultivere
+plead - trygle, bede
+vow - sværge, love
+commentator - kommentator
+conceal - skjule, hemmeligholde
+congratulate - lykønske, tillykke
+stumble - snuble, stamme
+exert - udøve, anvende, bruge
+portray - skildre, fremstille, beskrive
+prosecute - retsforfølge, anlægge sag mod
+embark - begive sig ud på, påbegynde, starte
+descend - gå ned, stige ned, afdæmpe
+contender - kandidat, udfordrer, konkurrent
+correlate - korrelere, hænge sammen med, være forbundet med
+weaken - svække, gøre svagere, forringe
+complication - komplikation, vanskelighed, problem
+stun - forbløffe, chokere, lamme
+compel - tvinge, tvinge til, påtvinge
+divert - omdirigere, aflede, lede væk
+proclaim - proklamere, erklære, bekendtgøre
+haunt - hjemsøge, plage, forfølge
+circulate - cirkulere, bevæge sig rundt, sprede sig
+provoke - provokere, fremprovokere, vække
+carve - udskære, skære, forme, snitte
+cling - klamre sig, holde fast, klæbe
+rumour - rygte, sladder
+foreigner - udlænding, fremmed
+extremist - ekstremist, fanatiker
+contemplate - overveje, tænke over, betragte
+applaud - klappe, bifalde, applaudere
+abolish - afskaffe, ophæve
+counsellor - rådgiver, vejleder
+vanish - forsvinde, fordufte
+postpone - udsætte, udskyde
+enrol - tilmelde sig, indskrive sig, registrere
+mobilize - mobilisere, aktivere, samle
+stereotype - stereotyp, fordom
+accusation - anklage, beskyldning
+convict - dømme
+recount - genfortælle, berette
+evoke - fremkalde, vække
+elevate - hæve, løfte, ophøje
+defy - trodse, nægte at adlyde
+unveil - afsløre, præsentere
+concede - indrømme, erkende
+intensify - intensivere, forstærke
+shrug - trække på skuldrene
+deprive - fratage, berøve
+evacuate - evakuere, fjerne
+linger - dvæle, blive tilbage
+distort - forvride, fordreje
+inflict - påføre, forvolde
+allege - påstå, hævde
+unify - forene, samle
+motorist - bilist, motorist
+overturn - vælte, omstøde, vende om
+reassure - berolige, forsikre
+embody - legemliggøre, repræsentere, udtrykke
+confine - begrænse, indespærre, afgrænse
+betray - forråde, svigte, røbe
+villager - landsbyboer, landsbyindbygger
+deteriorate - forværres, forringes
+youngster - ung person, unge
+kidnap - kidnappe, bortføre
+escalate - eskalere, tilspidse, forværres
+shatter - knuse, splintre
+overwhelm - overvælde, overmande
+preside - lede, være formand for, styre
+tempt - friste, lokke
+displace - flytte, forskyde, erstatte
+detain - tilbageholde, anholde, holde tilbage
+denounce - fordømme, kritisere offentligt, anklage
+entitle - berettige, give ret til, give titel
+sceptical - skeptisk, tvivlende
+oblige - forpligte, tvinge, gøre en tjeneste
+heighten - forøge, øge, forstærke
+ensue - opstå, følge, indtræffe
+atrocity - grusomhed, ugerning, grusom handling
+exaggerate - overdrive
+imprison - fængsle, sætte i fængsel, indespærre
+devastate - ødelægge, tilintetgøre, ruinere
+obsess - være besat af, besætte, dvæle ved
+decision-making - beslutningstagning, beslutningsproces
+film-maker - filmskaber, filminstruktør
+high-profile - højprofileret, meget omtalt
+large-scale - storstilet, i stor skala
+line-up - line-up, opstilling, program
+long-standing - længevarende, langvarig
+long-time - mangeårig
+non-profit - nonprofit, ikke-kommerciel
+post-war - efterkrigs-, efter krigen
+set-up - opsætning, indretning, arrangement
+thought-provoking - tankevækkende
+well-being - velvære, trivsel
+used - brugt
+set - sæt, sætte
+content - indhold, tilfreds
+plus - plus, derudover, plustegn
+row - række, linje
+stick - pind, kæp, sætte fast, klæbe

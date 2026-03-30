@@ -1,0 +1,5312 @@
+the - definitni član
+of - od, iz, o
+and - i
+to - k, prema, (znak infinitiva)
+a - neodređeni član, jedan
+in - u, unutar
+for - za
+on - na, o
+that - taj, ta, to
+by - uz, od, pokraj
+this - ovaj, ova, ovo
+with - s, sa
+I - ja
+you - ti, vi
+it - to, ono
+not - ne
+or - ili
+be - biti, postojati
+from - od, iz
+at - na, u, kod
+as - kao
+your - tvoj, vaš
+all - sve, svi, cijeli
+have - imati
+new - nov, novi
+more - više
+an - neodređeni član (an)
+we - mi
+will - će
+home - dom,kuća,kod kuće
+us - nas, nama
+about - o, oko, otprilike
+if - ako
+page - stranica, list
+my - moj, moja, moje
+free - besplatan, slobodan
+but - ali, međutim
+our - naš, naša, naše
+other - drugi, ostali
+no - ne, nema, nijedan
+information - informacije, podatci
+time - vrijeme
+they - oni, one, ona
+he - on
+up - gore, prema gore, uzbrdo
+May - svibanj
+what - što, koji
+which - koji
+their - njihov, njihova, njihovo
+news - vijesti
+out - van, vani, izvan
+use - koristiti, upotrijebiti
+any - bilo koji, bilo što, bilo tko
+there - tamo, ondje
+see - vidjeti, gledati
+only - samo, jedini
+so - tako, toliko
+his - njegov, njegova, njegovo
+when - kada, kad
+here - ovdje, tu
+business - posao, tvrtka
+who - tko
+also - također, isto tako
+now - sada, upravo
+help - pomagati, pomoć
+get - dobiti, kupiti, postati
+online - online, na internetu
+first - prvi, prvo
+would - bih, htio bih
+how - kako
+me - mene, mi, meni
+some - neki, nekoliko, malo
+its - svoj, njegov
+than - nego
+find - naći, pronaći, otkriti
+price - cijena
+date - datum, sastanak
+back - leđa, natrag
+people - ljudi
+list - popis, nabrajati
+name - ime, nazvati
+just - upravo, samo
+over - iznad, preko, gotovo
+year - godina
+day - dan
+into - u
+email - e-mail, poslati e-mail
+two - dva, dvije
+health - zdravlje
+world - svijet
+next - sljedeći, sljedeće, zatim
+go - ići, otići
+work - rad, raditi, posao
+most - većina, najviše
+music - glazba
+buy - kupiti, kupovati
+make - napraviti, stvoriti
+them - njih, njima
+should - trebati (bi), trebao bi, trebali bismo
+product - proizvod
+post - objava, objaviti, poslati
+her - nju, njezin, njezina
+city - grad
+add - dodati
+number - broj
+please - molim, molim te, molim vas
+message - poruka
+after - poslije, nakon
+best - najbolji, najbolja, najbolje
+then - onda, tada, potom
+good - dobar, dobra, dobro
+video - videozapis, video
+well - dobro, zdrav, pa
+where - gdje, kamo
+high - visok
+school - škola
+through - kroz, do kraja
+each - svaki, po jedan
+she - ona
+order - naručiti,narudžba
+very - vrlo, jako
+book - knjiga
+company - tvrtka, kompanija
+read - čitati
+group - skupina, grupa
+need - trebati, biti potreban
+many - mnogo, mnogi
+under - ispod, pod
+university - sveučilište, univerzitet
+January - siječanj
+full - pun, ispunjen
+map - karta, zemljovid
+life - život
+know - znati, poznavati
+way - put, način
+part - dio
+could - mogao, možete
+great - odličan, sjajan, veliki
+hotel - hotel
+real - stvaran, pravi
+must - morati, mora
+travel - putovati, putovanje
+report - izvještaj
+off - isključen, udaljen
+member - član
+line - linija, red
+before - prije
+send - poslati, slati
+right - ispravan, desno
+type - vrsta
+because - jer,zato što
+local - lokalni,mjestni
+office - ured,kancelarija
+car - automobil,auto
+design - dizajn,projekt,nacrt
+take - uzeti,uzimati,odnijeti
+internet - internet
+address - adresa
+area - područje,zona
+want - htjeti,željeti,trebati
+phone - telefon,mobitel
+DVD - DVD
+subject - predmet,tema
+between - između
+family - obitelj, porodica
+show - pokazati, predstava, emisija
+even - čak, jednako, ravno
+black - crn, crna, crno
+check - provjeriti, provjera
+special - poseban, posebna, posebno
+website - web-stranica, internetska stranica
+much - mnogo, puno
+open - otvoren, otvoriti
+today - danas
+south - jug, južni, južno
+project - projekt, zadatak
+same - isti, isto
+section - odjeljak, dio, sekcija
+own - vlastiti, svoj
+house - kuća, dom
+both - oba, obje, oboje
+photo - fotografija, foto
+game - igra, utakmica
+down - dolje, niz
+computer - računalo, kompjuter
+three - tri
+place - mjesto, prostor
+end - kraj, završiti
+him - njega, mu
+without - bez
+think - misliti, smatrati
+north - sjever, sjeverni, prema sjeveru
+big - velik
+water - voda
+history - povijest
+art - umjetnost, likovna umjetnost
+personal - osoban, privatni
+shop - dućan, trgovina, kupovati
+change - promijeniti, promjena
+white - bijel, bijela
+text - tekst
+small - mali, sitan
+during - tijekom, za vrijeme
+return - vratiti se, vratiti, povratak
+shopping - kupovina, šoping
+form - obrazac, oblik, formirati
+love - ljubav, voljeti
+old - star, stara
+main - glavni
+call - nazvati, zvati, poziv
+title - naslov, titula
+description - opis
+another - još jedan, drugi
+why - zašto
+class - razred, sat, nastava
+CD - CD, kompakt-disk
+still - još, još uvijek
+money - novac
+every - svaki, svaka, svako
+country - država, zemlja
+little - mali, malo
+visit - posjet, posjetiti
+customer - kupac, klijent
+December - prosinac
+compare - usporediti, uspoređivati
+include - uključivati, sadržavati
+college - fakultet, visoka škola
+article - članak, tekst
+man - muškarac
+card - kartica, karton
+food - hrana, obrok
+different - različit, drukčiji
+learn - učiti, naučiti
+around - oko, posvuda, okolo
+course - tečaj, kolegij
+job - posao, radno mjesto
+room - soba, prostorija
+too - previše, također
+point - točka, poanta
+join - pridružiti se, priključiti se
+science - znanost, prirodoslovlje
+west - zapad, zapadni
+look - gledati, pogledati
+left - lijevo, lijeva, lijevi
+team - tim, ekipa
+box - kutija
+week - tjedan
+note - bilješka, napomena
+large - velik
+table - stol
+however - međutim
+June - lipanj
+October - listopad
+November - studeni
+market - tržnica, pijaca
+library - knjižnica
+really - stvarno, zaista
+action - radnja, čin
+start - početi, započeti
+model - model, uzor
+air - zrak
+plan - plan, planirati
+TV - televizija, TV
+yes - da
+hot - vruć, topao
+cost - trošak, koštati
+movie - film
+March - ožujak
+September - rujan
+better - bolji
+say - reći, kazati
+July - srpanj
+test - test, ispit
+friend - prijatelj, prijateljica
+come - doći, dolaziti
+study - učiti, proučavati, učenje
+again - opet, ponovno
+play - igrati se, igrati, svirati
+April - travanj
+never - nikad, nikada
+complete - potpun, dovršen, završiti
+street - ulica
+topic - tema, predmet
+person - osoba, čovjek
+below - ispod, dolje
+blog - blog, internetski dnevnik
+party - zabava, žurka
+student - student, učenik
+let - dopustiti, pustiti
+above - iznad, gore, odozgo
+park - park, parkirati
+problem - problem, poteškoća
+red - crven, crvena boja
+give - dati, pokloniti
+August - kolovoz
+language - jezik
+story - priča
+sell - prodati
+create - stvoriti, napraviti
+key - ključ, ključan, bitan
+body - tijelo
+young - mlad,mlada
+important - važan,bitan
+few - malo,nekoliko
+east - istok,istočno
+paper - papir
+age - dob
+club - klub,noćni klub
+example - primjer
+something - nešto
+road - cesta,put
+question - pitanje
+night - noć
+hard - težak,teško
+pay - platiti
+four - četiri
+building - zgrada, građevina
+February - veljača
+always - uvijek
+result - rezultat, ishod
+write - pisati, napisati
+blue - plav, plava, plava boja
+easy - lako, jednostavno
+event - događaj
+picture - slika, fotografija
+possible - moguće
+month - mjesec
+star - zvijezda
+future - budućnost
+space - prostor
+hand - ruka,dlan
+sun - sunce
+meeting - sastanak
+become - postati,postajati
+interest - interes,zanimanje,kamata
+child - dijete
+keep - držati,zadržati,čuvati
+share - dijeliti,podijeliti
+similar - sličan
+garden - vrt
+million - milijun
+baby - beba
+run - trčati
+popular - popularan,omiljen
+film - film
+put - staviti, položiti, smjestiti
+try - pokušati, probati, nastojati
+welcome - dobrodošao, dobrodošli, pozdraviti
+head - glava
+radio - radio, radio-prijemnik
+until - dok, sve dok, do
+away - daleko, odsutan, odavde
+once - jednom, jedanput, nekad
+sure - siguran, naravno
+tell - reći, kazati, priopćiti
+fun - zabava, zabavno, užitak
+green - zelen, zelena, zelena boja
+common - uobičajen, čest, zajednički
+drive - voziti, upravljati
+short - kratak
+lot - mnogo,puno,gomila,često
+ask - pitati,tražiti,zamoliti
+beach - plaža
+past - prošli,prošlost,pokraj,nakon
+natural - prirodan,prirodno
+five - pet
+period - razdoblje,period
+weather - vrijeme
+land - kopno,zemlja
+window - prozor
+island - otok
+style - stil
+front - prednja strana,prednji dio,prednji
+statement - izjava
+ever - ikad
+early - rani, rano
+sound - zvuk, zvučati
+present - prisutan, sadašnji, poklon
+ago - prije
+word - riječ
+bill - račun
+talk - pričati, razgovarati
+final - posljednji, završni
+adult - odrasla osoba, odrasli
+thing - stvar
+centre - centar
+cheap - jeftin, jeftino
+true - istinit, točan
+else - drugo, drugačije
+third - treći
+reading - čitanje
+bad - loš
+usually - obično
+together - zajedno
+fast - brz, brzo
+fact - činjenica
+meet - sresti, sastajati se, upoznati
+far - daleko
+player - igrač
+often - često
+watch - gledati, sat
+feel - osjećati se, osjećati
+thanks - hvala, zahvala
+everything - sve
+town - gradić, mjesto
+choose - izabrati, odabrati, birati
+magazine - časopis
+camera - fotoaparat, kamera
+girl - djevojka, djevojčica
+half - polovina, pola
+quick - brz
+Friday - petak
+later - kasnije, poslije
+practice - vježbanje, vježba
+fire - vatra, požar
+holiday - praznik, odmor
+enough - dovoljno, dosta
+writing - pisanje, rukopis
+face - lice
+remember - sjetiti se, zapamtiti
+yellow - žut, žuta, žuto
+near - blizu, blizak, obližnji
+oh - oh, o
+stay - ostati, boraviti
+turn - okrenuti se, skrenuti, red, okret
+mean - značiti, misliti
+Monday - ponedjeljak
+activity - aktivnost, djelatnost
+river - rijeka
+stop - stati, zaustaviti, stajalište
+dog - pas
+build - graditi, izgraditi
+soon - uskoro, brzo
+across - preko, s druge strane, preko puta
+someone - netko
+anything - nešto, bilo što, išta, ništa
+believe - vjerovati, smatrati
+Sunday - nedjelja
+menu - jelovnik, meni
+anyone - netko, bilo tko, tko god
+hope - nadati se, priželjkivati
+nothing - ništa
+fine - dobro, u redu, fino
+hour - sat, sat vremena
+six - šest, broj šest
+advice - savjet, preporuka
+career - karijera, profesionalni put
+leave - otići, napustiti
+woman - žena
+move - premjestiti, pomaknuti, pomicati
+Tuesday - utorak
+object - predmet, objekt
+machine - stroj, mašina
+nice - lijep, ugodan, ljubazan
+OK - u redu, okej, prihvatljivo
+capital - glavni grad, prijestolnica, kapital, veliko slovo
+follow - slijediti, pratiti
+Saturday - subota
+culture - kultura
+band - bend, glazbena skupina
+Thursday - četvrtak
+hi - bok, zdravo, hej
+airport - aerodrom, zračna luka
+artist - umjetnik, umjetnica
+outside - vani, izvan
+letter - pismo,dopis
+Wednesday - srijeda
+summer - ljeto
+song - pjesma
+late - kasno,zakašnjen
+fall - pasti,padati
+idea - ideja,misat
+win - pobijediti,osvojiti
+reason - razlog,uzrok
+spring - proljeće
+answer - odgovor,odgovoriti
+friendly - prijateljski,ljubazan
+bed - krevet
+police - policija
+everyone - svi,svatko
+brown - smeđi, kestenjast
+glass - staklo, čaša
+happy - sretan, zadovoljan
+thank - zahvaliti, zahvaliti se
+telephone - telefon, zvati, telefonirati
+sport - sport
+ready - spreman, gotov
+animal - životinja
+station - stanica, kolodvor
+understand - razumjeti
+probably - vjerojatno
+sea - more
+cut - rezati, izrezati
+improve - poboljšati, unaprijediti
+kitchen - kuhinja
+strong - jak, snažan
+hospital - bolnica
+perfect - savršen, savršeno
+hair - kosa, dlaka
+tree - stablo, drvo
+wall - zid
+extra - dodatni, ekstra
+success - uspjeh
+quite - prilično, sasvim
+boy - dječak, dečko
+beautiful - lijep, prekrasan
+wine - vino
+horse - konj
+useful - koristan
+son - sin
+rule - pravilo, propis
+bring - donijeti, ponijeti
+mother - majka, mama
+traffic - promet
+programme - program, raspored
+modern - moderan, suvremen
+door - vrata
+cool - kul, ugodno hladan, super
+positive - pozitivan, optimističan
+opinion - mišljenje, stav
+football - nogomet
+vacation - odmor, godišnji odmor
+century - stoljeće, vijek
+mountain - planina
+behind - iza, straga
+floor - pod
+morning - jutro
+plant - biljka
+pool - bazen
+partner - partner, partnerica
+fish - riba
+eye - oko
+born - roditi se
+maybe - možda
+pretty - lijepa, prilično
+yourself - sebe, sam, sama
+winter - zima
+television - televizija, televizor
+interested - zainteresiran, zainteresirana
+break - slomiti, razbiti, pauza
+dance - ples, plesati
+reader - čitatelj, čitateljica
+dark - taman, mračan
+apple - jabuka
+enjoy - uživati
+wrong - pogrešan, krivo
+beginning - početak
+fat - debeo, masan
+father - otac, tata
+driver - vozač
+restaurant - restoran
+trip - izlet, putovanje
+poor - siromašan, loš
+teacher - učitelj, nastavnik
+farm - farma, imanje
+agree - složiti se, pristati, biti istog mišljenja
+hear - čuti, poslušati
+sometimes - ponekad, katkad
+museum - muzej
+interesting - zanimljiv, interesantan
+wife - supruga, žena
+ten - deset
+cat - mačka, mačak
+die - umrijeti, preminuti
+flat - stan, apartman
+parent - roditelj
+stand - stajati
+detail - detalj, pojedinost
+begin - početi, započeti
+clean - čist, očistiti, pospremiti
+cup - šalica, čaša
+diet - prehrana, dijeta
+difference - razlika
+correct - točan, ispravan, ispraviti
+piece - komad, dio
+seven - sedam
+ball - lopta
+listen - slušati, poslušati
+discuss - raspravljati, razgovarati (o)
+situation - situacija, stanje
+difficult - težak, zahtjevan
+village - selo
+coffee - kava
+ice - led
+pink - ružičasta, roza
+bus - autobus
+dictionary - rječnik
+cold - hladan, hladno, prehlada
+chair - stolica
+bag - torba, vrećica
+shirt - košulja, majica
+foot - stopalo
+quickly - brzo
+miss - nedostajati, propustiti
+doctor - liječnik, doktor
+exercise - vježba, vježbanje, vježbati
+flight - let
+walk - hodati, šetnja
+wait - čekati
+orange - naranča, narančasta
+rich - bogat, imućan
+guitar - gitara
+quarter - četvrtina, četvrt dolara
+breakfast - doručak
+moment - trenutak
+sorry - žao mi je, oprosti
+snow - snijeg, padati (snijeg)
+weekend - vikend, kraj tjedna
+dollar - dolar
+fill - napuniti, ispuniti
+chart - grafikon, dijagram
+yesterday - jučer
+funny - smiješan, zabavan
+brother - brat
+boat - čamac, brod
+theatre - kazalište,teatar
+evening - večer
+mouse - miš,računalni miš
+false - lažan,netočan
+flower - cvijet
+carry - nositi,prenositi
+hello - zdravo,bok,halo
+eight - osam
+interview - intervju,razgovor (za posao)
+desk - stol,radni stol
+festival - festival,manifestacija
+train - vlak,voz
+speak - govoriti,pričati
+cent - cent
+apartment - stan,apartman
+bath - kupka, kada, kupaonica
+negative - negativan, loš
+healthy - zdrav
+married - oženjen, udana, u braku
+birthday - rođendan
+wear - nositi, imati na sebi
+finish - završiti, dovršiti
+sleep - spavati
+bird - ptica
+famous - poznat, slavan
+writer - pisac, autor, spisateljica
+drink - piće, piti
+eat - jesti
+colour - boja
+meaning - značenje, smisao
+wonderful - divan,prekrasan,sjajan
+ticket - karta,ulaznica
+guess - pogađati,nagađati,pogađanje
+fly - letjeti
+daughter - kći,kćer
+hey - hej,ej
+tea - čaj
+dress - haljina,obući,odjenuti
+happen - dogoditi se,zbivati se
+clothes - odjeća
+newspaper - novine
+slow - spor,polagan
+nine - devet
+spend - trošiti,provoditi
+grow - rasti,uzgajati
+amazing - nevjerojatan, zapanjujući, sjajan
+clock - sat, zidni sat
+feeling - osjećaj, dojam
+rain - kiša
+tennis - tenis
+bedroom - spavaća soba, soba za spavanje
+ride - voziti se, jahati
+pair - par, dvojac
+dinner - večera
+cream - vrhnje, krema
+yeah - da
+fourth - četvrti
+euro - euro
+salt - sol
+forget - zaboraviti
+sister - sestra
+explain - objasniti, pojasniti
+paragraph - odlomak, paragraf
+describe - opisati
+cook - kuhati
+hat - šešir, kapa
+bike - bicikl
+blonde - plavokos, plav
+favourite - najdraži, omiljeni
+lose - izgubiti
+cooking - kuhanje, spremanje hrane
+arm - ruka
+chocolate - čokolada
+husband - muž
+concert - koncert
+mouth - usta
+fruit - voće,plod
+draw - crtati,nacrtati
+warm - topao,ugodan
+sugar - šećer
+mile - milja
+paint - bojiti,farbati,boja
+dish - tanjur,posuda
+painting - slika
+hate - mrziti
+rice - riža
+twenty - dvadeset
+prepare - pripremiti
+tomorrow - sutra
+milk - mlijeko
+decide - odlučiti, odlučivati
+boot - čizma, gležnjača
+lunch - ručak
+chicken - piletina, kokoš
+shower - tuš, tuširanje
+tonight - večeras, danas navečer
+dear - drag, draga
+beer - pivo
+swimming - plivanje
+classroom - učionica
+visitor - posjetitelj, gost
+twice - dvaput, dva puta
+sit - sjediti, sjesti
+piano - klavir, piano
+journey - putovanje, put
+teach - predavati, podučavati, učiti
+afternoon - poslijepodne, popodne
+exam - ispit, test
+hundred - sto
+grey - siv, siva
+bathroom - kupaonica, WC
+lesson - lekcija, sat
+cinema - kino
+expensive - skup, skupocjen
+plane - avion
+bottle - boca
+thousand - tisuća
+meat - meso
+busy - zauzet, zauzeta, zauzeto
+fantastic - fantastičan, sjajan, izvrstan
+imagine - zamisliti, zamišljati
+leg - noga
+jacket - jakna
+dangerous - opasan
+exciting - uzbudljiv
+nurse - medicinska sestra
+quiet - tih, miran
+cheese - sir
+cake - kolač
+cafe - kafić
+pen - kemijska olovka, penkalo
+shoe - cipela
+actor - glumac, glumica
+fifth - peti
+dirty - prljav
+worker - radnik, radnica
+prefer - više voljeti, radije voljeti, preferirati
+sick - bolestan, bolestan/bolesna
+purple - ljubičasta, purpurna
+skill - vještina, sposobnost
+dad - tata, otac
+tourist - turist
+ear - uho
+everybody - svi, svi ljudi
+nobody - nitko, nikoga
+sentence - rečenica
+tall - visok
+dancing - ples, plesanje
+wake - probuditi se, buditi
+repeat - ponoviti, ponavljati
+pound - funta, udarac
+bread - kruh
+conversation - razgovor
+geography - geografija
+phrase - izraz, fraza
+introduce - predstaviti, upoznati
+sad - tužan, žalosan
+meal - obrok
+egg - jaje
+wash - prati
+routine - rutina
+coat - kaput, ogrtač
+singer - pjevač, pjevačica
+thirty - trideset
+opposite - suprotan, suprotnost, nasuprot, suprotno
+jeans - traperice,farmarke
+arrive - stignuti,doći
+dialogue - dijalog,razgovor
+midnight - ponoć
+lion - lav
+twelve - dvanaest
+tired - umoran
+sing - pjevati
+somebody - netko
+photograph - fotografija,slika
+juice - sok
+afraid - uplašen,preplašen
+mistake - pogreška,greška
+farmer - poljoprivrednik,seljak
+soup - juha
+nose - nos
+skirt - suknja
+gym - teretana
+laugh - smijati se, smijeh
+butter - maslac
+pepper - paprika, papar
+autumn - jesen
+toilet - WC, toalet
+excited - uzbuđen
+angry - ljut, bijesan
+passport - putovnica
+homework - zadaća, domaća zadaća
+sheep - ovca
+salad - salata
+relax - opustiti se, odmoriti se
+swim - plivati,kupati se
+terrible - strašan,užasan,grozan
+scientist - znanstvenik,istraživač
+spell - spelati,napisati slova
+bicycle - bicikl,biciklo
+cow - krava
+hobby - hobi,razonoda
+fifty - pedeset
+uncle - ujak,stric
+snake - zmija
+delicious - ukusan,odličan
+vegetable - povrće,zelenjava
+forty - četrdeset
+spelling - pravopis,pisanje riječi
+taxi - taksi,taksijem
+pig - svinja, prašac
+actress - glumica
+boring - dosadan, nezanimljiv
+bye - bok, doviđenja
+potato - krumpir, krompir
+onion - luk
+sandwich - sendvič
+girlfriend - djevojka, cura
+fifteen - petnaest
+hungry - gladan
+elephant - slon
+eleven - jedanaest
+climb - penjati se, popeti se
+tomato - rajčica, paradajz
+banana - banana
+tooth - zub,zubi
+pencil - olovka
+bored - dosadan,nezainteresiran
+sixty - šezdeset
+boyfriend - dečko,partner
+goodbye - doviđenja,zbogom
+aunt - teta,tetka
+cousin - rođak,rođakinja
+umbrella - kišobran
+dancer - plesač,plesačica
+grandfather - djed
+trousers - hlače,pantalone
+sweater - džemper,pulover
+mum - mama,majka
+grandmother - baka
+sixteen - šesnaest
+thirteen - trinaest
+eighteen - osamnaest
+fourteen - četrnaest
+teenager - tinejdžer, tinejdžerica
+supermarket - supermarket, trgovački centar
+seventy - sedamdeset
+ninety - devedeset
+upstairs - gore, na viši kat
+eighty - osamdeset
+metre - metar
+seventeen - sedamnaest
+carrot - mrkva
+neighbour - susjed, susjeda
+downstairs - dolje, na niži kat
+practise - vježbati
+nineteen - devetnaest
+waiter - konobar
+policeman - policajac
+thirsty - žedan
+grandparent - djed, baka
+kilometre - kilometar
+cannot - ne moći, ne smjeti
+bank - banka
+can - moći
+close - zatvoriti
+do - raditi, učiniti
+have to - morati
+ice cream - sladoled
+kind - vrsta
+last - zadnji,posljednji
+lie - ležati,leći
+light - svjetlo,svjetlost,lagan,lak
+like - kao,slično
+like - sviđati se,voljeti
+live - živjeti,stanovati
+long - dug,dugo
+match - utakmica,poklapati se,odgovarati,par
+minute - minuta
+next to - pored,pokraj,uz
+no one - nitko
+o’clock - sat,sati
+one - jedan
+second - drugi
+second - sekunda
+T-shirt - majica,T-majica
+as - kao,dok
+all - potpuno,sasvim
+have - imati
+home - dom,kućni
+search - pretraga,traženje
+free - besplatno,slobodno
+site - mjesto,lokacija
+may - može,smjeti
+use - upotreba,korist
+any - bilo koji,bilo što
+his - njegov
+web - mreža,web
+view - pogled,vidik
+first - prvi
+service - usluga, servis
+back - stražnji, zadnji
+top - vrh, najbolji, gornji
+state - stanje, država
+data - podaci, informacije
+system - sustav, sistem
+number - numerirati, označiti brojevima
+such - takav, tako
+please - zadovoljiti, obradovati
+available - dostupan, raspoloživ
+support - podržati, podrška
+after - poslije, nakon
+best - najbolje, najbolji
+good - dobro, korist
+public - javan, javnost, javni
+high - visoko
+review - recenzija, pregled
+book - rezervirati
+need - potreba
+user - korisnik
+general - opći, općenit
+research - istraživanje, istražiti
+mail - pošta, slati
+program - program
+united - ujedinjeni
+item - stavka, predmet
+international - međunarodni
+store - trgovina, dućan
+report - prijaviti, izvijestiti
+before - prije, ranije, prije nego
+education - obrazovanje, školovanje
+national - nacionalni, državni
+community - zajednica, zajedništvo
+between - između
+based - zasnovan, temeljen
+code - kod, šifra
+check - provjera, pregled
+sign - znak, oznaka, potpisati
+link - veza, poveznica, povezati
+technology - tehnologija
+case - slučaj, kutija, futrola
+own - posjedovati, imati
+power - moć, snaga, struja
+while - dok
+care - briga, skrb, pažnja, brinuti se
+network - mreža, umrežni sustav
+following - sljedeći, naredni
+download - preuzeti, preuzimanje, skidati
+per - po, na, dnevno
+media - mediji, mass-mediji
+law - zakon, pravilo
+control - kontrola, upravljanje, kontrolirati
+size - veličina, dimenzija
+since - od, budući da, jer
+including - uključujući, uključiv
+guide - vodič, voditi, uputiti
+board - ploča, daska
+text - slati poruku, poslati SMS, poslati poruku
+rate - stopa, brzina, omjer
+government - vlada, vlast
+level - razina, stupanj
+digital - digitalan, elektronički
+profile - profil
+image - slika, fotografija
+department - odjel, sektor
+shall - će, mora (formalno)
+quality - kvaliteta
+little - malo
+save - spremiti, sačuvati, uštedjeti
+low - nizak, nizko
+reply - odgovoriti, odgovor
+provide - osigurati, pružiti, dati
+source - izvor
+author - autor, pisac
+sale - prodaja, sniženje
+print - ispisati,tiskati
+process - proces,postupak
+training - trening,obuka
+credit - kredit,zasluga,priznanje
+look - pogled,gledanje
+gallery - galerija
+start - početak
+series - serija,niz
+industry - industrija
+human - ljudski,čovjek,ljudsko biće
+better - bolje
+medical - medicinski,liječnički
+comment - komentar
+working - radeći,radni
+against - protiv,uz
+mobile - pokretan, mobitel
+less - manje
+equipment - oprema
+recent - nedavni
+side - strana, bok
+act - djelovati, postupati, glumiti
+memory - pamćenje, sjećanje
+social - društven, socijalni
+experience - iskustvo
+field - polje, teren
+single - pojedinačan, sam, neoženjen, singl
+gift - dar, poklon
+question - pitanje, ispitivati
+pay - plaća
+war - rat
+offer - ponuditi, ponuda
+request - zahtjev, molba
+might - možda
+professional - profesionalan, stručan
+yet - još, još uvijek
+major - ozbiljan, važan
+star - glumiti, igrati glavnu ulogu
+future - budućnost, budući
+enter - ući, ulaziti
+learning - učenje
+energy - energija
+run - trčanje, utrka
+term - pojam, termin, razdoblje, semestar
+film - snimati, snimiti
+welcome - dobrodošlica
+president - predsjednik,predsjednica
+notice - primijetiti,opaziti,obavijest
+god - bog
+original - izvoran,originalan,prvotan
+track - staza,trag,kolosijek
+discussion - rasprava,razgovor,diskusija
+least - najmanje,najmanji
+society - društvo
+sure - sigurno,naravno,siguran
+further - daljnji,dalje
+able - sposoban
+fun - zabavan,vesel
+already - već
+drive - voziti,vožnja
+specific - specifičan,konkretan,točan
+several - nekoliko
+gold - zlato,zlatan
+director - direktor,ravnatelj,redatelj
+daily - dnevni,svakodnevni
+past - prije,ranije,pored,pokraj
+land - sletjeti,spustiti se
+average - prosječan,prosjek
+region - regija,područje
+record - zapis,evidencija,snimiti,zabilježiti
+direct - izravan,direktan
+conference - konferencija,sastanak
+environment - okoliš,okolina
+present - pokloniti,dati,uručiti
+either - bilo koji od dvoje,ni jedan,također
+document - dokument,isprava
+material - materijal, tkanina
+talk - razgovor, govor
+final - završni ispit, finale
+adult - odrasli, punoljetni
+mark - označiti, oznaka, znak
+third - treći, trećina
+individual - pojedinac, pojedinačan, individualan
+cover - pokriti, prekriti
+unit - jedinica, odjeljak
+amount - količina, iznos
+included - uključen, obuhvaćen
+weight - težina, masa
+heart - srce
+advertising - oglašavanje, reklama
+knowledge - znanje, poznavanje
+error - pogreška, greška
+clear - jasan, bistar
+golf - golf
+receive - primiti, dobiti
+wide - širok, široko
+manager - menadžer, upravitelj, voditelj
+position - položaj, pozicija
+sort - vrsta, tip
+half - polovica, pola
+step - korak
+simple - jednostavan, prost
+none - nijedan, ništa
+lake - jezero
+whole - cijeli, kompletan
+later - kasnije, poslije
+church - crkva
+method - metoda, način
+active - aktivan, živahan
+response - odgovor, reakcija
+figure - figura, lik, osoba
+chat - ćaskati, razgovarati, razgovor
+along - duž, uz, zajedno
+among - među
+death - smrt
+speed - brzina
+oil - ulje
+bit - mali dio, komadić
+increase - povećati, porast, povećanje
+advertise - oglašavati, reklamirati
+thought - misao, razmišljanje
+stay - boravak, ostanak
+nature - priroda
+king - kralj
+copy - kopija, primjerak
+although - iako
+drug - lijek, droga
+cash - gotovina
+engine - motor
+bar - bar, šank
+double - dvostruk, dvostruko, udvostručiti
+screen - ekran, zaslon
+electronic - elektronički
+continue - nastaviti
+season - sezona, godišnje doba
+apply - prijaviti se, primijeniti, nanijeti
+printer - pisač, printer
+condition - stanje, uvjet
+organization - organizacija, udruga
+effect - učinak, efekt
+mind - um, pamet, smetati, mariti
+lost - izgubljen
+tour - tura, razgledavanje, obilazak
+cross - preći, križ
+hope - nada, nadati se
+silver - srebro, srebrni
+wish - željeti, želja
+inside - unutra, unutarnji, unutrašnjost
+solution - rješenje
+role - uloga, zadaća
+rather - radije, prilično
+certain - siguran, određen
+running - trčanje, trčati
+necessary - potreban, nužan
+clothing - odjeća
+particular - poseban, određen
+gas - plin
+decision - odluka
+huge - ogroman, velik
+middle - sredina, srednji
+actually - zapravo, u stvari
+score - zabiti, postići, rezultat
+choice - izbor, mogućnost
+foreign - strani, inozemni
+outside - ispred, izvan, vanjski
+furniture - namještaj
+structure - struktura, ustroj
+allow - dopustiti, dozvoliti
+degree - stupanj, diploma
+button - gumb, dugme
+male - muški, muškarac, mužjak
+matter - stvar, pitanje, materija
+almost - skoro, gotovo
+cause - uzrok, prouzročiti, izazvati
+focus - usredotočiti se, fokus, koncentracija
+fall - jesen
+female - ženski, žena, ženka
+tool - alat, sprava
+voice - glas
+schedule - raspored, termin
+purpose - svrha, cilj
+feature - značajka, osobina
+independent - neovisan, samostalan
+physical - tjelesni, fizički
+hill - brdo
+medicine - lijek
+deal - poslovati, rješavati
+hold - držati
+safe - siguran
+survey - anketa, istraživanje
+feed - hraniti
+population - stanovništvo, populacija
+regular - redovit, uobičajen
+evidence - dokazi
+round - okrugao, okolo, oko
+option - opcija, mogućnost, izbor
+valley - dolina
+recently - nedavno
+blood - krv
+hall - hodnik, dvorana
+earth - Zemlja, tlo
+introduction - uvod
+wedding - vjenčanje
+ground - tlo, pod
+ship - brod
+disease - bolest
+excellent - izvrstan, odličan
+opportunity - prilika, mogućnost
+express - izraziti, pokazati
+award - nagrada
+distance - udaljenost, razdaljina
+especially - posebno, naročito
+forward - naprijed, prema naprijed, unaprijed
+owner - vlasnik, vlasnica
+strategy - strategija, taktika
+bin - kanta, spremnik
+teaching - nastava, podučavanje, poučavanje
+instead - umjesto, umjesto toga
+normal - normalno, uobičajeno, uobičajen
+metal - metal
+likely - vjerojatno
+develop - razvijati, razviti
+alternative - alternativa, drugo rješenje
+guest - gost
+pass - proći, predati, proslijediti
+van - kombi, dostavno vozilo
+skin - koža
+pop - pucanj, pop
+vehicle - vozilo
+consider - razmotriti, smatrati
+deep - dubok
+plant - posaditi, saditi
+hit - udariti, pogoditi
+fish - pecati
+sense - osjet, osjećaj, smisao
+pack - spakirati, pakirati
+stage - faza, pozornica
+background - pozadina, prošlost
+target - cilj, meta
+except - osim
+character - lik, karakter
+ability - sposobnost, vještina, talent
+wood - drvo, drveni materijal
+itself - se, sam, sama, samo
+device - uređaj, sprava, aparat
+dark - mrak, tama
+remove - ukloniti, skinuti, odmaknuti
+variety - raznolikost, raznovrsnost, izbor
+repair - popraviti, popravak
+fair - pravedan, pošten, fer
+understanding - razumijevanje, shvaćanje, poznavanje
+finally - konačno, napokon
+fat - masnoća, mast
+electric - električni, električan
+officer - službenik, policajac, časnik
+dead - mrtav, ispražnjen
+relationship - odnos, veza
+farm - uzgajati, obrađivati
+peace - mir
+traditional - tradicionalan
+creative - kreativan, stvaralački
+coast - obala, priobalje
+benefit - korist, prednost
+progress - napredak
+fiction - fikcija, izmišljotina
+themselves - se, sebe
+fan - obožavatelj, ventilator
+transport - prijevoz, transport
+flat - ravan
+helpful - koristan, od pomoći
+musical - glazbeni, mjuzikl
+secretary - tajnik, tajnica, sekretar, sekretarica
+employee - zaposlenik, zaposlenica, radnik
+bottom - dno, donji dio, najniži dio
+pet - kućni ljubimac, ljubimac
+guy - tip, dečko, čovjek
+connect - povezati, spojiti, priključiti
+square - kvadrat, četvrtast
+attention - pažnja, pozornost
+army - vojska
+sheet - plahta, list papira
+jump - skakati, skočiti, skok
+fashion - moda, trend
+forest - šuma
+whose - čiji, čija, čije
+couple - par, nekoliko
+chance - prilika, mogućnost
+ending - kraj, završetak
+accept - prihvatiti, primiti
+goal - cilj, namjera
+successful - uspješan
+appear - pojaviti se, činiti se
+temperature - temperatura
+patient - pacijent, bolesnik
+stone - kamen, kamenčić
+perhaps - možda, moguće
+fit - stati, odgovarati, u formi, zdrav
+pain - bol
+easily - lako, jednostavno
+poster - plakat, poster
+closed - zatvoren
+architecture - arhitektura
+thinking - razmišljanje
+recommend - preporučiti, savjetovati
+fishing - ribolov
+professor - profesor
+context - kontekst
+crime - zločin, kazneno djelo
+count - brojati, izbrojati
+driving - vožnja
+permission - dopuštenje, dozvola
+heat - toplina, vrućina, grijati, zagrijati
+wild - divlji
+task - zadatak
+reduce - smanjiti, umanjiti
+himself - sebe, sam
+leader - vođa, lider
+soft - mekan, nježan
+alone - sam, sama, samo
+wait - čekanje
+pocket - džep
+argument - rasprava, argument
+competition - natjecanje, konkurencija
+fresh - svjež, nov
+factor - faktor, čimbenik
+pick - izabrati, odabrati, pokupiti
+serious - ozbiljan
+quantity - količina
+myself - sebe, sam, sama
+platform - peron, platforma
+immediately - odmah
+heavy - težak, masivan
+expert - stručnjak, ekspert, stručan
+protect - štititi, zaštititi, braniti
+drop - ispustiti, spustiti, pasti
+prevent - spriječiti, sprječavati, onemogućiti
+seem - činiti se, izgledati
+touch - dotaknuti, dodirnuti, taknuti
+towards - prema, u smjeru
+suggest - predložiti, sugerirati, savjetovati
+serve - poslužiti, služiti, posluživati
+avoid - izbjegavati, izbjegnuti, kloniti se
+manage - upravljati, voditi, snaći se
+corner - kut, ugao
+birth - rođenje, porođaj
+virus - virus
+separate - odvojen, razdvojen, različit
+column - stupac, stup
+identify - identificirati, utvrditi, prepoznati
+missing - nestao, nedostajući, izgubljen
+reach - stignuti, dohvatiti, dosegnuti
+attack - napad, napasti
+lab - laboratorij, lab
+plastic - plastika, plastičan
+produce - proizvesti, proizvoditi, uzgajati
+camp - kamp, kampirati
+bridge - most
+movement - pokret, kretanje
+baseball - bejzbol
+adventure - avantura, pustolovina
+assistant - pomoćnik, asistent
+advertisement - oglas, reklama
+expect - očekivati
+parking - parkiralište, parking
+completely - potpuno, sasvim
+electrical - električni, električan
+pattern - uzorak, obrazac
+classical - klasičan, klasična
+direction - smjer, pravac
+basketball - košarka, košarkaška lopta
+criminal - kriminalac, počinitelj
+brain - mozak
+dream - san, sanjati
+advantage - prednost, korist
+tourism - turizam
+straight - ravno, izravno
+queen - kraljica
+clearly - jasno
+fix - popraviti, srediti
+sweet - sladak, slatkiš, bombon
+truck - kamion
+ocean - ocean
+laptop - prijenosno računalo, laptop
+train - trenirati, obučavati
+exactly - točno, upravo
+dry - suh, osušiti, sušiti
+nearly - skoro, gotovo
+billion - milijarda
+route - ruta, put
+broken - pokvaren, slomljen
+blow - puhati, puhnuťi
+expression - izraz,izražavanje
+speech - govor,izlaganje
+fight - tuča,borba,svađa,boriti se
+height - visina
+zero - nula,ništa
+speaker - govornik,zvučnik
+designer - dizajner,dizajnerica
+secret - tajna,tajno
+perform - izvesti,izvršiti,izvoditi
+injury - ozljeda,povreda
+lawyer - odvjetnik,pravnik
+fail - pasti,ne uspjeti
+jazz - džez
+finish - kraj,završetak
+physics - fizika
+extreme - ekstreman, krajnji
+cycle - ciklus, krug
+contain - sadržavati, imati u sebi
+rise - rasti, dizati se
+sleep - san, spavanje
+scene - scena, prizor
+lady - gospođa, dama
+seat - sjedalo, mjesto za sjedenje
+recording - snimka, zapis
+tip - savjet, napojnica
+ski - skijati, skijaški, skija
+soccer - nogomet
+connected - povezan, spojen
+moon - mjesec
+fly - muha
+manner - način,ponašanje
+fear - strah
+beat - tući,pobijediti,umutiti
+smoking - pušenje,pušiti
+achieve - postići,ostvariti
+sky - nebo
+hide - sakriti,skrivati
+refer - odnositi se na,uputiti,pozivati se na
+certainly - naravno,sigurno
+toy - igračka,igrački
+mostly - uglavnom,većinom
+factory - tvornica,fabrika
+onto - na
+planet - planet,planeta
+recipe - recept
+empty - prazan, prazna, prazno
+hole - rupa, otvor
+ride - vožnja, jahanje
+ideal - idealan, savršen
+stress - stres, naglasiti
+discover - otkriti, saznati
+shape - oblik, forma
+exist - postojati
+wheel - kotač, točak
+noise - buka, šum
+climate - klima
+instruction - uputa, upute
+kill - ubiti, ubijati
+mathematics - matematika
+employer - poslodavac
+trouble - problem, poteškoća, nevolja
+coach - trener, instruktor
+audience - publika, gledatelji, slušatelji
+cook - pripremati hranu zagrijavanjem
+affect - utjecati (na), djelovati na
+plate - tanjur, ploča
+extremely - izuzetno, vrlo
+chemistry - kemija
+anyway - ionako, u svakom slučaju
+circle - krug, kružnica
+anywhere - bilo gdje
+wet - mokar, vlažan
+respond - odgovoriti, reagirati
+wave - val
+symbol - simbol, znak
+celebrity - slavna osoba, poznata osoba, zvijezda
+pub - pub, krčma, lokal
+biology - biologija
+ancient - drevni, star, antički
+crazy - lud, otkačen
+comedy - komedija, humoristična predstava
+gun - pištolj, oružje, puška
+discovery - otkriće, pronalazak
+neither - nijedan, niti jedan, nijedno
+engineer - inženjer
+lifestyle - stil života, način života
+replace - zamijeniti, zamjena
+exact - točan, precizan
+formal - formalan, služben, svečan
+lock - zaključati, brava, lokot
+hockey - hokej
+storm - oluja
+bowl - zdjela
+kid - dijete
+pilot - pilot
+novel - roman
+winner - pobjednik,pobjednica
+mirror - ogledalo
+salary - plaća
+raise - podignuti,podići
+drama - drama
+push - gurnuti,potisnuti
+typical - tipičan,uobičajen
+tower - kula,toranj
+yours - tvoj,vaš
+attend - pohađati, prisustvovati
+dear - ajme, o dragi
+catch - uhvatiti, hvatati
+sir - gospodin
+earn - zaraditi, zarađivati
+twin - blizanac, blizanka
+drawing - crtež, nacrt
+instrument - instrument, alat
+normally - obično
+suit - odijelo, kostim
+chip - krhotina, čips
+wow - vau
+cartoon - crtić, karikatura
+comfortable - udoban, ugodan
+bright - svijetao, sjajan
+pull - vući, povući
+accident - nesreća, slučaj
+airline - aviokompanija, zrakoplovna kompanija
+narrow - uzak, uski
+castle - dvorac, zamak
+strange - čudan, neobičan
+mention - spomenuti, navesti
+blank - prazan, nepopunjen
+flying - letenje, leteći
+camping - kampiranje
+jewellery - nakit
+bone - kost
+gate - kapija, vrata
+neck - vrat
+taste - okus, kušati
+gap - praznina, razmak, rupa
+belt - pojas, remen
+disaster - katastrofa, nesreća
+instructor - instruktor, učitelj, trener
+usual - uobičajen, običan
+worst - najgori
+possibility - mogućnost
+unfortunately - nažalost
+pants - hlače, pantalone
+luck - sreća
+carefully - pažljivo, oprezno
+underground - podzemni, ispod zemlje
+appearance - izgled, pojava
+smoke - dim, pušiti
+prize - nagrada
+lecture - predavanje,predavati
+ill - bolestan,bolesno
+alive - živ
+promise - obećati,obećanje
+thin - tanak,vitak
+collect - sakupljati,prikupljati
+definitely - definitivno,sigurno
+prison - zatvor
+everyday - svakidanji,svakodnevni
+throw - baciti
+desert - pustinja
+worse - gore,lošije
+impossible - nemoguć
+explanation - objašnjenje
+electricity - struja,električna energija
+lift - podignuti, dignuti
+motorcycle - motocikl, motor
+diary - dnevnik
+pollution - zagađenje, onečišćenje
+abroad - inozemstvo, u inozemstvu
+tie - vezati, kravata
+roof - krov
+experiment - eksperiment, pokus
+surprise - iznenađenje, iznenaditi
+lamp - lampa, svjetiljka
+palace - palača
+ordinary - običan, uobičajen
+boss - šef, nadređeni
+reporter - reporter, novinar
+uniform - uniforma, odora
+somewhere - negdje, nekamo
+recognize - prepoznati, uočiti
+publish - objaviti, izdati
+behaviour - ponašanje, držanje
+charity - dobrotvorna organizacija, dobrotvorstvo, humanitarna pomoć
+intelligent - inteligentan, pametan, bistar
+stupid - glup, bezuman
+realize - shvatiti, osvijestiti, spoznati
+lucky - sretan, srećan
+thick - debeo, gust
+lovely - lijep, divan, krasan
+smile - osmijeh, smiješiti se
+tradition - tradicija, običaj
+finger - prst
+burn - gorjeti, spaliti, opeći
+ourselves - sebe, sami
+wooden - drveni
+herself - sebe, si, sama
+solve - riješiti, rješavati
+ah - ah, aha, oj
+weak - slab
+reception - recepcija, prijem
+correctly - ispravno, pravilno
+worry - brinuti se, zabrinuti
+pleased - zadovoljan, zadovoljan/na
+danger - opasnost
+slowly - polako
+communicate - komunicirati, dopisivati se
+hurt - boljeti, povrijediti, ozlijediti
+grass - trava
+passenger - putnik
+wash - pranje
+illness - bolest
+teenage - tinejdžerski
+soap - sapun
+jam - džem
+unusual - neobično
+hero - junak, heroj
+carpet - tepih
+app - aplikacija, app
+shoulder - rame
+invite - pozvati
+suppose - pretpostaviti
+involve - uključivati
+attractive - privlačan, atraktivan
+careful - pažljiv, oprezan
+essay - esej, sastav
+shut - zatvoriti, zatvoren
+cry - plakati, zaplakati
+suddenly - odjednom, iznenada
+arrangement - dogovor, aranžman, raspored
+beef - govedina
+crowd - gomila, mnoštvo, skupina
+personality - osobnost, karakter
+skiing - skijanje
+cloud - oblak, oblačak
+knife - nož
+incredible - nevjerojatan, nevjerovatan
+everywhere - posvuda, svugdje
+photograph - fotografirati, slikati
+sauce - umak, sos
+railway - željeznica, pruga
+flu - gripa
+tablet - tablet, tableta
+anybody - netko, bilo tko
+singing - pjevanje
+brilliant - briljantan, sjajan, genijalan
+depend - ovisiti, zavisiti
+surprised - iznenađen, zatečen
+suggestion - prijedlog, sugestija
+soldier - vojnik
+brush - četkati, četka, kist
+monkey - majmun
+oven - pećnica
+destroy - uništiti, razoriti
+stamp - poštanska marka, markica
+chef - kuhar, glavni kuhar
+spider - pauk
+sailing - jedrenje, plovidba
+compete - natjecati se, konkurirati
+belong - pripadati, biti u vlasništvu
+possession - posjed, vlasništvo
+trainer - trener, instruktor
+lemon - limun
+joke - šala, vic
+celebrate - slaviti
+architect - arhitekt
+bean - grah, zrno
+loud - glasan
+knee - koljeno
+argue - svađati se, raspravljati
+invention - izum
+washing - pranje
+informal - neformalan, opušten
+invitation - poziv, pozivnica
+frog - žaba
+disagree - ne slagati se, neslagati se
+nervous - nervozan, uznemiren
+farming - poljoprivreda, ratarstvo
+fork - vilica
+organize - organizirati, urediti
+arrange - dogovoriti, posložiti, organizirati
+succeed - uspjeti, postići uspjeh
+runner - trkač
+stomach - želudac
+penny - cent, peni
+cigarette - cigareta
+enormous - ogroman
+shake - tresti, protresti, stisnuti
+smell - miris, mirisiti
+worried - zabrinut
+nut - orah, orašasti plod
+steal - krasti, ukrasti
+predict - predvidjeti, predviđati
+differently - drugačije, na drugačiji način
+musician - glazbenik
+researcher - istraživač
+traveller - putnik
+journalist - novinar
+employ - zaposliti, zapošljavati
+lazy - lijen, mlohav
+nowhere - nigdje
+scary - strašan, jeziv
+surprising - iznenađujući, iznenađujuće
+fridge - hladnjak, frižider
+detective - detektiv, istražitelj
+colleague - kolega, suradnik
+badly - loše, jako
+sail - jedriti, ploviti
+awful - užasan, strašan
+knock - kucati, lupati
+continent - kontinent
+scared - uplašen, prestrašen
+athlete - sportaš, atletičar
+towel - ručnik
+habit - navika
+clever - pametan, snalažljiv
+dentist - stomatolog, zubar
+complain - žaliti se, prigovarati
+insect - kukac, insekt
+marry - oženiti se, udati se, vjenčati se
+headache - glavobolja
+smartphone - pametni telefon
+painter - slikar, bojač
+cooker - štednjak, kuhalo
+ankle - gležanj, skočni zglob
+borrow - posuditi (od nekoga)
+react - reagirati, odgovoriti
+spoon - žlica
+fortunately - srećom, na sreću
+asleep - uspavan, zaspao
+shout - vikati, povik, vrisnuti
+sadly - tužno, nažalost
+quietly - tiho
+laughter - smijeh
+sock - čarapa
+noisy - bučan, glasan
+petrol - benzin
+rude - neuljudan, nepristojan
+disappear - nestati
+listener - slušatelj, slušalac
+secondly - drugo
+happily - sretno, radosno
+crowded - prepun, pretrpan
+maths - matematika
+behave - ponašati se
+thief - lopov
+lend - posuditi
+unhappy - nesretan, nezadovoljan
+recycle - reciklirati
+rubbish - smeće, otpad
+upstairs - gore, na katu
+firstly - prvo, najprije
+divorced - razveden, razvedena
+boil - prokuhati, kuhati
+curly - kovrčav
+polite - pristojan, uljudan
+hers - njezin, njezina
+stair - stepenica, stepenik
+greet - pozdraviti, pozdravljati
+tidy - uredan, pospremiti
+businessman - biznismen, poslovni čovjek
+biscuit - keks, kolačić
+downstairs - dolje, u prizemlju
+loudly - glasno
+invent - izumiti, smisliti
+cupboard - ormar, ormarić
+pronounce - izgovoriti, izgovarati
+lorry - kamion
+according to - prema, po
+all right - u redu, dobro, prihvatljivo
+any more - više
+bear - medvjed
+can - limenka, konzerva
+close - blizu
+last - zadnji,posljednji
+last - trajati,potrajati
+lead - voditi,predvoditi
+light - upaliti,zapaliti,osvijetliti
+light - lagan,lak
+mine - moj,moja,moje
+per cent - posto,postotak
+race - utrka,poziv,raspored
+refuse - odbiti,negirati
+rest - ostatak,ostatno
+rest - odmor,pauza
+ring - prsten
+ring - nazvati,zvoniti
+rock - kamen
+rock - rock,rok
+second - drugi, drugo
+used to - nekada, prije
+wind - vjetar
+that - toliko, onako
+by - pokraj, od
+this - ovaj, ovo, ovako
+IT - IT, informatika
+will - volja
+contact - kontakt, veza, stupiti u kontakt
+now - sada, sad
+view - gledati, pregledati, promatrati
+click - kliknuti, klik
+state - navesti, izjaviti, stalan
+next - sljedeći
+go - pokušaj, red
+policy - politika, pravilo
+software - softver, programska oprema
+need - trebati, morati
+program - programirati, kodirati
+management - upravljanje, menadžment
+store - pohraniti, spremiti, skladištiti
+development - razvoj
+type - tipkati, kucati, upisivati
+local - mještanin, lokalni stanovnik
+within - unutar, u roku
+file - datoteka, dosje
+version - verzija, inačica
+related - povezan, srodan
+security - sigurnost, zaštita
+while - neko vrijeme, razdoblje, malo vremena
+total - ukupno, ukupan, zbroj
+place - staviti, smjestiti, položiti
+following - pratitelji, sljedbenici, pristaše
+access - pristup, pristupiti, dohvat
+current - trenutni, sadašnji, aktualan
+water - zalijevati, zaliti, navodnjavati
+since - od, otkako
+board - ukrcati se, ukrcati, ući
+location - lokacija, mjesto, položaj
+account - račun, izvješće, konto
+level - ravan, smiren, stabilan
+previous - prethodni, raniji, prošli
+property - vlasništvo, nekretnina, imovina
+still - miran, nepomičan, stalan
+private - privatan, osoban, povjerljiv
+value - vrijednost, cijena, važnost
+press - tisak, pritiskati, pritisnuti
+point - pokazati, upućivati, ukazati
+advanced - napredan, napredni
+category - kategorija, skupina
+note - zapisati, zabilježiti, primijetiti
+market - promovirati, plasirati, oglašavati
+better - bolje, bolja opcija
+application - prijava, aplikacija, molba
+staff - osoblje, zaposlenici, kadrovi
+comment - komentirati, izraziti mišljenje
+financial - financijski, novčani
+standard - standard, norma, uobičajeno
+tax - porez, oporezovati, namet
+payment - plaćanje,uplata
+legal - zakonit,legalan,pravni
+act - čin,djelo,postupak
+performance - nastup,izvedba,učinak
+quote - citirati,citat
+experience - doživjeti,iskusiti
+key - tipkati,upisivati,unositi
+young - mladi,mladi ljudi
+age - stariti,ostariti
+latest - najnoviji,posljednji
+issue - problem,pitanje,tema
+range - raspon,izbor,opseg
+court - sud
+result - rezultirati,proizaći
+release - pustiti,osloboditi,objaviti
+analysis - analiza, proučavanje
+request - zamoliti, zatražiti
+hand - predati, pružiti, dati
+share - dio, udio
+reference - referenca, izvor
+net - mreža, mrežica
+journal - dnevnik, zapisnik
+central - središnji, centralni
+original - original, izvorni primjerak
+head - voditi, predvoditi
+once - kad, čim, jednom
+entertainment - zabava, razonoda
+agreement - sporazum, dogovor
+safety - sigurnost
+trade - trgovina, trgovati, razmjena
+marketing - marketing,promocija
+further - dalje,više,nadalje
+living - živ,život,egzistencija
+collection - kolekcija,zbirka
+daily - dnevno,svakodnevno
+whether - da li,bilo
+due - dospjeo,dospijeva,očekivan
+upon - na,po
+planning - planiranje,plan
+official - službeni,oficijalan
+average - prosječno,prosjek
+technical - tehnički,stručni
+direct - upravljati,usmjeravati,izravno
+update - ažurirati,ažuriranje
+resource - resurs,izvor,sredstvo
+written - napisan, pismeni
+centre - postaviti u sredinu, usredotočiti, centrirati
+cheap - jeftino, povoljno
+cover - navlaka, pokrivač, poklopac
+function - funkcija, uloga
+global - globalan, svjetski
+far - daleko, udaljen
+economic - ekonomski, gospodarski
+though - iako, ipak, međutim
+risk - rizik, riskirati, rizikovati
+various - različit, raznolik, razni
+production - proizvodnja, produkcija
+commercial - komercijalan, trgovački, reklama
+treatment - liječenje, tretman, postupanje
+currently - trenutno, sada
+clear - jasan, očistiti, prozračan, čist
+chapter - poglavlje
+beauty - ljepota, krasota
+sort - razvrstati, sortirati, posložiti
+engineering - inženjerstvo, inženjering
+whole - cijeli, cjelina
+basic - osnovni, temeljni, jednostavan
+fire - pucati, zapaliti, upaliti
+loss - gubitak, šteta
+face - suočiti se, suočavati se
+brand - marka, brend, označiti, brendirati
+discount - popust, sniženje
+political - politički
+base - baza, osnova, temelj, bazirati
+environmental - ekološki, okolišni
+stuff - stvari, materijal
+entry - unos, zapis, stavka
+summary - sažetak, rezime
+growth - rast, povećanje, razvoj
+western - zapadni, zapadnjački
+force - sila, prisila, prisiliti, natjerati
+employment - zaposlenje, zaposlenost, posao
+ad - oglas, reklama
+package - paket, pošiljka
+port - luka, pristanište
+album - album, zbirka
+double - dvostruko, dvaput
+exchange - razmjena, zamjena, izmjena
+effective - djelotvoran, učinkovit
+tour - obilazak, razgledavanje, putovanje
+addition - dodatak, nadogradnja, aneks
+supply - opskrba, zalihe, opskrbiti, isporučivati
+union - unija, savez, sindikat
+move - potez, pomak, preseljenje
+length - duljina, dužina
+client - klijent, mušterija, naručitelj
+sample - uzorak, primjerak, uzor
+consumer - potrošač, kupac
+channel - kanal, put prijenosa
+custom - običaj, navika, praksa
+located - smješten, lociran, nalazi se
+editor - urednik, lektor
+responsible - odgovoran
+win - pobjeda, dobitak, uspjeh
+primary - primaran, osnovni, glavni
+spring - skočiti, poskočiti, odskočiti
+communication - komunikacija, priopćavanje
+feature - prikazivati, sadržavati, imati
+deal - dogovor, sporazum
+therefore - stoga, dakle, zato
+simply - jednostavno, samo
+cut - posjekotina, rez
+worldwide - svjetski, širom svijeta, globalno
+connection - veza, povezanost
+impact - utjecaj, utjecati
+accommodation - smještaj
+basis - osnova, temelj, baza
+award - dodijeliti, nagraditi
+involved - uključen, angažiran
+extra - dodatni, dodatak, dodatno
+operation - operacija, rad, akcija
+warning - upozorenje, opomena
+vote - glas, glasanje, glasati
+directly - izravno, neposredno
+rule - vladati, upravljati
+authority - vlast, autoritet, ovlast
+agent - agent, zastupnik, posrednik
+charge - naknada, naplatiti, trošak
+cool - ohladiti, ohladiti se, hladiti
+normal - uobičajeno, normalno stanje
+educational - obrazovni, poučan, edukativan
+leading - vodeći, glavni, istaknuti
+fitness - kondicija, tjelesna spremnost
+alternative - alternativa, alternativan
+responsibility - odgovornost, dužnost
+pass - propusnica,karta
+photography - fotografija,fotografiranje
+academic - akademski,školski
+expected - očekivan
+grade - ocjena
+northern - sjeverni
+require - zahtijevati,trebati
+outdoor - na otvorenom,vanjski
+deep - duboko
+politics - politika
+string - konac,užad
+pack - paket,krdo
+goods - robe,proizvodi
+unless - osim ako
+except - osim, izuzev, osim što
+southern - južni, južan
+battery - baterija
+youth - mladost, mladi
+pressure - pritisak, tlak
+medium - srednji
+throughout - po cijelom, tijekom, kroz
+studio - studio, atelje
+rent - najamnina, iznajmiti
+remote - udaljen, zabačen
+theory - teorija, hipoteza
+surface - površina, vanjska strana
+host - domaćin, voditelj
+block - blok, blokirati, zapreka
+repair - popravak, popraviti
+fixed - fiksan, nepromjenjiv
+wrong - pogrešno, krivo
+respect - poštovanje, uvažavanje
+worth - vrijedan, vrijedi
+campus - kampus
+benefit - imati korist, koristiti se
+transport - prijevoziti, prevoziti
+complex - složen, kompliciran
+flow - teći, tok
+literature - književnost, literatura
+setting - mjesto radnje, okruženje
+economy - gospodarstvo, ekonomija
+frame - okvir, uokviriti
+musical - mjuzikl
+definition - definicija, značenje
+path - staza, put
+royal - kraljevski
+switch - prebaciti, promijeniti
+nation - nacija, država, narod
+highly - vrlo, iznimno
+emergency - hitna situacija, nužda
+currency - valuta, novac
+leather - koža
+determine - utvrditi, odrediti, odlučiti
+historical - povijesni
+scientific - znanstveni
+particularly - posebno, naročito
+cultural - kulturni
+edge - rub, ivica
+balance - ravnoteža, uravnotežiti, balansirati
+graduate - diplomant, diplomirati
+label - etiketa, naljepnica, oznaka
+waste - otpad, rasipanje, trošiti
+effort - napor, trud
+generally - općenito, obično, uglavnom
+count - brojati, broj
+religion - religija, vjera
+claim - tvrditi, zahtjev, tvrdnja
+generation - generacija, naraštaj
+chemical - kemijski, kemikalija
+nor - niti, ni
+diamond - dijamant, briljant
+fuel - gorivo
+eastern - istočni
+limit - ograničenje, granica, limit
+essential - nužno, bitno, osnovno
+covered - pokriven, prekriven
+drop - kap
+solid - čvrst, krut
+presentation - prezentacija, izlaganje
+theme - tema
+campaign - kampanja, voditi kampanju
+improvement - poboljšanje, unapređenje
+spirit - duh, raspoloženje
+challenge - izazov
+touch - dodir
+hire - zaposliti, unajmiti
+election - izbori
+branch - grana, podružnica
+magic - magija, čarolija
+smart - pametan, inteligentan
+element - element,sastavni dio
+separate - odvojiti,razdvojiti
+define - definirati,objasniti
+racing - utrke,utrkivanje
+religious - religiozan,vjerski
+chain - lanac,serija
+approximately - otprilike,približno
+comparison - usporedba,uspoređivanje
+mental - mentalni,psihički
+damage - šteta,oštetiti
+truth - istina
+native - rodni,izvorni,domorodački
+printing - tiskanje,ispis
+equal - jednak,podjednak,iznositi,izjednačiti
+profit - profit,dobit
+determined - odlučan, odlučna
+nuclear - nuklearan, atomski
+signal - signal, znak
+criminal - kazneni, kriminalni
+powerful - moćan, snažan
+promote - promovirati, poticati, podržavati
+flag - zastava, bandera
+iron - željezo, peglati
+script - scenarij, tekst
+prepared - pripremljen, spreman
+mix - miješati, mješavina
+frequently - često, mnogo puta
+measure - mjeriti, mjera
+duty - dužnost, obveza
+laboratory - laboratorij, lab
+lack - nedostatak, manjak, nedostajati
+whatever - bilo koji, što god, bilo što
+explore - istraživati, istražiti, razgledavati
+reality - stvarnost, realnost
+destination - odredište, cilj
+intelligence - inteligencija, pamet
+battle - bitka, boj
+tape - traka, ljepljiva traka, snimka
+judge - sudac, suditi, ocjenjivati
+remain - ostati, preostati
+marriage - brak
+roll - kotrljati se, kotrljanje, pecivo
+translation - prijevod
+slightly - malo, neznatno, blago
+assist - pomoći, asistirati, pomagati
+rare - rijedak, neobičan
+rise - porast, povećanje
+practical - praktičan, koristan
+originally - izvorno, prvotno
+aim - ciljati, namjeravati, cilj
+tip - dati napojnicu, ostaviti napojnicu
+secondary - sporedan, sekundaran
+import - uvoz, uvoziti
+ahead - ispred, unaprijed
+despite - unatoč, bez obzira na
+strength - snaga, jačina
+proper - primjeren, ispravan
+fear - bojati se, plašiti se
+previously - ranije, prije
+outdoors - na otvorenom, vani
+luxury - luksuz
+indeed - doista, zaista
+layer - sloj
+slow - usporiti, usporavati
+spot - mrlja, mjesto
+relative - relativan, rođak
+identity - identitet
+influence - utjecaj, utjecati
+importance - važnost
+empty - isprazniti, prazniti
+specifically - posebno, konkretno
+represent - predstavljati
+cream - krem, boje kreme
+aware - svjestan, svjesna
+cap - kapa, čep
+competitive - natjecateljski, konkurentan
+poetry - poezija, stihovi
+bell - zvono, zvončić
+pin - igla, kopča, pričvrstiti, prikvačiti
+alcohol - alkohol, alkoholno piće
+sharp - oštar
+export - izvoz, izvoziti
+occur - dogoditi se, događati se
+percentage - postotak, postotci
+immediate - hitan, neposredan
+spread - širiti, namazati, proširiti
+coach - trenirati, voditi
+expand - proširiti, proširivati
+participate - sudjelovati, učestvovati
+experienced - iskusan
+totally - potpuno, sasvim, u potpunosti
+indicate - pokazati, naznačiti, ukazivati
+prince - princ
+soil - tlo, zemlja
+wave - mahnuti, mahati
+cotton - pamuk
+border - granica, rub
+leisure - slobodno vrijeme, razonoda
+historic - povijesan, historijski
+reflect - odražavati, razmišljati, odraziti
+deliver - dostaviti, isporučiti
+wonder - čuditi se, pitati se, čudo, divljenje
+qualified - kvalificiran, osposobljen
+confirm - potvrditi
+warm - zagrijati, ugrijati, grijati
+neither - ni
+relation - odnos, veza
+volunteer - dobrovoljac, volontirati
+encourage - poticati, ohrabriti
+continuous - neprekidan, kontinuiran
+pan - tava, posuda
+episode - epizoda, nastavak
+candidate - kandidat, kandidatkinja
+hate - mržnja
+liquid - tekućina, tekući
+reservation - rezervacija
+guard - čuvar, čuvati
+properly - ispravno, pravilno
+illegal - nezakonito, ilegalno
+keyboard - tipkovnica
+suitable - prikladan, odgovarajući, pogodan
+absolutely - apsolutno, potpuno, svakako
+push - guranje, potisak
+muscle - mišić, mišićno tkivo
+shell - ljuska, školjka
+reliable - pouzdan, vjerodostojan
+doubt - sumnja, sumnjati
+unable - nesposoban, ne može, nije u mogućnosti
+fighting - borba, tučnjava, sukob
+suit - odgovarati, pristajati
+shift - promjena, smjena
+spending - trošenje, potrošnja, izdaci
+effectively - učinkovito, efikasno
+treat - tretirati, ophoditi se, počastiti
+poverty - siromaštvo, neimaština
+mystery - tajna, misterij, zagonetka
+pull - povlačenje, potez, trzaj
+technique - tehnika, metoda, postupak
+plot - zaplet, radnja, priča
+possibly - moguće, možda
+typically - obično, tipično, najčešće
+smooth - glatko, ujednačeno, mirno
+mention - spominjanje, napomena
+scan - pregledati, skenirati, preletjeti
+reaction - reakcija, odgovor
+aged - star, stariji, zreo
+successfully - uspješno
+tight - tijesan, zategnut, čvrst
+contrast - kontrast, razlika, suprotnost
+recommendation - preporuka, savjet, prijedlog
+organized - organiziran, uređen, posložen
+seed - sjeme, sjemenka
+eventually - konačno, naposljetku, na kraju
+conclusion - zaključak, konkluzija
+valuable - vrijedan, dragocjen
+forever - zauvijek, vječno
+captain - kapetan, zapovjednik
+heating - grijanje, centralno grijanje
+wing - krilo
+commit - obvezati se, počiniti
+tiny - mali, sitan, malen
+tube - cijev, tubica
+proud - ponosan
+giant - ogroman, divovski, golem
+alarm - alarm, sirena
+worst - najgore,najgori
+garage - garaža,servis
+pleasure - zadovoljstvo,užitak
+prayer - molitva
+appointment - termin,sastanak
+hurricane - uragan,orkan
+producer - producent,proizvođač
+apart - odvojeno,zasebno
+mad - ljut,bijesan
+strongly - snažno,čvrsto
+horror - užas,horor
+familiar - poznat,upućen
+till - do,dok,sve dok
+sand - pijesak
+mainly - uglavnom,većinom,pretežno
+substance - tvar,supstanca
+pipe - cijev,cjevovod
+lay - staviti,položiti
+donate - donirati,darovati
+prove - dokazati,dokazivati
+exhibition - izložba
+necessarily - nužno
+trend - trend,tendencija
+obviously - očito,jasno
+worse - gore,lošije
+escape - pobjeći,izbjeći,bijeg
+obvious - očigledan,jasan
+folk - ljudi,narod,narodni
+arrival - dolazak,pristizanje
+princess - princeza
+mall - trgovački centar, centar
+yard - dvorište, vrt
+murder - ubojstvo, ubiti
+pour - točiti, ulijevati, izlijevati
+dust - prašina
+seriously - ozbiljno
+atmosphere - atmosfera, ozračje
+kiss - poljubiti, poljubac
+experiment - eksperimentirati, eksperiment
+assignment - zadatak, zadaća
+glad - sretan, zadovoljan
+receipt - račun, potvrda
+ghost - duh, utvara
+champion - prvak, zagovornik
+personally - osobno
+plenty - dosta, mnogo, dovoljno
+throat - grlo, ždrijelo
+ignore - ignorirati, ne obraćati pažnju, zanemariti
+toe - prst na nozi, nožni prst
+whenever - kad god, svaki put kad
+fairly - prilično, donekle
+enemy - neprijatelj, protivnik
+repeat - ponavljanje, repriza
+drum - bubanj, doboš
+flood - poplava, izlijevanje
+announcement - najava, obavijest, priopćenje
+appreciate - cijeniti, biti zahvalan
+clause - klauzula, odredba
+indoor - unutarnji, u zatvorenom
+regularly - redovito, redovno
+tend - težiti, imati običaj, obično
+hunt - loviti, tražiti
+complaint - žalba, prigovor
+locate - locirati, pronaći, naći
+chest - prsni koš, prsa, kovčeg
+passion - strast, žar
+sight - vid, prizor
+worry - briga, zabrinutost
+leaf - list
+combine - kombinirati, spojiti
+romantic - romantičan, romantično
+examine - ispitati, pregledati
+rugby - ragbi
+kick - šutnuti, udariti nogom, udarac
+unlike - za razliku od, različit od
+pot - lonac, posuda
+achievement - postignuće, uspjeh
+convenient - prikladan, zgodan
+silent - tih, nijem
+childhood - djetinjstvo
+talent - talent, dar
+shoot - pucati, šutnuti, gađati
+robot - robot, automat
+powder - prašak, prah
+entrance - ulaz, pristup
+attitude - stav
+engaged - angažiran, zauzet, zainteresiran
+difficulty - teškoća, poteškoća
+container - spremnik, posuda, kontejner
+departure - polazak, odlazak
+belief - uvjerenje, vjerovanje
+killing - ubojstvo, ubijanje
+attraction - privlačnost, atrakcija
+ban - zabraniti, zabrana
+odd - čudan, neobičan
+mood - raspoloženje
+occasion - prigoda, prilika
+victim - žrtva
+photographer - fotograf
+coal - ugljen
+pleasant - ugodan, prijatan
+announce - objaviti, najaviti
+rough - neravan, grub, težak
+shelf - polica
+decade - desetljeće
+honest - pošten, iskren
+hang - objesiti, vješati
+retired - umirovljen
+stadium - stadion, arena
+translate - prevesti, prevoditi
+costume - kostim, maska
+perfectly - savršeno, potpuno
+tin - kalaj, limenka
+portrait - portret, slika
+equally - jednako, podjednako
+guilty - kriv
+naturally - prirodno, naravno
+tail - rep
+violent - nasilan
+underwear - donje rublje, rublje
+cottage - vikendica, koliba, seoska kućica
+drunk - pijan, opijen
+documentary - dokumentarac, dokumentarni film
+ceiling - strop, plafon
+afford - priuštiti si, moći si priuštiti
+quit - prestaniti, dati otkaz
+highlight - istaknuti, naglasiti, vrhunac
+spoken - govoreni, izgovoren, usmeni
+grain - zrno, žitarica
+breath - udah, dah
+similarly - slično, na sličan način
+coin - kovanica, novčić
+bomb - bomba, bombardirati
+investigate - istragati, istraživati
+repeated - ponovljen, ponavljajući
+tongue - jezik
+invest - ulagati, uložiti
+cheat - varati, prevariti
+celebration - proslava, slavlje
+viewer - gledatelj, gledateljica
+cloth - tkanina, krpa
+weapon - oružje
+fold - savijati, preklopiti
+qualify - ispuniti uvjete, kvalificirati se
+diagram - dijagram, shema
+attach - priložiti, pričvrstiti
+bend - savijati, saviti
+unemployment - nezaposlenost
+profession - zanimanje, struka
+friendship - prijateljstvo, drugarstvo
+frozen - zamrznut, zaleđen
+ceremony - ceremonija
+nail - čavao, nokat
+mixture - mješavina
+impressive - impresivan
+poem - pjesma
+hardly - jedva, skoro nikako
+bubble - mjehurić, mjehur
+admit - priznati
+fancy - željeli biste/željeti, otmjen
+relate - poistovjetiti se, razumjeti
+swim - plivanje
+suffer - patiti, trpjeti
+confused - zbunjen
+bee - pčela
+bride - nevjesta, mladenka
+surely - sigurno, zasigurno
+pray - moliti se, moliti
+injured - ozlijeđen, povrijeđen
+unlikely - malo vjerojatno, nevjerojatno
+rarely - rijetko, skoro nikad
+advise - savjetovati, preporučiti
+survive - preživjeti, opstati
+protest - protest, prosvjed
+trick - trik, prevara, dosjetka
+dirt - prljavština, zemlja
+heavily - jako, obilno, snažno
+sink - potonuti, potopiti se
+meanwhile - u međuvremenu, dotad
+innocent - nevin, nevina
+intention - namjera, svrha
+happiness - sreća, zadovoljstvo
+impression - dojam, utisak
+calm - smiren, smiriti, mir
+lip - usnica, usna
+gather - okupljati, sakupljati, prikupljati
+indirect - neizravan, indirektan
+wool - vuna
+arrest - uhititi, privođenje, uhićenje
+attract - privući, privlačiti
+lonely - usamljen, samotno
+confident - samouvjeren, uvjeren
+ought - trebao bi, trebali bismo
+ugly - ružan, odbojan
+priest - svećenik, župnik
+queue - red, stajati u redu
+sculpture - kip, skulptura
+punishment - kazna
+prediction - predviđanje, prognoza
+mess - nered, kaos
+sudden - iznenadan, neočekivan
+rope - uže, konop
+gentle - nježan, blag
+headline - naslov
+narrative - priča, pripovijest, narativ, narativan
+consist - sastojati se, sadržavati
+shake - drhtaj, protresanje
+silly - smiješan, budalast, glup
+mild - blag, umjeren
+fur - krzno
+fence - ograda
+breathing - disanje
+divide - podijeliti, razdijeliti
+tent - šator
+qualification - kvalifikacija
+consequence - posljedica
+earthquake - potres
+poet - pjesnik, pjesnikinja
+organizer - organizator, organizatorica
+reject - odbiti, odbaciti
+peaceful - miran, spokojan
+conclude - zaključiti
+talented - talentiran, nadaren
+horrible - grozan, užasan
+dressed - odjeven, obučen
+intend - namjeravati, planirati
+bite - ugristi, gristi, ugriz
+mud - blato
+grateful - zahvalan, zahvalna
+shine - sjati, sjajiti, blistati
+explosion - eksplozija, prasak
+concentrate - koncentrirati se, usredotočiti se, fokusirati se
+keen - zainteresiran, oduševljen
+needle - igla, injekcijska igla
+generous - velikodušan, darežljiv
+climb - penjanje, uspon
+fascinating - fascinantan, zanimljiv
+educated - obrazovan, školovan
+pale - blijed, blijeda
+stranger - neznanac, nepoznata osoba
+painful - bolan,bolno
+remind - podsjetiti,podsjećati
+annoying - iritantan
+upset - uznemiren
+helicopter - helikopter
+freeze - smrznuti,zamrznuti
+unnecessary - nepotreban
+disappointed - razočaran,razočarana,razočarano
+excitement - uzbuđenje
+sail - plovidba,jedrenje
+brave - hrabar,hrabra
+favour - usluga,pomaganje
+knock - kucanje,pokucaj
+ours - naš,naša,naše
+flour - brašno
+gentleman - gospodin, džentlmen
+prisoner - zatvorenik, zatvorenica
+bother - smetati, uznemiravati
+poison - otrov, otrovati
+countryside - seoski kraj, priroda izvan grada
+incredibly - nevjerojatno, izuzetno
+similarity - sličnost
+ingredient - sastojak
+curtain - zavjesa, zastor
+expedition - ekspedicija
+sailor - mornar, pomorac
+statue - kip, statua
+quotation - citat
+relaxing - opuštajući, relaksirajući
+emotion - emocija, osjećaj
+educate - obrazovati, podučavati
+glove - rukavica
+slice - kriška, rezati
+relaxed - opušten, smiren
+unfair - nepošten, nepravedan
+fry - pržiti
+servant - sluga, sluškinja
+clue - trag, naznaka
+shy - sramežljiv, stidljiv
+cruel - okrutan
+warn - upozoriti, opomenuti
+convince - uvjeriti
+alcoholic - alkoholni, alkoholičan
+breathe - disati
+coloured - obojen, obojan
+bake - peći, peći u pećnici
+symptom - simptom, znak bolesti
+unemployed - nezaposlen, bez posla
+definite - određen, jasan, siguran
+immigrant - imigrant, doseljenik
+neighbourhood - susjedstvo, četvrt, okolica
+weigh - važiti, mjeriti težinu, vagati
+hurry - žurba, žuriti, požuriti
+retire - otići u mirovinu, umiroviti se
+sensible - razuman, promišljen, razborit
+revise - pregledati, revidirati, doraditi
+backwards - unatrag, unazad, obrnutim smjerom
+competitor - konkurent, natjecatelj, protivnik
+analyse - analizirati, proučiti
+ambitious - ambiciozan, ambiciozna
+pretend - pretvarati se, glumiti
+shiny - sjajan, svjetlucav
+spicy - začinjen, ljut
+consume - konzumirati, trošiti
+amazed - zadivljen, iznenađen
+uncomfortable - nelagodan, neudoban
+bury - zakopati, pokopati
+entertain - zabavljati, razonoditi
+supporter - pristalica, podržavatelj, navijač
+ambition - ambicija, težnja
+apologize - ispričati se
+politician - političar, političarka
+disadvantage - nedostatak, mana
+indoors - unutra, u zatvorenom
+disappointing - razočaravajući, razočaravajuće
+statistic - statistika, podatak
+imaginary - izmišljeni, zamišljeni, nestvaran
+fashionable - modan, u modi, trendi
+admire - diviti se, cijeniti
+summarize - sažeti, rezimirati
+theirs - njihov, njihova, njihovo
+decorate - ukrasiti, dekorirati
+dislike - ne voljeti, ne sviđati se
+punish - kazniti, kažnjavati
+persuade - uvjeriti, nagovoriti
+tyre - guma, pneumatika
+explode - eksplodirati, raznijeti se
+unpleasant - neugodan, neprijatan
+cheerful - veseo, vedar, razigran
+embarrassing - sramotan, neugodan
+annoyed - iritiran, ljut, uznemiren
+confuse - zbuniti, dovesti u zabunu
+frightened - prestrašen, uplašen
+embarrassed - posramljen, neugodan, osramoćen
+frightening - zastrašujući, strašan
+annoy - nervirati, iritirati, smetati
+poisonous - otrovno, otrovan
+careless - nepažljiv, nemaran
+injure - ozlijediti, povrijediti
+fasten - pričvrstiti, zakopčati
+frighten - prestrašiti, uplašiti
+bank - obala, nasip
+close - blizu, pokraj
+content - sadržaj
+kind - ljubazan, dobar, pažljiv
+lead - olovo
+lie - lagati, laž
+like - sviđanje
+live - uživo, u izravnom prijenosu
+mine - rudnik
+old-fashioned - staromodan
+plus - plus
+race - rasa
+ring - prsten
+row - red
+set - staviti, postaviti
+set - komplet, set
+stick - zalijepiti, zabiti
+stick - štap, grančica
+used - naviknut
+used - naviknut, uobičajen
+free - osloboditi
+but - osim
+time - tempirati, odrediti vrijeme
+price - odrediti cijenu
+date - izlaziti, zabavljati se
+back - podržati, podržavati
+make - marka, brend
+high - vrhunac, ushićenje
+very - vrlo, upravo, sam
+privacy - privatnost, intima
+map - mapirati, prikazati na karti
+way - mnogo, znatno
+line - poredati, poređati
+national - državljanin
+address - obratiti se, riješiti
+subject - podložan, ovisan
+even - ravan, jednak
+being - biće, postojanje
+file - arhivirati, spremiti
+project - predvidjeti, planirati
+found - osnovati, utemeljiti
+house - smjestiti, smještati
+county - županija, okrug
+power - napajati, osigurati energiju
+following - nakon, poslije
+current - tok, struja
+rate - ocijeniti, vrednovati
+account - objasniti, prouzročiti
+level - izravnati, poravnati
+title - dati naslov, nasloviti
+insurance - osiguranje
+low - pad, najniža razina
+value - cijeniti, vrednovati
+print - otisak, tiskan primjerak
+process - prerađivati, obrađivati
+stock - zaliha, inventar
+credit - pripisati zasluge, vjerovati
+estate - imanje, ostavština
+select - odabrati, izabrati
+register - registrirati, upisati se
+model - poslužiti kao primjer, modelirati
+feedback - povratna informacija, povratne informacije
+additional - dodatni, dodatno
+latest - najnovije, posljednje vijesti
+status - status, položaj, stanje
+issue - izdati, objaviti
+range - varirati, obuhvaćati, kretati se
+picture - zamisliti, opisati, prikazati
+professional - stručnjak, profesionalac
+yet - ipak, još
+committee - odbor, komisija
+delivery - dostava, isporuka
+term - nazvati, imenovati
+try - pokušaj
+cell - ćelija, stanica
+self - sebstvo, ja, osobni identitet
+council - vijeće, savjet
+track - pratiti, evidentirati
+edition - izdanje, edicija
+association - udruženje, povezanost
+display - prikaz, izložba, zaslon
+limited - ograničen
+means - sredstvo, način, sredstva
+official - službenik, dužnosnik
+district - okrug, četvrt, područje
+document - dokumentirati, zabilježiti
+material - materijalan, materijalni
+bill - naplatiti, fakturirati
+via - putem, preko
+finance - financije, sredstva
+edit - urediti, uređivati
+function - funkcionirati, služiti
+submit - predati, poslati, podnijeti
+amount - iznositi
+feel - osjećaj, dojam
+construction - izgradnja, gradnja, konstrukcija
+protection - zaštita
+loan - zajam, kredit
+position - postaviti, smjestiti, pozicionirati
+step - zakoračiti, koračati
+annual - godišnji, svakogodišnji
+corporate - korporativni, poslovni
+purchase - kupnja, kupiti, nabava
+figure - shvatiti, smisliti, riješiti
+speed - juriti, voziti brzo
+discount - dati popust, snižavati
+stuff - nagurati, napuniti
+agency - agencija, sposobnost djelovanja
+income - prihod, dohodak
+overall - ukupno, sveukupno, cjelokupno
+commission - provizija, komisija, naručiti
+package - pakirati, zapakirati
+regional - regionalni
+administration - administracija, uprava, upravljanje
+bar - spriječiti, zabraniti
+institute - institut, zavod
+screen - pregledati, provjeriti
+selection - izbor, selekcija, odabir
+volume - obujam, glasnoća
+executive - rukovoditelj, izvršni, menadžer
+lower - spustiti, smanjiti, sniziti
+bush - grm
+military - vojni, vojska
+leave - odsustvo, dopust
+cable - kabel, žica
+division - podjela, odjel
+object - protiviti se, prigovoriti
+appropriate - prikladan, primjeren
+sample - probati, kušati
+investment - ulaganje, investicija
+flash - bljesak, bljesnuti, pokazati
+structure - strukturirati, organizirati
+fund - fond, financirati
+contract - ugovor, sklopiti
+multiple - višestruk, više
+distribution - raspodjela, distribucija
+industrial - industrijski
+potential - potencijal, moguć
+associated - povezan, pridružen
+cancer - rak
+schedule - zakazati,rasporediti
+approach - pristup,područje pristupa
+hold - držanje,stisak
+unique - jedinstven,poseban
+survey - anketirati,ispitivati
+feed - stočna hrana,hrana za životinje
+secure - osigurati,siguran,zaštićen
+round - kolo,runda
+master - majstor,svladati
+transfer - prebaciti,prijenos
+ship - poslati,otpremiti
+classic - klasičan,klasik
+command - zapovijed,zapovijedati,narediti
+assessment - procjena,ocjena,test
+ensure - osigurati, jamčiti, pobrinuti se
+thus - tako, stoga, dakle
+budget - proračun, budžet
+maximum - maksimum, maksimalan, najveći
+forward - naprijed, usmjeren prema naprijed, napredan
+significant - značajan, važan, bitan
+housing - stanovanje, smještaj, stambeni fond
+senior - stariji, iskusniji, višerangni
+grand - veličanstven, grandiozan, impozantan
+trial - suđenje, pokušaj, probni postupak
+entire - cijeli, sav, kompletan
+positive - prednost, pozitivno, dobro
+publication - publikacija, izdanje, objava
+trust - povjerenje, vjerovati
+session - sesija, sastanak, termin
+academic - akademik, sveučilišni nastavnik
+grade - ocijeniti, vrednovati
+panel - ploča, odbor, panel
+otherwise - inače, u suprotnom
+mission - misija, zadatak
+sense - osjetiti, primijetiti, shvatiti
+stage - izvesti, organizirati
+internal - unutarnji, interni
+detailed - detaljan, iscrpan
+target - ciljati, usmjeriti na
+debt - dug, obveza
+medium - srednji, medij, sredstvo
+core - srž, jezgra, temeljni, ključni
+fee - naknada, pristojba
+virtual - virtualan, zamišljen
+external - vanjski, izvanjski
+aid - pomoć, pomagati, podrška
+minimum - najmanje, minimum, minimalno
+visual - vizualni, vizualno, slikovni
+host - ugostiti, biti domaćin, voditi
+civil - uljudan, građanski, civilan
+steel - čelik
+wrong - nepravda, pogreška
+sector - sektor, područje, djelatnost
+capacity - kapacitet, sposobnost, nosivost
+fully - potpuno, sasvim, u potpunosti
+unknown - nepoznat, nepoznato
+trip - spotaknuti se, poskliznuti se
+worth - vrijednost, vrijedno
+progress - napredovati, napredak
+funding - financiranje, sredstva
+lord - gospodar, Gospodin
+grant - odobriti, dodijeliti, dotacija
+beyond - preko, izvan, nakon, iznad
+former - bivši, nekadašnji
+zone - zona, područje
+complex - kompleks
+scale - ljestvica, skala
+stand - štand, tezga, kiosk
+critical - glavni, šef
+chief - glavni, načelnik, šef
+detail - opisati, navesti
+switch - prekidač, sklopka
+relevant - relevantan, značajan
+justice - pravda, pravednost
+demand - potražnja,zahtjev,zahtijevati,tražiti
+advance - napredak,predujam,napredovati,unaprijed
+firm - tvrtka,poduzeće,firma
+species - vrsta
+resort - odmaralište,ljetovalište,pribjeći
+facility - objekt,ustanova,sadržaj
+minister - ministar
+monitor - monitor,pratiti,nadzirati
+vision - vid,vizija
+patient - strpljiv,pacijent
+actual - stvaran,stvarni
+satellite - satelit
+root - korijen
+shot - hitac,gutljaj
+initial - početni,inicijalni,prvi
+league - liga, savez
+chair - predsjedati, voditi
+phase - faza, etapa
+motor - motor, motorni
+install - instalirati, ugraditi, postaviti
+mass - masa, mnoštvo
+breast - grudi, prsa
+surgery - operacija, kirurgija
+component - komponenta, sastavni dio
+enable - omogućiti, osposobiti
+guarantee - jamčiti, jamstvo, garancija
+fuel - gorivo, pogoniti, poticati
+freedom - sloboda
+stream - potok, tok
+pick - izbor, odabir
+hearing - slušanje, sluh, saslušanje
+therapy - terapija, liječenje
+upper - gornji
+prime - vrhunski, glavni, primaran
+urban - urbani, gradski
+load - teret, utovariti, natovariti
+finding - nalaz, otkriće
+challenge - izazov, izazvati, osporiti
+intended - namijenjen, predviđen
+hire - najam, zapošljavanje
+mount - penjati se, montirati
+rank - rang, red, svrstati, plasman
+procedure - postupak, procedura
+leadership - vodstvo, rukovodstvo
+faith - vjera, povjerenje
+chain - lanac, vezati (lancem), privezati
+domestic - domaći, obiteljski, unutarnji
+reach - doseg, domet, dohvat
+sequence - redoslijed, slijed, niz
+inch - inč, palac
+opening - otvaranje, početak, slobodno radno mjesto
+reserve - rezerva, zaliha, rezervirati
+produce - poljoprivredni proizvodi, voće i povrće, proizvodi
+failure - neuspjeh, propast
+approval - odobrenje, prihvaćanje, suglasnost
+draft - nacrt, skica, sastaviti nacrt
+chart - grafikon, prikazati grafom, karta
+equal - jednak, ravan, ravnopravan
+matching - podudarajući, usklađen, uparen
+disc - disk, ploča, CD
+sponsor - sponzor, pokrovitelj
+cast - baciti, glumačka postava, glumci
+soul - duša
+maintain - održavati, održati
+priority - prioritet, prednost
+brief - kratak, sažet
+fix - popravak, rješenje, popraviti
+handle - ručka, kvaka, rukovati, rješavati
+associate - dobiti, steći, povećanje
+gain - dobiti, steći, povećanje, dobitak
+depth - pojam, koncept, ideja
+concept - podrijetlo, izvor
+origin - porijeklo, podrijetlo, izvor
+battle - boriti se, borba
+wire - žica, vodič
+rural - seoski, ruralni
+obtain - dobiti, steći, pribaviti
+negative - negativan odgovor, negacija
+proposal - prijedlog, ponuda
+conduct - voditi, provoditi, ponašanje
+representative - predstavnik, tipičan
+frequency - učestalost, frekvencija
+minor - manji, neznatan
+extreme - ekstreman, krajnji
+creation - stvaranje, kreacija
+chairman - predsjednik
+violence - nasilje
+permanent - trajan, stalan
+seat - smjestiti, smještati
+philosophy - filozofija
+regulation - propis, pravilo
+reduction - smanjenje, redukcija
+junior - mlađi
+whom - koga, komu, kojoj
+presence - prisutnost
+majority - većina
+scheme - shema, plan, program
+combination - kombinacija
+comfort - udobnost, utjeha, tješiti
+appeal - molba, žalba, apelirati, privlačiti
+beat - ritam
+household - kućanstvo
+arms - oružje
+contemporary - suvremen, moderan
+spot - primijetiti, uočiti
+reasonable - razuman, umjeren, prihvatljiv
+relief - olakšanje
+permit - dopustiti, dozvoliti, dozvola, dopuštenje
+proof - dokaz
+instance - primjer, slučaj
+ideal - ideal, savršenstvo
+evil - zlo, zao
+shape - oblik, oblikovati, formirati
+concerned - zabrinut, zabrinuta
+mixed - miješan, pomiješan, mješovit
+preparation - priprema, pripremanje
+attempt - pokušaj, pokušavati
+accurate - točan, precizan, tačan
+raw - sirov, neobrađen
+establish - uspostaviti, osnovati, ustanoviti
+extent - opseg,razmjer,stupanj
+aircraft - zrakoplov,letjelica
+conflict - sukob,konflikt
+concern - briga,zabrinutost,tičati se,zabrinjavati
+trouble - uznemiravati,stvarati probleme,stvoriti
+spread - širenje,rasprostranjenost
+specialist - specijalist,stručnjak,specijaliziran,stručan
+investigation - istraga,istraživanje
+institution - institucija,ustanova
+seek - tražiti,potražiti,nastojati
+agenda - dnevni red,agenda
+psychology - psihologija
+wildlife - divlji svijet,divlje životinje,divlja priroda
+plain - jednostavan,prost,bez ukrasa
+launch - pokrenuti,lansirati,pokretanje,lansiranje
+holy - svet, sveti, sveto
+bond - veza, povezanost
+requirement - zahtjev, uvjet
+border - graničiti, dodirivati
+debate - debata, rasprava, raspravljati
+efficient - učinkovit, efikasan
+commitment - obveza, predanost
+constant - stalan, neprekidan
+pure - čist, nepatvoren
+hell - pakao
+assume - pretpostaviti, smatrati
+confidence - samopouzdanje, povjerenje
+consistent - dosljedan, stalan
+objective - cilj, objektivan
+crew - posada, ekipa
+genre - žanr
+slide - kliziti, klizanje
+enhance - poboljšati, unaprijediti, pojačati
+contribute - doprinijeti, doprinositi
+tank - spremnik, tenk
+estimate - procijeniti, procjena
+cancel - otkazati, poništiti
+delay - odgoditi, kašnjenje, odgoda
+initiative - inicijativa
+examination - ispit, pregled
+modify - izmijeniti, prilagoditi, modificirati
+truly - zaista, istinski, stvarno
+universe - svemir
+perspective - perspektiva, stajalište
+consideration - razmatranje, obzir
+broad - širok, opsežan
+labour - rad, radna snaga
+saving - ušteđevina, štednja
+vary - varirati, mijenjati se
+contest - natjecanje, natjecati se, osporavati
+sum - zbroj, suma, iznos
+significantly - značajno, znatno
+temporary - privremen, privremeno
+contribution - doprinos, prilog
+measurement - mjerenje, mjera
+solar - solarni, sunčev
+catch - hvatanje, ulov
+transition - prijelaz, prelazak
+split - podijeliti, razdvojiti, podjela
+heaven - raj, nebo
+pregnant - trudna,u drugom stanju
+spiritual - duhovan,duhovni
+hunting - lov,lovaštvo
+shift - pomaknuti,premjestiti,prebaciti
+flexible - fleksibilan,elastičan,prilagodljiv
+numerous - brojni,mnogobrojni
+relatively - relativno,prilično
+crisis - kriza
+massive - ogroman,masivan
+revolution - revolucija,prevrat
+landscape - krajolik,pejzaž
+rapid - brz,nagao
+sensitive - osjetljiv,preosjetljiv
+calculate - izračunati,izračunavati
+broadcast - emitirati,prenositi,emitiranje,prijenos
+anniversary - godišnjica, obljetnica
+resident - stanovnik, rezident
+plot - isplanirati, smisliti
+regard - smatrati, poštovanje
+strike - udariti, štrajk
+narrow - sužavati, suziti
+threat - prijetnja
+willing - voljan, spreman
+operate - upravljati, raditi
+stable - stabilan
+severe - ozbiljan, težak
+generate - uhvatiti, zabilježiti, zarobiti
+capture - želja, željeti
+desire - želja, čežnja, žudnja
+rubber - guma, kaučuk, gumeni
+inner - unutarnji,unutrašnji
+tone - ton,intonacija,stil
+alarm - uznemiriti,uplašiti,upozoriti
+angle - kut,aspekt,kutak
+worst - najgore,najgori
+convert - pretvoriti,preobraziti,konvertirati
+principle - načelo,princip,pravilo
+gang - banda,kriminalna skupina
+fellow - kolega,pripadajući istoj skupini
+blind - slijep
+capable - sposoban,kompetentan
+victory - pobjeda,trijumf
+joy - radost,veselje
+parliament - parlament,skupština
+citizen - građanin,državljanin
+absolute - apsolutan, potpun
+concentration - koncentracija, usredotočenost
+evaluate - ocijeniti, procijeniti, vrednovati
+tropical - tropski
+bet - kladiti se, oklada
+existence - postojanje
+apparently - očito, izgleda
+surrounding - okružujući, okolni
+popularity - popularnost
+desert - napustiti, ostaviti
+worse - najgore
+fundamental - temeljni, osnovni
+somewhat - donekle, pomalo
+emphasis - naglasak, isticanje
+aspect - aspekt, strana
+crash - sudar, udar
+shadow - sjena
+infection - infekcija
+expense - trošak, izdatak
+extend - produžiti, proširiti, produljiti
+entirely - u potpunosti, potpuno, sasvim
+rescue - spasiti, spašavanje, spas
+closely - pomno, pažljivo
+shooting - pucnjava, snimanje
+elsewhere - drugdje, negdje drugdje
+conservative - konzervativan, konzervativac
+shock - šok, šokirati
+demonstrate - pokazati, demonstrirati, dokazati
+rush - žuriti, nalet, gužva
+whereas - dok, za razliku od
+acceptable - prihvatljiv, prihvatljivo
+satisfied - zadovoljan, zadovoljna
+sentence - osuditi, izreći kaznu
+wealth - bogatstvo, imovina
+venue - mjesto, dvorana
+vital - bitan, nužan
+obligation - obveza, dužnost
+insight - uvid, spoznaja
+outcome - ishod, rezultat
+armed - naoružan
+partly - djelomično, djelomično
+hunt - lov
+moral - moralan, pouka
+burn - opeklina
+tough - čvrst, težak
+incident - incident, slučaj
+decrease - smanjiti, smanjenje, pad
+minority - manjina
+defence - obrana, zaštita
+wise - mudar, pametan, razborit
+vitamin - vitamin
+widely - široko, rašireno
+emotional - emocionalan, emotivan
+fault - krivnja, greška, kvar
+silk - svila
+hurt - bol, povreda
+slip - kliznuti, ušuljati, potajno ubaciti
+witness - svjedok, svjedočiti
+assess - procijeniti, ocijeniti, vrednovati
+loose - labav, klimav
+increasingly - sve više, sve češće
+routine - rutinski, uobičajen
+basically - u osnovi, u biti, zapravo
+pace - tempo, brzina, koračati
+wage - plaća, nadnica, satnica
+observation - promatranje, opažanje, zapažanje
+opposition - protivljenje, oporba, otpor
+recall - sjetiti se, prisjetiti se
+rapidly - brzo, naglo
+vast - ogroman, golem, prostran
+outline - nacrt, sažetak, pregled, iznijeti
+wrap - umotati, omotati, zamotati
+licence - licenca, dozvola, dopuštenje
+discipline - disciplina, samodisciplina
+commonly - obično, često, uobičajeno
+inform - obavijestiti, informirati
+cry - plakati, vikati, plač, krik
+largely - uglavnom, pretežno
+stretch - rastegnuti, istegnuti, razdoblje, dionica
+furthermore - osim toga, štoviše
+decline - odbiti, smanjiti, pad, opadanje
+adopt - posvojiti, usvojiti, prihvatiti
+outer - vanjski, udaljeniji
+crop - usjev, kultura, žetva
+reputation - reputacija, ugled
+curve - krivulja, zavoj, saviti
+passage - odlomak, prolaz, put
+logical - logičan, razuman
+criticism - kritika, prigovor
+initially - isprva, u početku
+pointed - šiljast, oštar
+mistake - pogriješiti, zamijeniti
+mineral - mineral, mineralna tvar
+fortune - sreća, bogatstvo
+exploration - istraživanje, razgledavanje
+tune - melodija, pjesma
+slave - rob, robinja
+ethical - etičan, moralno ispravan
+struggle - boriti se, borba, truditi se
+ultimately - konačno, na kraju
+artificial - umjetan, neprirodan
+constantly - stalno, neprestano
+resolve - riješiti, odlučiti
+bunch - grozd, snop, skupina
+lung - pluće
+tale - priča,bajka,pripovijest,legenda
+opposed - protiv,suprotan,usprotivljen
+cure - izliječiti,lijek,liječenje,liječiti
+harm - šteta,ozljeda,naškoditi,nauditi
+engage - sudjelovati,angažirati se,uključiti se
+suspect - sumnjati,posumnjati,osumnjičenik
+crucial - presudan,ključan,vrlo važan
+pitch - ton,visina tona
+offensive - uvredljiv,vrijeđajući,neprihvatljiv
+dozen - tucet,dvanaest
+occasionally - povremeno,ponekad,s vremena na vrijeme
+apparent - očit,jasan,naizgled,očigledan
+recover - oporaviti se,oporavak,vratiti se u normalu
+fold - nabor,preklop,presaviti,saviti
+approve - odobriti,prihvatiti,potvrditi
+desperate - očajan, očajnički
+participant - sudionik, sudionica
+drag - vući, povlačiti
+rely - oslanjati se, pouzdati se
+silence - tišina
+organ - organ, unutarnji organ
+satisfy - zadovoljiti, ispuniti
+shelter - zaklon, sklonište, zaštititi
+preserve - sačuvati, očuvati
+praise - hvaliti, pohvala
+realistic - realističan, realno
+float - plutati, lebdjeti
+acquire - steći, pribaviti
+retain - zadržati, sačuvati
+tunnel - tunel
+distribute - dijeliti, distribuirati, raspoređivati
+dramatic - dramatičan, uzbudljiv
+nevertheless - ipak, unatoč tome, međutim
+flame - plamen, vatra
+elderly - stariji, star
+extraordinary - izvanredan, izniman
+illustration - ilustracija, crtež, primjer
+construct - graditi, konstruirati, sastaviti
+detect - otkriti, detektirati, uočiti
+complicated - kompliciran, složen, zamršen
+collapse - srušiti se, urušiti se, kolaps
+barrier - barijera, prepreka, zapreka
+arise - pojaviti se, nastati, javiti se
+reveal - otkriti, razotkriti, pokazati
+strict - strog, stroga
+enquiry - upit, pitanje
+intense - intenzivan, snažan, jak
+steady - stalan, postojan, nepromjenjiv
+blame - kriviti, krivnja, odgovornost
+decent - pristojan, solidan, dostojan
+anger - ljutnja, bijes
+rid - osloboditi, riješiti se
+alter - izmijeniti, promijeniti, preinačiti
+reward - nagrada, nagraditi
+artistic - umjetnički, kreativan, stvaralački
+slight - neznatan, blagi, slab
+deeply - duboko, snažno, jako
+pursue - nastojati, slijediti, proganjati
+grab - zgrabiti, uhvatiti, uzeti
+observe - promatrati, opažati, pratiti
+bacteria - bakterije,bakterija
+transform - preobraziti,transformirati,promijeniti
+bullet - metak
+encounter - sresti,susresti,susret
+notion - ideja,pojam,predodžba
+defend - braniti,štititi,obraniti
+aggressive - agresivan,nasilan
+dig - kopati,iskopati
+deny - poricati,odbiti,negirati
+folding - sklopiv,preklopni
+prospect - izgled,perspektiva,mogućnost
+cite - navesti,citirati,pozvati se
+imagination - mašta,imaginacija,fantazija
+shade - sjena,hladovina
+rhythm - ritam
+unexpected - neočekivan, iznenadan
+characteristic - karakteristika, osobina, svojstvo
+defeat - poraz, pobijediti, svladati
+shame - sram, sramota
+wherever - gdje god, bilo gdje
+surround - okružiti, opkoliti
+divide - podjela, razdvajanje, razlika
+deserve - zaslužiti, biti vrijedan
+nerve - hrabrost, živac
+acknowledge - priznati, potvrditi, uvažiti
+impressed - impresioniran, zadivljen
+slope - padina, nagib, kosina
+lean - nagnuti se, nasloniti se, osloniti se
+excuse - izgovor, oprostiti, opravdanje
+courage - hrabrost, hrabrota
+settle - riješiti, smiriti se, naviknuti se
+propose - predložiti, ponuditi
+criterion - kriterij, mjera
+phenomenon - pojava, fenomen
+conscious - svjestan, budan
+remark - primjedba, opaska, primijetiti, komentirati
+convinced - uvjeren, siguran
+gradually - postupno, postepeno
+afterwards - poslije, nakon toga
+opponent - protivnik, suparnik
+wound - rana, ozljeda, raniti
+elect - izabrati, birati
+sticky - ljepljiv
+delight - oduševiti, užitak, zadovoljstvo
+declare - izjaviti, objaviti, proglasiti
+affair - afera, veza, događaj
+heel - peta
+justify - opravdati, opravdavati
+possess - posjedovati, imati
+hollow - šuplj, prazan iznutra
+harmful - štetan, štetno
+mysterious - tajanstven, zagonetan
+pose - postaviti, iznijeti, predstavljati
+nightmare - noćna mora
+impose - nametnuti, uvesti
+favour - podržavati, preferirati
+urge - poticati, nagovarati
+creature - stvorenje, biće
+sympathy - suosjećanje, sućut
+resist - odoljeti, oduprijeti se, opirati se
+bent - savijen, iskrivljen, savinut
+interpret - tumačiti, interpretirati, protumačiti
+bitter - gorko, ogorčen, gorak
+honour - čast, počast, poštovati
+illustrate - ilustrirati, objasniti, pokazati primjerom
+shallow - plitak, plitko
+pile - gomila, hrpa, hrpa stvari
+humour - humor, duhovitost, smisao za humor
+offence - prekršaj, uvreda, kazneno djelo
+decoration - ukras, dekoracija, ukrašavanje
+adapt - prilagoditi, prilagoditi se, adaptirati
+neat - uredan, zgodan, uredno
+imply - nagovijestiti, implicirati, sugerirati
+critic - kritičar, recenzent
+enthusiasm - entuzijazam, oduševljenje
+confusing - zbunjujući, nejasan
+weakness - slabost, slabija točka
+scream - vrištati, krik
+emerge - pojaviti se, izići
+pupil - učenik, zjenica
+expectation - očekivanje, pretpostavka
+interrupt - prekinuti, ometati
+shocked - šokiran, zatečen
+delighted - oduševljen, vrlo zadovoljan
+judgement - prosudba, mišljenje
+regret - žaliti se, žaljenje, kajati se
+oppose - protiviti se, suprotstaviti se
+lively - živahan, živopisan
+sweep - meti, pometi, čistiti metlom
+expose - otkriti, razotkriti, izložiti
+inspire - nadahnuti,potaknuti
+stiff - tvrdo,kruto,ukočeno
+accompany - pratiti,ići s
+hesitate - oklijevati,kolebati se
+rub - trljati,utrljati
+emphasize - naglasiti,istaknuti
+steep - strm,strmo
+forgive - oprostiti
+depressed - deprimiran,potišten
+wealthy - bogat,imućan
+govern - vladati,upravljati
+feather - pero
+owe - dugovati,biti dužan
+melt - otopiti,topiti
+curved - zaobljen,zakrivljen
+swear - kuniti se, psovati
+threaten - prijetiti
+enthusiastic - oduševljen, entuzijastičan
+anxious - zabrinut, tjeskoban
+insist - insistirati, tražiti
+deliberately - namjerno, svjesno
+obey - poštovati, slušati
+multiply - množiti, umnožavati se
+humorous - duhovit, smiješan
+dominate - dominirati, prevladavati
+abandon - napustiti, ostaviti
+psychologist - psiholog
+beg - moliti, prositi
+sincere - iskren, istinski
+dismiss - otpustiti, odbaciti
+deliberate - namjeran, promišljen
+impress - imponirati, ostaviti dojam
+circumstance - okolnost, stanje
+whisper - šaptati, šapat
+unconscious - bez svijesti, onesviješten
+ashamed - posramljen, sramiti se
+stare - zuriti
+upwards - prema gore, nagore
+depressing - deprimirajući, tužan
+offend - uvrijediti, povrijediti
+criticize - kritizirati, prigovarati
+accuse - optužiti, okriviti
+dishonest - nepošten, neiskren
+impatient - nestrpljiv
+downwards - prema dolje, naniže
+bear - podnijeti, trpjeti
+close - kraj, završetak
+long-term - dugoročan, dugoročno
+pension - mirovina, penzija
+plus - plus, dodatni
+tear - poderati, rastrgnuti
+tear - suza
+wind - vijugati, omotati
+can - moći, limenka, konzerva
+one - jedan, netko
+do - raditi, učiniti
+like - sviđati se, kao
+last - zadnji, posljednji
+long - dug, dugo
+live - živjeti, stanovati, uživo
+second - drugi, sekunda
+light - lagan, svjetlo, upaliti
+close - blizu, zatvoriti, kraj
+bank - banka
+kind - ljubazan, vrsta
+match - utakmica, slagati se, šibica
+minute - minutan, minuta
+lie - laž, lagati
+o'clock - točno na sat, sati
+info - informacija, podatak
+terms - uvjeti, pojmovi
+forum - forum
+index - indeks
+rating - ocjena, rejting
+password - lozinka
+audio - audio, zvuk
+making - izrada, pravljenje
+id - id
+format - format, oblik, raspored
+electronics - elektronika
+database - baza podataka
+federal - savezni, federalni
+mortgage - hipoteka, stambeni kredit
+corporation - korporacija, tvrtka
+teens - tinejdžerske godine, adolescencija
+bid - ponuda, ponuditi, licitacija
+logo - logo, znak, simbol
+registration - registracija, prijava
+mode - način rada, mod, režim
+super - super, odličan, izvrsno
+foundation - temelj, osnova
+prior - prijašnji, prethodni
+navigation - navigacija, snalaženje
+kit - komplet, pribor
+retail - maloprodaja, trgovina na malo
+input - ulaz, unos, doprinos
+valid - važeći, valjan, ispravan
+testing - testiranje, ispitivanje
+abstract - apstraktan
+output - izlaz, proizvodnja, rezultat
+resolution - odlučnost, rješenje, rezolucija
+assistance - pomoć, asistencija
+graphics - grafika, vizualni prikazi
+protein - protein, bjelančevina
+transportation - prijevoz, transport
+membership - članstvo
+moving - dirljiv, emotivan
+programming - programiranje
+evaluation - procjena, evaluacija
+monthly - mjesečni, mjesečno
+basket - košara, koš
+weekly - tjedni, tjedno
+installation - instalacija, postavljanje
+auction - aukcija
+random - slučajan
+certificate - potvrda, certifikat
+motion - pokret, prijedlog
+trading - trgovanje, trgovina
+coverage - pokriće, pokrivenost, obuhvat
+naked - goli, bez odjeće
+publishing - izdavaštvo, objavljivanje
+palm - dlan
+manufacturing - proizvodnja
+fantasy - fantazija, fantastika
+bug - buba, greška
+rose - ruža
+joint - zglob, zajednički
+reporting - izvještavanje, reportaža
+nursing - sestrinstvo, medicinska njega
+recovery - oporavak
+comprehensive - sveobuhvatan, opsežan
+universal - univerzalan, opći
+counter - pult, brojač, opovrgnuti
+automatically - automatski
+workshop - radionica, seminar
+extension - produžetak, produljenje, dopuna
+golden - zlatan, zlatne boje
+lighting - rasvjeta, osvjetljenje
+gene - gen
+icon - ikona, simbol
+delete - izbrisati, obrisati
+aids - pomagala, pomoć
+graphic - grafički, eksplicitan
+tag - oznaka, etiketa, označiti
+framework - okvir, sustav
+disk - disk, ploča
+revenue - prihod, dohodak
+gaming - gejming, igranje videoigara
+clip - kopča, spojnica, ukosnica
+partnership - partnerstvo, suradnja
+editorial - urednički članak, urednički
+economics - ekonomija
+acid - kiselina, kiseli
+failed - neuspješan, propao
+ultimate - konačan, krajnji, najvažniji
+forecast - prognoza, predviđanje
+accuracy - točnost, preciznost
+dynamic - dinamičan, dinamika
+gender - spol, rod
+agriculture - poljoprivreda
+infrastructure - infrastruktura
+nutrition - prehrana, nutritivnost
+instant - trenutan, neposredan, momentalan
+automatic - automatski
+healthcare - zdravstvena skrb, zdravstvena zaštita
+participation - sudjelovanje,učestvovanje
+convention - konvencija,skup
+principal - glavni,ravnatelj
+cruise - krstarenje,ploviti
+dealer - prodavač,trgovac,diler
+nearby - u blizini,nedaleko,blizu
+exposure - izloženost,izlaganje
+signature - potpis
+circuit - strujni krug,kružna ruta
+hip - kuk,bedro
+promotion - promocija,promaknuće
+dot - točka,točkica
+hidden - skriven,prikriven
+revision - revizija,izmjena
+conservation - očuvanje,zaštita
+evolution - evolucija, razvoj
+operator - operater, pružatelj usluge, turoperator
+usage - upotreba, korištenje
+ink - tinta, mastilo
+lane - traka, prometni trak, kolnički trak
+sporting - sportski, fer
+organic - organski, ekološki
+equivalent - ekvivalentan, jednak, odgovarajući
+curriculum - nastavni plan, kurikulum, program
+investor - investitor, ulagač
+elementary - osnovni, elementaran, početni
+exit - izlaz, izaći, izlaziti
+highway - autocesta, glavna cesta, magistrala
+booking - rezervacija, booking
+portion - dio, porcija, udio
+notebook - bilježnica, blok
+disabled - onesposobljen, s invaliditetom, onemogućen
+retirement - mirovina, odlazak u mirovinu
+visa - viza
+lens - leća, objektiv
+democratic - demokratski
+bound - vezan, ograničen, obvezan
+recognition - prepoznavanje, priznanje
+territory - teritorij, područje
+disability - invaliditet, teškoća
+extensive - opsežan, širok, velik
+affordable - pristupačan, povoljan
+outstanding - izvanredan, izuzetan, sjajan
+tournament - turnir, natjecanje
+terminal - terminal, terminalni, konačan, završni
+empire - carstvo, imperij
+newly - nedavno, tek
+expansion - širenje, proširenje
+downtown - centar grada, u centru, središte
+implement - provoditi, primijeniti, ostvariti
+sufficient - dovoljno, zadovoljavajuće
+awareness - svijest, poznavanje
+governor - guverner, upravitelj
+democracy - demokracija
+insert - umetnuti, ubaciti
+biological - biološki
+romance - romansa, ljubavna priča
+bargain - povoljna kupnja, povoljna ponuda
+satisfaction - zadovoljstvo
+intellectual - intelektualan, intelektualac
+carbon - ugljik
+interaction - interakcija, međudjelovanje
+dependent - ovisan
+mechanical - mehanički, mehaničan
+applicant - kandidat, podnositelj prijave
+diversity - raznolikost, različitost
+deposit - polog, depozit; položiti, uplatiti
+seminar - seminar, radionica
+specify - navesti, specificirati, odrediti
+concrete - konkretan; beton
+completion - završetak, dovršetak
+voting - glasovanje, glasanje
+consumption - potrošnja
+consultant - savjetnik, konzultant
+ownership - vlasništvo
+sustainable - održiv
+innovation - inovacija, novost
+parallel - paralelan, sličan
+bold - odvažan, smion
+opera - opera
+asset - imovina, prednost
+exception - iznimka, izuzetak
+duration - trajanje
+fabric - tkanina, materijal, struktura
+primarily - uglavnom, prvenstveno
+recruitment - zapošljavanje, regrutacija
+cute - sladak, presladak
+expertise - stručnost, ekspertiza
+mechanism - mehanizam, način
+welfare - dobrobit, socijalna pomoć
+peer - vršnjak, vršnjakinja
+innovative - inovativan, nov, kreativan
+legend - legenda, mit
+monster - čudovište
+formation - nastanak, oblikovanje, formacija
+rail - tračnica, rukohvat
+determination - odlučnost, ustrajnost
+animation - animacija, crtić
+rob - opljačkati, pljačkati, ukrasti
+ongoing - u tijeku, kontinuiran, stalan
+era - era, doba, razdoblje
+analyst - analitičar, analitičarka
+attachment - privitak, prilog, privrženost
+comic - smiješan, komičan, strip
+jet - mlaznjak, mlazni avion
+crack - pukotina,puknuti
+craft - zanat,izrađivati,obrt
+terrorism - terorizam
+ethnic - etnički
+vertical - okomito,vertikalno
+interpretation - tumačenje,interpretacija
+deck - paluba,terasa
+temple - hram,sljepoočnica
+genetic - genetski
+immigration - imigracija
+inquiry - upit,istraga
+exhibit - izložak,izlagati
+visible - vidljiv
+receiver - primatelj,prijemnik
+progressive - progresivan,napredan
+championship - prvenstvo, šampionat
+depression - depresija, gospodarska kriza
+tissue - marljica, papirnati ubrus
+fraud - prevara, prijevara
+workplace - radno mjesto, mjesto rada
+clinic - klinika, ambulanta
+packet - paket, paketić
+placement - postavljanje, smještaj
+subsequent - sljedeći, naknadni, kasniji
+mayor - gradonačelnik, načelnik
+adequate - dovoljan, adekvatan
+hence - stoga, zato
+occupation - zanimanje, posao
+radiation - zračenje, radijacija
+overseas - inozemni, prekooceanski, u inozemstvo
+globe - globus, Zemlja
+medication - lijek, medikament
+pride - ponos
+independence - neovisnost, nezavisnost
+survival - preživljavanje, opstojnost
+screening - pregled, skrining
+lifetime - životni vijek, život
+puzzle - zagonetka, slagalica
+penalty - kazna, penal
+casual - ležeran, neformalan
+divorce - razvod
+boost - povećanje, poticaj
+scholarship - stipendija
+pension - mirovina, penzija
+diverse - raznolik, raznovrstan
+genuine - pravi, autentičan, iskren
+overnight - preko noći, tijekom noći
+exceed - preći, premašiti, prekoračiti
+probability - vjerojatnost, mogućnost
+literary - književni, literarni
+pill - tableta, pilula
+theft - krađa, provala
+seeker - tražitelj, tragač
+wisdom - mudrost, razboritost
+deadline - rok, krajnji rok
+shore - obala, priobalje
+destruction - uništenje, razaranje
+disorder - poremećaj, bolest
+conventional - uobičajen, tradicionalan, konvencionalan
+habitat - stanište, prirodno stanište
+punk - punk, panker
+besides - osim, osim toga, uz to
+collector - kolekcionar, sakupljač
+convenience - praktičnost, pogodnost
+terror - strah, užas
+clerk - službenik, blagajnik
+orchestra - orkestar
+moreover - osim toga, štoviše
+lottery - loterija, lutrija
+aside - u stranu, sa strane
+trace - trag, pratiti
+voluntary - dobrovoljan
+consult - posavjetovati se, konzultirati
+greatly - znatno, uvelike, jako
+arrow - strelica, strijela
+weird - čudan, neobičan, čudnovat
+oxygen - kisik
+stroke - udarac, potez, moždani udar
+headquarters - sjedište, glavna uprava, stožer
+hook - kuka, udica
+proceed - nastaviti, krenuti dalje
+timing - tajming, tempiranje, vrijeme
+donation - donacija, prilog, dar
+workforce - radna snaga, zaposlenici, radnici
+founder - osnivač, utemeljitelj
+steam - para, vodena para
+restore - obnoviti, vratiti, popraviti
+variation - varijacija, promjena, različitost
+chase - ganjati, potjera, progon
+fame - slava, ugled
+extract - izdvojiti, odlomak, ekstrakt
+eliminate - eliminirati, ukloniti
+preference - preferencija, prednost, sklonost
+shaped - oblikovan, u obliku
+instantly - odmah, trenutno
+artwork - umjetničko djelo, umjetnina
+terrorist - terorist
+suffering - patnja, trpljenje
+neutral - neutralan, nepristran
+rat - štakor, pac
+spectacular - spektakularan, zadivljujući
+jury - porota
+potentially - potencijalno, moguće
+considerable - znatan, značajan
+alien - izvanzemaljac, stranac, strani
+thesis - diplomski rad, teza
+frequent - čest, učestao
+distinct - različit, jasan, očit
+hopefully - nadamo se, s nadom, nadam se
+differ - razlikovati se, razlikovati
+candle - svijeća, svijećica
+formerly - ranije, nekada, prije
+comparative - usporedan, usporedbeni, komparativan
+strictly - strogo, striktno
+psychological - psihološki, psihički
+elegant - elegantan, otmjen, profinjen
+margin - margina, rub, marža
+fake - lažan, krivotvoren
+commander - zapovjednik, komandant
+interval - interval, razmak, pauza
+spare - rezervni,poštedjeti,odvojiti
+proportion - omjer,udjel,postotak
+significance - značaj,važnost
+scenario - scenarij,mogućnost,plan
+exotic - egzotičan,neobičan
+mate - prijatelj,partner,pariti se
+grocery - trgovina s namirnicama,namirnice
+emission - emisija,ispust
+balanced - uravnotežen,izbalansiran
+exclude - isključiti,izuzeti
+anxiety - anksioznost,tjeskoba
+prompt - potaknuti,navesti
+precious - dragocjen,vrijedan
+annually - godišnje,svake godine
+essentially - u suštini,ustvari,u biti
+isolated - izoliran, odsječen, osamljen
+compound - spoj, spojena tvar
+technological - tehnološki
+demonstration - demonstracija, prosvjed
+addiction - ovisnost
+identical - identičan, isti
+observer - promatrač, opažač
+somehow - nekako
+adjust - prilagoditi, podesiti, namjestiti
+sophisticated - sofisticiran, profinjen, složen
+darkness - tama
+manufacture - proizvoditi
+challenging - izazovan, zahtjevan
+landing - slijetanje, odmorište
+composer - skladatelj, kompozitor
+bias - pristranost, pristran
+dairy - mliječni, mliječni proizvodi
+tap - slavina, dodirnuti, tapnuti
+additionally - osim toga, dodatno, uz to
+martial - vojni, ratni, borilački
+wheat - pšenica
+unity - jedinstvo, zajedništvo
+parade - parada, mimohod
+trigger - okidač, izazvati, potaknuti
+fever - groznica, povišena temperatura
+inflation - inflacija, rast cijena
+reasonably - razumno, prilično, umjereno
+treasure - blago, dragocjenost
+limitation - ograničenje, granica
+curious - radoznao, znatiželjan
+stunning - zapanjujući, zadivljujući, prekrasan
+ton - tona
+immune - imun, otporan
+incorrect - netočan, pogrešan
+perception - percepcija, opažanje, doživljaj
+canal - kanal
+dive - zaroniti, ronjenje, zaron, skok
+assumption - pretpostavka
+incentive - poticaj, nagrada
+assure - uvjeriti, jamčiti
+brick - opeka, cigla
+shortly - uskoro, ubrzo
+cabin - koliba, kabina
+journalism - novinarstvo
+interact - komunicirati, međudjelovati
+gorgeous - prekrasan, zadivljujuć, očaravajuć
+tribe - pleme, klan
+skilled - vješt, osposobljen
+confusion - zbunjenost, zbrka
+medal - medalja
+harbour - luka, uvala, pristanište
+bat - šišmiš, palica (za udaranje lopte), šišmiš (životinja)
+precise - precizan, točan
+cave - špilja, pećina
+creativity - kreativnost, stvaralaštvo
+overcome - prevladati, savladati
+inspector - inspektor, nadzornik
+trap - zamka, klopka, zarobiti
+fool - budala, glupan
+racial - rasni
+integrate - integrirati, uključiti
+jail - zatvor, zatvorska ćelija
+scratch - ogrebotina, ogrebati
+rocket - raketa
+nasty - neugodan, zao, prljav
+invasion - invazija, upad
+strengthen - ojačati, osnažiti
+motivation - motivacija, poticaj
+consistently - dosljedno, stalno
+subsequently - nakon toga, potom
+thumb - palac
+restriction - ograničenje, restrikcija
+incorporate - uključiti, integrirati
+dominant - dominantan, prevladavajući
+sponsorship - sponzorstvo, sponzoriranje
+fraction - razlomak,djelić
+uncertainty - nesigurnost,neizvjesnost
+marker - marker,flomaster
+beneficial - koristan,blagotvoran
+fabulous - fantastičan,sjajan
+literally - doslovno
+spice - začin,začinska tvar
+tension - napetost,tenzija
+envelope - omotnica,kuverta
+remarkable - izvanredan,zapanjujuć
+assign - dodijeliti,zadati
+accommodate - smjestiti,prilagoditi
+lyric - tekst pjesme,stihovi
+dump - odbaciti,odložiti
+warming - zagrijavanje,otopljenje
+entrepreneur - poduzetnik, poduzetnica
+excessive - pretjeran, prekomjeran
+consequently - posljedično, stoga
+freely - slobodno
+briefly - ukratko, kratko
+genius - genij
+barely - jedva
+balloon - balon
+urgent - hitno, žurno
+indication - naznaka, pokazatelj
+roughly - otprilike, približno
+accurately - točno, precizno
+thoroughly - temeljito
+questionnaire - upitnik
+dare - usuditi se
+conspiracy - zavjera, urota, konspiracija
+evident - očit, jasan, vidljiv
+tackle - suočiti se, rješavati, obaranje
+panic - panika
+basement - podrum
+efficiently - učinkovito, efikasno
+textbook - udžbenik
+entertaining - zabavan, zanimljiv
+hypothesis - hipoteza
+precisely - precizno, točno
+widespread - raširen, široko rasprostranjen
+homeless - beskućan, bez doma
+publicity - publicitet, pažnja javnosti
+marathon - maraton
+badge - značka
+wrist - zapešće
+civilization - civilizacija
+helmet - kaciga
+tsunami - tsunami, morski val
+scholar - učenjak, znanstvenik
+accomplish - ostvariti, postići
+myth - mit
+gig - nastup, svirka
+accent - naglasak, izgovor
+fare - cijena karte, tarifa
+herb - začin, biljka, bilje
+cliff - litica, strma stijena
+ballet - balet
+distant - udaljen, dalek
+worm - crv
+deadly - smrtonosan, poguban
+necessity - potreba, nužnost
+obesity - pretilost, prekomjerna težina
+survivor - preživjeli, opstali
+undertake - poduzeti, preuzeti
+tear - suza, pocepati, poderati
+tragedy - tragedija, nesreća
+lately - u zadnje vrijeme, nedavno
+likewise - isto tako, također
+charming - šarmantan, očaravajući
+restrict - ograničiti, suziti
+beside - pokraj, pored
+ladder - ljestve
+dramatically - dramatično, naglo, znatno
+negotiation - pregovori, pregovaranje
+controversial - kontroverzan, sporan
+blanket - deka, pokrivač
+pursuit - potraga, nastojanje
+greenhouse - staklenik
+colony - kolonija
+temporarily - privremeno
+transmit - prenositi, slati
+hunger - glad
+surgeon - kirurg
+magnificent - veličanstven, sjajan
+norm - norma, standard
+fossil - fosil
+therapist - terapeut, psihoterapeut
+promising - obećavajući, perspektivan
+thorough - temeljit, iscrpan
+cope - nositi se, snalaziti se, nositi se s
+controversy - kontroverza, spor, polemika
+choir - zbor
+spokesman - glasnogovornik, predstavnik
+sufficiently - dovoljno
+racism - rasizam, rasna diskriminacija
+modest - skroman, jednostavan, nepretenciozan
+clarify - razjasniti, pojasniti
+activate - aktivirati, pokrenuti
+depart - otići, polaziti, krenuti
+considerably - znatno, bitno, značajno
+useless - beskoristan, nepotreban
+enjoyable - ugodan, zabavan, prijatan
+negotiate - pregovarati, dogovarati se
+exploit - iskoristiti, zloupotrijebiti
+permanently - zauvijek, trajno
+distinguish - razlikovati, uočiti
+patience - strpljenje
+sometime - nekad, nekada
+alongside - uz, pored, zajedno s
+probable - vjerojatan, moguć
+appropriately - primjereno, odgovarajuće
+withdraw - podignuti (novac), povući se, povući
+pause - pauza, stanka, prekinuti
+globalization - globalizacija
+corridor - hodnik, koridor
+rebuild - obnoviti, ponovno izgraditi
+memorable - nezaboravan, pamtljiv
+monument - spomenik
+loyal - odan, vjeran
+spite - zavist, zlonamjernost
+guideline - smjernica, uputa
+tendency - tendencija, sklonost
+embrace - prigrliti, zagrliti
+purely - isključivo, čisto
+skull - lubanja
+adequately - dovoljno, adekvatno
+fragment - fragment, komadić
+recruit - novajlija, regrutirati, zaposliti
+ambulance - vozilo hitne pomoći, hitna pomoć
+scandal - skandal, afera
+rival - suparnik, konkurent
+accountant - knjigovođa, računovođa
+offender - prekršitelj, počinitelj
+refugee - izbjeglica
+mechanic - mehaničar, automehaničar
+firmly - čvrsto, odlučno
+outfit - odjevna kombinacija, odjeća
+altogether - potpuno, posve, ukupno
+equip - opremiti, opskrbiti
+compulsory - obavezan, obvezan
+severely - ozbiljno, teško
+whoever - tko god, bilo tko
+regulate - regulirati, kontrolirati, urediti
+shortage - manjak, nedostatak
+spill - prosuti, proliti, izliti
+goodness - dobrota, bože (uzvik)
+bombing - bombardiranje, napad bombama
+inevitable - neizbježan, neizbježno
+swallow - progutati, gutati
+cue - znak,naznaka,signal
+drought - suša
+heal - ozdraviti,zacjeliti
+passionate - strastven,oduševljen
+economist - ekonomist,stručnjak za gospodarstvo
+litter - smeće,otpad
+viewpoint - stajalište,mišljenje,stav
+cheer - povik,ovacija,bodriti
+extensively - opširno,opsežno
+ridiculous - apsurdan,smiješan
+elbow - lakat
+specialize - specijalizirati se,usredotočiti se
+stimulate - potaknuti,poticati
+hilarious - urnebesan,vrlo smiješan
+unfortunate - nesretan,nepovoljan,žalosno
+defender - branitelj,branič,zagovornik
+racist - rasist,rasističan
+convey - prenijeti,izraziti,priopćiti
+fond - privržen,naklonjen
+prohibit - zabraniti,spriječiti
+suspend - obustaviti,suspendirati,privremeno zaustaviti
+illusion - iluzija,zabluda
+tragic - tragičan
+stance - stav,položaj
+derive - izvesti,potjecati,dobiti
+dull - dosadan,tup
+critically - kritično,kritički
+fortunate - sretan,povoljan
+unacceptable - neprihvatljivo
+honesty - iskrenost,poštenje
+suburb - predgrađe,prigradsko naselje
+relieve - olakšati,ublažiti
+evolve - razvijati se,evoluirati
+scare - strah,prepad,preplašiti
+historian - povjesničar
+comprise - sastojati se od,obuhvaćati
+referee - sudac,arbitr
+broadly - općenito,uglavnom
+speculation - nagađanje,pretpostavka
+shocking - šokantan,šokirajući
+anticipate - očekivati,pretpostavljati
+unite - ujediniti,povezati
+ruin - uništiti,propast,ruševina
+openly - otvoreno,javno
+convincing - uvjerljiv
+optimistic - optimističan,pun optimizma
+certainty - sigurnost,uvjerenje
+cheek - obraz,obrazi,stražnjica,zadnjica
+predictable - predvidljiv,očekivan
+pity - sažaljenje,šteta
+accidentally - nenamjerno,slučajno
+steadily - postojano,stalno,neprekidno
+undergo - proći,podvrgnuti se,doživjeti
+troop - trupa,četa,skupina
+inevitably - neizbježno,nužno
+nowadays - danas,u današnje vrijeme,sada
+perceive - percipirati,primijetiti,opažati
+disappointment - razočarenje,razočaranost
+robbery - pljačka,razbojništvo
+amusing - zabavan,duhovit
+risky - rizičan, opasan
+desperately - očajnički, žarko
+reinforce - ojačati, učvrstiti
+emotionally - emocionalno, emotivno
+absorb - upiti, upijati, apsorbirati
+occupy - zauzeti, naseliti
+chop - sjeckati, sjeći
+compose - sastaviti, komponirati
+miner - rudar
+spectator - gledatelj, promatrač
+obstacle - prepreka, zapreka, smetnja
+gesture - gesta, pokret
+litre - litar
+fundamentally - temeljno, u osnovi
+metaphor - metafora, prispodoba
+furious - bijesan, ogorčen, razjaren
+sympathetic - suosjećajan, pun razumijevanja
+isolate - izolirati, odvojiti
+remarkably - izuzetno, izvanredno
+stall - štand, zastoj
+miserable - jadan, nesretan
+trillion - bilijun
+apology - isprika, izvinjenje
+awkward - neugodan, nezgrapan
+wander - lutati, šetati
+relieved - olakšan, rasterećen
+ancestor - predak, pretak
+mosque - džamija
+terribly - strašno, užasno
+implication - implikacija, posljedica
+sibling - brat ili sestra
+genuinely - iskreno, zaista, stvarno
+flavour - okus, aroma
+motivate - motivirati, potaknuti, poticati
+coincidence - slučajnost, poklapanje
+confess - priznati, ispovijediti
+fulfil - ispuniti, ostvariti
+disagreement - neslaganje, razilaženje
+firefighter - vatrogasac
+slogan - slogan, geslo
+classify - svrstati, klasificirati
+leaflet - letak, brošura
+trait - osobina, crta
+spokesperson - glasnogovornik, predstavnik
+resign - podnijeti ostavku, odstupiti
+recession - recesija, gospodarski pad
+astonishing - zapanjujući, zadivljujući
+devote - posvetiti, posvećivati
+discourage - obeshrabriti, odvraćati
+colourful - šaren, šarolik
+novelist - romanopisac, pisac romana
+inherit - naslijediti
+spoil - pokvariti, razmaziti
+invade - upasti, invadirati
+ethic - etika, moralna načela
+spokeswoman - glasnogovornica, predstavnica
+broadcaster - radiotelevizijska kuća, postaja
+disturb - uznemiriti, ometati
+forbid - zabraniti
+reckon - smatrati, misliti
+infer - zaključiti, izvesti, pretpostaviti
+unfold - razviti, raširiti, otvoriti
+speculate - spekulirati, nagađati, pretpostavljati
+tonne - tona
+distract - odvlačiti pažnju, ometati
+disappoint - razočarati, razočinjavati
+precede - prethoditi, ići prije
+settler - doseljenik, naseljenik
+starve - gladovati, umirati od gladi
+firework - vatromet, petarda, pirotehnika
+erupt - izbijati, eruptirati
+inhabitant - stanovnik, žitelj
+protester - prosvjednik, demonstrant
+terrify - prestrašiti, užasniti
+full-time - puno radno vrijeme, stalno
+make-up - šminka
+part-time - nepuno radno vrijeme, skraćeno radno vrijeme
+short-term - kratkoročno, kratkotrajno
+so-called - takozvani, navodni
+rock - kamen, stijena, ljuljati se
+lead - vodstvo, voditi, predvoditi
+ring - prsten, zvoniti
+rest - odmor, počinak, odmoriti se
+race - utrka, natjecanje, natjecati se
+wind - vjetar, namotati, omotati
+bear - medvjed, podnijeti, izdržati
+mine - moj, moje, rudnik
+refuse - odbiti
+copyright - autorsko pravo
+shipping - dostava, slanje, otprema
+directory - imenik,direktorij,mapa
+listing - oglas,popis
+thread - nit,konac,tema
+archive - arhiva,spremište
+log - dnevnik,zapis,zapisivati
+auto - automobil,auto,automatski sustav
+newsletter - bilten,newsletter
+domain - domena,područje
+license - dati dozvolu,licencirati
+hardware - hardver,oprema,strojna oprema
+kingdom - kraljevstvo,kraljevina
+storage - spremište,pohrana,skladište
+availability - dostupnost,raspoloživost
+bay - zaljev,uvala
+casino - kasino,kockarnica
+mature - zreo, dozrijeti
+rental - najam, iznajmljivanje, najamnina
+browser - preglednik, web-preglednik
+interface - sučelje, poveznica
+enterprise - poduzeće, poduhvat, pothvat
+processing - obrada, procesiranje
+republic - republika
+filter - filter, filtar, pročišćivač
+default - zadano, zadana postavka
+faculty - nastavno osoblje, fakultet
+maintenance - održavanje, servis
+desktop - radna površina, desktop
+implementation - provedba, implementacija
+respective - odgovarajući, pojedinačni
+suite - apartman, paket (softvera)
+skip - preskočiti, izostaviti
+gear - zupčanik, oprema, mjenjač
+documentation - dokumentacija
+clinical - klinički
+commerce - trgovina, komercija
+amateur - amater, neprofesionalan
+oral - usmeni
+functional - funkcionalan, praktičan
+patch - zakrpa, mrlja
+saint - svetac
+premium - premija, dodatna naknada
+attorney - odvjetnik, advokat
+upgrade - nadogradnja, nadograditi
+administrative - administrativan, upravni
+integrated - integriran, ujedinjen
+configuration - konfiguracija, postavke
+merchant - trgovac, trgovac na veliko
+compliance - usklađenost, pridržavanje
+marine - morski, pomorski
+acceptance - prihvaćanje, prihvat
+abuse - zlostavljanje, zloupotreba
+interactive - interaktivan, s mogućnošću interakcije
+offering - ponuda, dar, prilog
+variable - promjenjiv, varijabla
+applicable - primjenjiv, primjenljiv
+laser - laser, laserski snop
+dedicated - predan, posvećen
+assembly - skupština, sastanak, montaža
+personnel - osoblje, zaposlenici, kadrovi
+anonymous - anoniman, neimenovan
+alert - oprezan, budan, upozoriti, obavijest
+integration - integracija, uklapanje
+vice - porok, loša navika
+ray - zraka, snop, rentgen
+eligible - kvalificiran, podoban, ima pravo
+handling - rukovanje, postupanje
+residential - stambeni, rezidencijalni
+protocol - protokol, procedura
+query - upit, pitanje
+replacement - zamjena, zamjenski
+strategic - strateški
+spam - spam, neželjena pošta
+ministry - ministarstvo, resor
+legislation - zakonodavstvo, legislativa
+administrator - administrator, upravitelj
+dual - dvostruk, dvojni
+crystal - kristal
+academy - akademija, škola
+portfolio - portfelj, portfolio
+exclusive - ekskluzivan, isključiv
+toll - cestarina, pristojba
+prevention - prevencija, sprječavanje
+utility - korisnost, komunalna usluga
+amendment - amandman, izmjena
+standing - stojeći, uspravan
+bonus - bonus, dodatak
+subscription - pretplata
+gambling - kockanje, igre na sreću
+provision - opskrba, mjera
+removal - uklanjanje, odstranjivanje
+trademark - zaštitni znak,trgovački znak,robna marka
+interior - unutrašnjost,interijer
+optical - optički
+conversion - pretvorba,konverzija
+serial - serijski,u seriji
+broadband - širokopojasni internet,širokopojasna veza
+ratio - omjer,razmjer
+bass - bas,niskotonac
+prescription - recept,liječnički recept
+marketplace - tržnica,tržište
+remains - ostatci
+generic - generički,općenit,nebrendiran
+peak - vrhunac,vrh
+transit - prijevoz,tranzit
+angel - anđeo
+accordance - u skladu,sukladnost
+width - širina
+array - niz,polje
+compensation - naknada,odšteta,nadoknada
+backup - sigurnosna kopija,rezervna kopija
+heritage - baština,naslijeđe
+agricultural - poljoprivredni
+plug - utikač,čep,uključiti,zapušiti
+transmission - prijenos
+logic - logika
+identification - identifikacija,osobna iskaznica,dokaz o identitetu
+guidance - upute,vodstvo,savjet
+trail - staza,trag,puteljak
+enforcement - provođenje,primjena,nadzor
+buddy - prijatelj,frend,kompanjon
+poll - anketa, istraživanje
+notify - obavijestiti, javiti
+scope - opseg, raspon
+pregnancy - trudnoća
+biography - biografija
+upcoming - nadolazeći, skorašnji
+efficiency - učinkovitost, efikasnost
+linear - linearan, pravocrtan
+reform - reforma, preinaka, preustroj
+alliance - savez, alijansa
+suck - sisati, usisavati, biti grozan
+rear - stražnji, zadnji, stražnja strana, zadnji dio
+parameter - parametar
+processor - procesor, središnji procesor
+supreme - vrhovni, najviši
+submission - predaja, prijava, dostava
+regulatory - regulatorni, uredbeni, nadzorni
+inspection - inspekcija, pregled, nadzor
+transaction - transakcija, poslovna transakcija
+outlet - prodajno mjesto, izlaz, medij, ventil
+execution - izvršenje, provedba, pogubljenje
+contractor - izvođač, izvođač radova, ugovaratelj
+patent - patent, pravo na izum
+slot - otvor, utor, termin
+catalogue - katalog, popis, kataloška ponuda
+behalf - u ime, zastupanje, korist
+loop - petlja, krug, ciklus
+resume - nastaviti, obnoviti, nastaviti ponovno
+premier - vodeći, prvi, najvažniji
+consent - pristanak, suglasnost, dozvola
+audit - revizija, pregled
+chamber - soba, komora, dvorana
+province - pokrajina, provincija
+formula - formula, obrazac
+constitution - ustav
+consultation - konzultacija, savjetovanje
+resistance - otpor
+memorial - spomenik, memorijal
+forth - naprijed, nadalje, dalje
+spy - špijun, špijunirati, doušnik
+classification - klasifikacija, razvrstavanje
+physician - liječnik, doktor
+cutting - rezanje, odrezak, izrezak
+superior - bolji, nadređen
+magnetic - magnetski, magnetan
+outlook - stav, pogled, očekivanje
+echo - odjek, eho
+grid - mreža, rešetka
+experimental - eksperimentalni, probni
+earnings - zarada, prihodi, dohodak
+banner - transparent, pano
+charter - povelja, statut
+acquisition - stjecanje, kupnja, akvizicija
+reverse - obrnuto, suprotno, unatrag
+pulse - puls, otkucaj
+strip - traka, prugica, oguliti, skinuti
+specification - specifikacija, tehnički opis
+accessible - pristupačan, dostupan
+representation - predstavljanje, prikaz, zastupanje
+pump - pumpa, pumpati
+legislative - zakonodavni
+trailer - prikolica, trejler
+residence - prebivalište, rezidencija
+density - gustoća
+statistical - statistički
+bulk - glavnina, obujam
+sin - grijeh
+adoption - posvojenje
+grace - milost, elegancija, dostojanstvo
+collaboration - suradnja, kooperacija
+detection - otkrivanje, detekcija
+entity - entitet, subjekt
+settlement - sporazum, naselje
+operational - operativan, funkcionalan
+liberal - liberalan, slobodnomisleći
+corresponding - odgovarajući, pripadajući
+excess - višak, suvišan
+mining - rudarstvo, rudarenje
+liberty - sloboda
+commissioner - komesar, povjerenik
+reliability - pouzdanost
+respectively - redom, respektivno
+productivity - produktivnost, učinkovitost
+crown - kruna, vrh
+diagnosis - dijagnoza
+gross - odvratan, bruto
+admission - ulaz, priznanje
+seal - pečat, tuljan, zapečatiti
+structural - strukturni, konstrukcijski
+municipal - gradski, općinski
+simulation - simulacija, model
+layout - raspored, izgled
+cabinet - ormar, ormarić
+dose - doza
+composition - sastav, kompozicija, skladba
+nationwide - diljem zemlje, nacionalno
+buffer - međuspremnik, zaštita
+commentary - komentar, osvrt
+mutual - uzajaman, međusoban
+pipeline - cjevovod, sustav
+attribute - osobina, svojstvo, pripisati
+coordinator - koordinator, organizator
+summit - vrh, samit
+substantial - značajan, veliki
+glance - pogled, baciti pogled, pogledati
+foster - poticati, skrbjeti (privremeno), udomiti
+passing - prolaženje, prolazak
+spectrum - raspon, spektar
+venture - poduhvat, rizičan pothvat, upustiti se
+involvement - uključivanje, sudjelovanje, angažman
+disclosure - otkrivanje, objava, razotkrivanje
+establishment - ustanova, institucija, objekt
+senator - senator, član senata
+yield - prinos, dati, ustupiti
+radar - radar, sustav za otkrivanje
+undergraduate - preddiplomac, student preddiplomskog studija
+combat - borba, sukob, boriti se
+effectiveness - učinkovitost, djelotvornost
+ward - odjel, četvrt
+beast - zvijer, neman
+absence - odsutnost, izostanak
+cluster - skupina, nakupina, grozd
+partial - djelomičan, nepotpun
+ranking - poredak, rang, ljestvica
+verify - provjeriti, potvrditi
+copper - bakar
+warehouse - skladište
+violation - kršenje, prekršaj, povreda
+stability - stabilnost
+institutional - institucijski, institucionalan
+solo - sam, solo, samostalno
+excellence - izvrsnost
+vacuum - usisavač
+quest - potraga
+pioneer - pionir, začetnik, predvoditi
+coastal - primorski, obalni
+segment - segment, dio
+regardless - bez obzira, neovisno
+latter - drugi, potonji
+syndrome - sindrom
+attendance - prisustvo, posjećenost
+ease - lakoća, olakšanje, olakšati
+arena - arena, dvorana
+deputy - zamjenik, zamjenica
+governance - upravljanje, uprava
+mill - mlin, čeličana, tvornica
+chronic - kroničan, dugotrajan
+tobacco - duhan
+worship - obožavanje, štovanje, bogoslužje
+capability - sposobnost, mogućnost
+precision - preciznost,točnost
+reproduction - reprodukcija,razmnožavanje
+sole - jedini,isključiv
+franchise - franšiza,koncesija
+rehabilitation - rehabilitacija,oporavak
+odds - izgledi,šanse,vjerojatnost
+insider - insajder,osoba iznutra
+integrity - integritet,poštenje,čestitost
+discrimination - diskriminacija,nepravedno postupanje
+legacy - naslijeđe,baština,zaostavština
+intermediate - srednji,srednje razine
+pad - podloga,jastučić,obloga
+glory - slava,čast,pohvala
+versus - protiv,nasuprot
+rod - štap,šipka,prut
+preliminary - pripremni, preliminarni
+suspension - obustava, prekid, suspenzija
+correction - ispravak, korekcija, popravak
+supplement - dodatak, suplement, prilog
+infant - dojenče, novorođenče, beba
+fluid - tekućina, fluid
+machinery - strojevi, mehanizacija, mašinerija
+equation - jednadžba, jednačina
+dimension - dimenzija, mjera
+devil - đavao, vrag, sotona
+comply - pridržavati se, poštovati, udovoljiti
+funeral - pogreb, sprovod
+orientation - orijentacija, upoznavanje, uvodno usmjeravanje
+swing - ljuljati se, ljuljačka, njihati
+flexibility - prilagodljivost, fleksibilnost, savitljivost
+boundary - granica, rub
+elite - elita, najbolji
+spin - okret, vrtnja, vrtjeti (se)
+jurisdiction - nadležnost, jurisdikcija
+declaration - izjava, deklaracija
+noble - plemenit, plemićki
+recipient - primatelj, primateljica
+migration - migracija, selidba
+judicial - sudski, pravosudni
+adjustment - podešavanje, prilagodba
+collective - kolektivni, zajednički
+coalition - koalicija, savez
+dawn - zora, svitanje
+torture - mučenje, mučiti
+restoration - obnova, restauracija
+confirmation - potvrda,potvrđenje
+supervisor - nadzornik,supervizor,rukovoditelj
+liver - jetra
+liable - odgovoran,vjerojatan,sklon
+petition - peticija,zahtjev
+literacy - pismenost
+intervention - intervencija,uplitanje
+modification - izmjena,promjena,prilagodba
+moderate - umjeren,srednji,razuman
+assurance - uvjerenje,jamstvo,sigurnost
+beam - greda,snop svjetlosti
+minimal - minimalan,najmanji,zanemariv
+allocation - dodjela,raspodjela,alokacija
+disposal - odlaganje,zbrinjavanje,uklanjanje
+mask - maska,prikrivanje
+intent - namjera, cilj, intencija
+engagement - dogovor, obveza, angažman
+blade - oštrica, oštri dio, nož
+merely - samo, tek, jedino
+cooperative - kooperativan, suradljiv
+transformation - transformacija, preobrazba, promjena
+facilitate - olakšati, omogućiti, pospješiti
+subscriber - pretplatnik, pretplatnica
+organizational - organizacijski, organizacijska
+dispute - spor, neslaganje, rasprava
+adverse - nepovoljan, štetan, negativan
+discharge - otpustiti, ispuštati, osloboditi
+acute - akutni, oštar, intenzivan
+methodology - metodologija, metoda, postupak
+sue - tužiti, podnijeti tužbu
+creator - stvaratelj, kreator, autor
+underlying - osnovni, temeljni, skriven
+suicide - samoubojstvo, suicid
+gathering - okupljanje, sastanak, skup
+projection - projekcija, procjena, predviđanje
+mathematical - matematički
+specialized - specijaliziran, specifičan, stručan
+courtesy - uljudnost, pristojnost, ljubaznost
+injection - injekcija, ubrizgavanje
+protective - zaštitni, zaštitna, zaštitno
+indicator - pokazatelj, indikator, znak
+canvas - platno, cerada
+threshold - prag, granica
+parish - župa, parohija
+cemetery - groblje, grobište
+stem - stabljika, stablo
+opt - odabrati, odlučiti se
+bishop - biskup
+constitutional - ustavni
+mobility - mobilnost, pokretljivost
+prospective - potencijalni, budući
+coordination - koordinacija, usklađivanje
+activation - aktivacija, pokretanje, uključivanje
+charm - šarm, draž
+lawn - travnjak
+complexity - složenost, kompleksnost
+presidential - predsjednički
+legislature - zakonodavno tijelo, parlament
+fleet - flota, vozni park
+theoretical - teorijski, teoretski
+surveillance - nadzor, nadgledanje
+substitute - zamjena, zamijeniti
+inclusion - uključivanje, inkluzija
+civic - gradski, građanski
+authentic - autentičan, pravi
+regime - režim, vlast
+architectural - arhitektonski
+situated - smješten, nalazi se
+expenditure - izdaci, troškovi
+solely - isključivo, samo
+spotlight - reflektor, središte pozornosti
+assault - napad, napasti
+junction - raskrižje, križanje
+intensive - intenzivan, zahtjevan
+noon - podne
+correspondence - korespondencija, dopisivanje, prepiska
+supervision - nadzor, nadgledanje, supervizija
+separation - odvajanje, razdvajanje, razdvojenost
+testimony - svjedočenje, iskaz, izjava
+mandatory - obvezan, nužan
+adjacent - susjedan, pored, u blizini
+tuition - školarina, troškovi školovanja
+spouse - supružnik, suprug, supruga
+surgical - kirurški, operativni
+deployment - raspoređivanje, dislokacija, uvođenje
+cargo - teret, roba, tovar
+burden - teret, opterećenje, breme
+blend - mješavina, miješanje
+bow - mašna, luk, naklon
+probe - istraga, ispitivanje, ispitivati, istraživati
+timely - pravovremen, na vrijeme
+explicit - jasan, izravan
+calculation - izračun, kalkulacija
+exceptional - izuzetan, izniman
+whilst - dok
+sensitivity - osjetljivost
+preservation - očuvanje, zaštita
+interim - privremen, privremeni
+divine - božanski, božji
+intensity - intenzitet, jačina
+abortion - pobačaj
+blast - eksplozija, prasak, raznijeti
+pole - stup, štap, kolac
+harvest - žetva, ubirati
+constitute - činjeti, sačinjavati
+sacred - svet, sveto, posvećen
+synthesis - sinteza, spajanje
+pond - ribnjak, jezerce
+dam - brana, nasip
+warrant - nalog, opravdanje
+rally - miting, skup, okupiti se, oporaviti se
+strain - napor, opterećenje, naprezanje
+provincial - provincijski, provincijalan
+treaty - sporazum, ugovor
+vocal - izravan, glasno izražen, vokalan
+toxic - toksičan, otrovan, štetan
+span - raspon, obuhvatiti, protezati se
+vulnerability - ranjivost, osjetljivost
+accountability - odgovornost, obveza odgovaranja
+bench - klupa, radni stol
+accordingly - shodno tomu,prema tome,u skladu s tim
+nursery - vrtić,jaslice
+ash - pepeo
+tender - nježan,mekan,osjetljiv,ljubazan
+discretion - diskrecija,razboritost
+veteran - veteran,bivši vojnik,iskusan stručnjak
+integral - sastavni,neizostavan,bitan
+congressional - kongresni,kongresan
+sword - mač
+absent - odsutan
+contrary - suprotan,protivan,suprotno
+vessel - brod,plovilo,posuda
+equality - jednakost,ravnopravnost
+companion - pratilac,prijatelj,društvo
+squad - odred,skupina
+execute - izvršiti, provesti
+chaos - kaos, zbrka
+accused - optuženi
+indigenous - autohtoni, izvorni, domorodački
+anchor - sidro, oslonac
+corruption - korupcija
+transcript - transkript, prepis
+bare - bos, gol, ogoljen
+cattle - stoka, goveda
+radical - radikalan, ekstreman
+pit - rupa, jama, udubljenje
+coordinate - usklađivati, koordinirati
+exclusively - isključivo, samo
+compile - sastaviti, prikupiti, objediniti
+inspiration - inspiracija, nadahnuće
+tribal - plemenski
+tribute - počast, priznanje
+thereby - time, tako
+circulation - cirkulacija, promet
+cognitive - kognitivni, spoznajni
+closure - zatvaranje, zaključak
+raid - upad, racija, upasti
+timber - drvo, građevinsko drvo
+ruling - presuda, odluka
+withdrawal - povlačenje, podizanje
+screw - vijak, zavrtiti
+intake - unos
+relevance - relevantnost, važnost, povezanost
+reflection - razmišljanje, odraz
+grip - hvat, stisak, držati
+naval - pomorski, mornarički
+medieval - srednjovjekovni
+warrior - ratnik, borac
+consensus - konsenzus, suglasnost
+horn - rog, truba
+hazard - opasnost, rizik
+mainland - kopno, kontinent
+snap - pucnuti, trzati, naglo zatvoriti
+substantially - znatno, značajno, uvelike
+bizarre - bizaran, čudan, neobičan
+handy - praktičan, zgodan, koristan
+correlation - korelacija, povezanost
+superb - izvrstan, odličan, vrhunski
+transparent - proziran, transparentan, jasan
+boom - bum, prasak, procvat
+inappropriate - neprimjeren, neprikladan
+harmony - harmonija, suglasnost
+rip - pocepati, poderati, razderati
+amend - izmijeniti, ispraviti, dopuniti
+hydrogen - vodik
+comparable - usporediv, sličan
+advocate - zagovornik, pobornik; zagovarati, podržavati
+vulnerable - ranjiv, osjetljiv
+breed - pasmina; uzgajati, razmnožavati
+mainstream - glavni tok, uobičajen, prihvaćen
+colonial - kolonijalni
+embassy - ambasada, veleposlanstvo
+proceeds - prihodi, sredstva, prihod od prodaje
+horizon - horizont, obzor
+tolerance - tolerancija, strpljenje, podnošljivost
+reminder - podsjetnik, podsjetanje
+simultaneously - istovremeno, u isto vrijeme
+kidney - bubreg
+verse - strofa, stih
+custody - skrbništvo, skrb
+alignment - poravnanje, usklađivanje
+consciousness - svijest, svjesnost
+beneath - ispod, pod
+mere - puki, samo
+surplus - višak, suvišak
+appreciation - zahvalnost, cijenjenje
+gravity - gravitacija
+essence - suština, bit
+humanity - čovječanstvo, humanost
+twist - obrat, zavrtiti, zaviti
+partially - djelomično,djelomice
+minimize - smanjiti,umanjiti
+debut - debit,prvi nastup
+trio - trio,trojka
+proceeding - postupak,rasprava
+breakdown - kvar,razrada
+reconstruction - rekonstrukcija,obnova
+clarity - jasnoća,preglednost
+encouraging - ohrabrujući,poticajan
+fate - sudbina
+robust - snažan,čvrst,izdržljiv
+battlefield - bojište,bojno polje
+ecological - ekološki
+donor - darovatelj,donator
+homeland - domovina,zavičaj
+eternal - vječan,vječna,vječno
+rotation - rotacija,okretanje
+productive - produktivno,produktivan,plodan
+varied - raznolik,različit
+isolation - izolacija,izoliranost
+rational - racionalan,razuman
+grave - ozbiljan,grob
+legitimate - legitiman,zakonit,valjan
+investigator - istražitelj,detektiv
+footage - snimka,videozapis
+worthy - vrijedan,dostojan
+duo - dvojac,duet,par
+lobby - predvorje,lobirati
+punch - udarac,udriti
+distinction - razlika,odlika
+tenant - stanar, najmoprimac
+mercy - milost, sućut
+readily - spremno, rado, lako
+revolutionary - revolucionaran, radikalan, potpuno nov
+civilian - civilan, civil
+fatal - smrtonosan, fatalan
+remedy - lijek, sredstvo, rješenje
+meaningful - značajan, smislen
+flesh - tkivo, meso
+retreat - povući se, povlačenje, utočište
+meditation - meditacija
+instrumental - instrumentalan, važan
+shed - odbaciti, linjati, izgubiti
+memo - memorandum, bilješka, dopis
+tide - plima, oseka
+invisible - nevidljiv
+sheer - strm,čist,potpun
+commodity - roba,sirovina
+bind - vezati,obvezati
+buck - jelen,dolar
+acre - akr
+revenge - osveta
+patrol - patrola,ophodnja,patrolirati
+consecutive - uzastopan,uzastopni
+parliamentary - parlamentarni
+barrel - bačva
+deficit - deficit,manjak
+renew - obnoviti,produžiti
+texture - tekstura,struktura
+caution - oprez,pažnja
+namely - naime, odnosno
+rebel - pobunjenik, buntovnik
+systematic - sistematičan, sustavan, metodičan
+magnitude - veličina, razmjer, magnituda
+fundraising - prikupljanje sredstava, skupljanje donacija
+theology - teologija, bogoslovlje
+sake - zbog, radi
+merit - zasluga, vrijednost
+arbitrary - proizvoljan, arbitraran
+prominent - istaknut, poznat
+retrieve - dohvatiti, preuzeti, vratiti
+occasional - povremen, slučajan
+drain - ocijediti, isprazniti, ispustiti
+explicitly - izričito, jasno
+citizenship - državljanstvo
+strand - pramen, nit, vlakno
+lawsuit - tužba, parnica
+hierarchy - hijerarhija, poredak
+complement - dopunjavati, upotpuniti, nadopunjavati
+cult - kult, sekta, kultni
+passive - pasivan
+lap - krilo
+doctrine - doktrina, nauk, učenje
+consistency - dosljednost, konzistentnost, ujednačenost
+rage - bijes, ljutnja
+incidence - učestalost, incidencija, pojava
+alike - sličan, slično, podjednako
+interference - interferencija, smetnja, uplitanje
+parental - roditeljski
+lesser - manji, manje važan, beznačajniji
+proposition - prijedlog, ponuda
+allowance - džeparac, dopuštenje, naknada
+denial - poricanje, odbijanje
+tremendous - ogroman, izvanredan, golem
+ballot - glasački listić, listić
+validity - valjanost, ispravnost
+trustee - skrbnik, povjerenik, upravitelj
+realm - kraljevstvo, područje, sfera
+ambassador - veleposlanik, ambasador
+striking - upečatljiv, zapanjujuć, dojmljiv
+weed - korov
+utilize - iskoristiti, koristiti, upotrijebiti
+pledge - obećanje, zavjet
+merger - spajanje, fuzija
+hint - nagovještaj, nagovijestiti, sugestija
+reasoning - rasuđivanje, zaključivanje
+merge - spojiti, sjediniti
+privilege - privilegija, povlastica
+breach - povreda, kršenje, proboj
+benchmark - mjerilo, standard, referentna vrijednost
+competent - kompetentan, sposoban
+momentum - zamah, impuls
+pastor - pastor, svećenik
+contributor - doprinositelj, suradnik, donator
+desirable - poželjan, poželjno
+dip - umočiti, zaroniti
+magical - magičan, čaroban
+miracle - čudo
+conviction - uvjerenje, presuda, osuda
+apparatus - aparatura, oprema, uređaj
+terrain - teren, reljef
+nomination - nominacija, kandidatura
+empirical - empirijski
+dependence - ovisnost, zavisnost
+remainder - ostatak, preostalo
+intimate - intiman, blizak, osoban
+exclusion - isključivanje, izuzimanje
+brutal - okrutan, brutalan, surov
+selective - selektivan, izbirljiv
+sacrifice - žrtva, žrtvovati
+suburban - prigradski
+humanitarian - humanitaran
+nest - gnijezdo
+tribunal - tribunal, sud
+cop - policajac, policajka
+adolescent - tinejdžer, adolescent
+occurrence - dogodak, pojava, slučaj
+disclose - otkriti, razotkriti, obznaniti
+mentor - mentor, savjetnik
+sphere - kugla, sfera
+maximize - maksimizirati, povećati na maksimum
+workout - trening, vježba
+likelihood - vjerojatnost, mogućnost, šansa
+compromise - kompromis, dogovor, pristati na kompromis
+align - poravnati, uskladiti, poredati
+bless - blagosloviti, blagoslov
+engaging - zanimljiv, privlačan
+triumph - trijumf, pobjeda, uspjeh
+electoral - izborni
+surge - porast, nalet, uzlet
+trauma - trauma, duševna ozljeda
+defensive - obramben, defanzivan
+practitioner - praktičar, stručnjak
+dumb - glup, nijem
+revelation - otkriće, otkrivenje
+delegation - delegacija, delegiranje
+backing - podrška, potpora
+transparency - transparentnost, otvorenost
+endless - beskrajan, neprestan, neiscrpan
+spine - kralježnica, kičma
+feat - podvig, dostignuće
+endorsement - preporuka, podrška
+missile - raketa, projektil
+persistent - uporan, trajan
+adaptation - prilagodba, adaptacija
+continually - neprestano, stalno
+communist - komunistički, komunist
+verbal - usmeni, verbalni
+presently - uskoro, trenutno
+render - učiniti, pružiti
+thereafter - poslije toga, od tada
+forge - stvoriti, kovati, krivotvoriti
+dense - gust, zbijen, složen
+harassment - uznemiravanje, zlostavljanje
+aluminium - aluminij
+subtle - suptilan, neupadljiv
+legendary - legendaran
+wit - duhovitost, oštroumnost
+virtue - vrlina
+burst - puknuti, prsnuti
+mandate - mandat, nalog, ovlast
+fibre - vlakno, prehrambeno vlakno
+reproduce - reproducirati, razmnožavati, umnožiti
+crude - sirov, primitivan, nepristojan
+compute - izračunati, računati, obračunati
+insertion - umetanje, ubacivanje, dodatak
+constraint - ograničenje, restrikcija, zapreka
+asylum - azil, utočište, sklonište
+stake - ulog, udio
+cocktail - koktel, miješano piće
+costly - skup, skupocjen, skup
+rifle - puška, karabin
+notable - značajan, zapažen, istaknut
+warfare - ratovanje, ratne operacije, rat
+forthcoming - nadolazeći, dostupan, otvoren
+detention - pritvor, zadržavanje
+gallon - galon
+psychiatric - psihijatrijski
+distinctive - karakterističan, prepoznatljiv
+supportive - potporan, podržavajući
+enforce - primjenjivati, provoditi
+landlord - stanodavac, vlasnik
+leak - curenje, curiti, procuriti
+compelling - uvjerljiv, zanimljiv
+turnover - promet, fluktuacija
+imagery - slikovitost, mentalne slike
+competence - sposobnost, kompetencija
+inadequate - nedostatan, neadekvatan, nezadovoljavajući
+scattered - raspršen, razbacan, razasut
+abundance - obilje, izobilje, mnoštvo
+insufficient - nedovoljan,nedostatčan
+spark - potaknuti,izazvati,zapaliti
+pathway - staza,put,putanja
+stir - miješati,promiješati
+tactical - taktičan,taktički
+prosecution - tužiteljstvo,kazneni progon
+viable - izvediv,održiv
+defect - nedostatak,mana,kvar
+loyalty - oddanost,vjernost
+beloved - voljen,drag
+whatsoever - uopće,ni najmanje
+leap - skok,skočiti
+manipulation - manipulacija,upravljanje
+trophy - trofej,pehar,nagrada
+profitable - isplativo,profitabilno,unosno
+prejudice - predrasuda,predubeđenje
+evolutionary - evolucijski,razvojni
+tenure - mandat,stalan posao,razdoblje
+regulator - regulator,nadzornik,nadzorno tijelo
+carriage - kočija,pokretni nosač
+terminate - prekinuti,okončati,ukinuti
+landmark - orijentir,znamenitost
+idiot - idiot,budala,glupan
+symbolic - simboličan,simbolički
+demon - demon,đavo,zloduh
+renowned - poznat,slavan,renomiran
+philosophical - filozofski,filozofičan
+justification - opravdanje,obrazloženje,justifikacija
+manuscript - rukopis,manuskript
+inherent - ugrađen,prirodan,urođen
+grief - tuga, žalost
+taxpayer - porezni obveznik, obveznik poreza
+deficiency - nedostatak, manjak
+wholly - u potpunosti, potpuno, sasvim
+initiate - pokrenuti, započeti, inicirati
+critique - kritika, osvrt
+prevalence - raširenost, učestalost
+authorize - odobriti, ovlastiti, autorizirati
+bounce - odskočiti, odbijati se, ljuljati
+dedication - posvećenost, predanost
+marginal - marginalan, neznatan
+collision - sudar, kolizija
+pirate - pirat, morski razbojnik
+propaganda - propaganda
+melody - melodija, tema
+burial - pokop, sahrana, ukop
+neglect - zanemarivanje, zapostavljanje, nemar
+discourse - diskurs, rasprava, govor
+socialist - socijalistički, socijalist
+slavery - ropstvo, roblje
+credibility - vjerodostojnost, kredibilitet, pouzdanost
+deed - djelo, čin, postupak
+sustain - održavati, podržavati, održati
+rejection - odbijanje, odbacivanje
+shareholder - dioničar, vlasnik dionica
+eager - željan, nestrpljiv
+counselling - savjetovanje, terapija
+profound - dubok, intenzivan, značajan
+strive - nastojati, truditi se, težiti
+sketch - skica, nacrt, crtež
+harsh - oštar, grub, surov
+substitution - zamjena
+cease - prestati, prestajati
+overwhelming - preplavljujući, ogroman
+dignity - dostojanstvo
+accumulation - nakupljanje, nagomilavanje
+activist - aktivist, aktivistica
+exploitation - iskorištavanje, eksploatacija
+surrender - predati se, kapitulirati, predaja
+dub - nazvati, imenovati, proglasiti
+niche - niša
+nonetheless - ipak, unatoč tome
+liberation - oslobođenje
+blessing - blagoslov
+presidency - predsjedništvo, predsjednički mandat
+delicate - nježan, delikatan, osjetljiv
+intact - netaknut, neoštećen, intakt
+delegate - delegat, zastupnik, predstavnik
+refuge - utočište, zaklon, azil
+prestigious - ugledan, prestižan, cijenjen
+deploy - rasporediti, uvesti, upotrijebiti
+drift - plutati, odlutati, skretati
+inability - nemogućnost, nesposobnost
+theatrical - teatralan, scenski, dramatičan
+ritual - ritual, obred
+slam - zalupiti, tresnuti
+correspond - odgovarati, korespondirati, poklapati se
+straightforward - jednostavan, jasan, iskren
+monopoly - monopol, dominacija na tržištu
+debris - krhotine, ostatci, ruševine
+widow - udovica
+troubled - uznemiren, u nevolji
+vibrant - živahan, živopisan, pun života
+corrupt - korumpiran, nepošten
+correspondent - dopisnik, izvjestitelj
+ignorance - neznanje, neupućenost
+explosive - eksplozivan, eksploziv
+prosperity - blagostanje, prosperitet, dobrobit
+seemingly - naizgled, čini se, izgleda
+breakthrough - proboj, otkriće, napredak
+administer - davati, upravljati, primijeniti
+glorious - slavan, veličanstven, prekrasan
+bail - kaucija, jamčevina
+endorse - podržati, odobriti, preporučiti
+objection - prigovor, protivljenje
+appoint - imenovati, postaviti
+humble - skroman, ponizan
+hostile - neprijateljan, zlonamjeran
+diplomatic - diplomatski, taktičan
+ego - ego, osjećaj vlastite važnosti
+conception - poimanje, zamisao
+willingness - spremnost, voljnost
+terrific - sjajan, snažan
+congregation - kongregacija, skup vjernika
+misleading - zavaravajući, obmanjujući
+predator - grabežljivac, predator
+whereby - pri čemu, putem kojeg
+capitalism - kapitalizam
+inequality - nejednakost
+educator - odgojitelj, nastavnik
+interfere - miješati se, uplitati se, ometati
+guilt - krivnja, osjećaj krivnje
+fade - blijediti, izblijediti, nestajati
+scrutiny - pomno ispitivanje, nadzor, provjera
+nonsense - besmislica, glupost, nebuloza
+mob - gomila, rulja, mnoštvo
+monk - monah, redovnik
+conscience - savjest
+crush - zgnječiti, zdrobiti, slomiti, razbiti
+enthusiast - entuzijast, zaljubljenik, ljubitelj
+meantime - u međuvremenu, dotad, privremeno
+revival - oživljavanje, preporod, obnova
+specimen - uzorak, primjerak
+councillor - vijećnik, gradski vijećnik
+influential - utjecajan, moćan, značajan
+beneficiary - korisnik, primatelj
+offspring - potomak, potomstvo, mladunče
+clash - sukob, sudar, sukobljavanje
+emergence - pojava, nastanak, izranjanje
+feminist - feminist, feministkinja
+compassion - suosjećanje, sažaljenje
+pronounced - izražen, naglašen, izgovoren
+reign - vladavina, vladati
+accountable - odgovoran
+appealing - privlačan, zanimljiv
+stark - očit, oštar, izrazit
+consolidate - sjediniti, konsolidirati, spojiti
+refusal - odbijanje, negiranje
+secular - svjetovan, sekularan, svjetovni
+distress - tjeskoba,nevolja,patnja
+notably - osobito, posebno, znatno
+presumably - vjerojatno, najvjerojatnije
+plea - molba, vapaj
+prey - plijen
+violate - kršiti, prekršiti, povrijediti
+whip - udariti bičem, bičevati
+lifelong - doživotan, cjeloživotan
+handful - šaka, malo, nekoliko
+expire - isteći, prestati vrijediti
+midst - sredina, središte
+appetite - apetit, želja za jelom
+sensation - osjećaj, senzacija
+morality - moralnost, etika
+successor - nasljednik, sljednik
+prosecutor - tužitelj, državni odvjetnik
+aide - pomoćnik, asistent
+columnist - kolumnist
+elaborate - razrađen, složen, detaljan
+descent - silazak, spuštanje, porijeklo
+disturbing - uznemirujuće, zabrinjavajuće
+notorious - notoran, ozloglašen
+residue - ostatak, talog
+assert - tvrditi, ustvrditi
+inspect - pregledati, kontrolirati
+casualty - žrtva
+designate - odrediti, imenovati, označiti
+grasp - uhvat, razumijevanje, shvatiti
+irrelevant - nevažan, nebitan, irelevantan
+shrink - smanjiti se, skupiti se, smanjiti
+fairness - pravednost, poštenje
+quota - kvota, norma, limit
+unprecedented - neviđen, bez presedana
+frustration - frustracija, nezadovoljstvo
+ally - saveznik, partner
+solidarity - solidarnost
+frustrated - frustriran, razočaran
+verdict - presuda, odluka
+nominee - kandidat, kandidatkinja
+allegedly - navodno, po tvrdnjama
+rhetoric - retorika, govornički stil
+accelerate - ubrzati, pospješiti
+hatred - mržnja
+manifest - pokazati, očitovati se
+smash - razbiti, slomiti
+destructive - razoran, destruktivan
+countless - bezbroj
+sigh - uzdah, uzdahnuti
+frankly - iskreno, otvoreno
+encouragement - ohrabrenje, potpora
+cooperate - surađivati
+premise - pretpostavka, polazište
+epidemic - epidemija
+realization - spoznaja, ostvarenje
+reportedly - navodno, prema izvještajima
+dilemma - dilema
+aesthetic - estetski, estetika
+outbreak - izbijanje
+vein - vena, žila
+lethal - smrtonosan
+succession - niz, slijed
+allocate - dodijeliti, raspodijeliti, namijeniti
+aftermath - posljedice, posljedica
+squeeze - stisnuti, iscijediti, ugurati
+amid - usred, među
+worthwhile - vrijedan, isplativ, koristan
+ideology - ideologija, svjetonazor
+gut - trbuh, crijeva, intuicija
+suspicious - sumnjiv, sumnjičav
+imprisonment - zatvor, kazna zatvora
+halt - zaustaviti, zaustavljanje, stajanje
+autonomy - autonomija, samostalnost
+slash - rezati, prerezati, drastično smanjiti
+assertion - tvrdnja, izjava
+dismissal - otpuštanje, odbačaj, odbacivanje
+supposedly - navodno, pretpostavljeno
+patron - pokrovitelj, pokroviteljica, mecena, klijent
+induce - uzrokovati, izazvati, potaknuti
+sovereignty - suverenitet, neovisnost, samouprava
+credible - vjerodostojan, vjerodostojna, pouzdan, uvjerljiv
+crawl - puzati, kretati se polako
+rotate - okretati se, rotirati, izmjenjivati
+fragile - krhak, lomljiv, osjetljiv
+wipe - obrisati, očistiti, obrisivati
+referendum - referendum, narodno glasovanje
+subsidy - subvencija, dotacija, potpora
+exile - egzil, izgnanstvo, prognanstvo
+reside - živjeti, stanovati, prebivati
+hail - pozdraviti, hvaliti, slaviti
+genocide - genocid, pokolj
+seldom - rijetko, povremeno
+vague - nejasan, neodređen
+diagnose - dijagnosticirati, postaviti dijagnozu
+curiosity - znatiželja
+thoughtful - pažljiv, promišljen
+damaging - štetan, štetno
+successive - uzastopan, uzastopni
+philosopher - filozof
+lengthy - dugačak, dugotrajan
+undoubtedly - nesumnjivo, bez sumnje
+reluctant - nevoljan, nevoljk
+inclined - sklon, nagnut
+utterly - potpuno, sasvim
+solicitor - odvjetnik, pravnik
+glimpse - kratki pogled, naznaka
+attain - postići, doseći
+riot - nered, pobuna
+adhere - pridržavati se, prianjati, zalijepiti se
+enquire - raspitati se, upitati
+toss - baciti, bacnuti, odbaciti
+aspire - težiti, nastojati, aspirirati
+fixture - stalna stavka, ugradni element, fiksni element
+massacre - masakr, pokolj
+problematic - problematičan, sporljiv
+assemble - sastaviti, okupiti, složiti
+predominantly - pretežito, uglavnom, prvenstveno
+restraint - uzdržanost, samokontrola, ograničenje
+disruption - poremećaj, prekid, smetnja
+manipulate - manipulirati, utjecati
+collaborate - surađivati, raditi zajedno
+fierce - žestok, silovit
+resignation - ostavka,podnošenje ostavke
+sack - stavljati u vreću,otpustiti (s posla)
+aggression - agresija,nasilje
+halfway - na pola puta,napola
+compensate - nadoknaditi,obeštetiti
+suspicion - sumnja
+privatization - privatizacija
+peculiar - neobičan,osobit,čudan
+commence - početi,započeti
+obsession - opsesija,fiksacija
+grind - mljeti,naporno raditi
+albeit - iako,premda
+rebellion - pobuna,ustanak
+misery - bijeda,patnja,jad
+sentiment - osjećaj,mišljenje,raspoloženje
+frustrating - frustrirajući, razočaravajući
+coup - državni udar, puč
+dominance - dominacija, prevlast
+overly - previše, pretjerano
+chunk - komad, gromada
+limb - ud, ekstremitet
+immense - ogroman, golem
+capitalist - kapitalistički
+affection - naklonost, privrženost
+vicious - okrutan, zao
+stimulus - podražaj, poticaj
+constituency - izborno područje, biračko tijelo
+invoke - pozvati se na, primijeniti
+memoir - memoar, sjećanja
+dispose - odbaciti, zbrinuti, riješiti se
+intriguing - intrigantan, zagonetan, zanimljiv
+flaw - nedostatak, mana, greška
+conquer - osvojiti, pokoriti, svladati
+testify - svjedočiti, dati iskaz
+analogy - analogija, usporedba
+irony - ironija, sarkazam
+concession - ustupak, koncesija
+nod - kimnuti, klimnuti glavom, klimanje
+suppress - suzbiti, potisnuti, ugušiti
+precedent - presedan, prethodni primjer
+steer - upravljati, usmjeravati, kormilariti
+confession - ispovijest, priznanje
+absurd - apsurdan, besmislen, sulud
+motive - motiv, razlog, poticaj
+infamous - ozloglašen, zloglasan, notoran
+gaze - pogled, gledanje, gledati
+assassination - atentat, ubojstvo
+lad - dječak, mladić
+characterize - karakterizirati, opisati
+hostage - taoc, talac
+contention - spor, neslaganje, rasprava
+cater - osiguravati hranu, opskrbljivati, posluživati
+simulate - simulirati, oponašati
+grin - osmijeh, smiješak, smješkati se
+contempt - prezir, nipodaštavanje
+erect - podignuti, izgraditi, uspraviti
+confront - suočiti se, suprotstaviti se
+inmate - zatvorenik, pritvorenik
+thrilled - oduševljen, presretan, uzbuđen
+indictment - optužnica
+flawed - manjkav, neispravan, pogrešan
+imminent - skor, nadolazeći, neposredan
+injustice - nepravda, nepoštenje
+slap - šamariti, pljesnuti, pljusnuti
+prescribe - propisati, prepisati
+nominate - predložiti, nominirati
+firearm - vatreno oružje, oružje
+ideological - ideološki, svjetonazorski
+bleed - krvariti
+incur - snositi, zadobiti, prouzročiti
+hopeful - pun nade, optimističan
+predecessor - prethodnik, predhodna osoba
+discard - odbaciti, baciti, odložiti
+weave - tkati, provlačiti se
+insult - uvreda, vrijeđanje
+differentiate - razlikovati, razlikovati se
+instinct - instinkt, nagon
+empower - osnažiti, ovlastiti, omogućiti
+prevail - prevladati, pobijediti
+undermine - potkopati, podrivati, oslabiti
+endure - izdržati, podnijeti, opstati
+inhibit - spriječiti, inhibirati, ometati
+oversee - nadgledati, nadzirati, upravljati
+contradiction - protuslovlje, kontradikcija, proturječje
+tolerate - tolerirati, podnositi, trpjeti
+neighbouring - susjedni, obližnji, susjedan
+seize - zgrabiti, zaplijeniti, iskoristiti
+decisive - odlučan, odlučujući
+accomplishment - postignuće, uspjeh, dostignuće
+cautious - oprezan, pažljiv, obazriv
+counterpart - kolega, pandan, ekvivalent
+militia - milicija, paravojna skupina
+formulate - formulirati, izraditi, oblikovati
+arguably - vjerojatno, može se tvrditi
+endeavour - nastojanje, poduhvat, pokušaj
+thrive - napredovati, uspjevati, cvjetati
+turnout - odaziv, izlaznost, posjećenost
+persist - nastaviti, trajati, ustrajati
+creep - puzati, polako se kretati, provući se
+supervise - nadzirati, rukovoditi, nadzor
+confrontation - sukob, konfrontacija, rasprava
+backdrop - pozadina, scenografija, oslonac
+articulate - izraziti, artikulirati, jasno reći
+ironic - ironično, ironičan
+await - čekati, iščekivati
+soar - letjeti visoko, uzlijetati, naglo rasti
+flee - pobjeći, bježati
+favourable - povoljan, naklonjen
+optimism - optimizam, vedrina
+accumulate - nakupljati, sakupljati, gomilati
+ironically - ironično
+regain - povratiti, vratiti, ponovno steći
+soak - namočiti, natopiti
+infect - zaraziti, inficirati
+outing - izlet, odlazak, izlasak
+instruct - uputiti, poučiti, dati upute
+plunge - uroniti, zaroniti, naglo pasti
+resemble - sličiti, nalikovati, podsjećati
+yell - vikati, vrisnuti, urlati
+intervene - umiješati se, intervenirati, posredovati
+tactic - taktika, metoda, strategija
+stab - ubosti, zabosti, probosti
+sanction - sankcija, odobrenje, dozvola
+magistrate - magistrat, sudac
+faction - frakcija, struja, skupina
+bureaucracy - birokracija
+conserve - štedjeti, očuvati, sačuvati
+overlook - zanemariti, previdjeti, oprostiti
+militant - militantan, borben, militantan
+outrage - ogorčenje, bijes, zgražanje
+encompass - obuhvatiti, uključivati, pokriti
+contend - tvrditi, zagovarati, iznositi
+indulge - prepustiti se, udovoljiti, razmaziti se
+coincide - poklopiti se, podudarati se, zbiti se u isto vrijeme
+enrich - obogatiti, oplemeniti, poboljšati
+preach - propovijedati, držati propovijed
+thankfully - srećom, na sreću
+depict - prikazati, opisati
+confer - posavjetovati se, konzultirati se
+dictate - diktirati, naređivati
+condemn - osuditi, kritizirati
+cynical - ciničan, sumnjičav
+diminish - smanjiti se, umanjiti
+originate - potjecati, nastati
+peasant - seljak, kmet
+spectacle - prizor, spektakl
+hostility - neprijateljstvo, neprijaznost
+tighten - zategnuti, učvrstiti, pooštriti
+dictator - diktator
+disrupt - poremetiti, omesti
+deem - smatrati
+guerrilla - gerilac, gerilski borac
+diplomat - diplomat
+loom - nadvijati se, prijetiti
+devise - osmisliti, smisliti
+uphold - potvrditi, podržati, poštovati
+dissolve - otopiti, rastopiti, raspustiti
+allegation - optužba, tvrdnja
+conceive - zamisliti, začeti
+disastrous - katastrofalan, katastrofičan
+presume - pretpostaviti, smatrati
+enact - donijeti, usvojiti
+revive - oživjeti, obnoviti
+embarrassment - posramljenje, neugoda, sram
+boast - hvaliti se, hvalisati se
+embed - ugraditi, umetnuti
+flourish - cvjetati, napredovati, uspijevati
+stabilize - stabilizirati, učvrstiti
+inject - ubrizgati, injektirati
+widen - proširiti, proširivati, širiti
+outsider - izopćenik, netko izvana
+drown - utopiti se, preplaviti
+aspiration - ambicija, težnja
+cultivate - uzgajati, razvijati, kultivirati
+plead - moliti, vapiti
+vow - zakleti se, obećati, zavjetovati se
+commentator - komentator, komentatorica
+conceal - sakriti, prikriti
+congratulate - čestitati
+stumble - spotaknuti se, saplesti se, zapeti
+exert - vršiti, uložiti, primijeniti
+portray - prikazati, prikazivati, portretirati
+prosecute - procesuirati, optužiti, goniti
+embark - krenuti, započeti, ukrcati se
+descend - sići, spustiti se, silaziti
+contender - kandidat, natjecatelj, pretendent
+correlate - povezivati se, korelirati, biti povezan
+weaken - oslabiti, oslabliti, slabeti
+complication - komplikacija, poteškoća, zaplet
+stun - zateći, šokirati, omamiti
+compel - prisiliti, natjerati, obvezati
+divert - preusmjeriti, skrenuti, odvratiti
+proclaim - proglasiti, objaviti, izjaviti
+haunt - proganjati, opsjedati, stalno se pojavljivati
+circulate - kružiti, širiti se, prenositi se
+provoke - izazvati, potaknuti
+carve - rezbariti, isklesati, rezati
+cling - čvrsto se držati, prianjati
+rumour - glasina, trač
+foreigner - stranac, tuđinac
+extremist - ekstremist, radikal
+contemplate - razmišljati, razmatrati, promišljati
+applaud - pljeskati, aplaudirati, pozdravljati
+abolish - ukinuti, poništiti
+counsellor - savjetnik, savjetnica
+vanish - nestati, iščeznuti
+postpone - odgoditi, pomaknuti
+enrol - upisati se, prijaviti se
+mobilize - mobilizirati, pokrenuti
+stereotype - stereotip, predrasuda
+accusation - optužba
+convict - osuditi
+recount - prepričati, ispričati
+evoke - izazvati, probuditi
+elevate - podići, unaprijediti
+defy - prkositi, suprotstaviti se
+unveil - otkriti, predstaviti
+concede - priznati
+intensify - pojačati, intenzivirati
+shrug - slegnuti ramenima
+deprive - lišiti, oduzeti
+evacuate - evakuirati
+linger - zadržati se, ostati dulje
+distort - iskriviti, izobličiti
+inflict - nanijeti, zadati
+allege - tvrditi, optuživati
+unify - ujediniti, spojiti
+motorist - vozač
+overturn - prevrnuti, poništiti, oboriti
+reassure - umiriti, uvjeriti
+embody - utjeloviti, predstaviti
+confine - ograničiti, zadržati, zatvoriti
+betray - izdati, odati, iznevjeriti
+villager - mještanin, seljak
+deteriorate - pogoršati se, propadati
+youngster - tinejdžer, dijete, mlada osoba
+kidnap - oteti, kidnapirati
+escalate - eskalirati, pogoršati se
+shatter - rasprsuti, razbiti
+overwhelm - preplaviti, nadvladati
+preside - predsjedati, voditi
+tempt - mamiti, namamiti, iskušavati
+displace - premjestiti, zamijeniti, pomaknuti
+detain - zadržati, pritvoriti, zadržavati
+denounce - osuditi, javno osuditi
+entitle - davati pravo, ovlastiti
+sceptical - sumnjičav, skeptičan
+oblige - obvezati, prisiliti, učiniti uslugu
+heighten - pojačati, povećati, intenzivirati
+ensue - uslijediti, slijediti, proizaći
+atrocity - okrutnost, strahota, zločin
+exaggerate - pretjerivati, uveličavati, preuveličavati
+imprison - zatvoriti, osuditi na zatvor, pritvoriti
+devastate - opustošiti, razoriti, uništiti
+obsess - opsjedati, opterećivati
+decision-making - donošenje odluka, proces odlučivanja
+film-maker - filmski redatelj, filmaš, producent
+high-profile - visoko profiliran, visoko poznat
+large-scale - opsežan, velikih razmjera, širokog opsega
+line-up - sastav, raspored nastupa, program
+long-standing - dugogodišnji, dugotrajan
+long-time - dugogodišnji, dugotrajan
+non-profit - neprofitan, neprofitna organizacija
+post-war - poslijeratni, nakon rata
+set-up - postavka, podešavanje, aranžman
+thought-provoking - koji potiče na razmišljanje, poticajan
+well-being - dobrobit, blagostanje
+used - rabljen, polovni, korišten
+set - set, komplet, skup
+content - sadržaj, sadržina, zadovoljan
+plus - plus,dodatno,uz
+row - red,niz
+stick - štap,palica,zalijepiti

@@ -1,0 +1,5312 @@
+the - ال
+of - من, لِ, عن
+and - و
+to - إلى, لِ, أن
+a - واحد, نكرة
+in - في, داخل
+for - لِـ, من أجل, لمدة
+on - على, فوق, شغّال
+that - ذلك, الذي, أن
+by - بـ, بواسطة, بجانب
+this - هذا, هذه
+with - مع
+I - أنا
+you - أنت
+it - هو, هي, ذلك
+not - لا, ليس, غير
+or - أو, أم
+be - يكون, يوجد
+from - من
+at - في, عند
+as - كـ, بصفت
+your - حقيبتك/ـك, لك
+all - كل, الجميع
+have - لدي, يملك
+new - جديد
+more - أكثر, المزيد
+an - أداة نكرة
+we - نحن
+will - سوف, سي
+home - المنزل,البيت,الوطن
+us - نا، بنا
+about - حول، عن، حوالي
+if - إذا
+page - صفحة
+my - ـي، لي
+free - مجاني، متفرغ
+but - لكن، إلا أن
+our - نا، لنا
+other - آخر، أخرى، الآخر
+no - لا، ليس، لا يوجد
+information - معلومات
+time - وقت، زمن
+they - هم، هم/هن
+he - هو
+up - قائماً، لأعلى، صعودًا
+May - مايو, أيار
+what - ما, ماذا
+which - أي
+their - لهم, خاصتهم
+news - أخبار
+out - خارج, إلى الخارج
+use - يستخدم, استعمال
+any - أي, أيّ
+there - هناك
+see - يرى, رؤية
+only - فقط, وحيد
+so - جداً, لذلك
+his - له, -ه
+when - متى, حين
+here - هنا
+business - عمل, تجارة, شركة
+who - من
+also - أيضًا, كذلك
+now - الآن
+help - يساعد, مساعدة
+get - يحصل على, يأخذ, يصبح
+online - عبر الإنترنت, على الإنترنت
+first - أول, أولًا
+would - كان سي, أود
+how - كيف
+me - إياي, لي
+some - بعض
+its - خاصته, له
+than - من
+find - يجد, يعثر على
+price - سعر, ثمن
+date - تاريخ, موعد
+back - الظهر, إلى الخلف
+people - الناس
+list - قائمة, يسرد
+name - اسم, يسمّي
+just - فقط, للتو
+over - فوق, عبر, انتهى
+year - سنة, عام
+day - يوم
+into - إلى داخل, داخل
+email - بريد إلكتروني, يرسل بريدًا إلكترونيًا
+two - اثنان, اثنين
+health - صحة
+world - العالم, الدنيا
+next - التالي,القادم
+go - يذهب
+work - يعمل,عمل
+most - معظم,أكثر
+music - موسيقى
+buy - يشتري
+make - يصنع,يعد
+them - هم,إياهم
+should - يجب أن,ينبغي
+product - منتج,سلعة
+post - منشور,ينشر,يُرسل بالبريد
+her - ها,لها
+city - مدينة
+add - يضيف,يزيد
+number - رقم
+please - من فضلك,لو سمحت
+message - رسالة
+after - بعد
+best - الأفضل,أحسن
+then - ثم,حينئذ
+good - جيد,حسن
+video - فيديو,مقطع فيديو
+well - جيدًا,بصحة جيدة,حسنًا
+where - أين,حيث
+high - عالي,مرتفع
+school - مدرسة
+through - عبر,من خلال
+each - كل,كل واحد
+she - هي
+order - طلب, يطلب
+very - جداً
+book - كتاب
+company - شركة
+read - يقرأ,قرأ,قراءة
+group - مجموعة
+need - يحتاج
+many - كثير,العديد
+under - تحت
+university - جامعة
+January - يناير,كانون الثاني
+full - ممتلئ,كامل
+map - خريطة
+life - حياة
+know - يعرف,يعلم
+way - طريقة,طريق
+part - جزء, قسم, قطعة
+could - كان يستطيع, يمكن
+great - رائع, عظيم, كبير
+hotel - فندق
+real - حقيقي, واقعي
+must - يجب, لابد
+travel - يسافر, سفر
+report - تقرير, بلاغ
+off - بعيد, مُطفأ, عن
+member - عضو
+line - خط, صف, طابور
+before - قبل
+send - يرسل, إرسال
+right - صحيح, يمين
+type - نوع, صنف, نمط
+because - لأن
+local - محلي
+office - مكتب
+car - سيارة
+design - تصميم,يصمم
+take - يأخذ,يأخذ معه
+internet - الإنترنت
+address - عنوان
+area - منطقة,مساحة
+want - يريد
+phone - هاتف,يتصل
+DVD - قرص DVD
+subject - موضوع,مادة
+between - بين
+family - عائلة,أسرة
+show - يُري, يعرض, عرض
+even - حتى, حتى أن, بشكل متساوٍ
+black - أسود, سواد
+check - يفحص, يتحقق من, راجع
+special - خاص, مميز
+website - موقع إلكتروني, موقع على الإنترنت
+much - كثير, كثيرًا, للغاية
+open - مفتوح, يفتح
+today - اليوم
+south - جنوب, جنوبي, جنوبًا
+project - مشروع
+same - نفس, ذاته, نفسه
+section - قسم, جزء
+own - خاص, يمتلك, خاص به
+house - بيت, منزل
+both - كلا، كلاهما
+photo - صورة، صورة فوتوغرافية
+game - لعبة
+down - أسفل، إلى الأسفل
+computer - حاسوب، كمبيوتر
+three - ثلاثة
+place - مكان، موضع
+end - نهاية، ينهي
+him - إياه، إليه
+without - بدون، من دون
+think - يفكر، يعتقد
+north - شمال، الشمالي، شمالًا
+big - كبير
+water - ماء
+history - تاريخ
+art - فن
+personal - شخصي, خاص
+shop - متجر, دكان
+change - تغيير, يغيّر
+white - أبيض
+text - نص, رسالة
+small - صغير, ضئيل
+during - أثناء, خلال
+return - يعود, عودة, يرجع
+shopping - التسوق, تسوق
+form - نموذج, استمارة, يشكل
+love - حب, يحب
+old - قديم, مسن
+main - رئيسي, أساسي
+call - يتصل, ينادي, اتصال, نداء
+title - عنوان, لقب
+description - وصف
+another - آخر, أخرى
+why - لماذا
+class - فصل, صف
+CD - قرص مضغوط, سي دي
+still - ما زال, لا يزال
+money - مال, نقود
+every - كل
+country - بلد, دولة
+little - صغير, قليل
+visit - يزور, زيارة
+customer - زبون, عميل
+December - ديسمبر, كانون الأول
+compare - يقارن, مقارنة
+include - يشمل, يتضمن
+college - كلية, جامعة
+article - مقال, مقالة
+man - رجل
+card - بطاقة, كرت
+food - طعام, غذاء
+different - مختلف, مغاير
+learn - يتعلم, يكتسب مهارة
+around - حول, بالقرب
+course - دورة, مقرر
+job - عمل, وظيفة
+room - غرفة
+too - أيضًا, جدًا
+point - نقطة, فكرة
+join - ينضم إلى, يلتحق
+science - علم,علوم
+west - غرب,الغرب
+look - نظر,ينظر,انظر
+left - يسار,اليسار
+team - فريق,فرقة
+box - صندوق,علبة
+week - أسبوع
+note - ملاحظة,مذكرة
+large - كبير,واسع,ضخم
+table - طاولة,منضدة
+however - مع ذلك,لكن
+June - يونيو,حزيران
+October - أكتوبر,تشرين الأول
+November - نوفمبر,تشرين الثاني
+market - سوق,بازار
+library - مكتبة
+really - حقًا, فعلاً
+action - تصرف, فعل, إجراء
+start - يبدأ
+model - نموذج, عارضة أزياء
+air - هواء
+plan - خطة, يخطط
+TV - تلفاز, تلفزيون
+yes - نعم
+hot - حار, ساخن
+cost - تكلفة, يكلف
+movie - فيلم
+March - مارس
+September - سبتمبر
+better - أفضل
+say - يقول,يخبر
+July - يوليو,تموز
+test - اختبار,فحص
+friend - صديق,صديقة
+come - يأتي,تعال,وصل
+study - يدرس,دراسة,يتعلم
+again - مرة أخرى,أخرى
+play - يلعب,يلهو,لعب,مسرحية
+April - أبريل,نيسان
+never - أبدًا,قط
+complete - مكتمل,تام,يكمل
+street - شارع,طريق
+topic - موضوع,مبحث
+person - شخص,إنسان,فرد
+below - أسفل, تحت, في الأسفل
+blog - مدوّنة,موقع تدوينات
+party - حفلة,احتفال
+student - طالب,طالبة
+let - يَسمَح,يتيح
+above - فوق,أعلى
+park - حديقة,يركن
+problem - مشكلة,مسألة
+red - أحمر,الأحمر
+give - يعطي,يُعطي
+August - أغسطس,آب
+language - لغة
+story - قصة,حكاية
+sell - يبيع
+create - يخلق,ينشئ
+key - مفتاح,أساسي
+body - جسم، جسد
+young - صغير، فتى، شاب
+important - مهم، هام
+few - قليل، قليلون، بضع
+east - شرق، الشرق
+paper - ورق، ورقة
+age - عمر
+club - نادي، نادٍ
+example - مثال، نموذج
+something - شيء
+road - طريق، شارع
+question - سؤال
+night - ليل، ليلة
+hard - صعب، شاق
+pay - يدفع، دفع
+four - أربعة, ٤
+building - مبنى, بناية
+February - فبراير, شباط
+always - دائمًا, دائما
+result - نتيجة, أثر
+write - يكتب, كتابة
+blue - أزرق, زرقاء
+easy - سهل
+event - حدث, فعالية
+picture - صورة
+possible - ممكن, ممكنة
+month - شهر
+star - نجم, نجمة
+future - مستقبل
+space - مساحة, فراغ
+hand - يد, يدان, أيدي
+sun - شمس
+meeting - اجتماع, لقاء
+become - يصبح, يتحول
+interest - اهتمام, فائدة
+child - طفل, طفلة, أطفال
+keep - يحتفظ, يبقي, يحافظ على
+share - يشارك, يقاسم
+similar - متشابه, مشابه, مماثل
+garden - حديقة
+million - مليون
+baby - رضيع, طفل
+run - يركض, يجري
+popular - شائع, محبوب
+film - فيلم, فيلم سينمائي
+put - وضع, يضع
+try - يحاول, يجرب
+welcome - أهلاً, مرحباً, يرحب, مرحب به
+head - رأس
+radio - راديو, جهاز راديو
+until - حتى
+away - بعيد, بعيدًا
+once - مرة, ذات مرة, مرة واحدة
+sure - متأكد, بالتأكيد
+tell - أخبر, يخبر
+fun - مرح, متعة
+green - أخضر, اللون الأخضر
+common - شائع, مألوف
+drive - يقود, قيادة
+short - قصير
+lot - الكثير، كمية كبيرة، كثيرًا
+ask - يسأل، يطلب
+beach - شاطئ
+past - الماضي، بعد، عبر
+natural - طبيعي
+five - خمسة، خمس
+period - فترة، مدة
+weather - الطقس
+land - أرض، اليابسة
+window - نافذة
+island - جزيرة
+style - أسلوب، نمط، طراز
+front - الواجهة، المقدمة، الأمام
+statement - تصريح، بيان، عبارة
+ever - أبدًا، أحيانًا، من قبل
+early - مبكر، في وقت مبكر
+sound - صوت، يصدر صوتًا
+present - يقدّم، حاضر، هدية
+ago - منذ
+word - كلمة
+bill - فاتورة
+talk - يتحدث، يتكلم
+final - نهائي، أخير
+adult - بالغ
+thing - شيء
+centre - وسط، مركز
+cheap - رخيص
+true - صحيح، حقيقي
+else - آخر، غير ذلك
+third - ثالث
+reading - القراءة
+bad - سيئ, رديء
+usually - عادةً, في العادة
+together - معًا, سويةً
+fast - سريع, بسرعة
+fact - حقيقة, واقع
+meet - يلتقي, يقابل
+far - بعيد
+player - لاعب
+often - غالبًا, كثيرًا
+watch - يشاهد, ساعة
+feel - يشعر
+thanks - شكرًا, شكر
+everything - كل شيء
+town - بلدة, مدينة صغيرة
+choose - يختار
+magazine - مجلة
+camera - كاميرا
+girl - بنت, فتاة
+half - نصف
+quick - سريع
+Friday - الجمعة
+later - لاحقًا, فيما بعد
+practice - تدريب, ممارسة
+fire - نار, حريق
+holiday - عطلة, إجازة
+enough - كافٍ, بما فيه الكفاية
+writing - كتابة, خط
+face - وجه
+remember - يتذكر, تذكّر
+yellow - أصفر,اللون الأصفر
+near - قريب,بالقرب من
+oh - أوه,آه
+stay - يبقى,يمكث
+turn - يَنعطف,دور,دور/مرة
+mean - يعني,يقصد
+Monday - الاثنين,يوم الاثنين
+activity - نشاط,فعل
+river - نهر
+stop - يتوقف,محطة,موقف
+dog - كلب
+build - يبني,بنَى
+soon - قريبًا
+across - عبر,عبرَ
+someone - شخص ما,أحد
+anything - أي شيء
+believe - يعتقد, يؤمن, يصدق
+Sunday - الأحد
+menu - قائمة الطعام, قائمة
+anyone - أي أحد, أي شخص
+hope - يأمل, يرجو
+nothing - لا شيء, شيء, أي شيء
+fine - بخير, جيد, على ما يرام
+hour - ساعة
+six - ستة, ست
+advice - نصيحة
+career - مهنة, مسار وظيفي, حياة مهنية
+leave - يغادر, يترك, يرحل
+woman - امرأة
+move - يتحرك, ينتقل, يحرك
+Tuesday - الثلاثاء
+object - شيء، غرض
+machine - آلة، ماكينة
+nice - لطيف، جيد
+OK - حسنًا، أوكي، موافق
+capital - عاصمة، هام، رأس المال
+follow - يتبع، يلحق بـ
+Saturday - السبت
+culture - ثقافة
+band - فرقة موسيقية، فرقة
+Thursday - الخميس
+hi - مرحبًا، أهلاً
+airport - مطار
+artist - فنان، رسام
+outside - خارج، في الخارج
+letter - رسالة,خطاب
+Wednesday - الأربعاء
+summer - الصيف
+song - أغنية,أنشودة
+late - متأخر,متأخراً
+fall - يسقط,يقع
+idea - فكرة
+win - يفوز,يكسب
+reason - سبب,علّة
+spring - الربيع
+answer - إجابة,رد
+friendly - ودود,لطيف
+bed - سرير,فراش
+police - الشرطة
+everyone - الجميع, كل شخص
+brown - بني, اللون البني
+glass - زجاج, كأس, كوب
+happy - سعيد, مسرور
+thank - يشكر, شكر
+telephone - هاتف, تليفون, اتصال
+sport - رياضة, لعبة
+ready - جاهز, مستعد
+animal - حيوان
+station - محطة
+understand - يفهم, فهم
+probably - ربما, على الأرجح, من المحتمل
+sea - بحر
+cut - يقطع, قطع
+improve - يحسّن, تحسين
+kitchen - مطبخ
+strong - قوي,متين
+hospital - مستشفى,مشفى
+perfect - مثالي,كامل
+hair - شعر,شَعْر الرأس
+tree - شجرة
+wall - جدار,حائط
+extra - إضافي,زائد
+success - نجاح,إنجاز
+quite - إلى حدٍ كبير,تمامًا
+boy - ولد,صبي
+beautiful - جميل,جميلة
+wine - نبيذ
+horse - حصان,خيل
+useful - مفيد,نافع
+son - ابن,ولد
+rule - قاعدة, قانون
+bring - يحضر, يجلب
+mother - أم, والدة
+traffic - مرور, حركة المرور
+programme - برنامج, جدول
+modern - حديث, معاصر
+door - باب
+cool - رائع, بارد
+positive - إيجابي, متفائل
+opinion - رأي
+football - كرة القدم
+vacation - إجازة, عطلة
+century - قرن
+mountain - جبل
+behind - خلف, وراء
+floor - أرضية
+morning - صباح
+plant - نبات
+pool - مسبح
+partner - شريك, زميل
+fish - سمكة, سمك
+eye - عين
+born - وُلد, مولود
+maybe - ربما
+pretty - جميل, إلى حد ما
+yourself - بنفسك, نفسك
+winter - شتاء
+television - تلفاز, جهاز التلفاز
+interested - مهتم
+break - يكسر, استراحة
+dance - رقص, رقصة, حفلة رقص
+reader - قارئ, قارئة
+dark - مظلم, داكن
+apple - تفاحة, تفاح
+enjoy - استمتع, يستمتع
+wrong - خاطئ, غير صحيح, خطأ
+beginning - بداية, بدء
+fat - سمين, دسم
+father - أب
+driver - سائق
+restaurant - مطعم
+trip - رحلة
+poor - فقير, رديء
+teacher - معلم, معلمة
+farm - مزرعة
+agree - يتفق، يوافق
+hear - يسمع
+sometimes - أحيانًا، من حين لآخر
+museum - متحف
+interesting - مثير للاهتمام، شيق
+wife - زوجة
+ten - عشرة، عشر
+cat - قطة، قط
+die - يموت، يفارق الحياة
+flat - شقة
+parent - والد، والدة
+stand - يقف
+detail - تفصيل، تفاصيل
+begin - يبدأ
+clean - نظيف، ينظف
+cup - كوب، فنجان
+diet - حِمية، نظام غذائي
+difference - فرق، اختلاف
+correct - صحيح، يصحّح، يصوّب
+piece - قطعة، جزء
+seven - سبعة
+ball - كرة
+listen - استمع، يستمع
+discuss - ناقش، يناقش
+situation - موقف، حالة، وضع
+difficult - صعب
+village - قرية
+coffee - قهوة
+ice - ثلج، جليد
+pink - وردي، اللون الوردي
+bus - حافلة, باص
+dictionary - قاموس, معجم
+cold - بارد, نزلة برد
+chair - كرسي
+bag - حقيبة, كيس
+shirt - قميص
+foot - قدم
+quickly - بسرعة, سريعًا
+miss - يفتقد, يفوّت, يشتاق
+doctor - طبيب
+exercise - تمرين, ممارسة
+flight - رحلة, رحلة جوية
+walk - يمشي, مشي, نزهة
+wait - انتظر, انتظار
+orange - برتقالة, برتقالي
+rich - غني, ثري
+guitar - قيثارة, غيتار
+quarter - ربع, ربع دولار
+breakfast - فطور, إفطار
+moment - لحظة
+sorry - آسف, عذرًا
+snow - ثلج
+weekend - عطلة نهاية الأسبوع, نهاية الأسبوع
+dollar - دولار
+fill - يملأ, ملأ
+chart - مخطط, رسم بياني
+yesterday - أمس
+funny - مضحك, طريف
+brother - أخ
+boat - قارب, مركب صغير
+theatre - مسرح، دار عرض
+evening - مساء، المساء
+mouse - فأر، فأرة
+false - خاطئ، غير صحيح، زائف
+flower - زهرة، زهر
+carry - يحمل، ينقل
+hello - مرحباً، أهلاً
+eight - ثمانية
+interview - مقابلة، مقابلة عمل
+desk - مكتب، طاولة كتابة
+festival - مهرجان، احتفال
+train - قطار
+speak - يتكلم، يتحدث
+cent - سنت، سنت واحد
+apartment - شقة
+bath - حمّام, استحمام
+negative - سلبي, رافض
+healthy - صحي, سليم
+married - متزوج, متزوجة
+birthday - عيد ميلاد
+wear - يلبس, يرتدي
+finish - ينهي, يكمل
+sleep - ينام
+bird - طائر, عصفور
+famous - مشهور, معروف
+writer - كاتب, مؤلف
+drink - يشرب, مشروب
+eat - يأكل, يتناول الطعام
+colour - لون
+meaning - معنى, مغزى
+wonderful - رائع،ممتاز
+ticket - تذكرة
+guess - خمن،تخمين
+fly - يطير،طيران
+daughter - ابنة،بنت
+hey - أهلاً،هاي
+tea - شاي
+dress - فستان،يلبس
+happen - يحدث
+clothes - ملابس
+newspaper - جريدة،صحيفة
+slow - بطيء
+nine - تسعة
+spend - أنفق،أقضي
+grow - ينمو،يكبر
+amazing - مدهش،رائع،مذهل
+clock - ساعة
+feeling - شعور،إحساس
+rain - مطر
+tennis - تنس،التنس
+bedroom - غرفة نوم
+ride - يركب،يستقل
+pair - زوج،ثنائي
+dinner - عشاء،العشاء
+cream - كريمة،قشدة
+yeah - نعم،أيوه
+fourth - رابع
+euro - يورو
+salt - ملح
+forget - ينسى،أنسى
+sister - أخت,شقيقة
+explain - يشرح,يفسر,يوضح
+paragraph - فقرة,مقطع
+describe - يصف,وصف
+cook - يطبخ,طَبخ
+hat - قبعة,طاقية
+bike - دراجة,عجلة
+blonde - أشقر,شقراء
+favourite - مفضل,محبوب
+lose - يفقد,يخسر
+cooking - الطبخ,الطهي
+arm - ذراع
+chocolate - شوكولاتة
+husband - زوج
+concert - حفل موسيقي,عرض موسيقي
+mouth - فم
+fruit - فاكهة
+draw - يرسم
+warm - دافئ
+sugar - سكر
+mile - ميل
+paint - يَطلي, طلاء
+dish - طبق, صحن
+painting - لوحة
+hate - يكره
+rice - أرز
+twenty - عشرون
+prepare - يُحضّر, يجهز
+tomorrow - غدًا, الغد
+milk - حليب
+decide - يقرر, يحسم
+boot - حذاء طويل, بوت
+lunch - غداء, طعام الظهر
+chicken - دجاج, لحم الدجاج
+shower - دش, استحمام
+tonight - الليلة, هذه الليلة
+dear - عزيز, محبوب
+beer - بيرة
+swimming - السباحة
+classroom - فصل دراسي, قاعة الدرس
+visitor - زائر, ضيف
+twice - مرتان, مرتين
+sit - يجلس
+piano - بيانو, آلة مفاتيح
+journey - رحلة, سفر
+teach - يعلّم, يدرّس
+afternoon - بعد الظهر, العصر
+exam - امتحان, اختبار
+hundred - مئة, مائة
+grey - رمادي, رمادية
+bathroom - حمام, دورة مياه
+lesson - درس, حصة
+cinema - سينما, دار سينما
+expensive - غالي, مكلف
+plane - طائرة
+bottle - زجاجة, قارورة
+thousand - ألف
+meat - لحم
+busy - مشغول
+fantastic - رائع, ممتاز
+imagine - يتخيل, يتصور
+leg - ساق
+jacket - سترة, جاكيت
+dangerous - خطير
+exciting - مثير, مشوق, ممتع
+nurse - ممرض, ممرضة
+quiet - هادئ, ساكن
+cheese - جبن
+cake - كعكة, كيك
+cafe - مقهى, كافيه
+pen - قلم, قلم حبر
+shoe - حذاء, جزمة
+actor - ممثل, ممثلة
+fifth - خامس
+dirty - قذر, متسخ
+worker - عامل, موظف
+prefer - يفضل, يختار
+sick - مريض, متوعك
+purple - أرجواني, بنفسجي
+skill - مهارة, كفاءة
+dad - أب, بابا
+tourist - سائح, زائر
+ear - أذن
+everybody - الجميع, كل الناس
+nobody - لا أحد
+sentence - جملة, عبارة
+tall - طويل, عالي
+dancing - الرقص, رقص
+wake - يستيقظ, يوقظ
+repeat - يكرر, يعيد
+pound - رطل, جنيه, ضربة
+bread - خبز
+conversation - محادثة, حديث
+geography - الجغرافيا, علم الأرض
+phrase - عبارة, جملة قصيرة
+introduce - يقدّم, يعرّف
+sad - حزين, مكتئب
+meal - وجبة
+egg - بيضة
+wash - يغسل, ينظف بالماء
+routine - روتين, عادة
+coat - معطف
+singer - مغنٍّ, مطرب
+thirty - ثلاثون, 30
+opposite - مقابل, عكس, معاكس
+jeans - جينز, بنطال جينز, بناطيل جينز
+arrive - يصل, يصل إلى
+dialogue - حوار, محادثة
+midnight - منتصف الليل, منتصف الليل بالضبط
+lion - أسد, أسود
+twelve - اثنا عشر, اثنتا عشرة, 12
+tired - تعبان, متعب
+sing - يغني, غنّى
+somebody - شخص ما, أحد
+photograph - صورة, صورة فوتوغرافية
+juice - عصير, عصير فاكهة
+afraid - خائف, خائفة
+mistake - خطأ, غلطة
+farmer - مزارع, فلاح
+soup - حساء, شوربة
+nose - أنف
+skirt - تنورة
+gym - نادي رياضي, صالة رياضية
+laugh - يضحك, ضحك
+butter - زبدة
+pepper - فلفل
+autumn - خريف
+toilet - مرحاض, تواليت
+excited - متحمس
+angry - غاضب
+passport - جواز سفر
+homework - واجب منزلي, واجب
+sheep - خروف, غنم
+salad - سلطة
+relax - يستريح, استرخاء
+swim - يسبح, سباحة
+terrible - فظيع, سيء جداً
+scientist - عالم, باحث
+spell - يهجّي, تهجئة, يتهجّى
+bicycle - دراجة, دراجة هوائية
+cow - بقرة, ماشية
+hobby - هواية, نشاط ترفيهي
+fifty - خمسون
+uncle - عم, خال
+snake - ثعبان, أفعى
+delicious - لذيذ, شهي
+vegetable - خضار, نبات يؤكل
+forty - أربعون
+spelling - تهجئة, هجاء
+taxi - سيارة أجرة, تاكسي
+pig - خنزير
+actress - ممثلة
+boring - ممل
+bye - وداعًا,مع السلامة
+potato - بطاطا,بطاطس
+onion - بصل
+sandwich - شطيرة,ساندويتش
+girlfriend - صديقة,حبيبة
+fifteen - خمسة عشر
+hungry - جائع
+elephant - فيل
+eleven - أحد عشر
+climb - تسلق
+tomato - طماطم,بندورة
+banana - موز,موزة
+tooth - سن, ضرس
+pencil - قلم رصاص
+bored - ملل, ضجر
+sixty - ستون
+boyfriend - صديق, حبيب
+goodbye - وداعًا, مع السلامة
+aunt - عمة, خالة
+cousin - ابن عم, ابنة عم
+umbrella - مظلة
+dancer - راقص, راقصة
+grandfather - جد
+trousers - بنطال, سروال
+sweater - كنزة, سويتر
+mum - أم, ماما
+grandmother - جدة
+sixteen - ستة عشر
+thirteen - ثلاثة عشر
+eighteen - ثمانية عشر
+fourteen - أربعة عشر
+teenager - مراهق, مراهقة
+supermarket - سوبرماركت, متجر كبير
+seventy - سبعون
+ninety - تسعون
+upstairs - في الطابق العلوي, في الأعلى
+eighty - ثمانون
+metre - متر
+seventeen - سبعة عشر
+carrot - جزرة, جزر
+neighbour - جار, جارة
+downstairs - في الطابق السفلي, أسفل
+practise - يتدرّب, يمارس
+nineteen - تسعة عشر
+waiter - نادل, مقدم طعام
+policeman - شرطي, عنصر شرطة
+thirsty - عطشان
+grandparent - جد, جدة
+kilometre - كيلومتر
+cannot - لا يستطيع, لا يمكن
+bank - بنك
+can - يمكن, يستطيع
+close - يغلق, يقفل
+do - يفعل, يقوم بـ
+have to - يجب أن, ينبغي أن
+ice cream - آيس كريم, مثلجات
+kind - نوع, صنف
+last - آخر,أخير
+lie - يستلقي,يمتد
+light - ضوء,خفيف
+like - مثل
+like - يحب,يعجب بـ
+live - يعيش,يسكن
+long - طويل,طويلاً
+match - مباراة,يطابق,يتناسب
+minute - دقيقة
+next to - بجانب,مجاور
+no one - لا أحد
+o’clock - تمامًا
+one - واحد,واحدة
+second - الثاني
+second - ثانية
+T-shirt - تي شيرت, قميص
+as - مثل، بينما، كما
+all - تمامًا، كليًا
+have - يملك، لدى
+home - المنزل، البيت
+search - بحث، تفتيش
+free - مجاني، حر
+site - موقع، مكان
+may - قد، يجوز
+use - يستخدم، استخدام، فائدة
+any - أي، أيّ
+his - له، خاصته
+web - شبكة، ويب
+view - منظر، رؤية
+first - الأول، بداية
+service - خدمة, عمل
+back - خلف, خلفي
+top - قمة, أعلى, ممتاز, الأفضل
+state - حالة, ولاية
+data - بيانات, معلومات
+system - نظام, منظومة
+number - يرقّم, يضع أرقامًا
+such - مثل هذا, مثل هؤلاء, مثل
+please - يرضي, يُسعد
+available - متاح, متوفر
+support - يدعم, دعم
+after - بعد, فيما بعد, لاحقًا
+best - أفضل, أحسن, الأفضل
+good - منفعة, خير
+public - عام, عمومي, جمهور
+high - عالٍ,عاليًا,مرتفع
+review - مراجعة,نقد,استعراض
+book - يحجز,حجز,يحجز تذكرة
+need - حاجة,ضرورة,احتياج
+user - مستخدم,مستعمل,مستخدم حساب
+general - عام,عامة,غير محدد
+research - بحث,بحوث,بحث علمي
+mail - بريد,رسائل,مراسلات
+program - برنامج,تطبيق,برنامج حاسوبي
+united - متحد,موحد,موّحد
+item - بند,عنصر,مادة
+international - دولي,عالمي
+store - متجر,محل,مخزن
+report - يبلغ,يُبلغ,يقدّم تقريرًا
+before - قبل, سابقاً, قبل أن
+education - تعليم,تربية
+national - وطني,قومي
+community - مجتمع,جماعة
+between - بين
+based - مبني على,مستند إلى
+code - رمز,شيفرة
+check - فحص,تدقيق
+sign - علامة,إشارة,لافتة,يوقّع
+link - صلة,رابط,يربط
+technology - تكنولوجيا,تقنية
+case - حالة,علبة
+own - يملك,أمتلك
+power - قوة,سلطة,طاقة
+while - بينما,في حين
+care - رعاية,اهتمام,يهتم
+network - شبكة, شبكة اتصال
+following - التالي, اللاحق
+download - تحميل, تنزيل
+per - لكل, في
+media - وسائل الإعلام, الإعلام
+law - قانون, تشريع
+control - تحكم, سيطرة
+size - حجم, مقاس
+since - منذ, لأن
+including - بما في ذلك, متضمّن
+guide - مرشد, دليل
+board - لوح, سبورة
+text - يرسل رسالة نصية, يراسل
+rate - معدل, نسبة
+government - حكومة, إدارة
+level - مستوى, درجة, طابق
+digital - رقمي, إلكتروني
+profile - نبذة, ملف شخصي, وصف قصير
+image - صورة, صورة فوتوغرافية
+department - قسم, إدارة
+shall - سوف, يجب
+quality - جودة
+little - قليلًا, قليل
+save - حفظ, ادخار
+low - منخفض, قليل
+reply - يرد, رد
+provide - يوفر, يزوّد
+source - مصدر, منبع
+author - مؤلف, كاتب
+sale - تخفيض, بيع, عرض
+print - يطبع, طباعة
+process - عملية, سير عمل
+training - تدريب, تأهيل
+credit - ائتمان, رصيد, تقدير
+look - نظرة, مظهر
+gallery - معرض, صالة عرض
+start - بداية, انطلاق
+series - سلسلة, مجموعة مترابطة
+industry - صناعة, قطاع
+human - بشري, إنسان
+better - أفضل, بشكل أفضل
+medical - طبي, طبّي
+comment - تعليق, ملاحظة
+working - يعمل, شغال
+against - ضد, مقابل, ملاصق
+mobile - متحرك, محمول, هاتف محمول
+less - أقل
+equipment - معدات, تجهيزات
+recent - حديث, مُؤخّر
+side - جانب, طرف
+act - يفعل, يتصرّف, يمثّل
+memory - ذاكرة, ذكرى
+social - اجتماعي
+experience - تجربة, خبرة
+field - حقل, ملعب
+single - واحد, أعزب, منفرد, أغنية منفردة
+gift - هدية, عطية
+question - يسأل, سؤال
+pay - أجر, يدفع, راتب
+war - حرب
+offer - عرض, تقديم
+request - طلب, رجاء
+might - قد, ربما
+professional - محترف, مهني
+yet - حتى الآن, بعد
+major - رئيسي, كبير, هام
+star - يلعب دور البطولة, يبرز
+future - مستقبلي, قادم
+enter - يدخل, ادخل
+learning - تعلم, اكتساب المعرفة
+energy - طاقة, نشاط
+run - جري, ركضة
+term - مصطلح, فصل, مدة
+film - يصوّر, يلتقط فيلمًا
+welcome - ترحيب, استقبال
+president - رئيس, رئيس الدولة
+notice - يلاحظ, يلحظ, ملاحظة, إشعار
+god - إله, رب
+original - أصلي, جديد, مبتكر
+track - مسار, أثر, سكة
+discussion - نقاش, مناقشة
+least - الأقل
+society - مجتمع, المجتمع
+sure - بالتأكيد, متأكد, أكيد
+further - أبعد, إضافي, أكثر
+able - قادر, يستطيع
+fun - ممتع, مسلٍ
+already - بالفعل, سابقًا
+drive - قيادة, رحلة بالسيارة, قاد
+specific - محدد, معين, خاص
+several - عدة, بعض
+gold - ذهب, ذهبي
+director - مدير, مخرج
+daily - يومي, يوميًا
+past - ماضي, بجانب
+land - يهبط, يصل
+average - متوسط
+region - منطقة, إقليم
+record - سجل, تسجيل
+direct - مباشر
+conference - مؤتمر
+environment - بيئة, البيئة
+present - يقدم, يعرض
+either - أحدُ الاثنين, أيٌّ منهما, أيضًا
+document - وثيقة, مستند
+material - مادة, قماش
+talk - حديث, محادثة, كلام
+final - الاختبار النهائي, النهائي
+adult - بالغ, راشد
+mark - علامة, وضع علامة
+third - الثالث, ثلث
+individual - فرد, فردي
+cover - يغطي, يغطّي
+unit - وحدة
+amount - كمية, مبلغ
+included - مشمول, مدرَج
+weight - وزن
+heart - قلب
+advertising - الإعلان, الدعاية
+knowledge - معرفة, علم
+error - خطأ, غلطة
+clear - واضح, صافي
+golf - الغولف, جولف
+receive - يتلقى, يستلم
+wide - عريض, واسع
+manager - مدير, مشرف
+position - موقع, موضع, مركز
+sort - نوع, صنف
+half - نصف
+step - خطوة
+simple - بسيط, سهل
+none - لا شيء, لا أحد
+lake - بحيرة
+whole - كامل, كل
+later - لاحقًا, بعد ذلك
+church - كنيسة
+method - طريقة، أسلوب
+active - نشيط
+response - رد، استجابة
+figure - شكل، شخصية
+chat - دردشة، تدردُش
+along - على طول، مع
+among - بين، من بين
+death - موت، وفاة
+speed - سرعة
+oil - زيت
+bit - قطعة صغيرة، قليل
+increase - يزيد، زيادة
+advertise - يعلن، يروّج
+thought - فكرة، رأي
+stay - إقامة, بقاء
+nature - الطبيعة
+king - ملك
+copy - نسخة, ينسخ
+although - على الرغم من, رغم أن
+drug - دواء, مخدر
+cash - نقد
+engine - محرك
+bar - بار, حانة
+double - مضاعف, مزدوج
+screen - شاشة
+electronic - إلكتروني
+continue - استمر, واصل
+season - موسم, فصل
+apply - يتقدم بطلب, يطبق
+printer - طابعة, ماكينة طباعة
+condition - حالة, وضع
+organization - منظمة, مؤسسة, هيئة
+effect - تأثير, أثر
+mind - عقل, ذهن
+lost - ضائع, مفقود, تائه
+tour - جولة, رحلة, سياحة
+cross - يعبر, عبْر, صليب, علامة
+hope - أمل, رجاء
+silver - فضة, فضي, فضي اللون
+wish - يتمنى, أمنية, رغبة
+inside - داخل, في الداخل, داخلي
+solution - حل, إجابة
+role - دور, وظيفة, مهمة
+rather - نوعًا ما, بالأحرى, بدلاً من ذلك
+certain - مؤكد،متأكد،محدد،معين
+running - الجري،الركض
+necessary - ضروري،لازم
+clothing - ملابس،ثياب
+particular - خاص،معين،محدد
+gas - غاز،وقود غازي
+decision - قرار
+huge - ضخم،هائل،كبير جداً
+middle - وسط،منتصف،مركز
+actually - في الواقع،فعلاً،بالفعل
+score - سجل،أحرز،نتيجة،درجة
+choice - خيار،اختيار
+foreign - أجنبي،خارجي
+outside - خارج،في الخارج،خارجي
+furniture - أثاث،فرش
+structure - بُنية, هيكل, تركيب
+allow - يسمح, يجيز, يترك
+degree - درجة, شهادة
+button - زر, زرار
+male - ذكر, مذكر
+matter - مسألة, شأن, مادة
+almost - تقريبًا, شبه
+cause - سبب, يتسبب
+focus - يركز, تركيز, محور الاهتمام
+fall - الخريف, موسم الخريف
+female - أنثى, مؤنث
+tool - أداة, أداة يدوية
+voice - صوت
+schedule - جدول, جدول زمني
+purpose - هدف, غرض
+feature - ميزة,خاصية,سمة
+independent - مستقل,غير تابع
+physical - بدني,جسدي,مادي
+hill - تل,تلة
+medicine - دواء,علاج,طب
+deal - يتعامل مع,يعالج,صفقة
+hold - يمسك,يحمل,يقبض على
+safe - آمن,سليم,بأمان
+survey - استبيان,مسح,استطلاع
+feed - يطعم,يغذي,يوفر الطعام
+population - السكان,تعداد السكان
+regular - منتظم,اعتيادي,دوري
+evidence - دليل,أدلة
+round - مستدير,دائري,حول
+option - خيار,احتمال
+valley - وادي,حضيض
+recently - مؤخرًا,في الآونة الأخيرة
+blood - دم
+hall - قاعة,صالة,ممر
+earth - الأرض,التربة
+introduction - مقدمة,تعريف
+wedding - زفاف,حفل زفاف
+ground - أرض,أرضية
+ship - سفينة,باخرة
+disease - مرض,داء
+excellent - ممتاز,رائع
+opportunity - فرصة
+express - يعبر عن,يُظهر
+award - جائزة,مكافأة
+distance - مسافة,بُعد
+especially - خاصةً, بالأخص, خصوصاً
+forward - إلى الأمام, قُدُمًا, للأمام
+owner - مالك, صاحب
+strategy - استراتيجية, خطة
+bin - حاوية, سلة, صندوق قمامة
+teaching - التدريس, التعليم
+instead - بدلاً من, بدلًا من
+normal - طبيعي, عادي
+metal - معدن, فلز
+likely - محتمل, مرجح
+develop - يتطور, يطوّر, ينمّي
+alternative - بديل, خيار آخر
+guest - ضيف, زائر
+pass - يمر, يمرر, يعطي
+van - فان, شاحنة صغيرة, مركبة نقل
+skin - جلد,بشرة
+pop - فرقعة,بوب
+vehicle - مركبة,وسيلة نقل
+consider - يفكر في,يأخذ بعين الاعتبار
+deep - عميق
+plant - يزرع,يغرس
+hit - يضرب,ضربة,يصدم
+fish - يصطاد السمك,يصطاد
+sense - حاسة,إحساس,معنى
+pack - يحزم,يعبئ,يجهز
+stage - مرحلة,مسرح
+background - خلفية,ماضي,سيرة
+target - هدف,مقصد
+except - باستثناء,عدا
+character - شخصية,طابع
+ability - قدرة,مهارة
+wood - خشب,حطب
+itself - نفسه,نفسها
+device - جهاز,أداة
+dark - ظلام,عتمة
+remove - يزيل,يخلع
+variety - تنوع,تشكيلة,مجموعة
+repair - يصلح,يرمم
+fair - عادل,منصف
+understanding - فهم,إدراك
+finally - أخيرًا,في النهاية
+fat - دهون,شحم,دهن
+electric - كهربائي,كهربي
+officer - ضابط,موظف رسمي
+dead - ميت,غير حي
+relationship - علاقة، صلة
+farm - يزرع، يربي
+peace - سلام، هدوء
+traditional - تقليدي، متوارث
+creative - مبدع، خلاق
+coast - ساحل، شاطئ
+benefit - فائدة، نفع
+progress - تقدّم، إحراز تقدم
+fiction - خيال، قصص خيالية
+themselves - أنفسهم، أنفسهن
+fan - مشجع، مروحة
+transport - نقل، مواصلات
+flat - مستوٍ، مسطح
+helpful - مفيد، مساعد
+musical - موسيقي، متعلق بالموسيقى
+secretary - سكرتير, سكرتيرة
+employee - موظف
+bottom - قاع, أسفل, سفلي
+pet - حيوان أليف
+guy - رجل, شخص (عامي)
+connect - يوصل, يربط
+square - مربع
+attention - انتباه, اهتمام
+army - جيش
+sheet - ملاءة, ورقة, قطعة قماش
+jump - يقفز, قفزة
+fashion - موضة, صيحة
+forest - غابة
+whose - لمن
+couple - زوجان, زوج, قليل
+chance - فرصة, احتمال
+ending - نهاية, خاتمة
+accept - يقبل, يتسلم
+goal - هدف, غاية
+successful - ناجح, مُوفّق
+appear - يظهر, يبدو
+temperature - درجة الحرارة, حرارة
+patient - مريض
+stone - حجر
+perhaps - ربما, قد
+fit - يناسب, لائق, مناسب
+pain - ألم
+easily - بسهولة, بسلاسة
+poster - ملصق
+closed - مغلق
+architecture - الهندسة المعمارية,العمارة
+thinking - التفكير,فكر
+recommend - يوصي,ينصح
+fishing - صيد السمك,الصيد
+professor - أستاذ جامعي,بروفيسور
+context - سياق,خلفية
+crime - جريمة
+count - يعدّ,يحصي
+driving - القيادة,السياقة
+permission - إذن,موافقة
+heat - حرارة,سخّن
+wild - بري,متوحش
+task - مهمة,واجب
+reduce - يقلل,يخفض
+himself - نفسه
+leader - قائد, زعيم
+soft - ناعم, لين
+alone - وحيد, بمفرده
+wait - انتظار
+pocket - جيب
+argument - جدال, حجة
+competition - مسابقة, منافسة
+fresh - طازج, جديد
+factor - عامل, سبب
+pick - يختار, يقطف
+serious - جدي, خطير
+quantity - كمية
+myself - نفسي, بنفسي
+platform - رصيف, منصة
+immediately - فورًا, على الفور
+heavy - ثقيل
+expert - خبير, مختص
+protect - يحمي, يقي
+drop - أسقط, أفلت
+prevent - يمنع, يحول دون
+seem - يبدو, يظهر
+touch - يلمس, يَمَسّ
+towards - نحو, باتجاه
+suggest - يقترح, يوصي
+serve - يقدّم, يخدم
+avoid - يتجنب, يتفادى
+manage - يدير, يدبر
+corner - زاوية, ركن
+birth - ولادة, ميلاد
+virus - فيروس
+separate - منفصل,مختلف
+column - عمود,قائمة
+identify - يتعرّف على,يحدد,يعرف
+missing - مفقود,غائب
+reach - يصل,يبلغ
+attack - هجوم,يهاجم
+lab - مختبر,معمل
+plastic - بلاستيك,مصنوع من البلاستيك
+produce - ينتج,يصنع,يزرع
+camp - مخيم,تخييم
+bridge - جسر,معبر
+movement - حركة,تنقل
+baseball - البيسبول,كرة القاعدة
+adventure - مغامرة
+assistant - مساعد،مساعدة
+advertisement - إعلان,إعلان تجاري
+expect - يتوقع,يرتقب
+parking - موقف سيارات,موقف
+completely - تمامًا,كليًا
+electrical - كهربائي,متعلق بالكهرباء
+pattern - نمط,نقش
+classical - كلاسيكي,تقليدي
+direction - اتجاه,جهة
+basketball - كرة سلة
+criminal - مجرم
+brain - دماغ,مخ
+dream - حلم,منام,طموح
+advantage - ميزة,فائدة
+tourism - سياحة,قطاع السياحة
+straight - مستقيم, مباشرة
+queen - ملكة, زوجة الملك
+clearly - بوضوح, بجلاء
+fix - يصلح, يرمّم
+sweet - حلو, حلوى, لطيف
+truck - شاحنة
+ocean - محيط
+laptop - لابتوب, حاسوب محمول
+train - يدرّب, يتدرّب
+exactly - بالضبط, تمامًا
+dry - جاف, يجفف
+nearly - تقريبًا, قرابة
+billion - مليار
+route - طريق, مسار
+broken - مكسور, تالف
+blow - ينفخ, تهب
+expression - تعبير,تعابير الوجه,ملامح
+speech - خطاب,كلام
+fight - قتال,شجار,معركة
+height - طول,ارتفاع
+zero - صفر,لا شيء
+speaker - متحدث,مكبر صوت
+designer - مصمم
+secret - سر,سري
+perform - يؤدي,يقدّم,ينفّذ
+injury - إصابة,جرح
+lawyer - محامٍ,محامي
+fail - يفشل,لا ينجح
+jazz - جاز,موسيقى الجاز
+finish - نهاية,إكمال
+physics - الفيزياء
+extreme - شديد، متطرف
+cycle - دورة، تتكرر
+contain - يحتوي، يحوي
+rise - تشرق، ترتفع
+sleep - نوم
+scene - مشهد، مكان
+lady - سيدة
+seat - مقعد
+recording - تسجيل
+tip - نصيحة، بقشيش
+ski - تزلج، زلاجة
+soccer - كرة القدم
+connected - متصل، مرتبط
+moon - قمر
+fly - ذبابة
+manner - أسلوب, طريقة, سلوك
+fear - خوف, رهبة, فزع
+beat - يضرب, يهزم, يخفق
+smoking - التدخين
+achieve - يحقق, ينجز, ينجح في
+sky - سماء, فضاء
+hide - يخفي, يختبئ, يخبئ
+refer - يشير, يحيل, يذكر
+certainly - بالتأكيد, طبعًا
+toy - لعبة, مزيف, تافه
+mostly - غالبًا, في الغالب, معظم
+factory - مصنع, معمل
+onto - على, إلى سطح, نحو
+planet - كوكب
+recipe - وصفة, وصفة طعام, وصفة طبخ
+empty - فارغ, خالٍ
+hole - ثقب, حفرة, فتحة
+ride - رحلة, نزهة, ركوب
+ideal - مثالي, مثالية
+stress - توتر, ضغط, يؤكد
+discover - يكتشف, يعثر على
+shape - شكل, هيئة
+exist - يوجد, يتواجد, موجود
+wheel - عجلة, دولاب
+noise - ضوضاء, صوت
+climate - مناخ
+instruction - تعليمات, إرشادات
+kill - يقتل, يميت
+mathematics - الرياضيات
+employer - صاحب العمل, رب العمل
+trouble - مشكلة, ورطة
+coach - مدرب, مدربة
+audience - جمهور, حضور
+cook - طباخ, طباخة
+affect - يؤثر على, يغيّر
+plate - صحن, طبق
+extremely - بالغ جدًا, للغاية
+chemistry - كيمياء
+anyway - على أي حال, على كلٍ
+circle - دائرة, يدور حول
+anywhere - في أي مكان, أي مكان
+wet - مبلّل, رطب
+respond - يرد, يستجيب
+wave - موجة, موج
+symbol - رمز, علامة
+celebrity - مشهور, شخصية مشهورة, نجم
+pub - حانة, بار
+biology - علم الأحياء, بيولوجيا
+ancient - قديم جدًا, عتيق
+crazy - مجنون, غريب, متحمس
+comedy - كوميديا, فيلم كوميدي
+gun - مسدس, بندقية, سلاح ناري
+discovery - اكتشاف, كشف
+neither - لا...ولا, لا أحد, لا هذا ولا ذاك
+engineer - مهندس
+lifestyle - أسلوب حياة, نمط حياة
+replace - يستبدل, يبدّل
+exact - دقيق, بالضبط
+formal - رسمي, مهذب
+lock - يقفل, قفل
+hockey - الهوكي
+storm - عاصفة
+bowl - وعاء
+kid - طفل,طفلة
+pilot - طيار
+novel - رواية
+winner - فائز,الرابح
+mirror - مرآة
+salary - راتب
+raise - يرفع,رفع
+drama - دراما,مسرحية
+push - يدفع,دفع
+typical - نموذجي,اعتيادي,طبيعي
+tower - برج
+yours - لك,لكِ
+attend - يحضر, يذهب إلى
+dear - يا للعجب, يا إلهي
+catch - يمسك, يقبض على
+sir - سيد, حضرة
+earn - يكسب, يحصل على مال
+twin - توأم, مزدوج
+drawing - رسمة, رسم
+instrument - أداة, جهاز, آلة
+normally - عادةً, في العادة
+suit - بدلة, طقم
+chip - شظية, رقاقة
+wow - واو, يا سلام
+cartoon - رسوم متحركة, كاريكاتير
+comfortable - مريح, مريحة
+bright - مشرق, زاهي
+pull - سحب, شد
+accident - حادث, حادثة
+airline - شركة طيران, خطوط جوية
+narrow - ضيق
+castle - قلعة, حصن
+strange - غريب, عجيب
+mention - يذكر, ذكر
+blank - فارغ, خالٍ, شاغر
+flying - طيران, طائر, مُحلّق
+camping - التخييم
+jewellery - مجوهرات, حُليّ
+bone - عظم
+gate - بوابة, مدخل
+neck - عنق, رقبة
+taste - طعم, مذاق, تذوق
+gap - فجوة, فتحَة, فراغ
+belt - حزام, سير
+disaster - كارثة, مصيبة, فاجعة
+instructor - مدرّس, مدرّب, معلم
+usual - معتاد, عادي, طبيعي
+worst - أسوأ, الأكثر سوءًا
+possibility - احتمال, إمكانية, فرصة
+unfortunately - للأسف, مع الأسف
+pants - بنطال, سروال, بنطلون
+luck - حظ, قدر
+carefully - بحذر, بعناية
+underground - تحت الأرض, مترو الأنفاق
+appearance - مظهر, هيئة, شكل
+smoke - دخان, يدخن
+prize - جائزة, مكافأة, فوز
+lecture - محاضرة, يُحاضر
+ill - مريض
+alive - حي, على قيد الحياة
+promise - وعد, يعد
+thin - نحيف, رقيق
+collect - يجمع
+definitely - بالتأكيد, بلا شك
+prison - سجن
+everyday - يومي, اعتيادي
+throw - يرمي
+desert - صحراء
+worse - أسوأ
+impossible - مستحيل, غير ممكن
+explanation - شرح, تفسير
+electricity - الكهرباء, طاقة كهربائية
+lift - يرفع، رفع، توصيلة
+motorcycle - دراجة نارية
+diary - مفكرة، دفتر يوميات
+pollution - تلوّث، تلوث
+abroad - في الخارج، خارج البلاد
+tie - يربط، ربطة عنق
+roof - سقف، سطح
+experiment - تجربة، اختبار
+surprise - مفاجأة، يفاجئ
+lamp - مصباح
+palace - قصر
+ordinary - عادي، طبيعي
+boss - رئيس، مدير
+reporter - صحفي، مراسل
+uniform - زي موحّد، لباس رسمي
+somewhere - في مكان ما,إلى مكان ما
+recognize - يتعرّف على,يُميّز,يعرف
+publish - ينشر,يصدر,يطبع
+behaviour - سلوك,تصرف
+charity - جمعية خيرية,صدقة,عمل خيري
+intelligent - ذكي,فطن,نبيه
+stupid - غبي,أحمق,سفيه
+realize - يدرك,يفهم,يلاحظ
+lucky - محظوظ,موفّق
+thick - سميك,كثيف
+lovely - جميل,رائع,لطيف
+smile - يبتسم,ابتسامة
+tradition - تقاليد,عادة
+finger - إصبع,أصبع
+burn - يحترق,يحرق,يلتهب
+ourselves - أنفسنا، بأنفسنا
+wooden - خشبي، مصنوع من الخشب
+herself - بنفسها، لنفسها
+solve - يحل، يجد حلاً
+ah - آه، آها
+weak - ضعيف
+reception - الاستقبال، مكتب الاستقبال
+correctly - بشكل صحيح، بصورة صحيحة
+worry - يقلق، يقلق بشأن
+pleased - سعيد، مسرور، راضٍ
+danger - خطر
+slowly - ببطء
+communicate - يتواصل، يتواصل مع
+hurt - يؤلم، يؤذي، مجروح
+grass - العشب، عشب
+passenger - راكب,مسافر
+wash - غسل,غسلة,غسيل
+illness - مرض,علة
+teenage - مراهق,في سن المراهقة
+soap - صابون,صابونة
+jam - مربى
+unusual - غير عادي,نادر
+hero - بطل,بطلة
+carpet - سجادة,موكيت
+app - تطبيق,برنامج صغير
+shoulder - كتف
+invite - يدعو,يعزم
+suppose - أفترض,أظن
+involve - يشمل,يتضمن,يُشرك
+attractive - جذاب,جذّاب
+careful - حذر,محترس
+essay - مقالة,مقال
+shut - أغلق,مغلق
+cry - يبكي,ينتحب
+suddenly - فجأة,بشكل مفاجئ
+arrangement - ترتيب,اتفاق
+beef - لحم بقر,لحم بقري
+crowd - حشد,جمهور,زحام
+personality - شخصية,طابع
+skiing - التزلج,التزلج على الثلج
+cloud - سحابة,غيوم
+knife - سكين
+incredible - رائع,مدهش,لا يُصدَّق
+everywhere - في كل مكان,في كل أنحاء
+photograph - يصوّر,يلتقط صورة
+sauce - صلصة
+railway - سكة حديد، سكك حديدية
+flu - الإنفلونزا
+tablet - جهاز لوحي، قرص (دواء)
+anybody - أي شخص، أحد
+singing - غناء، إنشاد
+brilliant - لامع، رائع، ذكي جدًا
+depend - يعتمد، يتوقف على
+surprised - مندهش، متفاجئ
+suggestion - اقتراح، توصية
+soldier - جندي، عسكري
+brush - فرشاة، يفرش / ينظف بفرشاة
+monkey - قرد
+oven - فرن
+destroy - يدمّر، يهدم
+stamp - طابع بريدي, طابع
+chef - طاهٍ, شيف
+spider - عنكبوت
+sailing - الإبحار, ركوب القوارب الشراعية
+compete - يتنافس, ينافس
+belong - ينتمي, يخص
+possession - ممتلك, ملكية
+trainer - مدرِّب, مدرب شخصي
+lemon - ليمون
+joke - نكتة, مزحة
+celebrate - يحتفل
+architect - مهندس معماري, معماري
+bean - فاصوليا, حبة فاصوليا
+loud - صاخب, عالي
+knee - ركبة, مفصل الركبة
+argue - يجادل، يناقش
+invention - اختراع، ابتكار
+washing - غسيل، غسل
+informal - غير رسمي، ودي
+invitation - دعوة
+frog - ضفدع
+disagree - يختلف، لا يوافق
+nervous - متوتر، قلق
+farming - الزراعة، الفلاحة
+fork - شوكة
+organize - ينظم، يرتب
+arrange - يرتب، ينظم
+succeed - ينجح، يحقق النجاح
+runner - عدّاء
+stomach - معدة، بطن
+penny - بنس, سنت
+cigarette - سيجارة
+enormous - ضخم, هائل
+shake - هزّ, رجّ, صافح
+smell - شمّ, رائحة
+worried - قلق, مضطرب
+nut - مكسرَة, جوز
+steal - يَسرق, يختلس
+predict - يتوقع, يتنبأ
+differently - بشكل مختلف, بطريقة مختلفة
+musician - موسيقي, عازف
+researcher - باحث
+traveller - مسافر, رحّال
+journalist - صحفي, مراسل
+employ - يوظف, يعين
+lazy - كسول, متكاسل
+nowhere - ليس في أي مكان, لا مكان
+scary - مخيف, مرعب
+surprising - مفاجئ, مدهش
+fridge - ثلاجة, براد
+detective - محقق, مفتش
+colleague - زميل, زميل في العمل
+badly - بشكل سيئ, بشدة
+sail - يبحر, يُسافر بالقارب
+awful - فظيع, سيئ جدًا
+knock - يطرق, يقرع الباب
+continent - قارة
+scared - خائف, مذعور
+athlete - رياضي, لاعب
+towel - منشفة, فوطة
+habit - عادة, سلوك متكرر
+clever - ذكي, بارع
+dentist - طبيب أسنان
+complain - يشتكي, يشكو
+insect - حشرة
+marry - يتزوج
+headache - صداع
+smartphone - هاتف ذكي, جوال ذكي
+painter - رسام, دهّان
+cooker - موقد, طباخ
+ankle - كاحل
+borrow - يستعير, يستلف
+react - يتفاعل, يرد
+spoon - ملعقة
+fortunately - لحسن الحظ
+asleep - نائم
+shout - يصرخ, صرخة
+sadly - بحزن, للأسف
+quietly - بهدوء, بصوت منخفض
+laughter - ضحك
+sock - جورب
+noisy - صاخب, مزعج
+petrol - بنزين
+rude - وقح, غير مهذب
+disappear - يختفي
+listener - مستمع
+secondly - ثانيًا
+happily - بسعادة, بفرح
+crowded - مزدحم, مكتظ
+maths - الرياضيات
+behave - يتصرف, يتأدب
+thief - لص, سارق
+lend - يعير, يقرض
+unhappy - غير سعيد, حزين
+recycle - يعيد التدوير, يعيد استخدام
+rubbish - قمامة, نفايات
+upstairs - في الطابق العلوي, فوق
+firstly - أولًا, بدايةً
+divorced - مطلق, مطلّقة
+boil - يغلي, يسلق
+curly - مجعد, متموج
+polite - مهذب, مؤدب
+hers - لها
+stair - درجة, سلم
+greet - يرحب, يحيي
+tidy - مرتب، يرتب
+businessman - رجل أعمال
+biscuit - بسكويت
+downstairs - في الأسفل، أسفل
+loudly - بصوت مرتفع، بصوتٍ عالٍ
+invent - يخترع، يبتكر
+cupboard - خزانة، دولاب
+pronounce - ينطق، يلفظ
+lorry - شاحنة
+according to - حسب، وفقًا لـ
+all right - على ما يرام، حسنًا، جيد
+any more - بعد الآن، لم يعد
+bear - دب
+can - علبة
+close - قريب
+last - أخيرًا, الأخير
+last - يستمر, يدوم
+lead - يقود, يرأس
+light - يضيء, يشعل
+light - خفيف
+mine - لي, خاصتي
+per cent - بالمئة, في المئة
+race - سباق, يتسابق
+refuse - يرفض
+rest - الباقي, البقية, المتبقي
+rest - راحة, استراحة, يرتاح
+ring - خاتم
+ring - يتصل, اتصل
+rock - صخرة, حجر
+rock - روك, موسيقى الروك
+second - ثاني، ثانياً
+used to - اعتاد أن، كان معتادًا على
+wind - ريح، رياح
+that - إلى هذا الحد
+by - بجانب، بواسطة، عن طريق
+this - هذا، إلى هذا الحد
+IT - تكنولوجيا المعلومات، قسم تكنولوجيا المعلومات
+will - إرادة، رغبة قوية
+contact - اتصال، جهة اتصال، تواصل
+now - الآن
+view - ينظر إلى، يشاهد
+click - انقر، نقرة
+state - يصرّح، يذكر، ثابت، حالة
+next - التالي، القادم
+go - محاولة، دور
+policy - سياسة, سياسة عمل
+software - برمجيات, برامج
+need - يحتاج إلى, يجب أن
+program - برمج, يبرمج
+management - إدارة, تنظيم
+store - يخزن, يحفظ
+development - تطوير, نمو
+type - يكتب على لوحة المفاتيح, يطبع
+local - محلي, ساكن محلي
+within - ضمن, في غضون
+file - ملف
+version - إصدار, نسخة
+related - متعلق, ذو صلة
+security - أمن, حماية
+while - فترة،مدة
+total - إجمالي،مجموع،كلي
+place - يضع،وضع
+following - أتباع،متابعون
+access - وصول،إمكانية الوصول،دخول
+current - حالي،جاري
+water - يسقي،يروي
+since - منذ
+board - يركب،يصعد
+location - موقع،مكان
+account - حساب،تقرير
+level - مستوى،متزن
+previous - سابق،ماضٍ
+property - عقار،ممتلكات
+still - ساكن،هادئ،ثابت
+private - خاص, شخصي, سري
+value - قيمة, أهمية, ثمن
+press - الصحافة, ضغط, يضغط
+point - يشير, يميّز, يوجّه
+advanced - متقدم, متطور, عالي المستوى
+category - فئة, تصنيف, نوع
+note - يدوّن, يلاحظ, ملاحظة
+market - يسوّق, يروّج, تسويق
+better - الأفضل, أحسن, الأفضلية
+application - طلب, برنامج, تطبيق
+staff - الموظفون, طاقم, فريق العمل
+comment - يعلّق, يعلق على, تعليق
+financial - مالي, مالية, متعلّق بالمال
+standard - معيار, مستوى, قياسي, عادي
+tax - ضريبة, يفرض ضريبة, يكلّف ضريبة
+payment - دفع, دفعة
+legal - قانوني, شرعي
+act - فعل, عمل, تصرّف
+performance - أداء, عرض
+quote - يقتبس, اقتباس
+experience - يختبر, يمر بتجربة
+key - يُدخل, يكتب, يطبع
+young - شاب, قاصر, صغير
+age - يشيخ, يتقدّم في السن, يعتق
+latest - أحدث, آخر
+issue - قضية, مسألة, مشكلة
+range - نطاق, مجموعة, مدى
+court - محكمة, قضاء
+result - ينتج عن, يؤدي إلى
+release - يُطلق, يفرج عن, إصدار, إطلاق
+analysis - تحليل, دراسة, فحص
+request - يطلب, يطالب, يلتمس
+hand - يعطي, يسلّم, يمرّر
+share - حصة, نصيب, جزء
+reference - مرجع, مصدر, إشارة
+net - شبكة, شباك
+journal - يوميات, مذكّرة, دفتر يومي
+central - مركزي, وسطي, رئيسي
+original - أصل, النسخة الأصلية
+head - يرأس, يقود, يتزعم
+once - بمجرد, عندما, حين
+entertainment - تسلية, ترفيه, متعة
+agreement - اتفاق, اتفاقية, موافقة
+safety - سلامة, أمان
+trade - تجارة, تبادل, يتاجر
+marketing - تسويق
+further - أبعد,أكثر
+living - حي,معيشة,رزق
+collection - مجموعة
+daily - يومي,يوميًا
+whether - ما إذا,سواء
+due - مستحق,مقرر
+upon - على,عند
+planning - تخطيط,التخطيط
+official - رسمي,مُعتمد
+average - يبلغ,أحصل في المتوسط على
+technical - تقني,فني
+direct - يوجه,مباشر
+update - يحدّث,تحديث
+resource - مورد,مصدر
+written - مكتوب, كتابي
+centre - يضع في الوسط, يركّز
+cheap - رخيصًا, بثمن زهيد
+cover - غطاء, غلاف
+function - وظيفة, غرض
+global - عالمي, دولي
+far - بعيد
+economic - اقتصادي, مالي
+though - على الرغم من, مع ذلك
+risk - خطر, مخاطرة, يخاطر
+various - متنوع, مختلف
+production - إنتاج, تصنيع
+commercial - تجاري, إعلان
+treatment - علاج, معالجة
+currently - حاليًا, الآن
+clear - ينظف, يزيل, يخلي
+chapter - فصل, باب
+beauty - جمال
+sort - يصنف, يرتب
+engineering - هندسة
+whole - كل, كامل
+basic - أساسي, بسيط, ابتدائي
+fire - يشتعل, يطلق النار
+loss - خسارة
+face - يواجه
+brand - ماركة, علامة تجارية
+discount - خصم, تخفيض
+political - سياسي
+base - قاعدة, أساس
+environmental - بيئي, متعلق بالبيئة
+stuff - أشياء, متاع, أغراض
+entry - قيد, إدخال, مدخل
+summary - ملخص, موجز
+growth - نمو, زيادة, تطور
+western - غربي, غربية
+force - قوة, إجبار
+employment - عمل, توظيف, وظيفة
+ad - إعلان, إعلان تجاري
+package - طرد, حزمة, طرد بريدي
+port - ميناء, مرفأ
+album - ألبوم, ألبوم صور, ألبوم موسيقي
+double - مزدوج, مضاعف, ضعف
+exchange - تبادل, مقايضة
+effective - فعال, مجدٍ
+tour - يزور, يجول, يقوم بجولة
+addition - إضافة, ملحق
+supply - إمداد, مخزون, يزوّد, يورد
+union - اتحاد, رابطة
+move - انتقال, حركة, خطوة
+length - طول, مسافة
+client - عميل, زبون
+sample - عينة, نموذج
+consumer - مستهلك, زبون
+channel - قناة, وسيلة
+custom - عادة, عرف
+located - موجود, يقع
+editor - محرر, رئيس التحرير
+responsible - مسؤول, موثوق
+win - فوز, يربح, ينتصر
+primary - أساسي, أولي, رئيسي
+spring - يقفز، ينط
+communication - اتصال، تواصل
+feature - يضم، يميز، يعرض
+deal - صفقة، اتفاق
+therefore - لذلك، لذا
+simply - ببساطة، فقط
+cut - جرح، قطع
+worldwide - عالمي، على مستوى العالم
+connection - صلة، ارتباط، اتصال
+impact - تأثير، أثر
+accommodation - مكان إقامة، سكن
+basis - أساس، قاعدة
+award - يمنح، يكرم
+involved - مشترك، مشارك، متورط
+extra - إضافي, إضافة, زائد
+operation - عملية, عملية جراحية, تشغيل
+warning - تحذير, إنذار
+vote - تصويت, صوت, اقتراع
+directly - مباشرةً, فورًا
+rule - يحكم, يسيطر, يدير
+authority - سلطة, صلاحية, نفوذ
+agent - وكيل, ممثل
+charge - رسوم, يفرض, يتقاضى
+cool - يبرد, يبرّد
+normal - طبيعي, العادي, الوضع الطبيعي
+educational - تعليمي, تربوي, تثقيفي
+leading - رائد, رئيسي, متصدر
+fitness - لياقة, لياقة بدنية, صحة
+alternative - بديل, خيار بديل
+responsibility - مسؤولية, واجب
+pass - تذكرة, بطاقة دخول, تصريح
+photography - التصوير الفوتوغرافي, التصوير
+academic - أكاديمي, دراسي
+expected - متوقع, مرتقب
+grade - درجة, علامة, تقييم
+northern - شمالي, من الشمال
+require - يتطلب, يحتاج إلى, يستلزم
+outdoor - خارجي, في الهواء الطلق
+deep - عميقًا, بعمق
+politics - السياسة
+string - خيط, حبل رفيع
+pack - حزمة, مجموعة, عبوة
+goods - بضائع, سلع
+unless - إلا إذا, ما لم
+except - باستثناء,إلا,عدا,ما عدا
+southern - جنوبي
+battery - بطارية،خلايا كهربائية
+youth - شباب،فترة الشباب
+pressure - ضغط
+medium - متوسط
+throughout - في جميع أنحاء،طوال
+studio - استوديو،مرسم
+rent - إيجار،يستأجر
+remote - بعيد،نائي
+theory - نظرية،فرضية
+surface - سطح
+host - مضيف،مقدّم
+block - كتلة،حاجز،يمنع
+repair - تصليح،إصلاح
+fixed - ثابت،محدد
+wrong - خاطئ, خطأ
+respect - احترام
+worth - ذو قيمة, يستحق
+campus - حرم جامعي
+benefit - فائدة, يستفيد
+transport - ينقل
+complex - معقّد, مركب
+flow - يتدفّق, تدفّق
+literature - أدب
+setting - إعداد, مكان وقوع, إطار
+economy - اقتصاد
+frame - إطار
+musical - مسرحية غنائية
+definition - تعريف
+path - مسار, طريق
+royal - ملكي
+switch - يبدّل, يغيّر
+nation - أمة, دولة
+highly - إلى حد كبير, بشدة
+emergency - حالة طارئة, طوارئ
+currency - عملة
+leather - جلد
+determine - يحدد, يقرر
+historical - تاريخي
+scientific - علمي
+particularly - خاصةً, على وجه الخصوص
+cultural - ثقافي
+edge - حافة, طرف
+balance - توازن, اتزان, يوازن
+graduate - خريج, يتخرج
+label - ملصق، وسم، علامة
+waste - نفاية، هدر، مُهدر
+effort - جهد، محاولة، مسعى
+generally - عمومًا، عادةً
+count - عدّ، عدد، حساب
+religion - دين، ديانة
+claim - يدّعي، يطالب، ادعاء، مطالبة
+generation - جيل
+chemical - كيميائي، مادة كيميائية
+nor - ولا، كذلك لا
+diamond - ألماس، ماسة
+fuel - وقود
+eastern - شرقي، شرقية
+limit - حدّ، قيد، يقيّد
+essential - أساسي، ضروري، جوهري
+covered - مغطى, مكسو
+drop - قطرة
+solid - صلب, جامد
+presentation - عرض, تقديم
+theme - موضوع, فكرة أساسية
+campaign - حملة
+improvement - تحسّن, تحسين
+spirit - روح, معنويات
+challenge - تحدٍ, مهمة صعبة
+touch - لمس, ملامسة
+hire - يوظف, يستأجر
+election - انتخاب, انتخابات
+branch - غصن, فرع
+magic - سحر, سحري
+smart - ذكي, فطن
+element - عنصر, مكوّن
+separate - يفصل, يفرّق, يباعد
+define - يعرّف, يحدّد, يشرح
+racing - سباق, سباقات
+religious - ديني, متديّن
+chain - سلسلة, حلقة معدنية متصلة
+approximately - تقريباً, حوالي
+comparison - مقارنة
+mental - ذهني, عقلي
+damage - ضرر, يتلف, يلحِق ضرراً
+truth - حقيقة, صدق
+native - أصلي, محلي, مولود في
+printing - طباعة
+equal - متساوٍ, يساوي
+profit - ربح, منفعة
+determined - عازم, مصمم, حازم
+nuclear - نووي, ذرّي
+signal - إشارة, علامة
+criminal - إجرامي, جنائي
+powerful - قوي, ذو نفوذ, مؤثر
+promote - يروّج, يعزّز, يدعم
+flag - علم, راية
+iron - حديد, يكوي, كيّ
+script - نص, سيناريو
+prepared - مستعد, جاهز, متهيأ
+mix - يخلط, مزيج, يدمج
+frequently - كثيرًا, غالبًا, بشكل متكرر
+measure - يقيس, مقياس, مقدار
+duty - واجب, مسؤولية, مهمة
+laboratory - مختبر, مختبر علمي
+lack - نقص, قِلّة
+whatever - أياً كان, مهما كان
+explore - يستكشف, يستطلع
+reality - واقع, حقيقة
+destination - وجهة, مقصد
+intelligence - ذكاء, فطنة
+battle - معركة, قتال
+tape - شريط, شريط لاصق, شريط تسجيل
+judge - قاضٍ, يحكم على
+remain - يبقى, يظل
+marriage - زواج, علاقة زوجية
+roll - يتدحرج, رغيف, رمية
+translation - ترجمة
+slightly - قليلاً, بشكل طفيف
+assist - يساعد, يعاون
+rare - نادر,قليل الحدوث
+rise - ارتفاع,زيادة
+practical - عملي,واقعي
+originally - في الأصل,أصلاً
+aim - يهدف,يصوّب,هدف,غاية
+tip - يعطي بقشيش,يقدّم إكرامية
+secondary - ثانوي,غير رئيسي
+import - استيراد,واردات
+ahead - أمام,مقدّمًا,في المستقبل
+despite - رغم,على الرغم من
+strength - قوة,شدة
+proper - مناسب,صحيح
+fear - يخشى,يخاف
+previously - سابقًا,في السابق
+outdoors - في الهواء الطلق,خارج
+luxury - رفاهية,ترف
+indeed - بالفعل,حقاً
+layer - طبقة,طبقة علوية
+slow - يبطئ,يُبطئ,يُؤخّر
+spot - بقعة,مكان,نقطة
+relative - نسبي,قريب,قارِب
+identity - هوية
+influence - تأثير,نفوذ
+importance - أهمية
+empty - يفرغ,يُفرغ,يفرغ من
+specifically - بشكل محدد,تحديدًا
+represent - يمثل,يُنوب عن,يعبّر عن
+cream - كريمي,أبيض مائل إلى الأصفر
+aware - مدرك,واعي
+cap - قبعة,غطاء,كاب
+competitive - تنافسي,محبّ للمنافسة
+poetry - شعر,أشعار
+bell - جرس,ناقوس
+pin - دبوس,سنّ
+alcohol - كحول,مشروب كحولي
+sharp - حاد,قاطع
+export - تصدير,صادرات
+occur - يحدث,يقع
+percentage - نسبة مئوية,نسبة
+immediate - فوري,مباشر
+spread - يفرد,ينتشر,ينشر
+coach - يدرّب,يوجّه
+expand - يوسع,يتوسع
+participate - يشارك,يأخذ جزءًا
+experienced - ذو خبرة,متمرس
+totally - تمامًا، كليًا
+indicate - يُشير إلى، يدل على، يوضح
+prince - أمير، ولي العهد
+soil - تربة، تراب
+wave - يُلوّح، يلوح بيده
+cotton - قطن، القطن
+border - حدود، حد فاصل
+leisure - وقت الفراغ، ترفيه
+historic - تاريخي، هام تاريخيًا
+reflect - يعكس، يتأمل
+deliver - يوصل، يسلم
+wonder - يتساءل، دهشة، عجب
+qualified - مؤهل، كفء
+confirm - يؤكد، يثبت
+warm - يسخن، يدفئ
+neither - لا...ولا, كلاهما لا, أيضًا
+relation - علاقة, صلة, ارتباط
+volunteer - متطوع, يتطوع, تطوع
+encourage - يشجع, يعزز, يحفز
+continuous - مستمر, متواصل, دائم
+pan - مقلاة, قدر, طنجرة
+episode - حلقة, جزء, نشرة
+candidate - مرشح, متقدم, مترشح
+hate - كراهية, بغض, كرْه
+liquid - سائل, مائع, سائلية
+reservation - حجز, حجز مسبق, حجز طاولة
+guard - حارس, يَحرس, حراسة
+properly - بشكل صحيح, بصورة مناسبة, بطريقة سليمة
+illegal - غير قانوني, محظور, ممنوع
+keyboard - لوحة مفاتيح, لوحة كتابة, كي بورد
+suitable - مناسب, ملائم
+absolutely - تمامًا, بالقطع
+push - دفعة, دفع
+muscle - عضلة, عضلات
+shell - قشرة, صدفة
+reliable - موثوق, جدير بالثقة, يعتمد عليه
+doubt - شك, ريبة
+unable - غير قادر, عاجز
+fighting - قتال, شجار
+suit - أن يناسب, يلاءم
+shift - تغيير, تحول, نوبة
+spending - الإنفاق, المصاريف
+effectively - بفعالية, بشكل فعال
+treat - يعامل, يعالج, يدلل
+poverty - فقر
+mystery - لغز, سر, غموض
+pull - سحب, سحبة, شد
+technique - تقنية, أسلوب, طريقة
+plot - حبكة, مخطط, مؤامرة
+possibly - ربما, من الممكن
+typically - عادةً, عادة
+smooth - ناعم, أملس, سلس
+mention - ذكر, إشارة, ملاحظة
+scan - مسح, تفحص, تمرير النظر
+reaction - رد فعل, استجابة, ردة فعل
+aged - مسن, مُتقدم في السن, معتق
+successfully - بنجاح, بنجاحٍ
+tight - ضيق, محكم, محكم الإغلاق
+contrast - تباين, اختلاف, مقاربة مقارنة
+recommendation - توصية, اقتراح, توصية رسمية
+organized - منظم, مرتب
+seed - بذرة
+eventually - أخيرًا, في النهاية
+conclusion - خاتمة, استنتاج
+valuable - قَيّم, ثمين
+forever - إلى الأبد, دائمًا
+captain - قائد, كابتن
+heating - تدفئة, تسخين
+wing - جناح
+commit - يلتزم, يرتكب
+tiny - صغير جدًا, ضئيل
+tube - أنبوب, أنبوبة
+proud - فخور
+giant - عملاق, ضخم
+alarm - إنذار, جرس إنذار
+worst - أسوأ,بأسوأ
+garage - مرآب,كراج
+pleasure - متعة,سرور
+prayer - دعاء,صلاة
+appointment - موعد
+hurricane - إعصار
+producer - منتج,شركة إنتاج
+apart - منفصل,بعيد
+mad - غاضب,سَخط
+strongly - بقوة,بشدة
+horror - رعب,فزع
+familiar - مألوف,معروف
+till - حتى
+sand - رمل
+mainly - بشكل أساسي,في الغالب
+substance - مادة, جوهر
+pipe - أنبوب, ماسورة
+lay - يضع
+donate - يتبرع, يتصدق
+prove - يثبت, يبرهن
+exhibition - معرض, عرض
+necessarily - بالضرورة
+trend - اتجاه, نزعة
+obviously - من الواضح, بوضوح
+worse - أسوأ
+escape - يهرب, هروب
+obvious - واضح, جلي
+folk - ناس, شعب, شعبي
+arrival - وصول, قدوم
+princess - أميرة, ابنة الملك
+mall - مركز تسوق, مول, مركز تجاري
+yard - فناء, ساحة, حديقة خلفية
+murder - قتل عمد, جريمة قتل, اغتيال
+pour - يسكب, يصب, صب
+dust - غبار, أتربة
+seriously - بجدية, على محمل الجد
+atmosphere - جو, أجواء, غلاف جوي
+kiss - قبلة, يقبّل, تقبيل
+experiment - تجربة, يجرب, اختبار
+assignment - مهمة, واجب, تكليف
+glad - سعيد, مسرور, فرح
+receipt - إيصال, وصل
+ghost - شبح, طيف
+champion - بطل, فائز, مدافع
+personally - شخصيًا, بالنسبة لي
+plenty - الكثير, وفرة
+throat - حلق, حنجرة
+ignore - تجاهل, يتجاهل
+toe - أصبع القدم, إصبع القدم
+whenever - كلما, متى ما
+fairly - إلى حد ما, نسبيًا
+enemy - عدو, خصم
+repeat - تكرار, إعادة
+drum - طبلة, طبل
+flood - فيضان, يغمر
+announcement - إعلان, بيان
+appreciate - يقدّر, يثمن
+clause - جملة, بند
+indoor - داخلي, في الداخل
+regularly - بانتظام, بشكل منتظم
+tend - يميل,عادةً
+hunt - يصطاد,يبحث عن
+complaint - شكوى,اعتراض
+locate - يحدد موقع,يعثر على
+chest - صدر,صندوق
+passion - شغف,هواية قوية
+sight - بصر,منظر,رؤية
+worry - قلق,هم
+leaf - ورقة,ورقة شجر
+combine - يجمع,يخلط,يوحد
+romantic - رومانسي,عاطفي
+examine - يفحص,يفحص بعناية
+rugby - الرجبي
+kick - يركل,ركلة
+unlike - على عكس,مختلف عن
+pot - قدر, وعاء
+achievement - إنجاز, نجاح
+convenient - مناسب, ملائم, مريح
+silent - صامت, هادئ
+childhood - الطفولة
+talent - موهبة, قدرة فطرية
+shoot - يطلق النار, يسدد
+robot - روبوت, آلي
+powder - مسحوق, بودرة
+entrance - مدخل
+attitude - موقف, سلوك
+engaged - مشغول, مشارك
+difficulty - صعوبة, مشكلة
+container - حاوية, وعاء, صندوق
+departure - مغادرة, انطلاق
+belief - اعتقاد, إيمان
+killing - قتل, مقتل
+attraction - انجذاب, جاذبية, معلم سياحي
+ban - حظر, منع
+odd - غريب, عجيب, شاذ
+mood - مزاج, حالة نفسية
+occasion - مناسبة, فرصة
+victim - ضحية
+photographer - مصور, مصوّر فوتوغرافي
+coal - فحم
+pleasant - ممتع, سار, لطيف
+announce - يعلن, يعلن عن, يصرح
+rough - خشن, صعب, وعر
+shelf - رف
+decade - عقد, عشرة سنوات
+honest - صادق, أمين
+hang - يعلّق, يشنق
+retired - متقاعد, متقاعدة
+stadium - ملعب, إستاد
+translate - يترجم, ترجمة
+costume - زي, زيّ تنكري
+perfectly - تمامًا, بشكل كامل
+tin - قصدير, صفيح
+portrait - صورة, بورتريه
+equally - بالتساوي, بنفس القدر
+guilty - مذنب, يشعر بالذنب
+naturally - بطبيعة الحال, بشكل طبيعي
+tail - ذيل
+violent - عنيف, شرس
+underwear - ملابس داخلية, سروال داخلي
+cottage - كوخ, بيت ريفي
+drunk - سكران, مخمور
+documentary - فيلم وثائقي, وثائقي
+ceiling - سقف
+afford - تحمّل, يستطيع دفع تكلفة
+quit - يترك, يستقيل, يتوقف عن
+highlight - يسلّط الضوء على, يبرز, يميّز
+spoken - منطوق, مسموع
+grain - حبوب, بذور, حبة
+breath - نَفَس, تنفّس
+similarly - بالمثل, بطريقة مشابهة
+coin - عملة معدنية, قطعة نقدية
+bomb - قنبلة, يفجر, يقصف
+investigate - يحقق في, يفحص
+repeated - متكرر
+tongue - لسان
+invest - يستثمر, استثمار
+cheat - يغش, غشّاش, محتال
+celebration - احتفال, احتفالية
+viewer - مشاهد, مُشاهد
+cloth - قماش, قطعة قماش
+weapon - سلاح
+fold - يطوي, طي, أطوى
+qualify - يتأهل, يستوفي الشروط, مؤهل
+diagram - مخطط, رسم توضيحي
+attach - أرفق, يربط, ألصق
+bend - يثني, ينحني, منحنى
+unemployment - البطالة
+profession - مهنة, اختصاص
+friendship - صداقة
+frozen - متجمد, مُجمَّد
+ceremony - مراسم, احتفال
+nail - مسمار, ظفر
+mixture - خليط, مزيج
+impressive - مُثير للإعجاب, مبهر, رائع
+poem - قصيدة, شعر
+hardly - بالكاد, نادراً
+bubble - فقاعة, فقاعة صابون
+admit - يعترف, يقر
+fancy - يريد, يحب, فاخر, أنيق
+relate - يتعاطف, يرتبط, يفهم
+swim - سباحة
+suffer - يعاني, يتألم
+confused - مرتبك, محتار
+bee - نحلة
+bride - عروس
+surely - بالتأكيد, من غير شك
+pray - يصلي, يدعو
+injured - مصاب, مجروح
+unlikely - غير محتمل, من غير المرجح
+rarely - نادراً, نادراً ما
+advise - ينصح, يقدم نصيحة
+survive - ينجو, يبقى على قيد الحياة
+protest - احتجاج, يحتج
+trick - خدعة, حيلة, يخدع
+dirt - تراب, أوساخ, أوساخ على الأرض
+heavily - بشدة, بشكل كبير
+sink - يغرق, يغطس
+meanwhile - في الأثناء, بينما
+innocent - بريء, غير مذنب
+intention - نية, قصد
+happiness - سعادة, بهجة, سرور
+impression - انطباع, أثر
+calm - هادئ, هدوء, سكينة
+lip - شفة, شفا
+gather - يجمع, يتجمع, يجتمع
+indirect - غير مباشر
+wool - صوف
+arrest - يعتقل, اعتقال, توقيف
+attract - يجذب, يجتذب
+lonely - وحيد, منعزل
+confident - واثق, مطمئن
+ought - ينبغي, يجب أن
+ugly - قبيح, قبيحة
+priest - قس, كاهن
+queue - طابور, صف
+sculpture - منحوتة, تمثال
+punishment - عقاب, جزاء
+prediction - تنبؤ, توقع
+mess - فوضى, حالة فوضى
+sudden - مفاجئ, فجائي
+rope - حبل, حبل سميك
+gentle - لطيف, رقيق
+headline - عنوان, عنوان رئيسي
+narrative - سرد, رواية
+consist - يتكون, يتألف
+shake - هزة, رجّة, اهتزاز
+silly - سخيف, طريف
+mild - خفيف, معتدل
+fur - فراء, وبر
+fence - سياج, سور
+breathing - تنفس, التنفس
+divide - يقسم, يوزع, يقسّم
+tent - خيمة, خِيمة
+qualification - مؤهل, شهادة, كفاءة
+consequence - نتيجة, عاقبة, أثر
+earthquake - زلزال, هزة أرضية
+poet - شاعر
+organizer - منظم, منسق, منظِّم
+reject - يرفض, يرد, يرفض قبول
+peaceful - هادئ, سلمي
+conclude - يختتم, يستنتج, ينهي
+talented - موهوب, بارع, موهبة
+horrible - فظيع, مروع, رهيب
+dressed - مرتدي, لابس, مُرتدٍ
+intend - ينوي, يعتزم
+bite - يعض, يعضّ, عضة
+mud - طين
+grateful - ممتن, شاكر
+shine - يتألق, يلمع, يشرق
+explosion - انفجار
+concentrate - يركز, يركّز الانتباه
+keen - حريص, متحمس, شغوف
+needle - إبرة
+generous - سخي, كريم
+climb - تسلق, صعود, تسلّق
+fascinating - مثير جدًا للاهتمام, ساحر, جذاب
+educated - متعلم, مثقف
+pale - باهت, شاحب
+stranger - غريب, شخص غريب, مجهول
+painful - مؤلم
+remind - يذكّر
+annoying - مزعج
+upset - منزعج, محبط
+helicopter - مروحية, هليكوبتر
+freeze - يتجمد, يجمد
+unnecessary - غير ضروري
+disappointed - محبط, مخيّب للأمل
+excitement - حماس, إثارة
+sail - إبحار, رحلة بحرية
+brave - شجاع, جريء
+favour - خدمة, معروف
+knock - طرق, قرع
+ours - لنا, خاصتنا
+flour - طحين, دقيق
+gentleman - رجل مهذب,سيد
+prisoner - سجين,محتجز
+bother - يزعج,يضايق
+poison - سم,يسمّم
+countryside - الريف,الأرياف
+incredibly - بشكل لا يصدق,بشدة
+similarity - تشابه
+ingredient - مكوّن,عنصر
+curtain - ستارة,ستائر
+expedition - رحلة استكشافية,بعثة
+sailor - بحار,ملاح
+statue - تمثال
+quotation - اقتباس
+relaxing - مريح,مُسترخٍ
+emotion - عاطفة,شعور
+educate - يعلّم, يربّي, يثقّف
+glove - قفّاز
+slice - شريحة, يقطع إلى شرائح
+relaxed - مسترخٍ, هادئ, مرتاح
+unfair - غير عادل, ظالم
+fry - يقلّي
+servant - خادم, خادمة
+clue - دليل, أثر
+shy - خجول, خجولة
+cruel - قاسٍ, وحشي, ظالم
+warn - يحذر, ينبه
+convince - يقنع
+alcoholic - كحولي, مدمن على الكحول
+breathe - يتنفس
+coloured - ملوّن
+bake - يخبز, يطهو في الفرن, خبز
+symptom - عرض, علامة, عَرَض
+unemployed - عاطل عن العمل, بطال
+definite - واضح, مؤكد, قاطع
+immigrant - مهاجر, وافد
+neighbourhood - حي, منطقة سكنية, حارة
+weigh - يزن, يقيس الوزن, وزن
+hurry - يسرع, يستعجل, عجلة
+retire - يتقاعد, تقاعد
+sensible - معقول, عقلاني, متزن
+revise - ينقح, يراجع, يعدل
+backwards - للخلف, عكسيًا, بالمقلوب
+competitor - منافس, خصم
+analyse - يحلل, يُحلِّل, تحليل
+ambitious - طموح, طامح
+pretend - يتظاهر, يتصنّع, يدّعي
+shiny - لامع, براق
+spicy - حار, متبل
+consume - يستهلك, يتناول
+amazed - مندهش, مبهور
+uncomfortable - غير مريح, محرج, مزعج
+bury - يدفن, يطمر
+entertain - يسلّي, يرفّه
+supporter - مؤيد, مشجّع, داعم
+ambition - طموح, همّة
+apologize - يعتذر, يأسف
+politician - سياسي, رجل سياسة
+disadvantage - عيب, ضرر, عائق
+indoors - في الداخل, داخل المبنى
+disappointing - مخيّب للآمال, مخيّب
+statistic - إحصاء,إحصائية
+imaginary - خيالي,متخيل
+fashionable - على الموضة,أنيق
+admire - يعجب بـ,يقدّر
+summarize - يلخّص,يختصر
+theirs - لهم,خاص بهم
+decorate - يزين,يزيّن
+dislike - لا يحب,يبغض
+punish - يعاقب
+persuade - يقنع,يُقنع
+tyre - إطار,كاوتشوك
+explode - ينفجر
+unpleasant - مزعج,غير لطيف
+cheerful - بشوش,مبتهج
+embarrassing - محرج
+annoyed - منزعج، مستاء، متضايق
+confuse - يحير، يربك، يشتت
+frightened - خائف، مرعوب، مذعور
+embarrassed - محرج، خجلان
+frightening - مخيف، مرعب
+annoy - يزعج، يغيظ
+poisonous - سامّ، مضر
+careless - غير حذر، مهمل، طائش
+injure - يؤذي، يجرح، يصيب
+fasten - يربط، يثبت، يغلق
+frighten - يخيف، يرعب
+bank - ضفة، شاطئ، حافة النهر
+close - قريبًا، بالقرب
+content - محتوى، محتويات
+kind - لطيف، طيب، كريم
+lead - رصاص
+lie - يكذب, كذبة
+like - إعجاب
+live - مباشر
+mine - منجم
+old-fashioned - قديم الطراز
+plus - زائد
+race - عرق
+ring - خاتم
+row - صف
+set - يضع
+set - طقم, مجموعة
+stick - يلصق, يثبت
+stick - عصا
+used - معتاد, مُتعود
+used - معتاد, متعود
+free - يحرر, يطلق سراح
+but - إلا, باستثناء
+time - يوقّت, يحدد توقيت
+price - يحدد السعر, يُسعر
+date - يواعد, يخرج مع
+back - يدعم, يؤيد
+make - ماركة, طراز, علامة تجارية
+high - ارتفاع, ذروة, نشوة
+very - نفس, بالضبط, جدًا
+privacy - الخصوصية
+map - يرسم خريطة, يخطط مواقع
+way - أكثر بكثير, إلى حد كبير, بشكل كبير
+line - يصطف, يرتب في صف
+national - مواطن, حامل جنسية
+address - يخاطب، يتوجه إلى، يعالج
+subject - خاضع لِـ، معرض لِـ
+even - مستوٍ، مسطح، متساوٍ
+being - كائن، وجود
+file - يصنّف، يؤرشف، يحفظ
+project - يخطط، يتوقع، ينفّذ
+found - يؤسس، ينشئ
+house - يوفر، يؤوي، يضم
+county - مقاطعة، منطقة إدارية
+power - يزوّد بالطاقة، يُشغّل
+following - بعد، عقب، إثر
+current - تيار، مجرى
+rate - يقيّم، يصنّف
+account - يشرح، يفسر، يسبب
+level - يسوّي، يُسطّح، يجعل مستوٍ
+title - يسمّي, يعطي عنوانًا
+insurance - تأمين, بوليصة تأمين
+low - انخفاض, أدنى مستوى, قاع
+value - يقدّر, يثمّن
+print - طبعة, نسخة مطبوعة
+process - يعالج, يُعالِج
+stock - مخزون, مؤن
+credit - يصدّق, ينسب الفضل
+estate - عقار, ممتلكات, تركة
+select - يختار, ينتقي
+register - يسجل, يُسجّل
+model - يقدّم نموذجًا, يوضح كمثال
+feedback - تغذية راجعة, ملاحظات
+additional - إضافي, إضافية
+latest - آخر الأخبار, آخر المستجدات
+status - حالة, وضع, مكانة
+issue - يصدر, يطرح, يوزع
+range - يتراوح, يمتد, يشمل
+picture - يتصور, يصوّر, يصف
+professional - محترف, متخصص, مهني
+yet - مع ذلك, لكن, إلا أن
+committee - لجنة, مجلس, هيئة
+delivery - توصيل, تسليم, إيصال
+term - يسمي, يطلق, يصطلح
+try - محاولة, مجهود, تجربة
+cell - خلية, زنزانة, خلية حية
+self - ذات, نفس, هوية
+council - مجلس, مجلس محلي, هيئة
+track - يتتبع, يراقب, يتابع
+edition - طبعة, إصدار, نسخة
+association - جمعية,رابطة,ارتباط
+display - يعرض,عرض,شاشة
+limited - محدود,قليل,مقيد
+means - وسيلة,وسائل,موارد,مال
+official - مسؤول,موظف رسمي
+district - منطقة,حي,قسم
+document - توثيق,تسجيل,تدوين
+material - مادي,ملموس,ماديّ
+bill - يُرسل فاتورة,يُطالب بالدفع
+via - عن طريق,عبر,بواسطة
+finance - تمويل,المالية,مال
+edit - يحرر,يعدل,تحرير
+function - يعمل,يؤدي وظيفة
+submit - يقدّم,يُسلّم,يُقدّم
+amount - يصل إلى,يعادل,يبلغ
+feel - إحساس, شعور, ملمس
+construction - بناء, إنشاء
+protection - حماية, وقاية
+loan - قرض, سلفة
+position - يضع, يموضع
+step - يخطو, يتحرك خطوة
+annual - سنوي
+corporate - خاص بالشركة, مؤسسي
+purchase - شراء, اقتناء
+figure - يستنتج, يجد
+speed - يسرع, يتجاوز السرعة
+discount - يخفض السعر, يمنح خصم
+stuff - يملأ, يحشو, يحشر
+agency - وكالة, هيئة, سلطة
+income - دخل, إيراد
+overall - بشكل عام, إجمالًا, شامل, عام
+commission - عمولة, لجنة, تكليف
+package - يعبئ, يغلّف, يوضب
+regional - إقليمي, جهوي
+administration - الإدارة, التسيير
+bar - يمنع, يحظر
+institute - معهد, مؤسسة, مركز
+screen - يفحص, يفرز
+selection - اختيار, تشكيلة
+volume - حجم, سعة, مستوى الصوت
+executive - تنفيذي, مدير تنفيذي, إداري
+lower - يخفض, ينزل, يقلل
+bush - شجيرة, نبات شجيري
+military - عسكري, الجيش
+leave - إجازة, رخصة
+cable - كابل,سلك
+division - قسم,تقسيم
+object - يعترض,يعارض
+appropriate - مناسب,ملائم
+sample - يجرب,يتذوق
+investment - استثمار
+flash - وميض,لمحة
+structure - ينظم,يرتب
+fund - صندوق,يموّل
+contract - عقد,يتعاقد
+multiple - متعدد,عديد
+distribution - توزيع
+industrial - صناعي,متعلق بالصناعة
+potential - محتمل,إمكانات
+associated - مرتبط,مقترن
+cancer - سرطان
+schedule - يحدد, يُجدول
+approach - نهج, اقتراب, يقترب
+hold - إمساك, قبضة
+unique - فريد, فريد من نوعه, مميز
+survey - يستطلع, يجري مسحًا
+feed - علف, طعام للحيوانات
+secure - يؤمّن, آمن
+round - جولة, شوط, مرحلة
+master - سيد, خبير, يتقن
+transfer - ينقل, نقل
+ship - يشحن, يرسل
+classic - كلاسيكي, مشهور
+command - أمر, يأمر
+assessment - تقييم, اختبار
+ensure - يضمن، يحرص على
+thus - هكذا، لذلك
+budget - ميزانية، خطة مالية
+maximum - الأقصى، الحدّ الأقصى
+forward - إلى الأمام، متقدّم
+significant - مهم، ملحوظ
+housing - الإسكان، مساكن
+senior - أقدم، أكبر سنًا، أعلى مرتبة
+grand - فخم، كبير، عظيم
+trial - تجربة، محاكمة
+entire - كامل، بأكمله
+positive - إيجابية، جانب إيجابي، فائدة
+publication - منشور، مطبوعة، إصدار
+trust - يثق، ثقة
+session - جلسة، حصة
+academic - أكاديمي,أستاذ جامعي,باحث
+grade - يصحح,يقيم,يمنح درجة
+panel - لوح,لوحة,لجنة
+otherwise - وإلا,خلاف ذلك
+mission - مهمة,بعثة,رسالة
+sense - يشعر,يحس,يدرك
+stage - ينظم,يعرض,يقدّم
+internal - داخلي
+detailed - مفصّل,تفصيلي,مفصل
+target - يستهدف,يصوب,يُوجّه
+debt - دين,مديونية
+medium - وسط,متوسط,وسيلة
+core - جوهر, نواة, لب, أساس
+fee - رسوم, أتعاب, مقابل
+virtual - افتراضي, رقمي
+external - خارجي, من الخارج
+aid - مساعدة, عون
+minimum - الحد الأدنى, أدنى
+visual - بصري, مرئي
+host - يستضيف, يقيم
+civil - مهذب, مدني
+steel - فولاذ, صلب
+wrong - خطأ, ظلم
+sector - قطاع, مجال
+capacity - سعة, قدرة
+fully - تمامًا, بالكامل
+unknown - مجهول, غير معروف
+trip - يتعثر, يخطو فجأة
+worth - قيمة
+progress - يتقدّم, يحرز تقدّم
+funding - تمويل
+lord - سيد, رب
+grant - منحة, يمنح, منح
+beyond - ما وراء, وراء, أبعد من
+former - سابق, سابقًا
+zone - منطقة, نطاق
+complex - مجمع, معقد
+scale - مقياس, مِقْياس
+stand - كشك, موقف بيع
+critical - حاسم, ناقد
+chief - رئيس, رئيسي, زعيم
+detail - يفصّل, يذكر بالتفصيل
+switch - مفتاح, زر
+relevant - ذو صلة, ملائم
+justice - عدالة, إنصاف
+demand - طلب، يطلب، يتطلب
+advance - تقدم، سلفة، يتقدم
+firm - شركة، مؤسسة
+species - نوع، فصيلة
+resort - منتجع، ملاذ أخير
+facility - مرفق، منشأة
+minister - وزير
+monitor - شاشة، يراقب، يرصد
+vision - بصر، رؤية، تصور
+patient - صبور
+actual - حقيقي، فعلي
+satellite - قمر صناعي
+root - جذر
+shot - طلقة، جرعة
+initial - أولي، مبدئي، أولي
+league - رابطة, دوري
+chair - يرأس, يتولى رئاسة, يترأس
+phase - مرحلة, طور
+motor - محرك, موتور, مروري
+install - يثبت, يركب, ينصّب, تثبيت
+mass - حشد, كتلة, جماعي, جماعة
+breast - صدر, ثدي
+surgery - جراحة, عملية
+component - مكوّن, عنصر, جزء
+enable - يُمكّن, يتيح, تمكين
+guarantee - يضمن, ضمان, كفالة
+fuel - وقود, يزوّد, يغذي
+freedom - حرية
+stream - جدول, تيار, سيل
+pick - اختيار, خيار
+hearing - السمع, جلسة استماع
+therapy - علاج, معالجة
+upper - أعلى, علوي
+prime - أساسي, ممتاز, رئيسي
+urban - حضري, مدني
+load - حمولة, يحمّل
+finding - نتيجة, اكتشاف
+challenge - تحدّي, طعن
+intended - مقصود, مخصص
+hire - استئجار, توظيف
+mount - يركب, يزداد
+rank - رتبة, يصنّف
+procedure - إجراء, عملية
+leadership - قيادة, زعامة
+faith - إيمان, ثقة
+chain - سلسلة، قيّد
+domestic - محلي، منزلي، داخلي
+reach - مدى، متناول
+sequence - تسلسل، ترتيب، سلسلة
+inch - بوصة، إنش
+opening - افتتاح، فرصة، شاغر
+reserve - احتياطي، مخزون، يحجز
+produce - محاصيل، منتجات زراعية
+failure - فشل
+approval - موافقة، إذن
+draft - مسودة، يجهز مسودة
+chart - مخطط، يرسم مخطط
+equal - ندّ، متساوٍ، مساوي
+matching - متطابق، متناسق، متلائم
+disc - قرص، أسطوانة
+sponsor - راعٍ, كفيل, ممول
+cast - يرمي, يلقي, طاقم التمثيل, فريق الممثلين
+soul - روح, نفس
+maintain - يحافظ على, يصون, يُجري صيانة
+priority - أولوية, أسبقية
+brief - قصير, موجز, مختصر
+fix - تصليح, حل, إصلاح
+handle - يتعامل مع, يمسك, مقبض
+associate - يربط, يرتبط, يتعاون
+gain - يكتسب, يحصل على, زيادة
+depth - عمق, مدى, شدة
+concept - مفهوم, فكرة, فكرة عامة
+origin - أصل, منشأ, مصدر
+battle - يقاتل, يحارب, يكافح
+wire - سلك, سلك كهربائي, سلك معدني
+rural - قروي, ريفي
+obtain - يحصل على, ينال
+negative - سلبية, رفض
+proposal - اقتراح, عرض
+conduct - يجري, ينفذ, سلوك
+representative - ممثل, مندوب, نموذجي
+frequency - تكرار, تردد
+minor - صغير, ثانوي, طفيف
+extreme - أقصى, حدّ أقصى, تطرّف
+creation - خلق, إنشاء, إبداع
+chairman - رئيس, رئيس مجلس الإدارة, رئيس الجلسة
+violence - عنف
+permanent - دائم, ثابت
+seat - يُقعد, يُجْلِس
+philosophy - فلسفة, منهج فكري
+regulation - قانون,تنظيم,لائحة
+reduction - خفض,تقليل,انخفاض
+junior - مبتدئ,أصغر سنًا,أدنى رتبة
+whom - مَن
+presence - حضور,وجود
+majority - أغلبية,غالبية
+scheme - خطة,مخطط,نظام
+combination - مزيج,تركيبة,توليفة
+comfort - راحة,عزاء,يواسي,يرتاح
+appeal - نداء,استئناف,يناشد,يجذب
+beat - إيقاع,نبضة
+household - أسرة,منزل
+arms - أسلحة
+contemporary - معاصر,حديث
+spot - يرصد,يلاحظ,يكتشف
+reasonable - معقول, منطقي
+relief - ارتياح, تخفيف
+permit - يسمح, تصريح
+proof - دليل, برهان
+instance - مثال, حالة
+ideal - مثال أعلى, مثالية
+evil - شر, شرير
+shape - يشكل, يكوّن
+concerned - قلق, مهتم
+mixed - مختلط, ممزوج
+preparation - تحضير, استعداد
+attempt - محاولة
+accurate - دقيق, صحيح
+raw - نيء, خام
+establish - يؤسس, ينشئ, يثبت
+extent - مدى, حجم
+aircraft - طائرة, مركبة جوية
+conflict - صراع, نزاع, خلاف
+concern - قلق, اهتمام, شأن
+trouble - مشكلة, إزعاج
+spread - انتشار, امتداد
+specialist - أخصائي, متخصص
+investigation - تحقيق, بحث
+institution - مؤسسة, منشأة
+seek - يبحث عن, يسعى إلى
+agenda - جدول أعمال, جدول
+psychology - علم النفس
+wildlife - حياة برية, الحياة البرية
+plain - بسيط, سادة
+launch - يطلق, إطلاق, يبدأ
+holy - مقدس
+bond - رابطة,صلة
+requirement - شرط,متطلب
+border - يحدّ,يجاور
+debate - مناظرة,نقاش
+efficient - فعّال,كفء
+commitment - التزام,تعهد
+constant - مستمر,ثابت
+pure - نقي,صافي
+hell - جحيم
+assume - يفترض,يظن
+confidence - ثقة
+consistent - متسق,ثابت
+objective - هدف,موضوعي
+crew - طاقم,فريق عمل
+genre - نوع, نوع أدبي, أسلوب
+slide - ينزلق, انزلاق
+enhance - يعزّز, يحسّن
+contribute - يُساهم, يساهم, يقدّم
+tank - خزان, دبابة
+estimate - يقدّر, تقدير, تخمين
+cancel - يلغي, إلغاء
+delay - يؤجل, يؤخر, تأخير
+initiative - مبادرة
+examination - امتحان, فحص
+modify - يُعدّل, يغيّر قليلاً, تعديل
+truly - حقًا, بالفعل, بصراحة
+universe - الكون
+perspective - منظور, وجهة نظر
+consideration - اعتبار, مراعاة, تفكير
+broad - واسع،شامل
+labour - عمل،عمال
+saving - ادخار،مدخرات
+vary - يختلف،يتغير
+contest - مسابقة،يتنافس
+sum - مجموع،مبلغ
+significantly - بشكل كبير،بصورة ملحوظة
+temporary - مؤقت،زائل
+contribution - مساهمة،إسهام
+measurement - قياس،مقدار
+solar - شمسي،من الشمس
+catch - إمساك،التقاط
+transition - تحول،انتقال
+split - يقسم،انقسام
+heaven - جنة،سماء
+pregnant - حامل
+spiritual - روحاني, روحي
+hunting - الصيد, مطاردة الحيوانات
+shift - ينقل, يغيّر, يحوّل
+flexible - مرن, قابل للانحناء
+numerous - كثير, عديد, متعدد
+relatively - نسبيًا, بالمقارنة
+crisis - أزمة
+massive - ضخم, هائل
+revolution - ثورة, انقلاب
+landscape - منظر طبيعي, مشهد طبيعي
+rapid - سريع
+sensitive - حساس, سريع التأثر
+calculate - يحسب, يجري حسابًا
+broadcast - يبث, بث
+anniversary - ذكرى, ذكرى سنوية, عيد سنوي
+resident - مقيم, ساكن
+plot - يخطط, يدبر
+regard - يعتبر, يقدّر, تقدير, احترام
+strike - يضرب, يخوض إضرابًا, إضراب
+narrow - يضيق, يحدد, يحصر
+threat - تهديد, خطر محتمل
+willing - مستعد, راغب
+operate - يعمل, يشغّل, يدير
+stable - مستقر, ثابت
+severe - شديد, حاد, صارم
+generate - يولّد, ينتج, يخلق
+capture - يقبض على, يلتقط, أسر
+desire - رغبة, يرغب, يتمنى
+rubber - مطاط, مطاطي
+inner - داخلي, باطني
+tone - نبرة, نغمة
+alarm - يقلق, ينبه, يفزع
+angle - زاوية, وجهة نظر
+worst - الأسوأ
+convert - يحوّل, يحول إلى, يبدّل
+principle - مبدأ, قاعدة
+gang - عصابة, زمرة
+fellow - زميل, رفيق
+blind - أعمى
+capable - قادر, مؤهل
+victory - نصر, فوز
+joy - فرح, بهجة
+parliament - البرلمان, مجلس النواب
+citizen - مواطن, مواطنة
+absolute - مطلق، تام
+concentration - تركيز
+evaluate - يقيّم، يقدّر
+tropical - استوائي، مداري
+bet - يراهن، رهان
+existence - وجود
+apparently - على ما يبدو، على ما يظهر
+surrounding - محيط، مجاور
+popularity - شعبية
+desert - يهجر، يتخلى عن، يترك
+worse - أسوأ
+fundamental - أساسي، جوهري
+somewhat - إلى حد ما، قليلاً
+emphasis - تأكيد، تركيز
+aspect - جانب، مظهر
+crash - تصادم, ارتطام, حادث
+shadow - ظل
+infection - عدوى, التهاب
+expense - مصاريف, نفقة, تكلفة
+extend - يمد, يطيل, يوسّع
+entirely - تمامًا, كليًا, بالكامل
+rescue - ينقذ, إنقاذ
+closely - عن كثب, عن قرب, بانتباه
+shooting - إطلاق النار, تصوير
+elsewhere - في مكان آخر, في موضع آخر
+conservative - محافظ, تقليدي
+shock - صدمة, صعق
+demonstrate - يُظهر, يوضّح, يبرهن
+rush - يهلل, يهرول, اندفاع, تدافع
+whereas - بينما, في حين أن
+acceptable - مقبول، مسموح به
+satisfied - راضٍ، مُقتنع
+sentence - يحكم عليه، يصدر حكمًا
+wealth - ثروة، غِنًى
+venue - مكان الفعالية، قاعة، موقع
+vital - حيوي، ضروري
+obligation - التزام، واجب
+insight - بصيرة، فهم عميق
+outcome - نتيجة، مآل
+armed - مسلح، مزود بالأسلحة
+partly - جزئيًا، إلى حد ما
+hunt - صيد، مطاردة
+moral - أخلاقي، خلقي، عبرة
+burn - حرق، حَرق
+tough - قاسٍ، قوي، صعب
+incident - حادث, واقعة
+decrease - ينخفض, يقل, انخفاض
+minority - أقلية, جماعة صغيرة
+defence - دفاع, حماية
+wise - حكيم, عاقل
+vitamin - فيتامين
+widely - على نطاق واسع, على نحو واسع
+emotional - عاطفي, وجداني
+fault - خطأ, ذنب
+silk - حرير
+hurt - ألم, جرح
+slip - ينزلق, يدس
+witness - شاهد, شاهد عيان, يشهد
+assess - يقيّم, يقدّر
+loose - فضفاض, مرتخٍ
+increasingly - بشكل متزايد
+routine - روتيني
+basically - بشكل أساسي, أساسًا
+pace - وتيرة, إيقاع
+wage - أجر, راتب
+observation - ملاحظة, مراقبة
+opposition - معارضة
+recall - تذكّر
+rapidly - بسرعة
+vast - شاسع, هائل
+outline - مخطط, ملخص
+wrap - يلفّ, يُغلف
+licence - رخصة, ترخيص
+discipline - انضباط
+commonly - عادةً, شائعًا
+inform - يُعلِم, يخبر, يبلغ
+cry - بكاء, صرخة
+largely - إلى حد كبير, بدرجة كبيرة
+stretch - يمتد, يمد, امتداد
+furthermore - علاوة على ذلك, بالإضافة إلى ذلك
+decline - يرفض, ينخفض, تراجع
+adopt - يتبنّى, يتخذ, يعتمد
+outer - خارجي, بعيد عن المركز
+crop - محصول, محصول زراعي
+reputation - سمعة, صيت
+curve - منحنى, ينحني, انحناء
+passage - مقطع, ممر
+logical - منطقي, عقلاني
+criticism - نقد, انتقاد
+initially - في البداية, مبدئيًا, أوليًا
+pointed - مدبّب، حاد
+mistake - يخطئ، يسيء الفهم
+mineral - معدن، مادة معدنية
+fortune - حظ، ثروة
+exploration - استكشاف
+tune - لحن، نغمة
+slave - عبد، عبد مملوك
+ethical - أخلاقي، منصف
+struggle - يكافح، كفاح، صراع
+ultimately - أخيرًا، في النهاية
+artificial - اصطناعي، مصطنع
+constantly - باستمرار، دائمًا
+resolve - يحل، يقرر
+bunch - مجموعة، عنقود، حزمة
+lung - رئة، رئتان
+tale - قصة,حكاية
+opposed - معارض,ضد
+cure - يعالج,علاج,شفاء
+harm - ضرر,إيذاء
+engage - يشارك,ينخرط,يشترك
+suspect - يشتبه,مشتبه به,مشتبه
+crucial - حاسم,ضروري,مهم جدًا
+pitch - نغمة,درجة الصوت
+offensive - مسيء,مُهين
+dozen - دزينة,اثنا عشر
+occasionally - أحيانًا,بين الحين والآخر
+apparent - واضح,ظاهر
+recover - يتعافى,يستعيد
+fold - ثنية,طية,طي
+approve - يوافق,يُجيز,يأذن
+desperate - يائس, شديد اليأس
+participant - مشارك, مشاركة
+drag - يسحب, يجرّ
+rely - يعتمد, يتكل
+silence - صمت, هدوء
+organ - عضو, عضو داخلي
+satisfy - يرضي, يشبع
+shelter - ملجأ, مأوى, يحمي
+preserve - يحافظ على, يحمي, يحفظ
+praise - مدح, يمدح, يثني
+realistic - واقعي, عملي
+float - يطفو, يعوم
+acquire - يكتسب, يحصل على
+retain - يحتفظ بـ, يحافظ على, يبقي
+tunnel - نفق, ممر تحت الأرض
+distribute - يوزّع
+dramatic - دراماتيكي, مثير
+nevertheless - مع ذلك, رغم ذلك
+flame - شعلة, لهب
+elderly - مسن, كبير في السن
+extraordinary - استثنائي, غير عادي
+illustration - رسم توضيحي, توضيح
+construct - يبني, يشيد, ينشئ
+detect - يكتشف, يلاحظ
+complicated - معقّد, مركب
+collapse - ينهار, انهيار
+barrier - حاجز, عقبة
+arise - ينشأ, يظهر
+reveal - يكشف, يُظهر
+strict - صارم, حازم
+enquiry - استفسار, سؤال
+intense - شديد, قوي
+steady - مستقر, ثابت
+blame - يلوم, لوم, يحمّل المسؤولية
+decent - لائق, جيد
+anger - غضب
+rid - يتخلص من, يزيل
+alter - يغير, يغيّر
+reward - مكافأة, يكافئ
+artistic - فني, مبدع
+slight - طفيف, طفيف
+deeply - بعمق, بشدة
+pursue - يسعى إلى, يطارد
+grab - يمسك, يخطف, يأخذ بسرعة
+observe - يراقب, يلاحظ
+bacteria - بكتيريا, جراثيم
+transform - يحوّل, يغيّر
+bullet - رصاصة, طلقة
+encounter - يواجه, يصادف, لقاء
+notion - فكرة, مفهوم
+defend - يدافع, يحمِي
+aggressive - عدواني, هجومي
+dig - يحفر, ينقّب
+deny - ينفي, يرفض
+folding - قابل للطي, مطوي
+prospect - احتمال, فرصة, آفاق
+cite - يذكر, يستشهد بـ
+imagination - خيال, خيال ذهني
+shade - ظل, ظلال
+rhythm - إيقاع, رتم
+unexpected - غير متوقع,مفاجئ
+characteristic - سمة,صفة,خاصية
+defeat - يهزم,هزيمة,يغلب
+shame - خجل,عار
+wherever - أينما,حيثما
+surround - يحيط,يُحاصر
+divide - فجوة,انقسام,فاصل
+deserve - يستحق,يستأهل
+nerve - عصب,جرأة,شجاعة
+acknowledge - يعترف,يقرّ,يؤكد
+impressed - منبهر,مُعجب
+slope - منحدر,ميل
+lean - يميل,يتكئ,يستند
+excuse - عذر,يسامح,يعذر
+courage - شجاعة,جرأة
+settle - يستقر, يحل, يهدأ
+propose - يقترح, يعرض
+criterion - معيار, مقياس
+phenomenon - ظاهرة
+conscious - واعٍ, مدرك
+remark - ملاحظة, تعليق
+convinced - مقتنع, متيقن
+gradually - تدريجيًا, شيئًا فشيئًا
+afterwards - لاحقًا, بعد ذلك
+opponent - خصم, منافس
+wound - جرح, يجرح
+elect - ينتخب, يختار
+sticky - لزج, لاصق
+delight - فرح, بهجة, يسعد
+declare - يعلن, يصرح
+affair - مسألة, علاقة غرامية, شأن
+heel - كعب, عقب القدم
+justify - يبرر, يسوّغ
+possess - يمتلك, يملك
+hollow - مجوف, أجوف
+harmful - ضار, مؤذي
+mysterious - غامض, غريب
+pose - يطرح, يضع
+nightmare - كابوس, تجربة مروعة
+impose - يفرض, يفرِض
+favour - يؤيد, يفضل
+urge - يحث, يشجّع
+creature - مخلوق, كائن
+sympathy - تعاطف, مواساة
+resist - يقاوم, يصمد
+bent - منحني،معوَّج
+interpret - أفسر،أشرح،أترجم
+bitter - مرّ،مرير،ساخط
+honour - شرف،تكريم،يحترم
+illustrate - يوضِّح،يشرح،يرسُم توضيحًا
+shallow - ضحل،غير عميق،سطحي
+pile - كومة،رزمة،يكدس
+humour - روح الدعابة،فكاهة،دعابة
+offence - جريمة،إساءة،إهانة
+decoration - زخرفة،زينة،تزيين
+adapt - يتكيف،يكيّف،يُعدِّل
+neat - مرتب،منظم،ذكي
+imply - يعني ضمنًا،يوحي،يدل على
+critic - ناقد،مراجع
+enthusiasm - حماس،حماسة
+confusing - محير,مربك
+weakness - ضعف,نقطة ضعف
+scream - يصرخ,صرخة
+emerge - يظهر,ينبثق,يتضح
+pupil - تلميذ,طالب,حدقة العين
+expectation - توقع,توقّع
+interrupt - يقاطع,يعطل
+shocked - مصدوماً,مصدوم
+delighted - سعيد,مسرور
+judgement - حكم,تقدير
+regret - يندم,يأسف,ندم
+oppose - يعارض,يعترض,يضاد
+lively - نشيط,حيوي,مفعم بالحياة
+sweep - كنس,يكْنس
+expose - يكشف,يفضح,يعرض
+inspire - يلهم, يحفز
+stiff - متصلب, جامد, صلب
+accompany - يرافق, يصاحب
+hesitate - يتردد, يتلكأ
+rub - يفرك, يدلك
+emphasize - يؤكد, يشدد
+steep - شديد الانحدار, حاد
+forgive - يغفر, يسامح
+depressed - مكتئب, حزين جدًا
+wealthy - ثري, غني
+govern - يحكم, يدير
+feather - ريشة
+owe - يدين لـ, مدين
+melt - يذوب, يذيب
+curved - منحني, مقوس
+swear - أقسم,حلف,شتم
+threaten - يهدد,توعد
+enthusiastic - متحمس,حماسي
+anxious - قلق,متوتر
+insist - أصر,يصر
+deliberately - عمداً,متعمدًا
+obey - يطيع,يلتزم
+multiply - يضرب,يتكاثر
+humorous - فكاهي,ظريف,مرح
+dominate - يسيطر,يهيمن
+abandon - تخلّى عن,ترك,هجر
+psychologist - أخصائي نفسي,عالم نفس
+beg - يتوسل,يتسول,تضرع
+sincere - صادق,مخلص
+dismiss - يطرد,يرفض,يصرف
+deliberate - متعمد,مدروس,متأنٍ
+impress - يُعجِب,يبهر,يؤثر
+circumstance - ظرف,حالة,وضع
+whisper - يهمس,همس
+unconscious - فاقد الوعي,غير واعٍ,مغمى عليه
+ashamed - خجِل,محرَج,خجلان
+stare - يحدق,حدق,نظرة ثابتة
+upwards - نحو الأعلى,للأعلى,صعودًا
+depressing - مُحزن,محبط,مكدر
+offend - يسيء,يجرح,يزعج
+criticize - ينتقد,يعيب,يلوم
+accuse - يتهم,اتهم,يلُم
+dishonest - غير أمين,كاذب,غير صادق
+impatient - غير صبور,قليل الصبر,نافد الصبر
+downwards - نحو الأسفل,لأسفل,تحت
+bear - يتحمل, يحتمل, يطيق
+close - نهاية, اختتام, ختام
+long-term - طويل الأمد, على المدى الطويل
+pension - معاش, راتب التقاعد, تقاعد
+plus - زائد, بالإضافة إلى, مرافق
+tear - يمزق,تمزيق,شقّ,تمزّق
+tear - تمزق, شق, فتق
+wind - يلف, يلتف, يتعرج
+can - علبة, يستطيع, بوسعه
+one - واحد, رقم واحد
+do - يفعل, يقوم, يعمل
+like - يحب, مثل, إعجاب
+last - الأخير, آخر, يستمر
+long - طويل
+live - يعيش, يقيم, مباشر, على الهواء
+second - ثاني، ثانية، ثانياً
+light - خفيف، ضوء، أشعل
+close - قريب، أغلق، مغلق
+bank - بنك
+kind - لطيف، نوع
+match - مباراة، تطابق، يطابق
+minute - دقيق، دقيقة، ضئيل
+lie - كذبة، يكذب
+o'clock - تمامًا، بالضبط
+info - معلومات
+terms - شروط، مصطلحات
+forum - فهرس، مؤشر
+index - تقييم، تصنيف
+rating - كلمة مرور
+password - كلمة مرور, كلمة سر
+audio - صوت, صوتي
+making - صنع, صناعة
+id - الهو
+format - تنسيق, صيغة, شكل
+electronics - إلكترونيات, أجهزة إلكترونية
+database - قاعدة بيانات, قاعدة معلومات
+federal - فدرالي, اتحادي
+mortgage - رهن عقاري, قرض عقاري
+corporation - شركة, مؤسسة
+teens - المراهقون, سن المراهقة, سنوات المراهقة
+bid - عرض, مزايدة
+logo - شعار, لوجو
+registration - تسجيل, قيد
+mode - وضع, نمط
+super - ممتاز,رائع,سوبر
+foundation - أساس,قاعدة,مؤسسة
+prior - سابق,قبلي,مسبق
+navigation - ملاحة,تنقل,توجيه
+kit - عدة,طقم,مجموعة أدوات
+retail - بيع بالتجزئة,تجزئة
+input - مدخلات,مُدخلات,معلومات
+valid - صالح,ساري,مقبول,صحيح
+testing - اختبار,تجربة,فحص
+abstract - تجريدي,مجرّد,غير ملموس
+output - مخرجات,إنتاج,نتيجة
+resolution - قرار,حل,عزم
+assistance - مساعدة,عون
+graphics - رسوم,رسومات,صور
+protein - بروتين,مادة بروتينية
+transportation - النقل, المواصلات
+membership - عضوية, اشتراك
+moving - مؤثر, محزن
+programming - البرمجة, برمجة
+evaluation - تقييم, تقويم
+monthly - شهري, كل شهر
+basket - سلة, قفة
+weekly - أسبوعي, كل أسبوع
+installation - تركيب, تثبيت
+auction - مزاد, بيع بالمزاد
+random - عشوائي, بالصدفة
+certificate - شهادة, وثيقة
+motion - حركة, اقتراح
+trading - تجارة, تداول
+coverage - تغطية, مدى التغطية
+naked - عاري, بدون ملابس, مكشوف
+publishing - النشر, صناعة النشر
+palm - راحة اليد, كفّ اليد, كف
+manufacturing - التصنيع, صناعة, إنتاج صناعي
+fantasy - خيال, فانتازيا, عالم خيالي
+bug - حشرة, خلل (برمجي), خطأ
+rose - وردة, زهرة الورد
+joint - مشترك, جماعي, مفصل
+reporting - التقارير, التغطية, الإبلاغ
+nursing - التمريض, رعاية المرضى
+recovery - الشفاء, التعافي, الاسترداد
+comprehensive - شامل, وافي, متكامل
+universal - عالمي, شامل, كوني
+counter - المنضدة, عدّاد, كاونتر
+automatically - آليًا, تلقائيًا, بشكل تلقائي
+workshop - ورشة عمل, ورشة
+extension - تمديد, امتداد
+golden - ذهبي, ذهبي اللون, ثمين
+lighting - إضاءة, إنارة
+gene - جين, مورثة
+icon - أيقونة, رمز, شخصية بارزة
+delete - حذف, مسح, إزالة
+aids - مساعدات, وسائل مساعدة, أدوات مساعدة
+graphic - تصويري, صادم, رسومي
+tag - وسم, علامة, بطاقة
+framework - إطار عمل, هيكل, إطار
+disk - قرص, وسيلة تخزين
+revenue - إيرادات, عائدات, دخل
+gaming - الألعاب الإلكترونية, ألعاب الفيديو, اللعب
+clip - مشبك, مشبك شعر, قطعة تثبيت
+partnership - شراكة, تعاون
+editorial - افتتاحي, تحريري, افتتاحية
+economics - اقتصاد, علم الاقتصاد
+acid - حمض, حامضي
+failed - فاشل, لم ينجح
+ultimate - نهائي, أقصى, أهم
+forecast - توقع, تنبؤ, توقعات
+accuracy - دقة, صحة
+dynamic - ديناميكي, نشط, متغير
+gender - جنس, نوع اجتماعي
+agriculture - الزراعة, الفلاحة
+infrastructure - البنية التحتية, بنية تحتية
+nutrition - تغذية, تغذية صحية
+instant - فوري, لحظي, سريع
+automatic - آلي, تلقائي, أوتوماتيكي
+healthcare - الرعاية الصحية,الخدمات الصحية
+participation - المشاركة
+convention - مؤتمر,ملتقى,اجتماع كبير
+principal - رئيسي,أساسي,مدير المدرسة
+cruise - رحلة بحرية,يبحر
+dealer - تاجر,بائع
+nearby - قريب,بالقرب,بالجوار
+exposure - تعرض,تعرّض
+signature - توقيع
+circuit - دائرة,مسار
+hip - ورك
+promotion - ترقية,ترويج
+dot - نقطة,بُقعة صغيرة
+hidden - مخفي,خفي,مستتر
+revision - مراجعة,تنقيح,تعديل
+conservation - الحفاظ, الحماية, الصون
+evolution - التطور, تطور
+operator - مشغل, مُشغّل, شركة تشغيل
+usage - استخدام, استهلاك
+ink - حبر
+lane - حارة, ممر, مسلك
+sporting - رياضي, نزيه
+organic - عضوي, طبيعي
+equivalent - معادل, مكافئ, مساوي
+curriculum - منهج, منهاج, برنامج دراسي
+investor - مستثمر
+elementary - أساسي, ابتدائي, مبتدئ
+exit - مخرج, خروج, منفذ
+highway - طريق سريع, طريق رئيسي, أوتوبان
+booking - حجز, حجز مسبق
+portion - جزء, حصة
+notebook - دفتر, مفكرة
+disabled - معاق, معطّل
+retirement - تقاعد, التقاعد
+visa - تأشيرة, فيزا
+lens - عدسة
+democratic - ديمقراطي, داعم للديمقراطية
+bound - مقيد, ملزم, مربوط
+recognition - اعتراف, تعرف
+territory - إقليم, منطقة
+disability - إعاقة, عجز
+extensive - واسع, واسع النطاق
+affordable - ميسور التكلفة, في المتناول
+outstanding - ممتاز, بارز, مميز
+tournament - بطولة, منافسة
+terminal - نهائي, محطة
+empire - إمبراطورية
+newly - مؤخرًا, حديثًا
+expansion - توسع, امتداد
+downtown - وسط المدينة, مركز المدينة
+implement - ينفذ, يطبق, يجرى
+sufficient - كافٍ, كاف
+awareness - وعي, إدراك
+governor - محافظ, حاكم
+democracy - ديمقراطية
+insert - يدخل, يُدخل, يضع
+biological - بيولوجي, حيوي
+romance - رومانسية, قصة حب
+bargain - صفقة جيدة, صفقة
+satisfaction - رضا, ارتياح
+intellectual - مثقف, فكري
+carbon - الكربون, عنصر كيميائي
+interaction - تفاعل, تواصل
+dependent - معتمد, تابع
+mechanical - ميكانيكي, آلي
+applicant - مقدم طلب, متقدم, طالب
+diversity - تنوع, اختلاف
+deposit - عربون, وديعة, إيداع
+seminar - ندوة, حلقة دراسية, سمينار
+specify - حدد, يحدد, تحديد
+concrete - ملموس, خرساني, خرسانة
+completion - إكمال, إنهاء
+voting - تصويت, اقتراع
+consumption - استهلاك
+consultant - مستشار, استشاري
+ownership - الملكية, الحيازة, الامتلاك
+sustainable - مستدام, قابل للاستمرار, صديق للبيئة
+innovation - ابتكار, تجديد, تحديث
+parallel - متوازي, موازٍ, مماثل, تشابه
+bold - جريء, شجاع, واثق
+opera - أوبرا
+asset - أصل, ممتلكات, ميزة
+exception - استثناء
+duration - المدة, طول المدة, المَدى
+fabric - قماش, نسيج, بنية
+primarily - أساسًا, بشكل رئيسي, بالدرجة الأولى
+recruitment - توظيف, استقطاب
+cute - لطيف, ظريف, جذاب
+expertise - خبرة, مهارة متخصصة, اختصاص
+mechanism - آلية, ميكانيزم, طريقة
+welfare - مساعدة اجتماعية, إعانة, رفاهية, رعاية
+peer - ندّ، زميل
+innovative - مبتكر، مُجدّد
+legend - أسطورة، حكاية
+monster - وحش، مخلوق مخيف
+formation - تكوين، تشكيل
+rail - سكة حديد، درابزين
+determination - إصرار، عزيمة
+animation - رسوم متحركة، فيلم متحرك
+rob - يسرق، ينهب، يسطو على
+ongoing - مستمر، جارٍ
+era - عصر، حقبة
+analyst - محلل، محلّل بيانات
+attachment - مرفق، تعلّق
+comic - مضحك، قصة مصورة
+jet - طائرة نفاثة، نفاث
+crack - شق، صدع
+craft - حرفة،صناعة يدوية
+terrorism - إرهاب
+ethnic - عرقي،إثني
+vertical - عمودي،رأسي
+interpretation - تفسير،تأويل
+deck - سطح،منصة،سطح السفينة
+temple - معبد،صدغ
+genetic - وراثي،جيني
+immigration - هجرة،هجرة إلى بلد آخر
+inquiry - استعلام،استفسار
+exhibit - عرض،معروض
+visible - مرئي،واضح
+receiver - مستلم،جهاز استقبال
+progressive - تقدمي
+championship - بطولة
+depression - اكتئاب،كساد
+tissue - منديل،مناديل
+fraud - احتيال،تزوير
+workplace - مكان العمل،موقع العمل
+clinic - عيادة
+packet - عبوة،حزمة
+placement - وضع،تعيين
+subsequent - لاحق،تالي
+mayor - عمدة،رئيس البلدية
+adequate - كافٍ،مناسب
+hence - لذلك،بالتالي
+occupation - مهنة،وظيفة
+radiation - إشعاع
+overseas - في الخارج, عبر البحار, خارج البلاد
+globe - كرة أرضية, العالم
+medication - دواء, علاج
+pride - فخر, اعتزاز
+independence - استقلال, استقلالية
+survival - بقاء, نجاة
+screening - فحص, تدقيق
+lifetime - مدى الحياة, عمر
+puzzle - لغز, أحجية
+penalty - عقوبة, غرامة
+casual - غير رسمي, عفوي
+divorce - طلاق, يطلق
+boost - زيادة, تعزيز, دعم
+scholarship - منحة دراسية, منحة
+pension - معاش, معاش تقاعدي
+diverse - متنوع, متعدد
+genuine - حقيقي,أصيل,صادق
+overnight - ليلاً,طوال الليل,بين عشية وضحاها
+exceed - يتجاوز,يفوق,يزيد عن
+probability - احتمال,احتمالية
+literary - أدبي
+pill - حبّة,قرص,كبسولة
+theft - سرقة
+seeker - طالب,باحث,طامح
+wisdom - حكمة,فطنة
+deadline - الموعد النهائي,آخر موعد,موعد التسليم
+shore - شاطئ,ضفة
+destruction - دمار,تدمير
+disorder - اضطراب,خلل,مرض
+conventional - تقليدي,مألوف
+habitat - موطن,مواطن,بيئة
+punk - بانك,موسيقى بانك
+besides - بالإضافة إلى,علاوة على ذلك
+collector - جامع,هاوٍ لجمع
+convenience - راحة,تيسير
+terror - رعب,خوف شديد
+clerk - كاتب,موظف
+orchestra - أوركسترا,فرقة موسيقية
+moreover - علاوة على ذلك,بالإضافة
+lottery - يانصيب,قرعة
+aside - جانبا,إلى الجانب
+trace - أثر,علامة,يتتبع
+voluntary - طوعي,تطوعي
+consult - استشير,استشارة
+greatly - إلى حد كبير,كثيرًا
+arrow - سهم,إشارة
+weird - غريب، عجيب
+oxygen - أكسجين
+stroke - ضربة، سكتة دماغية
+headquarters - مقر، المقر الرئيسي
+hook - خطاف، سنارة
+proceed - يستمر، يمضي قدماً
+timing - توقيت، توقيت زمني
+donation - تبرع
+workforce - القوى العاملة، القوة العاملة
+founder - مؤسس، منشئ
+steam - بخار
+restore - يستعيد، يُرمّم، يعيد
+variation - اختلاف، تباين، تغيير
+chase - مطاردة، ملاحقة
+fame - شهرة، صيت
+extract - مقتطف, مستخلص, يستخرج
+eliminate - يزيل, يقضي على, يستبعد
+preference - تفضيل, أولوية
+shaped - مصمم على شكل, مُشكّل, ذا شكل
+instantly - فورًا, على الفور, مباشرة
+artwork - عمل فني, لوحة
+terrorist - إرهابي
+suffering - معاناة, ألم
+neutral - محايد, حيادي, غير متحيز
+rat - جرذ, فأر
+spectacular - مذهل, رائع, خلاب
+jury - هيئة المحلفين, محلفون
+potentially - محتملًا, ربما, من الممكن
+considerable - كبير, ملحوظ
+alien - أجنبي, غريب, مخلوق فضائي
+thesis - أطروحة, رسالة
+frequent - متكرر, كثير الحدوث
+distinct - مختلف, مميّز
+hopefully - آمل, نأمل, على أمل أن
+differ - يختلف, يتباين
+candle - شمعة
+formerly - سابقًا, في الماضي
+comparative - مقارن, نسبيًا
+strictly - بصرامة, تمامًا
+psychological - نفسي, سيكولوجي
+elegant - أنيق, راقٍ
+margin - هامش, فرق
+fake - مزيف, زائف
+commander - قائد, آمِر
+interval - فاصل, فترة
+spare - احتياطي, زائد, وفّر, أعف
+proportion - نسبة, حصة
+significance - أهمية, دلالة
+scenario - سيناريو, موقف محتمل
+exotic - غريب, من بلاد بعيدة, مثير
+mate - صديق, رفيق, يتزاوج
+grocery - بقالة, متجر بقالة, مؤونة
+emission - انبعاث, إصدار, إطلاق
+balanced - متوازن, متعادل, موزون
+exclude - يستبعد, يستثني, لا يشمل
+anxiety - قلق, توتر, رهبة
+prompt - يحث, يحفز, يذكر
+precious - ثمين, عزيز, قيم
+annually - سنويًا, كل سنة, بصورة سنوية
+essentially - في الأساس, جوهريًا, أساسًا
+isolated - معزول، منعزل
+compound - مركب، مُركَّب (مادة مركبة)
+technological - تكنولوجي، تقني
+demonstration - مظاهرة، تظاهرة
+addiction - إدمان، اعتياد ضار
+identical - مطابق، متماثل
+observer - مراقب، مشاهد
+somehow - بطريقة ما، بشكل ما
+adjust - يعدّل، يضبط
+sophisticated - متطور، راقٍ، معقَّد
+darkness - ظلمة، عتمة
+manufacture - يصنع، ينتج
+challenging - مثير للتحدي، صعب
+landing - هبوط، مصطبة (منصة السلم)
+composer - ملحن
+bias - انحياز,تحيّز
+dairy - ألبان,منتجات الألبان
+tap - صنبور,حنفية,نقر
+additionally - بالإضافة إلى ذلك,علاوة على ذلك
+martial - حربي,عسكري,فنون قتالية
+wheat - قمح
+unity - وحدة,تماسك
+parade - موكب,استعراض
+trigger - مسبب,زناد,يثير
+fever - حمى
+inflation - تضخّم
+reasonably - بشكل معقول,عقلاني
+treasure - كنز,ثروة
+limitation - قيد,حدّ,محدودية
+curious - فضولي,متعطش للمعرفة
+stunning - مذهل,ساحر,رائع
+ton - طن
+immune - محصّن,معافى
+incorrect - خاطئ,غير صحيح
+perception - إدراك,تصور,فهم
+canal - قناة مائية,مجرى مائي
+dive - غوص,غطسة,قفزة
+assumption - افتراض,تخمين
+incentive - حافز,دافع
+assure - يؤكد,يطمئن
+brick - طوبة,آجر
+shortly - قريبًا,بعد وقت قصير
+cabin - كوخ,مأوى
+journalism - الصحافة,الإعلام
+interact - يتفاعل,يتواصل,يتعامل
+gorgeous - رائع، جميل جداً، فاتن
+tribe - قبيلة، عشيرة
+skilled - ماهر، متمرس
+confusion - ارتباك، حيرة
+medal - ميدالية، وسام
+harbour - ميناء، مرفأ
+bat - خفاش، مضرب
+precise - دقيق، محدد
+cave - كهف، مغارة
+creativity - إبداع، ابتكار
+overcome - يتغلب على، يتخطى
+inspector - مفتش، مراقب
+trap - فخ، مصيدة
+fool - أحمق، سفيه، مغفل
+racial - عنصري، عرقي
+integrate - يُدمج, يندمج
+jail - سجن, حبس
+scratch - خدش, يخدش
+rocket - صاروخ
+nasty - بشع, مُقزز
+invasion - غزو
+strengthen - يقوّي, يعزّز
+motivation - حافز, دافع
+consistently - باستمرار, بثبات
+subsequently - لاحقًا, بعد ذلك
+thumb - إبهام
+restriction - تقييد, قيد
+incorporate - يُدرج, يدمج
+dominant - مسيطر, سائد
+sponsorship - رعاية, دعم مالي
+fraction - كسر, جزء, جزء صغير
+uncertainty - عدم اليقين, شك
+marker - قلم تحديد, ماركر, قلم تمييز
+beneficial - مفيد, نافع
+fabulous - رائع, مذهل
+literally - حرفيًا, بمعنى حرفي
+spice - بهار, توابل
+tension - توتر, شدّة
+envelope - مظروف, ظرف
+remarkable - ملحوظ, رائع, استثنائي
+assign - يُكلف, يعيّن, يخصص
+accommodate - يستوعب, يوفر, يكيّف
+lyric - كلمات الأغنية, كلمات
+dump - يرمي, يلقي, يترك
+warming - احترار, تدفئة, تسخين
+entrepreneur - رائد أعمال, رائدة أعمال
+excessive - مفرط, زائد
+consequently - وبالتالي, ولذلك
+freely - بِحُرّية, دون قيود
+briefly - بإيجاز, لفترة قصيرة
+genius - عبقري, نابغة
+barely - بالكاد, بصعوبة
+balloon - بالون, منطاد صغير
+urgent - عاجل, مستعجل
+indication - دليل, إشارة
+roughly - تقريباً, بحوالي
+accurately - بدقة, بصورة دقيقة
+thoroughly - تمامًا, بإتقان
+questionnaire - استبيان, استمارة أسئلة
+dare - يتجرأ, يجرؤ
+conspiracy - مؤامرة, مؤامرة سرية
+evident - واضح, جلي
+tackle - يعالج, يتعامل مع, تدخل, عرقلة
+panic - ذعر, هلع
+basement - قبو, طابق سفلي
+efficiently - بفعالية, بكفاءة
+textbook - كتاب دراسي, كتاب مدرس
+entertaining - ممتع, مسلٍ
+hypothesis - فرضية, افتراض
+precisely - بدقة, بالضبط
+widespread - منتشر, واسع الانتشار
+homeless - بلا مأوى, مشرد
+publicity - دعاية, تغطية إعلامية
+marathon - ماراثون, سباق طويل
+badge - شارة, بطاقة تعريف
+wrist - معصم,رسغ
+civilization - حضارة,تمدن
+helmet - خوذة,خوذة الرأس
+tsunami - تسونامي,موجة مدية
+scholar - عالم,باحث
+accomplish - يُنْجِز,يحقِق
+myth - أسطورة,خرافة
+gig - حفل,عرض,وظيفة مؤقتة
+accent - لهجة,نبرة
+fare - أجرة,ثمن الرحلة
+herb - عشبة,نبتة طبية,نبات عطري
+cliff - جرف,منحدر صخري
+ballet - باليه,رقص الباليه
+distant - بعيد,منعزل
+worm - دودة,يرقة
+deadly - مميت,قاتل
+necessity - ضرورة,حاجة
+obesity - السمنة,البدانة
+survivor - ناجي,باقٍ على قيد الحياة
+undertake - يتولى,يتعهد,يقوم بـ
+tear - دمعة,يمزق
+tragedy - مأساة,كارثة
+lately - مؤخرًا,في الآونة الأخيرة
+likewise - كذلك,بالمثل
+charming - ساحر,جذاب
+restrict - يقيّد,يحد
+beside - بجانب,إلى جانب
+ladder - سلم
+dramatically - بشكل كبير,بشكل مفاجئ
+negotiation - تفاوض,مفاوضات
+controversial - مثير للجدل،جدلي
+blanket - بطانية،غطاء،لحاف
+pursuit - سعي،ملاحقة،مطاردة
+greenhouse - دفيئة،بيت زجاجي
+colony - مستعمرة،مستوطنة
+temporarily - مؤقتًا،لفترة مؤقتة
+transmit - ينقل،يرسل،يبث
+hunger - جوع،جوع شديد
+surgeon - جراح،طبيب جراح
+magnificent - رائع،مهيب،عظيم
+norm - معيار،قاعدة،أعراف
+fossil - حفرية،بقايا متحجرة
+therapist - معالج،أخصائي علاج نفسي،معالج نفسي
+promising - واعد،مبشر
+thorough - شامل،دقيق،متقن
+cope - يتعامل مع, يتغلب على, يواجه
+controversy - جدل, خلاف عام
+choir - جوقة, كورال, فرقة غنائية
+spokesman - متحدث رسمي, ناطق باسم
+sufficiently - بشكل كافٍ, بما فيه الكفاية
+racism - عنصرية
+modest - متواضع, بسيط, محتشم
+clarify - يوضح, يبين, يشرح
+activate - يشغّل, يفعّل
+depart - يغادر, ينطلق, يرحل
+considerably - بشكل كبير, كثيرًا
+useless - غير مفيد, عديم الفائدة, بلا جدوى
+enjoyable - ممتع, مسلٍ, سار
+negotiate - يتفاوض, يناقش, يفاوض
+exploit - يستغل, يستفيد من, ينتهز فرصة
+permanently - دائمًا, بشكل دائم, إلى الأبد
+distinguish - يميز, يفرّق بين
+patience - الصبر, التحمل
+sometime - في وقتٍ ما, في وقت لاحق
+alongside - بجانب, إلى جانب, جنبًا إلى جنب
+probable - محتمل, مرجّح, ممكن
+appropriately - بشكل مناسب, بشكل ملائم, على نحو مناسب
+withdraw - يسحب, ينسحب, يسحب نقودًا
+pause - توقف مؤقت, وقفة, توقف
+globalization - العولمة, التدويل
+corridor - ممر, رواق
+rebuild - إعادة بناء, يبني من جديد
+memorable - لا يُنسى, مميّز
+monument - نصب تذكاري, نصب
+loyal - مخلص, وفيّ, وفي
+spite - الضغينة، الحقد
+guideline - دليل، إرشاد
+tendency - ميل، اتجاه، نزعة
+embrace - يتبنى، يحتضن
+purely - فقط، بحتًا
+skull - جمجمة، قحف
+adequately - بشكلٍ كافٍ، بما يكفي
+fragment - شظية، قطعة، جزء
+recruit - مجنّد، موظف جديد، يجند، يوظف
+ambulance - سيارة إسعاف
+scandal - فضيحة
+rival - منافس
+accountant - محاسب
+offender - المرتكب، الجاني، المخالف
+refugee - لاجئ
+mechanic - ميكانيكي, عامل صيانة
+firmly - بحزم, بقوة
+outfit - زي, ملابس
+altogether - تمامًا, إجمالًا
+equip - يزود, يجهز
+compulsory - إلزامي, إجباري
+severely - بشدة, بشكل خطير
+whoever - من, أي شخص كان
+regulate - ينظم, يضبط
+shortage - نقص, قلة
+spill - يسكب, ينسكب
+goodness - طيبة, يا إلهي
+bombing - قصف
+inevitable - حتمي, لا مفر منه
+swallow - يبتلع
+cue - إشارة, تلميح
+drought - جفاف, قحط
+heal - يشفي, يلتئم
+passionate - شغوف, متحمّس, عاطفي, حماسي
+economist - اقتصادي, خبير اقتصادي
+litter - نفايات, قمامة
+viewpoint - وجهة نظر, رأي
+cheer - هتاف, تشجيع, يهتف, يشجع
+extensively - بشكل واسع, على نطاق واسع, بالتفصيل
+ridiculous - سخيف, غير منطقي, مبالغ فيه
+elbow - كوع, مرفق
+specialize - يتخصص, يختص
+stimulate - يحفز, ينشط
+hilarious - مضحك جدًا, هزلي
+unfortunate - مؤسف, غير محظوظ
+defender - مدافع,حامي
+racist - عنصري
+convey - يوصل,ينقل,يعبر عن
+fond - محب,مولع,مُعجب بـ
+prohibit - يمنع,يحظر
+suspend - يعلّق,يوقف مؤقتًا
+illusion - وهم,خيال,خداع بصري
+tragic - مأساوي,مؤسف
+stance - موقف,وضعية
+derive - يستمد,يشتق من,أتى من
+dull - ممل,باهت,غير حاد
+critically - بانتقاد,بشكل نقدي
+fortunate - محظوظ,سعيد الحظ,من حسن الحظ
+unacceptable - غير مقبول,مرفوض
+honesty - صدق,أمانة
+suburb - ضاحية, ضواحي
+relieve - يخفف, يسكن
+evolve - يتطور, يتغير تدريجيًا
+scare - خوف, يخيف, يرعب
+historian - مؤرخ
+comprise - يتكون من, يشمل
+referee - حكم, مُحكِّم
+broadly - بصفة عامة, على نطاق واسع
+speculation - تكهن, تخمين
+shocking - صادم, مذهل
+anticipate - يتوقع, يستبق
+unite - يوحّد, يجمع
+ruin - يُدمر, يخرب, خراب
+openly - علنًا, بصراحة
+convincing - مقنع
+optimistic - متفائل, متفائلة
+certainty - يقين, تأكد
+cheek - خد, وجنة, جانب المؤخرة
+predictable - متوقع, قابل للتنبؤ
+pity - شفقة, أسف
+accidentally - بالخطأ, عن طريق الخطأ
+steadily - بثبات, باستمرار
+undergo - يخضع لـ, يمر بـ, يتعرّض لـ
+troop - فرقة, فوج, مجموعة
+inevitably - حتمًا, لا مفر منه, بالضرورة
+nowadays - في الوقت الحاضر, هذه الأيام, الآن
+perceive - يدرك, يلاحظ, يشعر بـ
+disappointment - خيبة أمل
+robbery - سطو, سرقة بالإكراه
+amusing - مسلٍ, طريف, مضحك
+risky - خطِر, محفوف بالمخاطر
+desperately - بشدة, بيأس
+reinforce - يعزّز, يقوّي, يدعم
+emotionally - عاطفياً, من الناحية العاطفية
+absorb - يمتص, يستوعب
+occupy - يشغل, يحتل
+chop - يقطع, يفرم
+compose - يؤلف, يكتب, يكوّن
+miner - عامل منجم, منقب
+spectator - متفرج, مشاهد
+obstacle - عقبة, حاجز
+gesture - إيماءة, إشارة
+litre - لتر
+fundamentally - أساسياً, جوهرياً
+metaphor - استعارة, مجاز
+furious - غاضب جدًا, غاضب بشدة
+sympathetic - متعاطف, متفهم
+isolate - يعزل, يفصل
+remarkably - بشكل ملحوظ, بشكل مدهش
+stall - كشك, دكان صغير, توقف مؤقت
+miserable - تعيس, بائس
+trillion - تريليون, ألف مليار
+apology - اعتذار
+awkward - محرج, غير مريح
+wander - يتجول, يتنقل بلا هدف
+relieved - مرتاح, مرتاح البال
+ancestor - سلف, جد
+mosque - مسجد
+terribly - بشدة, للغاية
+implication - دلالة, إيحاء, مغزى
+sibling - أخ أو أخت,شقيق/شقيقة
+genuinely - بصدق,حقًا,بإخلاص
+flavour - نكهة,طعم
+motivate - يحَفِّز,يلهم
+coincidence - صدفة,تزامن
+confess - يعترف,يُقِرّ,يفصح
+fulfil - يُوفي,ينفذ,يحقق
+disagreement - خلاف,اختلاف في الرأي,نزاع
+firefighter - رجل إطفاء,إطفائي
+slogan - شعار,عبارة دعائية
+classify - يصنّف,يفرز,يرتب
+leaflet - منشور,نشرة,كتيب صغير
+trait - صفة,سمة,ميزة
+spokesperson - المتحدث الرسمي,متحدث باسم
+resign - يستقيل,يتنحى
+recession - ركود, كساد
+astonishing - مذهل, مدهش
+devote - يُكرِّس, يُخصِّص
+discourage - يثبّط, يعيق
+colourful - ملوّن, زاهي, ملون
+novelist - روائي, كاتب روايات
+inherit - يرث
+spoil - يُفسد, يضر, يدلّل
+invade - يغزو, يحتل
+ethic - مبدأ أخلاقي, أخلاق
+spokeswoman - متحدثة, ناطقة
+broadcaster - مذيع, مرسِل, جهة بث
+disturb - يزعج, يعطل
+forbid - يحظر, يمنع
+reckon - يظن, يعتقد, يحسب
+infer - يستنتج،يستخلص
+unfold - يفتح،يفرِد
+speculate - يتكهن،يفترض
+tonne - طن،طن متري
+distract - يشتت،يصرف الانتباه
+disappoint - يخيب الأمل،يخيب
+precede - يسبق،يأتي قبل
+settler - مستوطن،مقيم
+starve - يجوع،يموت جوعًا
+firework - ألعاب نارية،مفرقعات
+erupt - يثور،ينفجر
+inhabitant - ساكن،قاطع
+protester - محتج،متظاهر
+terrify - يرعب،يفزع
+full-time - دوام كامل،بدوام كامل
+make-up - مكياج, مستحضرات تجميل
+part-time - دوام جزئي, جزئي
+short-term - قصير الأمد, قصير المدى
+so-called - ما يسمى بـ, مزعوم
+rock - صخرة, حجر
+lead - الصدارة, قيادة, يقود
+ring - خاتم, يرن, رنين
+rest - راحة, استراحة, يستريح
+race - سباق, يتسابق
+wind - رياح, ريح, يلف
+bear - دب, يتحمّل, يحتمل
+mine - خاص بي, منجم, لي
+refuse - يرفض, رفض
+copyright - حقوق الطبع والنشر, حق نشر
+shipping - شحن, توصيل, شحن البضائع
+directory - دليل,فهرس,مجلد
+listing - قائمة,إعلان
+thread - خيط,سلسلة رسائل,موضوع نقاش
+archive - أرشيف,مستودع سجلات
+log - سجل,دفتر تسجيل,تسجيل
+auto - سيارة,تلقائي,مؤتمت
+newsletter - نشرة إخبارية,بيان دوري
+domain - مجال,نطاق,حقل
+license - يرخّص,يمنح ترخيصاً
+hardware - عتاد,معدات,أجهزة
+kingdom - مملكة
+storage - تخزين,مساحة تخزين,مخزن
+availability - توافر,إتاحة,توفر
+bay - خليج,مرفأ صغير
+casino - كازينو,صالة قمار
+mature - ناضج,بالغ
+rental - إيجار,استئجار
+browser - متصفح,مستعرض
+interface - واجهة,وصلة
+enterprise - مؤسسة,مشروع,مقاولة
+processing - معالجة,تصفية
+republic - جمهورية
+filter - مرشح,فلتر
+default - الإعداد الافتراضي,القيمة الافتراضية
+faculty - هيئة تدريس,أعضاء هيئة التدريس
+maintenance - صيانة,حِفظ
+desktop - سطح المكتب,الشاشة الرئيسية
+implementation - تنفيذ,تطبيق
+respective - المناسب لكل,الخاص بكل
+suite - جناح,طقم,مجموعة
+skip - يتخطى, يقفز, يغيب عن
+gear - ترس, عتاد, معدات
+documentation - توثيق, وثائق, مستندات
+clinical - سريري, عيادي
+commerce - تجارة, معاملات تجارية
+amateur - هاوٍ, غير محترف, هاوية
+oral - شفهي, فموي
+functional - وظيفي, عملي
+patch - رقعة, لصاقة, بقعة
+saint - قديس, وليّ
+premium - علاوة, قسط, مميز
+attorney - محامٍ, وكيل قانوني
+upgrade - ترقية, تحديث, تحسين
+administrative - إداري, متعلق بالإدارة
+integrated - متكامل, مدمج
+configuration - تكوين، إعداد، ترتيب
+merchant - تاجر، بائع، تاجر تجاري
+compliance - الامتثال، الالتزام، التقيد
+marine - بحري، بحريّ
+acceptance - قبول، موافقة
+abuse - إساءة، إساءة معاملة، يسيء
+interactive - تفاعلي، تفاعلية
+offering - عرض، تقديم، عطاء
+variable - متغير، قابل للتغيير، متقلب
+applicable - قابل للتطبيق، سارٍ، معمول به
+laser - ليزر، شعاع ليزر
+dedicated - مكرّس، ملتزم، متفانٍ
+assembly - تجمّع، اجتماع، تركيب
+personnel - الموظفون، الأفراد، الطاقم
+anonymous - مجهول، بلا اسم، متخفي
+alert - متيقظ,تنبيه,ينبّه
+integration - اندماج,تكامل,دمج
+vice - رذيلة,عادة سيئة
+ray - شعاع,شُعاع ضوئي
+eligible - مؤهل,مستحق
+handling - تعامل,مناولة,معاملة
+residential - سكني
+protocol - بروتوكول,إجراءات,قواعد
+query - استفسار,سؤال,استعلام
+replacement - بديل,استبدال,تبديل
+strategic - استراتيجي,مدروس
+spam - بريد مزعج,رسائل غير مرغوب فيها,سبام
+ministry - وزارة
+legislation - تشريع,قانون
+administrator - مسؤول إداري,مدير,مشرف
+dual - ثنائي, مزدوج
+crystal - بلّور, كريستال
+academy - أكاديمية, معهد
+portfolio - محفظة أعمال, ملف أعمال
+exclusive - حصري, خاص
+toll - رسوم عبور, رسوم طريق
+prevention - وقاية, منع
+utility - خدمة, منفعة, مرفق
+amendment - تعديل, إضافة
+standing - واقف, قائم
+bonus - مكافأة, علاوة
+subscription - اشتراك
+gambling - قمار, مقامرة
+provision - توفير, إمداد, تدبير
+removal - إزالة, نزع, إبعاد
+trademark - علامة تجارية, شعار مسجل, شعار
+interior - داخلي, داخل, باطن
+optical - بصري
+conversion - تحويل, تبديل
+serial - مسلسل, متسلسل, متتابع
+broadband - النطاق العريض, إنترنت عالي السرعة
+ratio - نسبة, علاقة نسبية
+bass - باس, صوت جهير, نوع من السمك باس
+prescription - وصفة طبية, روشتة
+marketplace - سوق, سوق إلكتروني, سوق المدينة
+remains - بقايا, ما تبقى, آثار
+generic - عام, غير تابع لعلامة تجارية, غير مميز
+peak - ذروة, قمة, أعلى نقطة
+transit - عبور, انتقال, مواصلات
+angel - ملاك, شخص طيب
+accordance - امتثال,توافق
+width - عرض
+array - مصفوفة,مجموعة مرتبة,صف
+compensation - تعويض,مقابل
+backup - نسخة احتياطية,باك أب
+heritage - تراث,موروث
+agricultural - زراعي
+plug - قابس,سدادة,يوصل,يسد
+transmission - نقل,إرسال,انتقال
+logic - منطق,تفكير منطقي
+identification - هوية,تحديد الهوية,إثبات شخصية
+guidance - إرشاد,توجيه,نصيحة
+trail - مسار,أثر,خط سير,يتبع
+enforcement - تطبيق,تنفيذ,إنفاذ
+buddy - صديق,رفيق,زميل
+poll - استطلاع رأي, استفتاء, استطلاع
+notify - أخطر, يبلغ, يُعلم, إعلام
+scope - نطاق, مدى, مجال
+pregnancy - حمل, فترة الحمل
+biography - سيرة حياة, سيرة شخصية, سيرة
+upcoming - قادم, قريب, مُرتقب
+efficiency - كفاءة, فعالية, قدرة على الأداء
+linear - خطي, مستقيم, خطي التغير
+reform - إصلاح, تعديل, إصلاح قانوني
+alliance - تحالف, ائتلاف, شراكة
+suck - يمتص, يكون سيئًا, يمصّ
+rear - خلفي, مؤخرة, خلف
+parameter - معامل, مِعيار, محدد
+processor - معالج, وحدة المعالجة, معالج البيانات
+supreme - أعلى, سامٍ, أسمى, عليا
+submission - تقديم, تسليم
+regulatory - تنظيمي, رقابي
+inspection - تفتيش, معاينة, فحص
+transaction - معاملة, صفقة, عملية تجارية
+outlet - منفذ بيع, مخرج, منفذ
+execution - تنفيذ, إعدام
+contractor - مقاول, مقاول خارجي
+patent - براءة اختراع, حقوق اختراع
+slot - فتحة, فترة, موضع
+catalogue - كتالوج, فهرس, قائمة منتجات
+behalf - نيابة عن, لصالح
+loop - حلقة, دورة, حلقة مغلقة
+resume - استأنف, يستأنف, تابع
+premier - الأول, الأبرز, الرئيسي
+consent - موافقة, إذن, رضى
+audit - تدقيق,مراجعة حسابات
+chamber - قاعة,غرفة,حجرة
+province - مقاطعة,إقليم,محافظة
+formula - صيغة,معادلة,طريقة
+constitution - دستور,نظام أساسي
+consultation - استشارة,مشاورة
+resistance - مقاومة,ممانعة
+memorial - نصب تذكاري,تذكار
+forth - إلى الأمام,قدماً,فصاعداً
+spy - جاسوس,يتجسس
+classification - تصنيف,تقسيم
+physician - طبيب,طبيبة
+cutting - تقطيع,قصاصة,قطع
+superior - متفوق,أرقى,أعلى
+magnetic - مغناطيسي,ممغنط
+outlook - نظرة،وجهة نظر،توقع
+echo - صدى،تكرار
+grid - شبكة،شبكة خطوط
+experimental - تجريبي،اختباري
+earnings - أرباح،دخل،عوائد
+banner - لافتة،شعار
+charter - ميثاق،عقد تأسيسي
+acquisition - الاستحواذ،اكتساب،اقتناء
+reverse - عكسي،معكوس،عكس
+pulse - نبض،دقات
+strip - شريط،يزيل،يجرد
+specification - مواصفات،محددات
+accessible - متاح،سهل الوصول،قابل للوصول
+representation - تمثيل،عرض
+pump - مضخة،يضخ
+legislative - تشريعي, متعلق بالتشريع
+trailer - مقطورة, الإعلان التشويقي
+residence - مسكن, محل إقامة
+density - كثافة
+statistical - إحصائي
+bulk - الجزء الأكبر, كمية كبيرة
+sin - خطيئة, ذنب
+adoption - تبني, اعتماد
+grace - نعمة, رقة, رقي
+collaboration - تعاون, شراكة
+detection - كشف, اكتشاف
+entity - كيان, جهة
+settlement - تسوية, مستوطنة
+operational - تشغيلي, قيد التشغيل
+liberal - ليبرالي, متفتح, متساهل
+corresponding - مطابق،مقابل
+excess - زائد،فائض
+mining - التعدين،استخراج المعادن
+liberty - الحرية،الاستقلال
+commissioner - مفوض،مسؤول
+reliability - موثوقية،اعتمادية
+respectively - على التوالي،بالترتيب
+productivity - الإنتاجية،معدل الإنتاج
+crown - تاج،قمة
+diagnosis - تشخيص،تقرير طبي
+gross - مقرف،إجمالي
+admission - دخول،قبول،اعتراف
+seal - ختم،فقمة
+structural - بُنيوي،هيكلي
+municipal - بلدي،بلدية
+simulation - محاكاة, تمثيل
+layout - تخطيط, تصميم, ترتيب
+cabinet - خزانة, دولاب
+dose - جرعة, مقدار
+composition - تكوين, تأليف, مقال
+nationwide - وطنيًا, على مستوى البلاد
+buffer - عازل, مخفف
+commentary - تعليق, تعليق شفهي, تعليق كتابي
+mutual - متبادل, مشترك
+pipeline - خط أنابيب, مسار
+attribute - صفة, سمة, ينسب
+coordinator - منسق, منظم
+summit - قمة, اجتماع قمة
+substantial - كبير, جوهري
+glance - لمحة, نظرة سريعة, يلمح
+foster - يشجع, يرعى, يعزز
+passing - مرور, عبور
+spectrum - طيف, نطاق
+venture - مغامرة, مشروع مخاطِر, مخاطرة
+involvement - مشاركة, انخراط, تورط
+disclosure - إفصاح, كشف, إظهار
+establishment - مؤسسة, منشأة
+senator - سيناتور, عضو مجلس الشيوخ
+yield - يُنتج, ينتج, محصول, عائد
+radar - رادار, جهاز رصد
+undergraduate - طالب جامعي, طالب قبل التخرج
+combat - قتال, مواجهة, يحارب
+effectiveness - فعالية, فاعلية, كفاءة
+ward - جناح, قسم, حي
+beast - وحش, بهيمة, دابّة
+absence - غياب, انعدام, عدم الحضور
+cluster - عنقود, مجموعة, كتلة
+partial - جزئي, ناقص
+ranking - ترتيب, تصنيف, مرتبة
+verify - يتحقق من, يتأكد, يؤكد
+copper - نحاس
+warehouse - مستودع, مخزن
+violation - انتهاك, مخالفة, خرق
+stability - استقرار, ثبات
+institutional - مؤسسي, متعلق بالمؤسسة
+solo - منفرد, بمفرده, وحيد
+excellence - تميّز, تفوق, امتياز
+vacuum - مكنسة كهربائية, مكنسة
+quest - بحث, سعي, مهمة
+pioneer - رائد, مُبَادِر, مُؤَسِّس
+coastal - ساحلي
+segment - جزء,شريحة,قسم
+regardless - بغض النظر عن,مهما يكن
+latter - الثاني, الأخير
+syndrome - متلازمة
+attendance - حضور,نسبة الحضور
+ease - سهولة,يخفف,يسر
+arena - ساحة,مدرج,قاعة
+deputy - نائب
+governance - حوكمة,إدارة
+mill - مطحنة,مصنع,مطحن
+chronic - مزمن
+tobacco - تبغ
+worship - عبادة,يعبد
+capability - قدرة,إمكانات,كفاءة
+precision - دقة, إتقان
+reproduction - التكاثر, إعادة إنتاج, استنساخ
+sole - وحيد, حصري, فقط
+franchise - امتياز تجاري, حق الامتياز, فرنشايز
+rehabilitation - إعادة تأهيل, تأهيل
+odds - احتمالات, فرص
+insider - مطلع, شخص من الداخل, داخلي
+integrity - نزاهة, أمانة, استقامة
+discrimination - تمييز, تفرقة
+legacy - إرث, تراث, أثر
+intermediate - متوسط, وسطي, متوسط المستوى
+pad - وسادة, قطعة مبطنة, لباد
+glory - مجد, بهاء, فخر
+versus - ضد, مقابل
+rod - قضيب, عصا, ساق
+preliminary - تمهيدي,أولي,مبدئي
+suspension - تعليق,إيقاف مؤقت
+correction - تصحيح,تعديل
+supplement - مكمل,إضافة,ملحق,يزيد
+infant - رضيع,مولود,طفل رضيع
+fluid - سائل,مائع
+machinery - ماكينات,آلات,مكائن
+equation - معادلة,معادلة رياضية
+dimension - بُعد,مقياس,قياس
+devil - شيطان,الشيطان
+comply - يلتزم,يطيع,ينفذ
+funeral - جنازة,مراسم دفن
+orientation - توجيه,تعريف,تعريف ابتدائي
+swing - يتأرجح,أرجوحة,تأرجح
+flexibility - مرونة,قابلية التكيف
+boundary - حد، حدود، فاصل
+elite - نخبة، صفوة
+spin - دوران، لفة، يدور
+jurisdiction - اختصاص، سلطة قضائية، ولاية قضائية
+declaration - إعلان، تصريح
+noble - نبيل، شريف، سامٍ
+recipient - مستلم، متلقي، مستفيد
+migration - هجرة، انتقال
+judicial - قضائي، قضائيّ
+adjustment - تعديل، ضبط
+collective - جماعي، مشترك
+coalition - تحالف، ائتلاف
+dawn - فجر، مطلع الصباح
+torture - تعذيب، عذاب
+restoration - ترميم، استعادة
+confirmation - تأكيد, إثبات
+supervisor - مشرف, مدير
+liver - كبد
+liable - مسؤول قانونيًا, مرجح, عرضة
+petition - عريضة, التماس
+literacy - القراءة والكتابة, محو الأمية
+intervention - تدخل, تدخّل
+modification - تعديل, تغيير
+moderate - معتدل, متوسط
+assurance - طمأنة, تأكيد
+beam - عارضة, شعاع
+minimal - ضئيل, أدنى, بسيط
+allocation - تخصيص, حصة
+disposal - التخلص, إلقاء
+mask - قناع, ستار
+intent - نية,قصد,هدف
+engagement - ارتباط,مشاركة,اتفاق
+blade - نصل,شفرة
+merely - فقط,مجرد
+cooperative - متعاون,تعاوني
+transformation - تحول,تغيّر
+facilitate - يسهل,يساعد على
+subscriber - مشترك,مُشْتَرِك
+organizational - تنظيمي,إداري
+dispute - نزاع,خلاف,منازعة
+adverse - ضار,سلبي,معاكس
+discharge - يفرغ,يطلق,يخرّج
+acute - حاد,شديد
+methodology - منهجية,طرائق
+sue - يقاضي,يُقاضِي
+creator - مبتكر, مُبدع, خالق
+underlying - كامن, أساسي, جوهري
+suicide - انتحار
+gathering - تجمع, اجتماع, لقاء
+projection - توقّع, تقدير
+mathematical - رياضي, حسابي
+specialized - متخصص, مختص
+courtesy - مجاملة, أدب, احترام
+injection - حقنة, تطعيم
+protective - وقائي, حامي, واقٍ
+indicator - مؤشر, علامة, دال
+canvas - قماش, قماش للرسم, قماش متين
+threshold - عتبة, حد, نقطة بداية
+parish - رعية, أبرشية
+cemetery - مقبرة, مدفن
+stem - ساق, جذع, مصدر
+opt - يختار, يقرر
+bishop - أسقف, مطران
+constitutional - دستوري, متعلق بالدستور
+mobility - التنقل, الحركة, قابلية التنقل
+prospective - متوقع, محتمل, مستقبلي
+coordination - تنسيق, تنظيم
+activation - تفعيل, تنشيط
+charm - سحر, جاذبية
+lawn - عشب, مرج
+complexity - تعقيد, صعوبة
+presidential - رئاسي, متعلق بالرئيس
+legislature - هيئة تشريعية, برلمان, مجلس تشريعي
+fleet - أسطول, أسطول سفن
+theoretical - نظري, افتراضي
+surveillance - مراقبة, رصد
+substitute - بديل, معوّض
+inclusion - إدماج, شمول
+civic - مدني, بلدي
+authentic - حقيقي, أصلي
+regime - نظام حكم, نظام
+architectural - معماري, متعلق بالهندسة المعمارية
+situated - يقع, واقع
+expenditure - نفقات, مصروفات
+solely - فقط, حصراً
+spotlight - بقعة ضوء, ضوء كشاف
+assault - اعتداء, هجوم
+junction - تقاطع, ملتقى
+intensive - مكثف, مركز
+noon - ظهر, منتصف النهار
+correspondence - مراسلات, تبادل رسائل
+supervision - إشراف, متابعة
+separation - فصل, انفصال
+testimony - شهادة, إفادة
+mandatory - إلزامي, اجباري
+adjacent - مجاور, ملاصق
+tuition - رسوم دراسية, مصاريف تعليمية
+spouse - زوج, زوجة, شريك حياة
+surgical - جراحي, متعلق بالجراحة
+deployment - نشر, توزيع
+cargo - حمولة, بضائع
+burden - عبء, حمل, مسؤولية ثقيلة
+blend - مزج, مزيج, خلطة
+bow - قوس, انحناء
+probe - تحقيق, فحص, مسبار
+timely - في الوقت المناسب, مناسب
+explicit - صريح, واضح
+calculation - حساب, عملية حسابية
+exceptional - استثنائي, رائع, ممتاز
+whilst - بينما, في حين
+sensitivity - حساسية, حساس
+preservation - حفظ, صون, حفظ الطعام
+interim - مؤقت, مؤقتة
+divine - إلهي, مقدس, سماوي
+intensity - شدة, قوة, كثافة
+abortion - إجهاض, إنهاء الحمل
+blast - انفجار, دفعة قوية, يفجر
+pole - عمود, عصا
+harvest - حصاد, جني المحصول, يحصد
+constitute - يشكل, يؤلف, يتألف من
+sacred - مقدس
+synthesis - تركيب, توليف
+pond - بركة
+dam - سد
+warrant - مذكرة, إذن
+rally - تجمع, تظاهر, يتعافى
+strain - ضغط, إجهاد
+provincial - إقليمي, جهوي, ضيّق الأفق
+treaty - معاهدة, اتفاقية
+vocal - صريح, صوتي
+toxic - سام, مضر
+span - امتداد, مدى, مسافة, يمتد
+vulnerability - ضعف, ثغرة, قابلية للتعرض
+accountability - مساءلة, محاسبة
+bench - مقعد, منضدة عمل
+accordingly - بناءً على ذلك،وفقًا لذلك
+nursery - الحضانة،روضة الأطفال
+ash - رماد
+tender - رقيق،طري،حساس
+discretion - تقدير،تروٍ،حكمة
+veteran - مخضرم،قديم في المهنة،محارب سابق
+integral - أساسي،لا يتجزأ،جوهري
+congressional - متعلق بالكونغرس،تشريعي
+sword - سيف
+absent - غائب،غير حاضر
+contrary - عكس،مخالف،نقيض
+vessel - سفينة،إناء،مركب
+equality - المساواة
+companion - رفيق،مرافق،صاحب
+squad - فرقة،فريق صغير
+execute - ينفّذ, يطبّق, يُنجز
+chaos - فوضى, اضطراب, لغط
+accused - المتهم
+indigenous - أصلي, محلي, متأصل
+anchor - مرساة, سند, ركيزة
+corruption - فساد, رِشوة, اختلاس
+transcript - نسخة مكتوبة, نص, محضر
+bare - حافي, عاري, مكشوف
+cattle - أبقار, ماشية, بهائم
+radical - جذري, راديكالي, متطرف
+pit - حفرة, منجم, جوفاء
+coordinate - ينسّق, ينسق بين, يضبط
+exclusively - حصريًا, فقط, بصفة حصرية
+compile - يجمع, يجمّع, يُعدّ
+inspiration - إلهام, وحي, مصدر إلهام
+tribal - قبلية, عشائرية
+tribute - تحية, تكريم
+thereby - وبذلك, وبالتالي
+circulation - دوران, تداول
+cognitive - معرفي, إدراكي
+closure - إغلاق, اختتام
+raid - غارة, اقتحام
+timber - أخشاب, خشب بناء
+ruling - حكم, قرار
+withdrawal - سحب, انسحاب
+screw - برغي, مسمار
+intake - كمية متناولة, تناول
+relevance - صلة, أهمية
+reflection - تفكير, انعكاس
+grip - قبضة,مسكة,إمساك,أمسك
+naval - بحري, تابع للبحرية
+medieval - من العصور الوسطى, وسطي
+warrior - محارب, مقاتل
+consensus - إجماع, توافق
+horn - قرن, بوق
+hazard - خطر, مخاطرة
+mainland - البر الرئيسي, اليابسة الرئيسية
+snap - ينكسر, يغلق بسرعة
+substantially - بشكل كبير, إلى حد كبير
+bizarre - غريب, شاذ
+handy - مفيد, في متناول اليد
+correlation - ارتباط, علاقة مترابطة
+superb - رائع, ممتاز
+transparent - شفاف, واضح, صريح
+boom - دوي, ازدهار مفاجئ, طفرة
+inappropriate - غير مناسب,غير لائق
+harmony - تناغم,انسجام
+rip - مزق,شق
+amend - يعدل,يصحح
+hydrogen - هيدروجين
+comparable - قابل للمقارنة,مشابه
+advocate - مدافع,يؤيّد,يناصر
+vulnerable - عرضة,ضعيف
+breed - سلالة,يربّي,يتكاثر
+mainstream - سائد,التيار الرئيسي
+colonial - استعماري
+embassy - سفارة
+proceeds - عائدات,إيرادات,ريع
+horizon - أفق,خط الأفق
+tolerance - تسامح,تحمل
+reminder - تذكير,مذكرة,تذكرة
+simultaneously - في نفس الوقت,بشكل متزامن
+kidney - كلية
+verse - مقطع,بيت
+custody - الحضانة,الوصاية
+alignment - محاذاة,توافق,تنسيق
+consciousness - الوعي,الإدراك
+beneath - تحت,أسفل
+mere - مجرد,فقط,بسيط
+surplus - فائض,زائد
+appreciation - امتنان,تقدير
+gravity - الجاذبية
+essence - جوهر,أساس
+humanity - الإنسانية,البشر
+twist - يلف,يلوّي,التواء,انعطاف
+partially - جزئياً, إلى حد ما
+minimize - يقلل, يقلل إلى الحد الأدنى, يصغّر
+debut - الظهور الأول, العرض الأول, الظهور
+trio - ثلاثي, مجموعة من ثلاثة, فريق ثلاثي
+proceeding - إجراء, جلسة, إجراء قانوني
+breakdown - عطل, تعطل, تحليل مفصّل
+reconstruction - إعادة بناء, إعادة إعمار, ترميم
+clarity - وضوح, وضوح المعنى
+encouraging - مشجّع, محفّز, مطمئن
+fate - قدر, مصير, قضاء وقدر
+robust - قوي, متين, قوي التحمل
+battlefield - ساحة المعركة, ميدان القتال
+ecological - بيئي, إيكولوجي
+donor - مانح, متبرع
+homeland - الوطن, بلد المنشأ, الأرض الأم
+eternal - أبدي,خالد,أزلي
+rotation - دوران,تدوير,تناوب
+productive - منتج,مثمر,فعال
+varied - متنوع,مختلف
+isolation - عزلة,عزل,انعزال
+rational - عقلاني,منطقي,معقول
+grave - خطير,جسيم,قبر
+legitimate - مشروع,قانوني,شرعي
+investigator - محقق,باحث,مفتش
+footage - لقطات,تسجيلات فيديو,فيديو مسجل
+worthy - جدير,مستحق,مستحق الاحترام
+duo - ثنائي,ثنائى,زوج
+lobby - ردهة,لوبي,دهليز
+punch - لكمة,ضربة,صفعة باليد المغلقة
+distinction - تمييز,فارق,فرق
+tenant - مستأجر
+mercy - رحمة،مغفرة
+readily - بسهولة،بسرعة
+revolutionary - ثوري
+civilian - مدني
+fatal - قاتل،مميت
+remedy - علاج،حل
+meaningful - ذو معنى،هادف
+flesh - لحم،لبّ
+retreat - انسحاب،ملاذ
+meditation - تأمل
+instrumental - أساسي،مؤثر
+shed - يتساقط،يتخلص من
+memo - مذكرة،مذكرة إدارية
+tide - مدّ وجزر،المدّ
+invisible - غير مرئي,مخفي
+sheer - شديد الانحدار,محض,تام
+commodity - سلعة,بضاعة
+bind - يربط,يلزم,يقيد
+buck - غزال ذكر,دولار,دولارات
+acre - فدان,أفدنة
+revenge - انتقام,ثأر
+patrol - دورية,يجول,يقوم بدورية
+consecutive - متتالي,متتابع
+parliamentary - برلماني,متعلق بالبرلمان
+barrel - برميل,برميل خشبي
+deficit - عجز,نقص
+renew - يجدد,يمدد
+texture - ملمس,نسيج,قوام
+caution - حذر,تحذير
+namely - أي، وبالتّحديد
+rebel - متمرد، ثائر
+systematic - منهجي، منظم
+magnitude - حجم، مقدار، أهمية
+fundraising - جمع التبرعات، حملة تبرعات
+theology - لاهوت، علم اللاهوت
+sake - مصلحة، من أجل
+merit - استحقاق، جدارة
+arbitrary - تعسفي، عشوائي
+prominent - بارز، مشهور، مهم
+retrieve - استرداد، استعادة
+occasional - عرضي، متقطع
+drain - يُصفّي، يفرغ
+explicitly - بشكل صريح، بصراحة
+citizenship - الجنسية، المواطنة
+strand - شَعْرَة،خَيْط،خُصْلَة،جُزْء
+lawsuit - دعوى قضائية،قضية قانونية
+hierarchy - تسلسل هرمي،هرم،تدرّج
+complement - يُكَمّل،يتكامل مع،يعزّز
+cult - طائفة،جماعة متطرفة،عبادة
+passive - سَلْبِي،غير نشط
+lap - حَجْر،حضن،فخذ
+doctrine - عقيدة،مبدأ،تعاليم
+consistency - اتساق،ثبات،استمرارية
+rage - غَضَبٌ شَديد،هيجان،سَخَط
+incidence - معدل حدوث،نسبة حدوث،انتشار
+alike - متشابه،مماثل،بنفس الطريقة
+interference - تداخل،تشويش،تدخل
+parental - أبوي،والدي،يتعلق بالوالدين
+lesser - أصغر،أدنى،أقل أهمية
+proposition - اقتراح, عرض
+allowance - مصروف, بدل
+denial - إنكار, رفض
+tremendous - هائل, ضخم, رائع
+ballot - بطاقة اقتراع, ورقة اقتراع
+validity - صحة, صلاحية
+trustee - وصي, وصية, أمين, أمينة
+realm - مملكة, مجال, نطاق
+ambassador - سفير, ممثل دبلوماسي
+striking - بارز, لافت للنظر, مذهل
+weed - عشبة ضارة, نبات ضار
+utilize - يستخدم, يستفيد من
+pledge - تعهد, وعد, يتعهد, يعد
+merger - اندماج, دمج
+hint - تلميح, إشارة, لمّح, لمح
+reasoning - تفكير منطقي,استدلال
+merge - يدمج,يوحد,يلتحم
+privilege - امتياز,ميزة,حق خاص
+breach - خرق,انتهاك,اختراق
+benchmark - معيار مرجعي,مقياس مقارنة
+competent - كفء,مؤهل,متمكن
+momentum - زخم,زخم التقدّم
+pastor - راعي,قس,واعظ
+contributor - مساهم,مشارك,متبرع
+desirable - مرغوب,مطلوب,محبب
+dip - يغمس,يغوص,ينقع سريعًا
+magical - سحري,ساحر,خرافي
+miracle - معجزة,إعجاز
+conviction - قناعة,اقتناع,إدانة
+apparatus - جهاز,أجهزة,معدات
+terrain - التضاريس, الأرض
+nomination - الترشيح, الترشيحات
+empirical - تجريبي, قائم على الملاحظة
+dependence - الاعتماد, التبعية
+remainder - الباقي, المتبقي
+intimate - حميمي, وثيق, شخصي
+exclusion - الاستبعاد, الإقصاء
+brutal - وحشي, قاسٍ
+selective - انتقائي, مُنتقٍ
+sacrifice - تضحية, يضحّي
+suburban - الضواحي, من الضواحي
+humanitarian - إنساني, خيري
+nest - عش
+tribunal - محكمة, هيئة قضائية
+cop - شرطي
+adolescent - مراهق, مراهقة
+occurrence - حدث, واقعة
+disclose - يكشف, يفصح عن
+mentor - مرشد, موجه
+sphere - كرة, مجسّم كروي
+maximize - يزيد إلى الحدّ الأقصى, يعظّم
+workout - تمرين, تدريب, تمرين رياضي
+likelihood - احتمال, فرصة حدوث
+compromise - تسوية, حل وسط, يساوم, يتنازل
+align - يوائم, يصطف, ينسّق
+bless - يبارك, يدعو بالبركة
+engaging - جذّاب, مشوّق, ممتع
+triumph - انتصار, نصر, إنجاز
+electoral - انتخابي
+surge - ارتفاع مفاجئ, اندفاع, زيادة قوية
+trauma - صدمة نفسية,صدمة
+defensive - دفاعي
+practitioner - ممارس,متخصص
+dumb - أخرس,غبي
+revelation - كشف,اكتشاف
+delegation - وفد,تفويض
+backing - دعم,تأييد
+transparency - الشفافية,الوضوح
+endless - بلا نهاية,لا نهاية له
+spine - العمود الفقري,الفقرات
+feat - إنجاز,عمل بطولي
+endorsement - تأييد,تصريح تأييد
+missile - صاروخ,قذيفة موجهة
+persistent - مثابر,مستمر
+adaptation - تكيف,تعديل,اقتباس
+continually - باستمرار,بشكل مستمر
+communist - شيوعي
+verbal - شفهي,كلامي
+presently - قريبًا,حاليًا
+render - يجعل,يقدّم,تقديم
+thereafter - بعد ذلك,منذ ذلك الحين
+forge - يصنع,يزوّر,يشكّل
+dense - كثيف,مكثّف
+harassment - مضايقة,تحرّش
+aluminium - ألمنيوم,ألومنيوم
+subtle - دقيق,خفي,طفيف
+legendary - أسطوري,مشهور جداً
+wit - فطنة,طرافة,ذكاء
+virtue - فضيلة,خصلة حسنة
+burst - ينفجر,ينفجر فجأة,يندلع
+mandate - تفويض, أمر رسمي
+fibre - ألياف, ألياف غذائية
+reproduce - ينسخ, يعيد إنتاج, يتكاثر
+crude - خام, بدائي, فظ
+compute - يحسب, يحسب رقمياً
+insertion - إدخال, إدراج
+constraint - قيد, تقييد, قيود
+asylum - لجوء, ملاذ
+stake - حصة, مصلحة, محك
+cocktail - كوكتيل, مشروب مختلط
+costly - باهظ الثمن, مكلف
+rifle - بندقية, بندقية طويلة
+notable - بارز, ملحوظ, جدير بالذكر
+warfare - حرب, قتال, أساليب الحرب
+forthcoming - قادم, وشيك, صريح
+detention - احتجاز, توقيف
+gallon - غالون
+psychiatric - نفسي, طبّي نفسي
+distinctive - مميّز, متميّز
+supportive - داعم, مساعد, مشجّع
+enforce - يفرض, يطبّق, ينفّذ
+landlord - مالك المنزل, المؤجّر
+leak - تسريب, تسرب
+compelling - مقنع, جذّاب, شيّق
+turnover - حجم المبيعات, دوران الموظفين
+imagery - تصوير, صور
+competence - كفاءة, قدرة
+inadequate - غير كافٍ, غير مناسب
+scattered - متناثر, مبعثر, متفرق
+abundance - وفرة, كثير
+insufficient - غير كافٍ
+spark - يُثير,يشعل
+pathway - مسار,ممر,طريق
+stir - يحرّك,يخلط
+tactical - تكتيكي,محسوب
+prosecution - الادعاء,ملاحقة قضائية
+viable - قابل للتطبيق,قابل للنجاح
+defect - عيب,خلل
+loyalty - ولاء,إخلاص
+beloved - محبوب,عزيز
+whatsoever - على الإطلاق,إطلاقاً
+leap - قفزة,قفز
+manipulation - تلاعب,تحكم
+trophy - كأس,جائزة
+profitable - مربح,مُجدي مالياً
+prejudice - تحيّز, تحامل, تعصّب
+evolutionary - تطوّري
+tenure - مدة الخدمة, الثبات الوظيفي, التثبيت
+regulator - هيئة رقابية, جهة تنظيمية, منظم
+carriage - عربة, حامل, ناقل
+terminate - ينهي, يوقف, يفسخ
+landmark - معلم بارز, علامة مميزة, معلم
+idiot - أحمق, أبله, غبي
+symbolic - رمزي, تمثيلي
+demon - شيطان, عفريت
+renowned - مشهور, مرموق
+philosophical - فلسفي, تأملي
+justification - تبرير, مبرر
+manuscript - مخطوطة, مسودة
+inherent - متأصل, جوهري, فطري
+grief - حزن،أسى
+taxpayer - دافع الضرائب،مكلّف بالضرائب
+deficiency - نقص،قصور
+wholly - كليًا،تمامًا
+initiate - يبدأ،يدشن
+critique - نقد،تقييم
+prevalence - انتشار،شيوع
+authorize - يخوّل،يفوّض،يصرّح
+bounce - يرتد،ينط،یهتز
+dedication - تفانٍ،إخلاص،تكريس
+marginal - هامشي،طفيف،بسيط
+collision - اصطدام،تصادم
+pirate - قرصان،قاطع طرق بحري
+propaganda - دعاية،ترويج مُضلل
+melody - لحن،نغمة،أنشودة
+burial - دفن, جنازة
+neglect - إهمال, يهمل
+discourse - خطاب, حديث
+socialist - اشتراكي
+slavery - عبودية
+credibility - مصداقية
+deed - فعل, عمل
+sustain - يحافظ على, يدعم, يعيل
+rejection - رفض
+shareholder - مساهم
+eager - متحمس, متشوق
+counselling - إرشاد, استشارة
+profound - عميق, بالغ
+strive - يسعى, يجتهد
+sketch - رسم سريع, مخطط
+harsh - قاسٍ,صارم,شديد
+substitution - استبدال,تبديل
+cease - توقّف,كفّ
+overwhelming - ساحق,هائل,طاغٍ
+dignity - كرامة,هيبة,وقار
+accumulation - تراكم,تجميع
+activist - ناشط,ناشط سياسي,مناصر
+exploitation - استغلال,انتهاك
+surrender - استسلام,خضوع,يتخلى
+dub - يسمّي,يطلق اسمًا على,يدعو
+niche - مجال متخصص,سوق متخصص,شريحة متخصصة
+nonetheless - مع ذلك,بالرغم من ذلك,رغم ذلك
+liberation - تحرير,تحرر,إطلاق سراح
+blessing - نعمة,بركة,فضل
+presidency - رئاسة,منصب الرئيس,فترة رئاسة
+delicate - حساس,هش,رقيق
+intact - سليم,غير تالف
+delegate - مندوب,مفوّض,ممثل
+refuge - ملجأ,مأوى,ملاذ
+prestigious - مرموق,ذو سمعة طيبة,موقر
+deploy - ينشر,يوظف,يطبق
+drift - ينجرف,يتحرك ببطء
+inability - عجز,عدم قدرة,قصور
+theatrical - مسرحي,درامي,مبالغ فيه
+ritual - طقس,طقوس,عادة
+slam - يغلق بعنف,يضرب بقوة,يقذف
+correspond - يتوافق,يتراسل,يرتبط
+straightforward - بسيط,واضح,صريح
+monopoly - احتكار,هيمنة
+debris - حطام,ركام,فتات
+widow - أرملة,مترملة
+troubled - مضطرب,قلق
+vibrant - نابض بالحياة,زاهي
+corrupt - فاسد,مفسد
+correspondent - مراسل,مراسل صحفي
+ignorance - جهل
+explosive - متفجر,مادة متفجرة
+prosperity - ازدهار,رخاء
+seemingly - ظاهريًا,على ما يبدو
+breakthrough - اختراق,تقدم كبير
+administer - يعطي,يدير,يشرف
+glorious - مهيب,رائع
+bail - كفالة,ضمان,إفراج بكفالة
+endorse - يدعم,يؤيد,يوافق
+objection - اعتراض,ممانعة
+appoint - يعين, يختار رسميًا
+humble - متواضع, وديع
+hostile - عدائي, معادٍ
+diplomatic - دبلوماسي, لبق
+ego - الأنا, غرور
+conception - تصور, فكرة, مفهوم
+willingness - استعداد, رغبة
+terrific - رائع, هائل
+congregation - جماعة, جماعة المصلين
+misleading - مضلّل, خادع
+predator - مفترس, حيوان لاحم
+whereby - بموجبها, بحيث
+capitalism - الرأسمالية, نظام رأسمالي
+inequality - عدم مساواة, تفاوت
+educator - معلّم, مربٍ
+interfere - يتدخل, يتعارض, يعرقل
+guilt - ذنب, شعور بالذنب, إثم
+fade - يتلاشى, يبهت, يزول تدريجياً
+scrutiny - تمحيص, تدقيق, فحص دقيق
+nonsense - هراء, كلام فارغ, لا معنى له
+mob - حشد, جمهور غاضب, حشد عنيف
+monk - راهب, ناسك
+conscience - ضمير
+crush - يسحق, يسطم, يحطم
+enthusiast - هاوٍ, شغوف, متحمس
+meantime - في هذه الأثناء, أثناء ذلك, مؤقتًا
+revival - إحياء, إنعاش, عودة
+specimen - عينة, نموذج, مثال
+councillor - عضو مجلس محلي, مستشار محلي, عضو المجلس
+influential - مؤثر, ذو تأثير, نافذ
+beneficiary - المستفيد,المستفيدة
+offspring - النسل,الصغار,الذرية
+clash - صدام,صراع,نزاع
+emergence - ظهور,بروز,انبثاق
+feminist - نسوية,نسوي,مؤيد/ـة المساواة بين الجنسين
+compassion - تعاطف,رحمة,شفقة
+pronounced - واضح,بارز,قوي
+reign - حكم,فترة حكم,سُلطة
+accountable - مسؤول,خاضع للمساءلة
+appealing - مغرٍ,جذاب,جذّاب
+stark - صارخ,واضح,جلي
+consolidate - يوحّد,يُدمج,يدمج
+refusal - رفض,امتناع,تنحّي
+secular - علماني,دنيوي,غير ديني
+distress - ضيق, كرب, محنة
+notably - بشكل ملحوظ,لا سيما
+presumably - على الأرجح,من المحتمل
+plea - التماس,طلب ملح,نداء
+prey - فريسة,طريدة
+violate - ينتهك,يخرق
+whip - يجلد,يضرب بسوط,يحرك بسرعة
+lifelong - مدى الحياة,طوال الحياة
+handful - حفنة,قليل
+expire - تنتهي صلاحيته,تنقضي
+midst - وسط,خلال
+appetite - شهية,رغبة في الأكل
+sensation - إحساس,شعور
+morality - أخلاق,معايير أخلاقية
+successor - خليفة,خلف
+prosecutor - المدعي,المدعي العام
+aide - مساعد, معاون
+columnist - كاتب عمود, كاتب رأي
+elaborate - مفصّل, معقّد
+descent - هبوط, نزول, أصل
+disturbing - مقلق, مزعج
+notorious - سيء السمعة, مشهور بسوء
+residue - بقايا, متبقٍ, رواسب
+assert - يؤكد, يصرّح, يثبت
+inspect - يفحص, يتفقد, يفتش
+casualty - ضحية, مصاب, قتيل
+designate - يعين, يخصص, يحدد
+grasp - يفهم, يمسك, قبضة
+irrelevant - غير ذي صلة, غير مهم
+shrink - ينكمش, يتقلص, يذبل
+fairness - عدالة, إنصاف
+quota - حصة, نصيب, حد
+unprecedented - غير مسبوق, بلا سابقة
+frustration - إحباط, خيبة أمل
+ally - حليف, حليفة, شريك
+solidarity - تضامن, تلاحم
+frustrated - محبط, مستاء
+verdict - حكم, قرار
+nominee - مرشح, مرشّحة
+allegedly - زعمًا, بحسب الادعاء
+rhetoric - بلاغة, خطاب
+accelerate - يسرّع, يتسارع, يزيد السرعة
+hatred - كراهية, بغض شديد, حقد
+manifest - يتجلى, يُظهر, يظهر بوضوح
+smash - يحطم, يكسر, يدمر
+destructive - مدمر, مُدمّر, ضار
+countless - لا يُحصى, لا يُعَدّ, عدد لا حصر له
+sigh - تنهد, تنهيدة
+frankly - بصراحة, بوضوح
+encouragement - تشجيع, تحفيز
+cooperate - يتعاون, يتشارك
+premise - فرضية, أساس, افتراض
+epidemic - وباء, تفشّي
+realization - إدراك, تحقيق
+reportedly - بحسب ما يُقال, وفقًا للتقارير
+dilemma - مأزق, معضلة
+aesthetic - جمالي, ذو طابع جمالي
+outbreak - تفشٍّ, اندلاع
+vein - وريد, عرق
+lethal - مميت, قاتل
+succession - تتابع, تسلسل, سلسلة
+allocate - يوزّع, يخصّص
+aftermath - نتيجة, عواقب, تبعات
+squeeze - يعصر, يضغط, يزحّم
+amid - وسط, بين
+worthwhile - يستحق العناء, مجدٍ
+ideology - أيديولوجيا, عقيدة فكرية
+gut - أمعاء, حدس, إحساس غريزي
+suspicious - مريب, مشبوه
+imprisonment - السجن, الحبس
+halt - توقف, إيقاف
+autonomy - الاستقلالية, الحكم الذاتي
+slash - يقطع, يخفض, يجرح
+assertion - ادعاء, تأكيد
+dismissal - إقالة, فصل, رفض
+supposedly - من المفترض, على ما يُزعم
+patron - راعي, زبون, داعم, كفيل
+induce - يُسبب, يُحدث, يحفز
+sovereignty - سيادة, استقلال, حكم ذاتي
+credible - موثوق, معقول, جدير بالثقة
+crawl - يزحف, يتحرك ببطء, يزحف على اليدين
+rotate - يدور, يتناوب, يدور حول محور
+fragile - هش, قابل للكسر, ضعيف
+wipe - يمسح, يجفف, ينظف
+referendum - استفتاء, اقتراع شعبي
+subsidy - دعم مالي, إعانة, دعم
+exile - منفى, نفي, المنفى
+reside - يعيش, يقيم, يسكن
+hail - يشيد, يمدح, يرحب بـ
+genocide - إبادة جماعية, إبادة
+seldom - نادرًا, قليلًا ما
+vague - غامض,غير واضح
+diagnose - شخّص,يشخّص
+curiosity - فضول
+thoughtful - مراعٍ,لطيف
+damaging - ضار,مُضِرّ
+successive - متتالي,متوالٍ
+philosopher - فيلسوف
+lengthy - طويل,ممتد
+undoubtedly - بلا شك,بالتأكيد
+reluctant - متردد,ممانع
+inclined - ميال,مائل
+utterly - تمامًا,كليًا
+solicitor - محامٍ,مستشار قانوني
+glimpse - لمحة,نظرة سريعة
+attain - يحقق,يبلغ,يحرز
+riot - شغب,أعمال شغب
+adhere - يلتزم,يلتصق
+enquire - يستفسر,يسأل
+toss - يرمي,يقذف
+aspire - يطمح,يسعى
+fixture - عنصر ثابت,أمر ثابت
+massacre - مذبحة,مجزرة
+problematic - إشكالي,مُشكِل
+assemble - يجمع,يركب
+predominantly - في الغالب,بشكل أساسي
+restraint - ضبط النفس,قيد
+disruption - تعطيل,اضطراب
+manipulate - يتلاعب,يستغل
+collaborate - يتعاون,يشترك
+fierce - شرس,عنيف,شديد
+resignation - استقالة,تنحّي
+sack - يضع في كيس,يطرد
+aggression - عدوان,عدائية
+halfway - في منتصف الطريق,نصفاً
+compensate - يعوّض,يردّ
+suspicion - شك,اشتباه
+privatization - خصخصة,تحويل للقطاع الخاص
+peculiar - غريب,خاص
+commence - يبدأ,يستهل
+obsession - هوس,شغف مفرط
+grind - يطحن,يجتهد
+albeit - مع أن,ولو
+rebellion - تمرد,ثورة
+misery - بؤس,شقاء
+sentiment - شعور,رأي
+frustrating - مُحبِط, مُثير للإحباط
+coup - انقلاب, انقلاب عسكري
+dominance - هيمنة, تفوق
+overly - بِشكلٍ مفرط, أكثر من اللازم
+chunk - قطعة كبيرة, كتلة
+limb - طَرف, ذراع, ساق
+immense - هائل, ضخم, شاسع
+capitalist - رأسمالي, رأسماليّ
+affection - محبة, مودة, عاطفة
+vicious - شرس, وحشي, خبيث
+stimulus - مُحفِّز, منبّه, مثير
+constituency - دائرة انتخابية, ناخِبون
+invoke - يستدعي, يستند إلى, يستحضر
+memoir - مذكرات, سيرة ذاتية قصيرة
+dispose - يتخلص من, يرمي, يتخلص
+intriguing - مثير للاهتمام,مثير
+flaw - عيب,خلل
+conquer - يحتل,يتغلب على,يقهر
+testify - يشهد,يدلي بشهادة
+analogy - تشبيه,مقارنة
+irony - مفارقة,سخرية
+concession - تنازل,موافقة
+nod - يومئ برأسه,إيماءة
+suppress - يقمع,يكبت,يمنع
+precedent - سابقة,سابقة قضائية
+steer - يوجه,يقود,يسيّر
+confession - اعتراف,إقرار
+absurd - سخيف,عبثي
+motive - دافع,سبب
+infamous - سيئ السمعة,مشهور بسوء
+gaze - نظرة, يحدق
+assassination - اغتيال
+lad - صبي, فتى
+characterize - يصف, يميّز
+hostage - رهينة, أسير
+contention - خلاف, نزاع, جدال
+cater - يقدّم الطعام, يزوّد الطعام
+simulate - يحاكي, يُقلّد
+grin - ابتسامة عريضة, يبتسم
+contempt - احتقار, ازدراء
+erect - يبني, يقيم, ينصب
+confront - يواجه, يتصدى ل
+inmate - سجين, نزيل
+thrilled - متحمس جدًا, مسرور جدًا
+indictment - لائحة اتهام, اتهام رسمي
+flawed - معيب, ناقص
+imminent - وشيك, قريب الحدوث
+injustice - ظلم, جور
+slap - صفع, صفعة
+prescribe - يصف (دواء), يوصِف
+nominate - يرشّح, يقترح
+firearm - سلاح ناري, بندقية, مسدس
+ideological - أيديولوجي, أيديولوجيّ
+bleed - ينزف, نزف
+incur - يتكبّد, يتحمّل
+hopeful - متفائل, مفعم بالأمل
+predecessor - السابق في المنصب, سلف
+discard - يتخلص من, يرمي
+weave - ينسج, يحيك, يتعرج بين
+insult - إهانة, سبّة, يهين
+differentiate - يميز، يفرّق بين
+instinct - غريزة، فطرة
+empower - يمكّن، يمنح القوة
+prevail - ينتصر، يسود، يغلب
+undermine - يقوّض، يضعف
+endure - يتحمّل، يصمد
+inhibit - يعيق، يمنع، يكبح
+oversee - يشرف على، يراقب
+contradiction - تناقض، تضارب
+tolerate - يتحمّل، يتسامح مع
+neighbouring - مجاور، قريب
+seize - يمسك، يستولي على، يقتنص
+decisive - حاسم، حازم
+accomplishment - إنجاز، تحصيل
+cautious - حذر، متحفظ
+counterpart - نظير, مقابل
+militia - ميليشيا, قوة شعبية
+formulate - يصوغ, يضع, يحدد
+arguably - يمكن القول, على الأرجح
+endeavour - مسعى, محاولة, جهد
+thrive - يزدهر, ينجح, ينمو
+turnout - إقبال, نسبة المشاركة
+persist - يستمر, يداوم, يثابر
+creep - يتسلل, يزحف, يرتفع تدريجيًا
+supervise - يشرف على, يراقب, يُدير
+confrontation - مواجهة, صدام, نزاع
+backdrop - خلفية, ستار خلفي, مشهد خلفي
+articulate - يعبر بوضوح, يوضّح, ينطق بوضوح
+ironic - ساخر, مفارق, متناقض
+await - ينتظر, بانتظار
+soar - يحلق,يرتفع
+flee - يهرب,يفرّ
+favourable - مؤاتٍ,مناسب,إيجابي
+optimism - تفاؤل
+accumulate - يتراكم,يجمع
+ironically - من المفارقات,بشكل ساخر
+regain - يستعيد,يسترد
+soak - ينقع,يبلّل
+infect - يعدي,ينقل العدوى,يلوث
+outing - نزهة,رحلة قصيرة,خروج
+instruct - يُعلّم,يوجه,يأمر
+plunge - يغوص,يغطس,يهبط
+resemble - يشبه,يتشابه مع
+yell - يصرخ,يصيح
+intervene - يتدخل,يتوسط
+tactic - تكتيك, أسلوب
+stab - طعن, طعنة
+sanction - عقوبة, موافقة رسمية
+magistrate - قاضٍ, موظف قضائي
+faction - فصيل, جماعة صغيرة
+bureaucracy - بيروقراطية, جهاز إداري
+conserve - يوفر, يحافظ على, يدخر
+overlook - يغفل عن, يتجاهل, يغض الطرف عن
+militant - متشدد, مقاتل, متطرف
+outrage - سخط, غضب شديد, استياء
+encompass - يشمل, يضم, يحتوى على
+contend - يجادل, يؤكد, يزعم
+indulge - يدلل النفس, يستمتع, يفرط في المتعة
+coincide - يتزامن, يتطابق, يتوافق
+enrich - يثري, يحسن, يعزّز
+preach - يعظ, يخطب
+thankfully - لحسن الحظ, الحمد لله
+depict - يصوّر, يصف
+confer - يتشاور, يناقش
+dictate - يملي, يفرض
+condemn - يدين, يستنكر
+cynical - شكاك, متشائم
+diminish - يقل, ينقص
+originate - ينشأ, ينبع
+peasant - فلاح, فلاّح
+spectacle - مشهد, عرض
+hostility - عداء, عداوة
+tighten - يشد, يُحكم
+dictator - ديكتاتور, حاكم مستبد
+disrupt - يعطل, يعرقل
+deem - يعتبر, يعدّ
+guerrilla - مقاتل عصابات, مقاتل حرب عصابات
+diplomat - دبلوماسي, ممثل دبلوماسي
+loom - يلوح, يظهر مهدداً
+devise - يبتكر, يضع خطة
+uphold - يؤيد, يحافظ على
+dissolve - يذوب, ينحل
+allegation - ادعاء, اتهام
+conceive - يتصور, تحمل جنينًا
+disastrous - كارثي, مدمر
+presume - يفترض, يظن
+enact - يصدر قانونًا, يسنّ
+revive - ينعش, يحيي
+embarrassment - إحراج, خجل
+boast - يتفاخر, يتبجح, يتباهى
+embed - يضمّن, يُدرج, يدمج
+flourish - يزدهر, يترعرع
+stabilize - يثبّت, يوازن
+inject - يحقن, يضخ
+widen - يوسّع, يتسع
+outsider - غريب, شخص من الخارج, غير منتمي
+drown - يغرق, يغمر
+aspiration - طموح, أمل كبير
+cultivate - يزرع, ينمّي, يطوّر
+plead - يتوسل, يتضرع, يطلب بشدة
+vow - يعاهد, يقسم, يلتزم
+commentator - معلق, محلل
+conceal - يخفي, يستر
+congratulate - يهنئ, يبارك
+stumble - يتعثر, يتلعثم
+exert - يبذل، يمارس، يستخدم
+portray - يصوّر، يصف
+prosecute - يلاحق قضائيًا، يقاضي، يرفع دعوى
+embark - يشرع، يبدأ، ينطلق
+descend - ينزل، يهبط
+contender - منافس، مرشح قوي
+correlate - يرتبط، يتوافق، يتصل
+weaken - يضعف، يقلل القوة
+complication - تعقيد، مشكلة إضافية
+stun - يدهش، يصدم، يدوّخ
+compel - يجبر، يلزم، يضطر
+divert - يوجّه، يحول، يشتت
+proclaim - يعلن، يصرح، يعلن رسميًا
+haunt - يطارد، يلازم، يسكن الذاكرة
+circulate - ينتشر، يدور، يوزع
+provoke - يثير، يستفز، يسبب
+carve - ينحت، يقطع
+cling - يلتصق، يتشبث، يتمسك
+rumour - إشاعة، شائعة
+foreigner - أجنبي، وافد
+extremist - متطرف، متعصب
+contemplate - يتأمل، يفكر مليًا
+applaud - يصفق، يهلل
+abolish - يلغي، ينسخ
+counsellor - مستشار، مرشد
+vanish - يختفي، يتلاشى
+postpone - يؤجل، يؤخر
+enrol - يلتحق، يسجل
+mobilize - يحشد، يجند
+stereotype - صورة نمطية، تصور نمطي
+accusation - اتهام,تهمة
+convict - يدين,يحكم بإدانة
+recount - يروي,يسرد
+evoke - يثير,يستحضر
+elevate - يرفع,يزيد من شأن,يرتقي
+defy - يتحدى,يعصي,يرفض الانصياع
+unveil - يكشف,يفصح عن,يزيل الستار عن
+concede - يعترف,يقر,يتنازل
+intensify - يكثف,يشتد,يزداد شدته
+shrug - يرفع كتفيه,يهز كتفيه
+deprive - يحرِم,يسلب
+evacuate - يُخلّي,يخلي
+linger - يبقى,يتأخر في المغادرة
+distort - يشوّه,يحرف
+inflict - يلحق,يسبب
+allege - يزعم,يدّعي
+unify - يوحّد,يجمع
+motorist - سائق سيارة,سائق
+overturn - يقلب,يلغي قرار
+reassure - يطمئن,يريح
+embody - يجسّد,يمثل
+confine - يحصر,يقيّد
+betray - يخون,يفشي
+villager - قروي,ساكن قرية
+deteriorate - يتدهور,يزداد سوءًا
+youngster - شاب,صغير
+kidnap - يختطف,يخطف
+escalate - يتصاعد,يتفاقم
+shatter - يكسر,يحطم
+overwhelm - يغمر,يطغى
+preside - يرأس,يتولى رئاسة
+tempt - يغري,يُغرِ
+displace - يزيح,يحل محل
+detain - يحتجز,يوقِف
+denounce - يستنكر,يدين
+entitle - يخول,يمنح الحق
+sceptical - متشكك,مرتَاب
+oblige - يلزم,يجبر,يلبي طلب
+heighten - يزيد,يعزز
+ensue - يلي,يحدث بعد
+atrocity - فظاعة,وحشية
+exaggerate - يبالغ,يضخّم
+imprison - يسجن,يحبس
+devastate - يدمّر,يخرب,يهدم
+obsess - يهوس,يستحوذ الفكر
+decision-making - اتخاذ القرار, صنع القرار
+film-maker - صانع أفلام, مخرج, منتج
+high-profile - بارز, مشهور
+large-scale - واسع النطاق, كبير الحجم
+line-up - تشكيلة, قائمة المشاركين
+long-standing - طويل الأمد, قائم منذ زمن طويل
+long-time - طويل الأمد, منذ زمن طويل
+non-profit - غير ربحي, لمنفعة عامة
+post-war - ما بعد الحرب, بعد الحرب
+set-up - إعداد, تركيب, تنظيم
+thought-provoking - يثير التفكير, يدعو للتفكير
+well-being - الرفاهية, الصحة والسعادة
+used - مستعمل, مستخدم من قبل
+set - طقم, مجموعة, يضع, يجهز
+content - محتوى, راضٍ, قانع
+plus - زائد, إضافي, بالإضافة إلى, علامة زائد
+row - صف
+stick - عصا, غصن, يلصق, يثبت

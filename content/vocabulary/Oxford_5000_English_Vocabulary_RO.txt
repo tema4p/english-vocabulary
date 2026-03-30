@@ -1,0 +1,5312 @@
+the - articol hotărât, acel, aceea
+of - de, din
+and - și
+to - la, către, (marca infinitivului) să
+a - un, o
+in - în, înăuntru
+for - pentru, timp de
+on - pe, pornit, în continuare
+that - acela/acea, că
+by - lângă, de
+this - acesta, această, asta
+with - cu
+I - eu
+you - tu, voi
+it - el/ea
+not - nu
+or - sau
+be - fi, exista
+from - din, de la
+at - la, în
+as - ca, în calitate de
+your - tău, dumneavoastră
+all - toți, tot, toate
+have - avea
+new - nou
+more - mai mult, mai mulți
+an - un, o
+we - noi
+will - voi, va, vor
+home - acasă, casă, locuință
+us - pe noi,ne
+about - despre,aproximativ
+if - dacă
+page - pagină,foaie
+my - meu,mea
+free - gratuit,liber
+but - dar,însă
+our - nostru,noastră
+other - alt,cealaltă,celălalt
+no - nu,niciun
+information - informații,informație
+time - timp,oră
+they - ei,ele
+he - el
+up - sus, în sus, până sus
+May - mai
+what - ce, care
+which - care
+their - lor
+news - știri
+out - afară, în exterior
+use - folosi, utiliza
+any - orice, vreun
+there - acolo, în acel loc
+see - vedea, a vedea
+only - doar, numai, singurul
+so - atât de, așa că, atât
+his - lui, al lui
+when - când
+here - aici
+business - afacere, firmă
+who - cine
+also - de asemenea, şi
+now - acum, imediat
+help - ajuta, ajutor
+get - primi, obține, lua
+online - online, pe internet
+first - primul, întâi
+would - ar
+how - cum
+me - mă, mine
+some - niște, ceva
+its - lui, sa, al său
+than - decât
+find - găsi, descoperi
+price - preț
+date - dată, întâlnire
+back - spate, înapoi
+people - oameni
+list - listă, a lista
+name - nume, a numi
+just - tocmai, doar
+over - peste, deasupra, terminat
+year - an
+day - zi
+into - în
+email - e-mail, a trimite un e-mail
+two - doi
+health - sănătate
+world - lume
+next - următor, următoarea
+go - merge, pleca
+work - a munci, muncă, serviciu
+most - majoritatea, cei mai mulți, cel mai mult
+music - muzică
+buy - a cumpăra
+make - a face, a crea
+them - pe ei, lor, le
+should - ar trebui
+product - produs, articol
+post - postare, a posta, a trimite prin poștă
+her - pe ea, o, al ei, a ei
+city - oraș
+add - a adăuga
+number - număr
+please - te rog, vă rog
+message - mesaj
+after - după
+best - cel mai bun
+then - atunci, apoi
+good - bun
+video - videoclip, video
+well - bine, sănătos, ei bine
+where - unde
+high - înalt, ridicat
+school - școală
+through - prin, pe parcursul
+each - fiecare, câte
+she - ea
+order - comandă, a comanda
+very - foarte
+book - carte
+company - companie,societate
+read - a citi
+group - grup
+need - a avea nevoie,a necesita
+many - mulți,multe
+under - sub
+university - universitate
+January - ianuarie
+full - plin,complet
+map - hartă
+life - viață
+know - a ști
+way - mod,cale,drum
+part - parte,bucată
+could - putea,a putea (trecut)
+great - grozav,minunat
+hotel - hotel,pensiune
+real - real,adevărat,autentic
+must - trebuie,a trebui
+travel - călători,a călători
+report - raport,relatare
+off - oprit,în afara,aflat departe
+member - membru
+line - linie,coadă,rând
+before - înainte de,înainte
+send - trimite,expedia
+right - drept,corect,dreapta
+type - tip,fel,gen
+because - pentru că,deoarece
+local - local,din zonă
+office - birou,oficiu
+car - mașină,automobil
+design - design,proiectare,proiect,desen
+take - lua,primi,aduna
+internet - internet,rețea globală
+address - adresă,locație
+area - zonă,arie,regiune
+want - a vrea,dori
+phone - telefon,suna,apela
+DVD - DVD,disc
+subject - subiect,materie,temă
+between - între
+family - familie,rudenie
+show - arăta, prezenta, spectacol, emisiune
+even - chiar, egal
+black - negru
+check - verifica, controla
+special - special, deosebit
+website - site web, site, pagină web
+much - mult, foarte mult
+open - deschis, a deschide
+today - astăzi, azi
+south - sud
+project - proiect
+same - același, aceeași, la fel, identic
+section - secțiune, parte
+own - propriu, al meu, a mea
+house - casă
+both - ambii, ambele
+photo - fotografie, foto
+game - joc
+down - jos, în jos, pe
+computer - calculator, computer
+three - trei
+place - loc
+end - sfârșit, termina
+him - îl, pe el
+without - fără
+think - crede, gândi
+north - nord
+big - mare
+water - apă
+history - istoria, istorie
+art - artă, arte
+personal - personal, privat
+shop - magazin, a cumpăra, cumpărături
+change - schimba, schimbare
+white - alb, albă
+text - text, mesaj
+small - mic, micuț
+during - în timpul, pe parcursul
+return - a reveni, întoarcere, a returna
+shopping - cumpărături, a face cumpărături
+form - formular, formă, a forma
+love - iubire, a iubi, dragoste
+old - bătrân, vechi
+main - principal, principală, cel mai important
+call - a suna, apel, chemare
+title - titlu, denumire
+description - descriere
+another - încă unul, altul, altă
+why - de ce
+class - clasă, curs
+CD - CD, compact disc
+still - încă, tot, totuși
+money - bani
+every - fiecare, în fiecare
+country - țară, stat
+little - mic, puțin
+visit - a vizita, vizită
+customer - client, cumpărător
+December - decembrie
+compare - compara, a compara
+include - include, cuprinde
+college - colegiu, facultate
+article - articol, text
+man - bărbat, om
+card - card, cartonaș
+food - mâncare, alimente
+different - diferit, alt
+learn - învăța, a învăța
+around - în jurul, în jur, în jur de
+course - curs
+job - job, loc de muncă
+room - cameră, încăpere
+too - prea, și
+point - punct, idee
+join - a se alătura, a participa
+science - știință
+west - vest,occident
+look - a se uita,priv i
+left - stânga,stâng
+team - echipă
+box - cutie
+week - săptămână
+note - notă
+large - mare
+table - masă,tabel
+however - totuși,cu toate acestea
+June - iunie
+October - octombrie
+November - noiembrie
+market - piață
+library - bibliotecă
+really - chiar, cu adevărat
+action - acțiune, faptă
+start - începe, porni
+model - model, machetă
+air - aer
+plan - plan, proiect, intenție
+TV - televizor, TV
+yes - da
+hot - fierbinte, cald
+cost - cost, a costa, preț
+movie - film, peliculă
+March - martie
+September - septembrie
+better - mai bun, mai bine
+say - spune, zice, afirma
+July - iulie
+test - test, examen, probă
+friend - prieten, prietenă
+come - veni, ajunge
+study - studiu, a studia, a învăța
+again - din nou, iar
+play - juca, se juca, reprezenta
+April - aprilie
+never - niciodată
+complete - complet, a termina, completa
+street - stradă
+topic - subiect, temă
+person - persoană, om
+below - sub, dedesubt, mai jos
+blog - blog
+party - petrecere
+student - student, elev
+let - a permite, a lăsa
+above - deasupra, sus
+park - parc, a parca
+problem - problemă
+red - roșu, roșie
+give - a da
+August - august
+language - limbă, limbaj
+story - poveste
+sell - vinde
+create - a crea, crea
+key - cheie, esențial
+body - corp, trup
+young - tânăr, tânără
+important - important, esențial
+few - puțini, câțiva
+east - est, estic
+paper - hârtie, foaie
+age - vârstă
+club - club, discotecă, cerc
+example - exemplu, model
+something - ceva
+road - drum, șosea
+question - întrebare
+night - noapte
+hard - dificil, greu
+pay - plăti, achita
+four - patru
+building - clădire
+February - februarie
+always - întotdeauna,mereu
+result - rezultat
+write - a scrie,scrie
+blue - albastru
+easy - ușor
+event - eveniment
+picture - fotografie,poză,imagine
+possible - posibil
+month - lună
+star - stea
+future - viitor
+space - spațiu
+hand - mână,palmă
+sun - soare
+meeting - ședință,întâlnire
+become - deveni,ajunge
+interest - interes,dobândă
+child - copil
+keep - păstra,ține
+share - împărți,împărtăși
+similar - similar,asemănător
+garden - grădină
+million - milion
+baby - bebeluş,sugar
+run - alerga,fugi
+popular - popular,îndrăgit
+film - film,pelicula
+put - pune, aşeza, plasa
+try - încerca, face o încercare
+welcome - bine ai venit, primi, binevenit
+head - cap
+radio - radio
+until - până, până la
+away - departe, plecat
+once - odată, o dată
+sure - sigur
+tell - spune, zice
+fun - distracție, plăcere, amuzament
+green - verde
+common - comun, obișnuit
+drive - conduce
+short - scurt
+lot - mult, multă, mulți, o mulțime
+ask - a întreba, a cere
+beach - plajă
+past - trecut, după, pe lângă
+natural - natural, naturală, firesc
+five - cinci
+period - perioadă, interval
+weather - vreme, vremea
+land - pământ, teren, uscat, țărm
+window - fereastră, geam
+island - insulă
+style - stil, stilul
+front - față, partea din față, frontal
+statement - afirmație, declarație
+ever - vreodată
+early - devreme,timpuriu
+sound - sunet,suna
+present - prezent,cadou,a oferi
+ago - în urmă
+word - cuvânt
+bill - factură,notă
+talk - vorbi,discuta
+final - final,ultim
+adult - adult,major
+thing - lucru,obiect
+centre - centru,mijloc
+cheap - ieftin
+true - adevărat,veridic
+else - altceva,altcineva
+third - treilea,al treilea
+reading - citit, lectură
+bad - rău, stricat
+usually - de obicei, în mod normal
+together - împreună
+fast - rapid, repede
+fact - fapt
+meet - întâlni
+far - departe
+player - jucător
+often - des, adesea
+watch - urmări, ceas
+feel - simți
+thanks - mulțumesc, mulțumiri
+everything - totul
+town - oraș, orășel
+choose - a alege, a selecta
+magazine - revistă
+camera - aparat foto, cameră foto
+girl - fată, fetiță
+half - jumătate
+quick - rapid, iute
+Friday - vineri
+later - mai târziu
+practice - practică, antrenament, exercițiu
+fire - foc
+holiday - vacanță, zi liberă
+enough - suficient, destul
+writing - scris, scriere
+face - față, chip
+remember - a-și aminti, aminti
+yellow - galben
+near - aproape,lângă
+oh - oh,ah
+stay - rămâne,sta
+turn - întoarce,viraj,rând
+mean - însemna,vrea să spună
+Monday - luni
+activity - activitate
+river - râu,fluviu
+stop - opri,stație
+dog - câine
+build - construi
+soon - curând
+across - peste,pe partea cealaltă
+someone - cineva
+anything - ceva, nimic, orice
+believe - crede, a crede
+Sunday - duminică
+menu - meniu, listă
+anyone - oricine, cineva, nimeni
+hope - spera, sper
+nothing - nimic
+fine - bine, în regulă, bun
+hour - oră
+six - șase
+advice - sfat, sfaturi
+career - carieră
+leave - pleca, părăsi
+woman - femeie
+move - muta, mișca
+Tuesday - marți
+object - obiect
+machine - mașină, aparat
+nice - drăguț, plăcut, amabil
+OK - OK, bine
+capital - capitală, capital
+follow - urma, urmări
+Saturday - sâmbătă
+culture - cultură
+band - formație, trupă
+Thursday - joi
+hi - salut, bună
+airport - aeroport
+artist - artist
+outside - afară, în exterior
+letter - scrisoare, mesaj
+Wednesday - miercuri
+summer - vară
+song - cântec, melodie
+late - târziu, în întârziere
+fall - a cădea
+idea - idee
+win - a câștiga, a învinge
+reason - motiv, cauză
+spring - primăvară
+answer - răspuns, a răspunde
+friendly - prietenos, prietenoasă
+bed - pat
+police - poliție, polițiști
+everyone - toată lumea, fiecare
+brown - maro, căprui, brun
+glass - sticlă, pahar, geam
+happy - fericit, bucuros, vesel
+thank - a mulțumi
+telephone - telefon, a telefona, a suna
+sport - sport, activitate sportivă
+ready - pregătit, gata
+animal - animal, viețuitoare
+station - stație, gară
+understand - a înțelege
+probably - probabil
+sea - mare, marea
+cut - a tăia
+improve - a îmbunătăți, a ameliora
+kitchen - bucătărie
+strong - puternic,tare
+hospital - spital
+perfect - perfect,impecabil
+hair - păr
+tree - copac
+wall - perete,zid
+extra - suplimentar,în plus
+success - succes
+quite - destul de,foarte
+boy - băiat
+beautiful - frumos,minunat
+wine - vin
+horse - cal
+useful - util,folositor
+son - fiu
+rule - regulă, regulament, normă
+bring - aduce, duce
+mother - mamă
+traffic - trafic
+programme - program
+modern - modern
+door - ușă
+cool - tare, răcoros
+positive - pozitiv
+opinion - opinie, părere
+football - fotbal
+vacation - vacanță
+century - secol
+mountain - munte
+behind - în spatele, după
+floor - podea,pardoseală
+morning - dimineață
+plant - plantă
+pool - piscină,bazin
+partner - partener,coleg
+fish - pește,pești
+eye - ochi
+born - născut,a se naște
+maybe - poate,probabil
+pretty - drăguț,frumos,destul de
+yourself - tu însuți,pe tine însuți
+winter - iarnă
+television - televizor,televiziune
+interested - interesat
+break - rupe,a sparge,pauză
+dance - dans, a dansa
+reader - cititor
+dark - întunecat, întuneric
+apple - măr
+enjoy - a se bucura de, a aprecia
+wrong - greșit, incorect
+beginning - început
+fat - gras
+father - tată
+driver - șofer, conducător auto
+restaurant - restaurant
+trip - călătorie, excursie
+poor - sărac, de calitate slabă
+teacher - profesor, învățător
+farm - fermă
+agree - a fi de acord, a conveni
+hear - a auzi
+sometimes - uneori
+museum - muzeu
+interesting - interesant, captivant
+wife - soție, nevastă
+ten - zece
+cat - pisică
+die - a muri
+flat - apartament, locuință
+parent - părinte, mamă sau tată
+stand - a sta în picioare, a se ridica
+detail - detaliu, amănunt
+begin - a începe, a porni
+clean - curat, a curăța, igienic
+cup - ceașcă, cană
+diet - dietă, regim alimentar
+difference - diferență, deosebire
+correct - corect, a corecta
+piece - bucată, parte
+seven - șapte
+ball - minge
+listen - asculta, a asculta
+discuss - discuta, a discuta
+situation - situație
+difficult - dificil, greu
+village - sat
+coffee - cafea
+ice - gheață
+pink - roz
+bus - autobuz,autocar
+dictionary - dicționar
+cold - rece,răceală
+chair - scaun
+bag - geantă,ghiozdan,sac
+shirt - cămașă,tricou
+foot - picior
+quickly - repede,rapid
+miss - a lipsi,a rata
+doctor - doctor,medic
+exercise - exercițiu,antrenament
+flight - zbor
+walk - a merge pe jos,plimbare
+wait - a aștepta
+orange - portocală,portocaliu
+rich - bogat, înstărit, avuț
+guitar - chitară
+quarter - sfert, un sfert, monedă de 25 de cenți
+breakfast - mic dejun, micul dejun
+moment - moment, clipă
+sorry - îmi pare rău, scuze, iartă-mă
+snow - zăpadă
+weekend - weekend, sfârșit de săptămână
+dollar - dolar
+fill - umple, a umple
+chart - grafic, diagramă, tabel
+yesterday - ieri
+funny - amuzant, haios, nostim
+brother - frate
+boat - barcă, ambarcațiune, vas
+theatre - teatru, sală de spectacole
+evening - seară
+mouse - șoarece, mouse
+false - fals, neadevărat
+flower - floare
+carry - a purta, a duce
+hello - salut, bună
+eight - opt
+interview - interviu, a intervieva
+desk - birou, masă de scris
+festival - festival, sărbătoare
+train - tren
+speak - a vorbi
+cent - cent
+apartment - apartament
+bath - baie, cadă
+negative - negativ, nefavorabil
+healthy - sănătos
+married - căsătorat, căsătorită
+birthday - zi de naștere
+wear - a purta, a îmbrăca
+finish - termina, încheia
+sleep - dormi
+bird - pasăre
+famous - celebru, renumit
+writer - scriitor, autor
+drink - băutură, a bea
+eat - mânca
+colour - culoare, nuanță
+meaning - sens, înțeles
+wonderful - minunat, minunată, grozav
+ticket - bilet, tichet
+guess - a ghici, presupunere, bănuială
+fly - a zbura
+daughter - fiică
+hey - hei
+tea - ceai
+dress - rochie, a îmbrăca
+happen - a se întâmpla
+clothes - haine
+newspaper - ziar
+slow - lent
+nine - nouă
+spend - a cheltui, a petrece
+grow - a crește
+amazing - uimitor, minunat
+clock - ceas
+feeling - sentiment, senzație
+rain - ploaie
+tennis - tenis
+bedroom - dormitor
+ride - merge, călări, conduce
+pair - pereche
+dinner - cina, masă de seară
+cream - smântână, frișcă
+yeah - da, sigur
+fourth - al patrulea, a patra
+euro - euro
+salt - sare
+forget - a uita, uită
+sister - soră, soră vitregă
+explain - explica, clarifica
+paragraph - paragraf, alineat
+describe - descrie, caracteriza
+cook - găti, prepara mâncare
+hat - pălărie, șapcă
+bike - bicicletă, velociped
+blonde - blond, blondă
+favourite - preferat, favorit
+lose - pierde, a pierde
+cooking - gătit, preparare
+arm - braț, membru superior
+chocolate - ciocolată, bombon
+husband - soț, bărbat
+concert - concert, spectacol muzical
+mouth - gură
+fruit - fruct,fructe
+draw - desena
+warm - călduț,cald
+sugar - zahăr
+mile - milă
+paint - vopsi,vopsea,picta
+dish - farfurie,vas
+painting - pictură,tablou
+hate - urî
+rice - orez
+twenty - douăzeci
+prepare - pregăti
+tomorrow - mâine
+milk - lapte
+decide - a decide,a hotărî
+boot - cizmă,bocanc
+lunch - prânz,masa de prânz
+chicken - pui, carnea de pui
+shower - duş
+tonight - astă-seară,în seara asta
+dear - drag,scump,iubit
+beer - bere
+swimming - înot
+classroom - sală de clasă,clasă
+visitor - vizitator
+twice - de două ori
+sit - a sta,a şedea,a se aşeza
+piano - pian
+journey - călătorie,drum
+teach - preda, a învăța pe cineva, a da lecții
+afternoon - după-amiază, după prânz
+exam - examen, test
+hundred - o sută, sută
+grey - gri, cenușiu
+bathroom - baie, toaletă
+lesson - lecție, oră
+cinema - cinematograf, cinema
+expensive - scump, costisitor
+plane - avion, aeronavă
+bottle - sticlă, recipient
+thousand - o mie, mie
+meat - carne
+busy - ocupat, aglomerat
+fantastic - fantastic, grozav, minunat
+imagine - imagina, închipui
+leg - picior
+jacket - jachetă, geacă
+dangerous - periculos
+exciting - incitant, palpitant, interesant
+nurse - asistent, asistentă, infirmieră
+quiet - liniștit, silențios, tăcut
+cheese - brânză
+cake - prăjitură, tort
+cafe - cafenea
+pen - pix, stilou
+shoe - pantof, încălțăminte
+actor - actor, actriță
+fifth - al cincilea, cincilea
+dirty - murdar, necurat
+worker - muncitor, lucrător
+prefer - a prefera
+sick - bolnav, bolnavă
+purple - mov, violet, purpuriu
+skill - abilitate, competență, îndemânare
+dad - tată, tata
+tourist - turist
+ear - ureche
+everybody - toată lumea, toți
+nobody - nimeni
+sentence - propoziție, frază
+tall - înalt
+dancing - dans
+wake - a se trezi, a trezi
+repeat - a repeta
+pound - livră, liră, lovitură
+bread - pâine
+conversation - conversație, discuție
+geography - geografie
+phrase - expresie, sintagmă
+introduce - prezenta, introduce
+sad - trist
+meal - masă, mâncare
+egg - ou
+wash - spăla, curăța
+routine - rutină, rutină zilnică
+coat - haină, palton, geacă
+singer - cântăreț, cântăreață
+thirty - treizeci
+opposite - opus, contrariul, în față, invers
+jeans - blugi, jeanși
+arrive - a ajunge
+dialogue - dialog, discuție
+midnight - miezul nopții
+lion - leu
+twelve - douăsprezece
+tired - obosit, obosită
+sing - a cânta
+somebody - cineva
+photograph - fotografie, poză
+juice - suc
+afraid - speriat, teamă
+mistake - greșeală, eroare
+farmer - fermier, agricultor
+soup - supă
+nose - nas
+skirt - fustă
+gym - sală de sport
+laugh - râde, râs
+butter - unt
+pepper - ardei, piper
+autumn - toamnă
+toilet - toaletă, WC
+excited - entuziasmat, emoționat
+angry - furios, supărat
+passport - pașaport
+homework - temă, teme
+sheep - oaie, oi
+salad - salată
+relax - relaxa, se relaxa
+swim - înota, a înota
+terrible - groaznic, teribil, îngrozitor
+scientist - om de știință, cercetător
+spell - a scrie, a rosti literele
+bicycle - bicicletă
+cow - vacă
+hobby - hobby, pasiune
+fifty - cincizeci
+uncle - unchi
+snake - șarpe
+delicious - delicios, gustos, savuros
+vegetable - legumă
+forty - patruzeci
+spelling - ortografie, scriere
+taxi - taxi
+pig - porc,purcel
+actress - actriță
+boring - plictisitor
+bye - pa,la revedere
+potato - cartof
+onion - ceapă
+sandwich - sandviș
+girlfriend - prietenă,iubită
+fifteen - cincisprezece
+hungry - flămând
+elephant - elefant
+eleven - unsprezece
+climb - urca,cățăra
+tomato - roșie,tomată
+banana - banană
+tooth - dinte
+pencil - creion
+bored - plictisit, plictisită
+sixty - șaizeci
+boyfriend - iubit, prieten
+goodbye - la revedere, pa
+aunt - mătuşă
+cousin - verișor, verișoară
+umbrella - umbrelă
+dancer - dansator, dansatoare
+grandfather - bunic
+trousers - pantaloni
+sweater - pulover
+mum - mama
+grandmother - bunică
+sixteen - șaisprezece
+thirteen - treisprezece
+eighteen - optsprezece
+fourteen - paisprezece
+teenager - adolescent, adolescentă
+supermarket - supermarket, hipermarket
+seventy - șaptezeci
+ninety - nouăzeci
+upstairs - sus, la etaj
+eighty - optzeci
+metre - metru
+seventeen - șaptesprezece
+carrot - morcov
+neighbour - vecin, vecină
+downstairs - jos, la parter
+practise - exersa, practica
+nineteen - nouăsprezece
+waiter - ospătar, chelner
+policeman - polițist
+thirsty - însetat, însetată
+grandparent - bunic, bunică
+kilometre - kilometru, km
+cannot - nu pot, nu poate
+bank - bancă
+can - pot
+close - închide, a închide
+do - face, a face
+have to - trebuie (să)
+ice cream - înghețată
+kind - fel, tip
+last - ultim,ultima
+lie - a sta întins,a zace
+light - lumină,ușor
+like - ca,asemenea
+like - a plăcea
+live - a trăi,a locui
+long - lung,îndelungat
+match - meci,a se potrivi
+minute - minut
+next to - lângă,alături de
+no one - nimeni
+o’clock - ora,fix
+one - un,una
+second - al doilea,a doua
+second - secundă
+T-shirt - tricou
+as - ca, în timp ce
+all - tot, complet
+have - avea, a avea
+home - de acasă, domestic
+search - căutare, a căuta
+free - gratuit, liber
+site - loc, sit, amplasament
+may - poate, pot
+use - utilizare, folosință
+any - orice, vreo, oricând
+his - al lui, lui
+web - pânză, web, internet
+view - priveliște, vedere
+first - prim, primul
+service - serviciu,asistență
+back - din spate,spate
+top - vârf,partea de sus,top
+state - stare,stat
+data - date,informații
+system - sistem
+number - numerota
+such - astfel,asemenea,așa
+please - a face pe plac,mulțumi
+available - disponibil,liber
+support - susține,sprijini,sprijin
+after - după,după ce,mai târziu
+best - cel mai bun,maxim
+good - bine,beneficiu
+public - public,publicul
+high - sus, înalt
+review - recenzie, revizuire, a revizui
+book - rezerva, a rezerva
+need - nevoie, necesitate
+user - utilizator, persoană care folosește
+general - general, de ansamblu
+research - cercetare, a cerceta
+mail - poștă, a trimite
+program - program, aplicație
+united - unit, uniți
+item - articol, obiect, element
+international - internațional
+store - magazin, depozit
+report - raporta, a raporta
+before - înainte, mai devreme, înainte de, înainte ca
+education - educație, învățământ
+national - național, al națiunii
+community - comunitate, colectiv
+between - între
+based - bazat, întemeiat
+code - cod, cod secret
+check - verificare, control
+sign - semn, semnare
+link - legătură, link, conecta
+technology - tehnologie, tehnică
+case - caz, etui, husă
+own - deține, poseda
+power - putere, energie, autoritate
+while - în timp ce, pe când
+care - îngrijire, grijă, a avea grijă, a-i păsa
+network - rețea, rețea de calculatoare, rețea de contacte
+following - următor, următoarea
+download - descărcare, descărca
+per - pe, pentru fiecare
+media - mass-media, media, mijloace de informare
+law - lege, normă
+control - control, stăpânire, putere
+size - mărime, dimensiune, talie
+since - din, de la, deoarece
+including - inclusiv, incluzând
+guide - ghid, a ghida
+board - tablă, scândură, panou
+text - a trimite un mesaj, a scrie un mesaj
+rate - rată, ritm, procent
+government - guvern, administrație
+level - nivel, altitudine
+digital - digital, electronic
+profile - profil
+image - imagine, poză, fotografie
+department - departament, secție, birou
+shall - voi, trebuie
+quality - calitate
+little - puțin, mic
+save - salva, economisi
+low - jos, scăzut, redus
+reply - răspunde, răspuns
+provide - oferi, furniza
+source - sursă, proveniență
+author - autor, scriitor
+sale - reducere, vânzare
+print - tipări, imprima
+process - proces, procedeu
+training - instruire, pregătire
+credit - credit, recunoaștere
+look - privire, aspect
+gallery - galerie, galerie de artă
+start - început, start
+series - serie, serial
+industry - industrie, ramură
+human - uman, om
+better - mai bine
+medical - medical
+comment - comentariu, observație
+working - lucrând, care lucrează
+against - împotriva, contra
+mobile - mobil, telefon mobil, celular
+less - mai puțin, mai puțini
+equipment - echipament, utilaj
+recent - recent
+side - parte, latură
+act - acționa, juca
+memory - memorie, amintire
+social - social, sociabil
+experience - experiență
+field - câmp, teren
+single - singur, unic, necăsătorit, single
+gift - cadou, dar
+question - întreba, interoga
+pay - salariu, plată, remunerație
+war - război, conflict
+offer - oferi, ofertă, propunere
+request - cerere, solicitare
+might - ar putea, poate
+professional - profesionist, profesional
+yet - încă, până acum
+major - important, major
+star - juca, interpreta
+future - viitor
+enter - intra, pătrunde
+learning - învățare, studiu
+energy - energie, vitalitate
+run - alergare, cursă
+term - termen, perioadă
+film - filma, înregistra
+welcome - bun venit, primire
+president - președinte
+notice - observa,anunț,aviz
+god - zeu
+original - original,inovator
+track - traseu,șină,urmă
+discussion - discuție,dezbatere
+least - cel mai puțin,cel mai mic
+society - societate
+sure - sigur,desigur
+further - mai departe,suplimentar
+able - capabil,puternic
+fun - distractiv,amuzant
+already - deja
+drive - plimbare cu mașina,drum
+specific - specific,anume
+several - câțiva, mai mulți
+gold - aur, auriu
+director - director, regizor
+daily - zilnic, cotidian
+past - pe lângă, trecut
+land - ateriza, a ateriza
+average - mediu, obișnuit
+region - regiune, zonă
+record - înregistrare, evidență
+direct - direct, drept
+conference - conferință, congres
+environment - mediu, mediul înconjurător
+present - a oferi, a prezenta
+either - oricare, nici
+document - document, act
+material - material, țesătură
+talk - discuție, vorbire
+final - examen final, final
+adult - adult, major
+mark - marca, semn, notă
+third - al treilea, treime
+individual - individ, persoană, individual
+cover - acoperi
+unit - unitate, modul
+amount - cantitate, sumă
+included - inclus, inclusă
+weight - greutate
+heart - inimă, suflet
+advertising - publicitate, reclamă
+knowledge - cunoștințe, cunoaștere
+error - eroare, greșeală
+clear - clar, limpede
+golf - golf
+receive - primi
+wide - lat, larg
+manager - manager, șef, director
+position - poziție, loc
+sort - tip, fel, soi
+half - jumătate
+step - pas, treaptă
+simple - simplu, ușor
+none - niciunul, niciuna
+lake - lac
+whole - întreg, tot
+later - mai târziu, dupa
+church - biserică,catedrală
+method - metodă,procedeu
+active - activ,vigorous (vii)
+response - răspuns,reacție
+figure - figură,formă,persoană
+chat - a discuta,conversație,chat
+along - de-a lungul,împreună cu
+among - între,printre
+death - moarte,deces
+speed - viteză,rapiditate
+oil - ulei,petrol
+bit - bucățică,puțin
+increase - crește,creștere,mări
+advertise - a face reclamă,a promova,a anunța
+thought - gând,idee
+stay - sejur, ședere
+nature - natura, mediul natural
+king - rege
+copy - copie, a copia
+although - deși, cu toate că
+drug - medicament, drog
+cash - numerar, bani lichizi
+engine - motor
+bar - bar, bară
+double - dublu
+screen - ecran
+electronic - electronic
+continue - continua, a continua
+season - sezon
+apply - a aplica, a solicita
+printer - imprimantă
+condition - stare, condiție
+organization - organizație, asociație, instituție
+effect - efect, rezultat, consecință
+mind - minte, gând, memorie
+lost - pierdut, rătăcit
+tour - tur, excursie, tur ghidat
+cross - traversa, trece, cruce, semn
+hope - speranță
+silver - argint, argintiu
+wish - dori, dorință
+inside - înăuntru, interior, în interior
+solution - soluție, rezolvare, răspuns
+role - rol, funcție, sarcină
+rather - mai degrabă, destul de, mai bine
+certain - sigur, cert, anumit
+running - alergare, alergat
+necessary - necesar, obligatoriu
+clothing - îmbrăcăminte, haine
+particular - anume, specific, particular
+gas - gaz
+decision - decizie, hotărâre
+huge - uriaș, enorm, imens
+middle - mijloc, centru, median
+actually - de fapt, în realitate
+score - scor, punctaj, a marca, a înscrie
+choice - alegere, opțiune, decizie
+foreign - străin, extern
+outside - în exterior, afară, exterior
+furniture - mobilier, piese de mobilier
+structure - structură, construcţie, organizare
+allow - permite, a lăsa, a autoriza
+degree - grad, diplomă, °C
+button - buton, nasture
+male - masculin, bărbat, mascul
+matter - chestiune, problemă, a conta
+almost - aproape, aproape că
+cause - cauză, provoca, motiv
+focus - a se concentra, focalizare, concentrare
+fall - toamnă, cădere
+female - feminin, femeie, femelă
+tool - unealtă, instrument
+voice - voce
+schedule - program, orar, plan
+purpose - scop, intenție, motiv
+feature - caracteristică, trăsătură, funcție
+independent - independent, autonom
+physical - fizic, corporal
+hill - deal, colină
+medicine - medicament, tratament, remediu
+deal - a se ocupa, a trata, a face afaceri
+hold - a ține, a ține în brațe, a prinde
+safe - în siguranță, sigur
+survey - sondaj, anchetă, chestionar
+feed - a hrăni, a da de mâncare
+population - populație, locuitori
+regular - regulat, obișnuit, constant
+evidence - dovadă, indiciu
+round - rotund, în jur, în jurul
+option - opțiune, variantă, alegere
+valley - vale
+recently - recent, de curând
+blood - sânge
+hall - hol, sală
+earth - Pământ, sol
+introduction - introducere
+wedding - nuntă
+ground - pământ, teren
+ship - navă, vas
+disease - boală, afecțiune
+excellent - excelent, foarte bun
+opportunity - oportunitate, șansă
+express - exprima
+award - premiu
+distance - distanță
+especially - mai ales, în special
+forward - înainte, în față
+owner - proprietar, posesor
+strategy - strategie, tactică
+bin - coș, tomberon
+teaching - predare, activitate de predare
+instead - în loc, în schimb
+normal - normal, obișnuit
+metal - metal
+likely - probabil, posibil
+develop - dezvolta, a se dezvolta
+alternative - alternativă, opțiune
+guest - oaspete, invitat
+pass - trece, da
+van - furgonetă, camionetă
+skin - piele, tegument
+pop - poc, pop
+vehicle - vehicul, autovehicul
+consider - considera, lua în considerare
+deep - adânc
+plant - a planta
+hit - a lovi, lovitură
+fish - a pescui
+sense - simț, sens
+pack - împacheta, a pune în bagaj
+stage - etapă, scenă, stadiu
+background - fundal, antecedente
+target - țintă, obiectiv
+except - cu excepția, în afară de
+character - personaj, caracter
+ability - abilitate, capacitate
+wood - lemn
+itself - sine, el însuși
+device - dispozitiv, aparat
+dark - întuneric
+remove - îndepărta, scoate
+variety - varietate, diversitate
+repair - repara, remedia
+fair - drept, corect
+understanding - înțelegere, cunoaștere
+finally - în sfârşit, în cele din urmă
+fat - grăsime
+electric - electric
+officer - ofițer
+dead - mort, descărcat
+relationship - relație, legătură
+farm - a cultiva, a crește animale
+peace - pace, liniște
+traditional - tradițional
+creative - creativ, inventiv
+coast - țărm, coastă
+benefit - beneficiu, avantaj
+progress - progres, înaintare
+fiction - ficțiune, poveste imaginară
+themselves - pe ei înșiși, pe ele însele
+fan - fan, suporter, ventilator
+transport - transport, transportare
+flat - plat, neted
+helpful - de ajutor, util
+musical - muzical
+secretary - secretar, secretară
+employee - angajat, salariat
+bottom - fund, partea de jos
+pet - animal de companie, animal de casă
+guy - tip, bărbat, om
+connect - conecta, lega, uni
+square - pătrat
+attention - atenție
+army - armată, forțe armate
+sheet - cearșaf, foaie
+jump - sări, salt, săritură
+fashion - modă, stil
+forest - pădure
+whose - al cui, a cui
+couple - cuplu, doi, câteva
+chance - șansă,posibilitate,ocazie
+ending - sfârșit,final,încheiere
+accept - accepta,primi
+goal - scop,obiectiv,țel
+successful - de succes,reușit
+appear - apărea,părea
+temperature - temperatură
+patient - pacient
+stone - piatră
+perhaps - poate,poate că,posibil
+fit - potrivi,încăpea,în formă
+pain - durere,suferință
+easily - ușor,fără dificultate
+poster - afiș,poster
+closed - închis
+architecture - arhitectură
+thinking - gândire
+recommend - recomanda, sugera
+fishing - pescuit
+professor - profesor, profesor universitar
+context - context
+crime - crimă
+count - număra
+driving - condus, conducere
+permission - permisiune
+heat - căldură, încălzi
+wild - sălbatic
+task - sarcină
+reduce - reduce, micșora
+himself - el însuși, pe el, singur
+leader - lider, conducător
+soft - moale, blând
+alone - singur, singură
+wait - așteptare, timp de așteptare
+pocket - buzunar
+argument - argument, dispută, ceartă
+competition - competiție, concurs
+fresh - proaspăt, curat
+factor - factor, element
+pick - alege, culege, apuca
+serious - serios, grav
+quantity - cantitate, volum
+myself - eu însumi, pe mine
+platform - peron, platformă
+immediately - imediat, pe loc
+heavy - greu, masiv
+expert - expert, specialist
+protect - proteja, apăra
+drop - scăpa, lăsa să cadă
+prevent - preveni, împiedica
+seem - părea
+touch - atinge, pipăi
+towards - către, spre
+suggest - sugera, propune
+serve - servi
+avoid - evita, ocoli
+manage - gestiona, conduce
+corner - colț, cotitură
+birth - naștere, venire pe lume
+virus - virus
+separate - separat,separată,separate
+column - coloană,stâlp
+identify - identifica,recunoaște,stabili
+missing - dispărut,absent,lipsește
+reach - ajunge,atinge,sosi
+attack - atac,ataca
+lab - laborator,lab
+plastic - plastic,material plastic
+produce - produce,genera,cultiva
+camp - tabără,a campa,sta cu cortul
+bridge - pod,punte
+movement - mișcare,mutare
+baseball - baseball
+adventure - aventură,expediție
+assistant - asistent,ajutor,adjunct
+advertisement - anunț,reclamă
+expect - a se aștepta,aștepta
+parking - parcare,loc de parcare
+completely - complet,total
+electrical - electric
+pattern - model,tipar
+classical - clasic
+direction - direcție,orientare
+basketball - baschet,minge de baschet
+criminal - criminal,infractor
+brain - creier
+dream - vis,a visa
+advantage - avantaj,beneficiu
+tourism - turism
+straight - drept,direct
+queen - regină, regină-consortă, monarhă
+clearly - clar, limpede, în mod clar
+fix - repara, fixa, remedia
+sweet - dulce, zaharat, drăguț
+truck - camion, autocamion, camionetă
+ocean - ocean, mare
+laptop - laptop, computer portabil, notebook
+train - antrena, instrui, pregăti
+exactly - exact, precis, tocmai
+dry - uscat, arid
+nearly - aproape, cam
+billion - miliard, 1.000.000.000
+route - rută, traseu, cale
+broken - stricat, rupt, defect
+blow - sufla, bate, expira
+expression - expresie, înfățișare, mimică
+speech - discurs, vorbire, alocuțiune
+fight - luptă, bătaie, ceartă
+height - înălțime, statură, altitudine
+zero - zero, 0, nul
+speaker - vorbitor, difuzor, prezentator
+designer - designer, proiectant, creator
+secret - secret, taină, confidențial
+perform - susține, efectua, interpreta
+injury - rănire, leziune, vătămare
+lawyer - avocat, jurist
+fail - a eșua, a pica, a rata
+jazz - jazz
+finish - final, sfârșit, sosire
+physics - fizică
+extreme - extrem
+cycle - ciclu, ciclare
+contain - conține, cuprinde, include
+rise - a crește, a se ridica, a urca
+sleep - somn, odihnă
+scene - scenă, loc
+lady - doamnă, femeie
+seat - loc, scaun
+recording - înregistrare
+tip - sfat, bacșiș, pont
+ski - a schia, schi, de schi
+soccer - fotbal
+connected - conectat, legat
+moon - lună
+fly - muscă
+manner - mod, fel
+fear - frică, teamă
+beat - bate, învinge
+smoking - fumat
+achieve - realiza, obține
+sky - cer
+hide - ascunde, se ascunde
+refer - a se referi, a trimite
+certainly - cu siguranță, desigur
+toy - jucărie, de jucărie
+mostly - în principal, în mare parte
+factory - fabrică, uzină
+onto - pe
+planet - planetă
+recipe - rețetă
+empty - gol, goală, vid
+hole - gaură, deschizătură, orificiu
+ride - plimbare, călătorie, cursă
+ideal - ideal, perfect, optim
+stress - stres, a accentua, a sublinia
+discover - descoperi, afla, găsi
+shape - formă, contur
+exist - exista, a fi
+wheel - roată, jantă
+noise - zgomot, sunet
+climate - climat, climă
+instruction - instrucțiune, indicație, îndrumare
+kill - ucide, omorî
+mathematics - matematică
+employer - angajator, patron
+trouble - problemă, necaz, probleme
+coach - antrenor, instructor
+audience - audiență, public
+cook - bucătar
+affect - afecta, influența
+plate - farfurie
+extremely - extrem de, foarte
+chemistry - chimie
+anyway - oricum, în orice caz
+circle - cerc, înconjura
+anywhere - oriunde
+wet - umed, ud
+respond - răspunde, reacționa
+wave - val, undă
+symbol - simbol, semn
+celebrity - vedetă, celebritate
+pub - pub, bar
+biology - biologie
+ancient - antic, străvechi
+crazy - nebun, ciudat
+comedy - comedie
+gun - pistol, armă
+discovery - descoperire
+neither - niciunul, niciuna
+engineer - inginer
+lifestyle - stil de viață, mod de viață
+replace - înlocui, schimba
+exact - exact, precis
+formal - formal, oficial
+lock - încuia, lacăt, încuietoare
+hockey - hochei
+storm - furtună
+bowl - bol, castron
+kid - copil
+pilot - pilot
+novel - roman
+winner - câștigător
+mirror - oglindă
+salary - salariu
+raise - ridica, înălța, mări
+drama - dramă
+push - împinge
+typical - tipic, obișnuit
+tower - turn
+yours - al tău, al vostru
+attend - a participa, a frecventa
+dear - o, vai, Doamne
+catch - a prinde, a apuca
+sir - domn, domnule
+earn - a câștiga, a obține
+twin - geamăn, pereche
+drawing - desen, schiță
+instrument - instrument, aparat
+normally - normal, de obicei
+suit - costum, compleu
+chip - ciob, chips
+wow - uau, wow
+cartoon - desen animat, caricatură
+comfortable - confortabil, comod
+bright - luminos, strălucitor, viu
+pull - trage
+accident - accident
+airline - companie aeriană, linie aeriană
+narrow - îngust, strâmt
+castle - castel
+strange - ciudat, straniu
+mention - menționa, a menționa
+blank - gol, necompletat, spațiu gol, căsuță
+flying - zbor, care zboară, aerian
+camping - camping, campare
+jewellery - bijuterii
+bone - os
+gate - poartă, intrare
+neck - gât
+taste - gust, a gusta
+gap - spațiu, gol
+belt - curea
+disaster - dezastru
+instructor - instructor, profesor
+usual - obișnuit, normal
+worst - cel mai rău, cea mai rea
+possibility - posibilitate
+unfortunately - din păcate
+pants - pantaloni
+luck - noroc
+carefully - cu atenție
+underground - subteran, metrou
+appearance - aspect, înfățișare
+smoke - fum, a fuma
+prize - premiu
+lecture - prelegere, lecție, a preda
+ill - bolnav, rău, indispus
+alive - viu, în viață
+promise - promite, promisiune
+thin - subțire, slab
+collect - colecta, aduna, colecționa
+definitely - cu siguranță, sigur, definitiv
+prison - închisoare, penitenciar
+everyday - cotidian, zilnic, de zi cu zi
+throw - arunca, aruncare
+desert - deșert
+worse - mai rău
+impossible - imposibil
+explanation - explicație
+electricity - electricitate, curent electric
+lift - ridica, transport, cursă
+motorcycle - motocicletă, motor
+diary - jurnal, agendă
+pollution - poluare, contaminare
+abroad - în străinătate, peste hotare
+tie - lega, cravată
+roof - acoperiș
+experiment - experiment, test
+surprise - surpriză, uimire
+lamp - lampă, veioză
+palace - palat, reședință regală
+ordinary - obișnuit, normal
+boss - șef, conducător
+reporter - reporter, jurnalist
+uniform - uniformă
+somewhere - undeva
+recognize - recunoaște, identifica
+publish - publica, edita
+behaviour - comportament, purtare
+charity - caritate, organizație caritabilă, binefacere
+intelligent - inteligent, deștept
+stupid - prost, stupid
+realize - își dă seama, realiza
+lucky - norocos, fericit
+thick - gros, voluminos
+lovely - drăguț, minunat, încântător
+smile - zâmbi, zâmbet
+tradition - tradiție, obicei
+finger - deget
+burn - arde, a arde
+ourselves - noi înșine,pe noi înșine
+wooden - din lemn,de lemn,lemnos
+herself - ea însăși,pe ea însăși
+solve - rezolva,soluționa
+ah - ah,oh
+weak - slab,slabă
+reception - recepție,birou de recepție,primire
+correctly - corect,în mod corect
+worry - a se îngrijora,îngrijora
+pleased - mulțumit,încântat
+danger - pericol
+slowly - încet
+communicate - comunica,transmite
+hurt - a durea,a răni,rănit
+grass - iarbă
+passenger - pasager, călător
+wash - spălare, spălat
+illness - boală, indispoziție
+teenage - adolescent, specifice adolescenților
+soap - săpun
+jam - dulceață, gem
+unusual - neobișnuit, rar
+hero - erou, eroină
+carpet - covor
+app - aplicație, app
+shoulder - umăr
+invite - a invita
+suppose - a presupune, a crede
+involve - a implica, a include
+attractive - atrăgător, plăcut
+careful - atent, grijuliu
+essay - eseu
+shut - a închide, închis
+cry - a plânge, plânge
+suddenly - deodată, brusc
+arrangement - aranjament, plan, înțelegere
+beef - carne de vită
+crowd - mulțime
+personality - personalitate, caracter
+skiing - schiat, schi
+cloud - nor
+knife - cuțit
+incredible - incredibil, uimitor
+everywhere - peste tot, oriunde
+photograph - a fotografia, fotografie
+sauce - sos
+railway - cale ferată, rețea feroviară
+flu - gripă
+tablet - tabletă, pastilă
+anybody - oricine, cineva
+singing - cântat, cântare
+brilliant - briliant, genial
+depend - depinde, a depinde, a se baza
+surprised - surprins, surprinsă
+suggestion - sugestie, propunere
+soldier - soldat, militar
+brush - perie, a peria, a pieptăna
+monkey - maimuță
+oven - cuptor
+destroy - distruge
+stamp - timbru, timbru poștal
+chef - bucătar-șef, chef
+spider - păianjen
+sailing - vela, navigație cu vele
+compete - a concura, a se întrece
+belong - a aparține, a fi al cuiva
+possession - posesie, bun
+trainer - antrenor, instructor
+lemon - lămâie
+joke - glumă, banc, a glumi
+celebrate - a sărbători
+architect - arhitect
+bean - fasole, bob
+loud - zgomotos, tare
+knee - genunchi
+argue - a contesta,a se certa,a argumenta
+invention - invenție,creație
+washing - spălare,spălat
+informal - neoficial,neformal,relaxat
+invitation - invitație
+frog - broască
+disagree - a nu fi de acord,a contrazice
+nervous - nervos,neliniștit
+farming - agricultură,fermă
+fork - furculiță
+organize - a organiza,a aranja
+arrange - a aranja,a programa,a organiza
+succeed - a reuși,a avea succes
+runner - alergător
+stomach - stomac
+penny - cent,penny
+cigarette - țigară
+enormous - imens,uriaș
+shake - scutura,agita,strânge
+smell - mirosi,miros
+worried - îngrijorat,neliniștit
+nut - nucă,alună
+steal - fura
+predict - prezice,anticipa
+differently - diferit,altfel
+musician - muzician
+researcher - cercetător
+traveller - călător
+journalist - jurnalist
+employ - angaja,folosi
+lazy - leneș, comod
+nowhere - nicăieri, în niciun loc
+scary - înfricoșător, înspăimântător
+surprising - surprinzător, neașteptat
+fridge - frigider, aparat frigorific
+detective - detectiv, anchetator
+colleague - coleg, colegă
+badly - rău, foarte mult
+sail - a naviga, a vela
+awful - groaznic, îngrozitor
+knock - a bate (la), a ciocăni
+continent - continent
+scared - speriat, înfricoșat
+athlete - atlet, sportiv
+towel - prosop
+habit - obicei
+clever - deștept, inteligent, isteț
+dentist - stomatolog, dentist
+complain - a se plânge, a reclama
+insect - insectă
+marry - a se căsători
+headache - durere de cap, cefalee
+smartphone - smartphone, telefon inteligent, telefon mobil
+painter - pictor, zugrav
+cooker - aragaz, aparat de gătit
+ankle - gleznă
+borrow - a împrumuta
+react - a reacționa
+spoon - lingură
+fortunately - din fericire
+asleep - adormit, adormită
+shout - a striga, strigăt
+sadly - trist, din păcate
+quietly - în liniște, încet
+laughter - râs, hohot
+sock - șosetă, ciorap
+noisy - zgomotos, gălăgios
+petrol - benzină
+rude - nepoliticos, grosolan
+disappear - a dispărea, dispărea
+listener - ascultător, auditor
+secondly - în al doilea rând, apoi
+happily - fericit, cu bucurie
+crowded - aglomerat, plin
+maths - matematică, mate
+behave - a se purta, a se comporta
+thief - hoț, tâlhar
+lend - a împrumuta, a da cu împrumut
+unhappy - nefericit, trist
+recycle - a recicla, a refolosi
+rubbish - gunoi, deșeuri, prostii
+upstairs - la etaj, sus
+firstly - în primul rând, mai întâi
+divorced - divorțat, divorțată
+boil - a fierbe
+curly - creț, ondulat
+polite - politicos, amabil
+hers - al ei, a ei
+stair - treaptă, scară
+greet - a saluta, a întâmpina
+tidy - ordonat, a pune în ordine, curat
+businessman - om de afaceri, antreprenor
+biscuit - biscuit, prăjitură mică
+downstairs - la etajul inferior, jos
+loudly - cu voce tare, zgomotos
+invent - a inventa, a crea
+cupboard - dulap, cămară, bufet
+pronounce - a pronunța
+lorry - camion, autocamion
+according to - conform cu, potrivit, după
+all right - în regulă, bine
+any more - mai, nu...mai
+bear - urs
+can - conservă, doză, cutie metalică
+close - aproape, aproape de
+last - ultim, la sfârșit, la urmă
+last - dura, ține
+lead - conduce, ghida
+light - aprinde, ilumina
+light - ușor
+mine - al meu, a mea
+per cent - la sută, procent
+race - cursă, competiție
+refuse - refuza
+rest - rest, restul
+rest - odihnă, pauză, odihni(se)
+ring - inel
+ring - a suna, telefona
+rock - piatră, bolovan
+rock - rock, muzică rock
+second - al doilea, după aceea, în al doilea rând
+used to - obișnuia să, obișnuiam să
+wind - vânt
+that - atât de, atât
+by - lângă, de, prin
+this - acesta, asta, atât de
+IT - IT, tehnologia informației
+will - voință, dorință, hotărâre
+contact - contact, a contacta
+now - acum
+view - vedea, vizualiza, privi
+click - dă clic, fac clic, clic
+state - fix, stabil, declara
+next - următorul, următor
+go - încercare, rând
+policy - politică, regulă
+software - software, program, aplicație
+need - a trebui, trebuie
+program - a programa, a scrie programe
+management - management, conducere, administrare
+store - a păstra, a depozita, a stoca
+development - dezvoltare, creștere
+type - a tasta, a scrie la tastatură
+local - localnic, local
+within - în, în decurs de
+file - fișier, dosar
+version - versiune, variantă
+related - legat, conex
+security - securitate, siguranță
+while - timp, perioadă, o vreme
+total - total, sumă
+place - a pune, a așeza, a plasa
+following - susținători, adepți, urmăritori
+access - acces, a accesa
+current - actual, curent
+water - a uda, a stropi
+since - de când, din
+board - a urca (în), a se îmbarca
+location - locație, poziție, amplasament
+account - cont, relatare
+level - nivelat, plat, calm, stabil
+previous - anterior, precedent, fost
+property - proprietate, bun
+still - nemișcat, liniștit, calm
+private - privat, personal
+value - valoare, preț, importanță
+press - presă, a presa, a apăsa
+point - punct, indica, arăta
+advanced - avansat, de nivel avansat
+category - categorie, grupă
+note - notă, a nota
+market - piață, a comercializa, a vinde
+better - mai bun, ceva mai bun
+application - cerere, aplicație
+staff - personal, angajați
+comment - a comenta, comentariu
+financial - financiar, financiară
+standard - standard, obișnuit
+tax - taxă, impozit
+payment - plată,rambursare,achitare
+legal - legal,juridic,permis
+act - acțiune,faptă,act
+performance - performanță,spectacol,evoluție
+quote - a cita,citat,citație
+experience - experimenta,trăi,încerca
+key - a tasta,introduce,tasta
+young - tânăr,tineri,tineret
+age - îmbătrâni,înainta în vârstă,îmbătrâni
+latest - ultimul,cel mai recent,recent
+issue - problemă,chestiune,subiect
+range - gamă,interval,spectru
+court - tribunal,instanță,curte
+result - rezulta,duce la,conduce la
+release - elibera,lansa,eliberare,lansare
+analysis - analiză
+request - a cere, a solicita
+hand - a da, a înmâna
+share - parte,cotă,porțiune
+reference - referință,sursă
+net - plasă,fileu
+journal - jurnal,caiet
+central - central,principal
+original - original,versiune originală
+head - a conduce,a fi șef
+once - odată ce,de îndată ce
+entertainment - divertisment,distracție
+agreement - acord,înțelegere,contract
+safety - siguranță,securitate
+trade - comerț,schimb,tranzacționare
+marketing - marketing, promovare
+further - mai departe, mai mult
+living - viu, trai, mijloc de trai
+collection - colecție
+daily - zilnic, în fiecare zi
+whether - dacă, fie...fie
+due - scadent, prevăzut
+upon - pe, la, imediat după
+planning - planificare, planificarea
+official - oficial, autorizat
+average - a avea în medie, a media
+technical - tehnic, de specialitate
+direct - a conduce, a dirija; direct
+update - actualiza, actualizare
+resource - resursă, mijloc
+written - scris, în scris
+centre - a centra, a plasa în centru, a se axa
+cheap - ieftin, la preț mic
+cover - husă, copertă, acoperire
+function - funcție, rol, scop
+global - global, mondial
+far - departe, îndepărtat
+economic - economic, financiar
+though - deși, totuși
+risk - risc, a risca
+various - divers, variat, diferit
+production - producție, fabricație
+commercial - comercial, reclamă
+treatment - tratament, îngrijire
+currently - în prezent, momentan
+clear - degaja, curăța, elibera
+chapter - capitol
+beauty - frumusețe
+sort - a sorta, a grupa, a aranja
+engineering - inginerie
+whole - întreg, tot
+basic - de bază, fundamental, elementar
+fire - a aprinde, a trage
+loss - pierdere
+face - a înfrunta, a se confrunta, a face față
+brand - marcă, brand
+discount - reducere, discount
+political - politic
+base - bază, fundament
+environmental - de mediu, ecologic
+stuff - lucruri, chestii, materiale
+entry - înregistrare, însemnare, intrare
+summary - rezumat, sinteză
+growth - creștere, dezvoltare
+western - vestic, occidental
+force - forță, a forța
+employment - angajare, loc de muncă
+ad - reclamă, anunț
+package - pachet, colet
+port - port, port maritim
+album - album, album foto
+double - dublu, de două ori
+exchange - schimb, a schimba
+effective - eficient, eficace
+tour - a vizita, a face un tur
+addition - adăugare, supliment, adiție
+supply - aprovizionare, furnizare, stoc, provizie
+union - uniune, unire, sindicat
+move - mutare, mișcare, schimbare
+length - lungime, mărime
+client - mostră, eșantion, probă
+sample - consumator, cumpărător, client
+consumer - canal, cale, post (TV)
+channel - obicei, tradiție, cutumă
+custom - obicei, tradiție, uzanță
+located - situat, amplasat, poziționat
+editor - redactor, editor
+responsible - responsabil, răspunzător
+win - victorie, câștig
+primary - principal, primar, de bază
+spring - a sări, a tresări
+communication - comunicare
+feature - a prezenta, a include
+deal - acord, tranzacție, înțelegere
+therefore - prin urmare, deci, astfel
+simply - pur și simplu, simplu
+cut - tăietură, rană
+worldwide - la nivel mondial, mondial
+connection - legătură, conexiune, relație
+impact - impact, influență, a afecta
+accommodation - cazare, loc de cazare
+basis - bază, temei, fundament
+award - a acorda, a decerna, a oferi
+involved - implicat, angajat
+extra - extra, supliment, în plus, suplimentar
+operation - operațiune, operație, funcționare
+warning - avertisment, atenționare, semnal
+vote - vot, votare, sufragiu
+directly - direct, imediat
+rule - a conduce, a guverna, a stăpâni
+authority - autoritate, putere, competență
+agent - agent, reprezentant, mandatar
+charge - taxă, tarif, cost, a taxa
+cool - a răci, a se răci
+normal - normal, obișnuit, firesc
+educational - educațional, educativ
+leading - principal, de top, lider
+fitness - fitness, condiție fizică, formă fizică
+alternative - alternativă, alternativ, altă opțiune
+responsibility - responsabilitate, răspundere, sarcină
+pass - bilet, abonament
+photography - fotografie, fotografiere
+academic - academic, şcolar
+expected - aşteptat, prevăzut
+grade - notă, calificativ
+northern - de nord, nordic
+require - necesita, cere, solicita
+outdoor - în aer liber, exterior
+deep - adânc, profund
+politics - politică
+string - sfoară, aţă, şnur
+pack - pachet, haită, set
+goods - mărfuri, produse
+unless - dacă nu, cu excepţia cazului în care
+except - cu excepţia, în afară de
+southern - sudic, din sud
+battery - baterie
+youth - tinerețe, tineret
+pressure - presiune, tensiune
+medium - mediu, mărime medie
+throughout - pe tot parcursul, în tot
+studio - studio, atelier
+rent - chirii, închiriere
+remote - îndepărtat, la distanță
+theory - teorie
+surface - suprafață
+host - gazdă, prezentator
+block - bloc, bloca
+repair - reparație, reparare
+fixed - fix, stabil
+wrong - greșit, incorect
+respect - respect, stimă
+worth - demn de, care merită, valoros
+campus - campus, incintă universitară
+benefit - beneficia, avantaj
+transport - transporta, a transporta
+complex - complex, complicat
+flow - curge, flux, curgere
+literature - literatură
+setting - cadru, decor, ambient
+economy - economie
+frame - cadru, ramă, înrama
+musical - musical, spectacol muzical
+definition - definiție
+path - potecă, traseu, cale
+royal - regal, regală
+switch - schimba, comuta
+nation - națiune, țară
+highly - foarte, extrem de, în mare măsură
+emergency - urgență, situație de urgență
+currency - monedă, valută
+leather - piele
+determine - determina, stabili, afla
+historical - istoric, istorică
+scientific - științific
+particularly - în special, în mod deosebit
+cultural - cultural
+edge - margine, muchie
+balance - echilibru, balanță
+graduate - absolvent, a absolvi
+label - etichetă, a eticheta, etichete
+waste - deșeu, deșeuri, a irosi, risipă
+effort - efort, străduință
+generally - în general, de obicei, în mare parte
+count - numărătoare, număr, socoteală
+religion - religie, credință
+claim - a pretinde, afirma, revendicare, cerere
+generation - generație, generații
+chemical - chimic, substanță chimică, chimicale
+nor - nici, nici... nici, nici
+diamond - diamant, briliant
+fuel - combustibil, carburant
+eastern - estic, din est, estic
+limit - limită, a limita, restricție
+essential - esențial, indispensabil, necesar
+covered - acoperit, acoperită
+drop - picătură, strop
+solid - solid, tare
+presentation - prezentare
+theme - temă, subiect
+campaign - campanie, acțiune
+improvement - îmbunătățire, ameliorare
+spirit - spirit, suflet, moral
+challenge - provocare, dificultate
+touch - atingere, contact
+hire - angaja, contracta
+election - alegeri, votare
+branch - ramură, sucursală
+magic - magie, magic
+smart - inteligent, deștept
+element - element, componentă
+separate - separa, despărţi
+define - defini, explica
+racing - curse, întreceri
+religious - religios, religioasă
+chain - lanţ, şir
+approximately - aproximativ, în jur de, cam
+comparison - comparaţie
+mental - mental, psihic
+damage - deteriorare, pagubă, a deteriora
+truth - adevăr, veritate
+native - nativ, autohton
+printing - imprimare, tipărire
+equal - egal, identic
+profit - profit, câştig
+determined - hotărât, determinat
+nuclear - nuclear, atomic
+signal - semnal, semn
+criminal - criminal, penal
+powerful - puternic, influent
+promote - promova, încuraja, sprijini
+flag - drapel, steag, flamură
+iron - fier, călca
+script - scenariu, text, manuscris
+prepared - pregătit, gata
+mix - amesteca, combina, amestec
+frequently - frecvent, adesea, des
+measure - măsură, a măsura
+duty - datorie, obligație, sarcină
+laboratory - laborator, laborator de cercetare
+lack - lipsă,a lipsi
+whatever - oricine,orice,oricare
+explore - explora,cerceta,descoperi
+reality - realitate,adevăr
+destination - destinație,loc
+intelligence - inteligență,capabilitate mentală
+battle - bătălie,luptă
+tape - bandă,scotch
+judge - judecător,a judeca
+remain - a rămâne,rămâne
+marriage - căsătorie,mariaj
+roll - a se rostogoli,a rula,chiflă
+translation - traducere,transpunere
+slightly - ușor,puțin
+assist - ajuta,asista
+rare - rar
+rise - creștere, majorare
+practical - practic, util
+originally - inițial, la început
+aim - a-și propune, a îndrepta, scop, țintă
+tip - a da bacșiș, a lăsa bacșiș
+secondary - secundar
+import - import, a importa
+ahead - înainte, în avans
+despite - în ciuda
+strength - forță, putere
+proper - potrivit, adecvat, corespunzător
+fear - a se teme
+previously - anterior, mai înainte
+outdoors - în aer liber, afară
+luxury - lux, opulență
+indeed - într-adevăr, de fapt
+layer - strat, nivel
+slow - încetini, reduce viteza
+spot - pată, loc
+relative - rudă, relativ
+identity - identitate
+influence - influență, a influența
+importance - importanță
+empty - goli, a goli
+specifically - în mod specific, specific
+represent - reprezenta, a reprezenta
+cream - crem, bej deschis
+aware - conștient, conștientă
+cap - șapcă, capac
+competitive - competitiv, dornic să câștige
+poetry - poezie, versuri
+bell - clopot, clopoțel
+pin - ac, știft
+alcohol - alcool, băuturi alcoolice
+sharp - ascuțit, tăios
+export - export, a exporta
+occur - apărea, a se întâmpla
+percentage - procentaj, procent
+immediate - imediat, instant
+spread - întinde, răspândi
+coach - antrena, instrui
+expand - extinde, a se extinde
+participate - participa, a lua parte
+experienced - experimentat, cu experiență
+totally - total, complet
+indicate - indica, arăta
+prince - prinț
+soil - sol, pământ
+wave - a face cu mâna, a saluta
+cotton - bumbac
+border - graniță, frontieră
+leisure - timp liber, recreere
+historic - istoric
+reflect - reflecta, a se gândi
+deliver - a livra, a preda
+wonder - a se întreba, mirare
+qualified - calificat, apt
+confirm - a confirma
+warm - a încălzi, a încălzi-se
+neither - nici, nici... nici
+relation - relație, legătură
+volunteer - voluntar, a se oferi
+encourage - încuraja
+continuous - continuu, neîntrerupt
+pan - tigaie
+episode - episod
+candidate - candidat, candidat/ă
+hate - ură
+liquid - lichid
+reservation - rezervare
+guard - paznic, a păzi, a proteja
+properly - corect, corespunzător, cum trebuie
+illegal - ilegal
+keyboard - tastatură
+suitable - potrivit, adecvat
+absolutely - absolut, complet
+push - împingere
+muscle - mușchi
+shell - coajă, cochilie
+reliable - de încredere, fiabil
+doubt - îndoială, a se îndoi
+unable - incapabil, neputincios
+fighting - luptă, confruntare
+suit - a se potrivi, a conveni
+shift - schimbare, tură
+spending - cheltuieli
+effectively - eficient, în mod eficient
+treat - a trata, a răsfăța, a oferi
+poverty - sărăcie
+mystery - mister, enigmă, taină
+pull - tragere, smucitură
+technique - tehnică, metodă, procedeu
+plot - fir narativ, intrigă, poveste
+possibly - posibil, poate, eventual
+typically - de obicei, în mod obișnuit, în mod tipic
+smooth - neted, lin, fin
+mention - mențiune, menționare
+scan - scana, examina, citi în diagonală
+reaction - reacție, răspuns, reacțiune
+aged - în vârstă, maturat, bătrân
+successfully - cu succes, reușit, în mod reușit
+tight - strâns, strâmt, fix
+contrast - contrast, diferență, opoziție
+recommendation - recomandare, sfat, sugestie
+organized - organizat, ordonat, bine organizat
+seed - sămânță, bob
+eventually - în cele din urmă, în final
+conclusion - concluzie, încheiere
+valuable - valoros, prețios
+forever - pentru totdeauna, pe vecie
+captain - căpitan, lider
+heating - încălzire, sistem de încălzire
+wing - aripă
+commit - a se angaja, a comite
+tiny - mic, micuț, minuscul
+tube - tub, țeavă
+proud - mândru, orgolios
+giant - uriaș, gigant
+alarm - alarmă, semnal
+worst - cel mai rău
+garage - garaj
+pleasure - plăcere
+prayer - rugăciune
+appointment - programare, întâlnire
+hurricane - uragan, furtună tropicală
+producer - producător, realizator
+apart - separat, la distanță
+mad - furios, înfuriat
+strongly - puternic, cu tărie
+horror - groază, oroare
+familiar - cunoscut, familiar
+till - până, până când
+sand - nisip
+mainly - în principal, mai ales
+substance - substanță, materie, material
+pipe - țeavă, conductă, tub
+lay - a pune, a așeza, a culca
+donate - a dona, a oferi, a dărui
+prove - a demonstra, a dovedi, a proba
+exhibition - expoziție, prezentare
+necessarily - neapărat, în mod necesar
+trend - tendință, trend
+obviously - evident, în mod evident
+worse - mai rău
+escape - a scăpa, a evada, scăpare, evacuare
+obvious - evident, clar, limpede
+folk - oameni, popor, folcloric
+arrival - sosire, venire
+princess - prințesă
+mall - centru comercial,mall
+yard - curte,teren
+murder - omor,ucidere,asasinat
+pour - turna,versa
+dust - praf
+seriously - serios,în mod serios
+atmosphere - atmosferă,ambianță
+kiss - sărut,a săruta
+experiment - experimenta,face experimente
+assignment - sarcină,temă,proiect
+glad - bucuros,fericit,mulțumit
+receipt - chitanță,bon fiscal
+ghost - fantomă,spectru
+champion - campion,câștigător,apărător
+personally - personal,în mod personal
+plenty - mult, o mulțime, destul
+throat - gât, faringe
+ignore - a ignora, a nu lua în seamă, a nu ține cont
+toe - deget (de la picior), degetul piciorului
+whenever - ori de câte ori, oricând
+fairly - destul de, oarecum, relativ
+enemy - dușman, inamic
+repeat - repetare, repetiție
+drum - tobă, tambur
+flood - inundație, a inunda
+announcement - anunț, comunicat
+appreciate - a aprecia, a fi recunoscător
+clause - propoziție, clauză
+indoor - în interior, interior
+regularly - în mod regulat, regulat
+tend - tinde,avea tendința
+hunt - vâna,căuta
+complaint - plângere,reclamație
+locate - localiza,găsi,încadra
+chest - piept,cufăr
+passion - pasiune,entuziasm
+sight - vedere,priveliște
+worry - îngrijorare,grijă
+leaf - frunză
+combine - combina,îmbina
+romantic - romantic
+examine - examna,verifica
+rugby - rugby
+kick - lovi,da cu piciorul
+unlike - spre deosebire de,diferit de
+pot - oală, vas
+achievement - realizare, succes
+convenient - convenabil, comod, potrivit
+silent - tăcut, liniștit
+childhood - copilărie
+talent - talent, dar
+shoot - a trage, a șuta
+robot - robot, automat
+powder - pudră, praf
+entrance - intrare, acces
+attitude - atitudine, comportament
+engaged - implicat, ocupat
+difficulty - dificultate, problemă
+container - recipient, vas, container
+departure - plecare
+belief - credință, convingere
+killing - ucidere, omor
+attraction - atracție, atracțiune
+ban - interzice, interdicție
+odd - ciudat, neobișnuit, bizar
+mood - dispoziție, stare de spirit
+occasion - ocazie, eveniment
+victim - victimă
+photographer - fotograf
+coal - cărbune
+pleasant - plăcut, agreabil
+announce - anunța
+rough - aspru, dificil, denivelat
+shelf - raft, poliță
+decade - deceniu
+honest - cinstit, sincer
+hang - a agăța, a atârna
+retired - pensionar, retras din activitate
+stadium - stadion
+translate - a traduce
+costume - costum, costumație
+perfectly - perfect, impecabil
+tin - staniu, cutie metalică
+portrait - portret
+equally - în mod egal, la fel
+guilty - vinovat
+naturally - în mod natural, firesc
+tail - coadă
+violent - violent
+underwear - lenjerie, lenjerie intimă
+cottage - căsuță,cabană
+drunk - beat,băut
+documentary - documentar,film documentar
+ceiling - tavan,plafon
+afford - a-și permite,își permite
+quit - a renunța,a demisiona,a înceta
+highlight - evidenția,sublinia
+spoken - vorbit,rostit
+grain - boabă,cereale
+breath - respirație,suflare
+similarly - în mod similar,la fel
+coin - monedă,ban
+bomb - bombă,a bombarda
+investigate - investiga,ancheta
+repeated - repetat,recurent
+tongue - limbă
+invest - a investi, investi
+cheat - trișa, înșela, înșelător
+celebration - sărbătoare, celebrare, festivitate
+viewer - telespectator, privitor, spectator
+cloth - pânză, lavetă, material
+weapon - armă
+fold - îndoi, plia, împături
+qualify - a se califica, califica
+diagram - diagramă, schemă, grafic
+attach - atașa, fixa, a lega
+bend - îndoi, curba, cotitură, curba
+unemployment - șomaj
+profession - profesie, meserie
+friendship - prietenie, amicitie
+frozen - înghețat, congelat
+ceremony - ceremonie, festivitate
+nail - cui, unghie
+mixture - amestec, combinație
+impressive - impresionant, uluitor
+poem - poem, poezie
+hardly - abia, aproape deloc
+bubble - bulă, balon de săpun
+admit - a recunoaște, a admite
+fancy - a dori, a pofti, sofisticat, elegant
+relate - a înțelege, a se identifica, a relaționa
+swim - înot, baie
+suffer - a suferi, a îndura
+confused - confuz, nedumerit
+bee - albină
+bride - mireasă, proaspătă soție
+surely - sigur, cu siguranță, desigur
+pray - a se ruga, ruga-se
+injured - rănit, vătămat
+unlikely - improbabil, puțin probabil
+rarely - rar, foarte rar
+advise - a sfătui, sfătui
+survive - supraviețui, rezista
+protest - protest, protesta
+trick - truc, păcăleală, șiretlic
+dirt - murdărie, pământ, praf
+heavily - puternic, abundent
+sink - a se scufunda, scufunda-se
+meanwhile - între timp, în același timp
+innocent - nevinovat, inocent
+intention - intenție, scop
+happiness - fericire, bucurie
+impression - impresie, senzație
+calm - calm, liniște
+lip - buza
+gather - aduna, strânge, reuni
+indirect - indirect, pe ocolite
+wool - lână
+arrest - aresta, arestare
+attract - atrage, a atrage
+lonely - singur, singuratic
+confident - încrezător, sigur
+ought - ar trebui
+ugly - urât, neplăcut
+priest - preot
+queue - coadă, rând
+sculpture - sculptură, statuie
+punishment - pedeapsă, sancţiune
+prediction - predicţie, prezicere
+mess - dezordine, mizerie
+sudden - brusc, neaşteptat
+rope - frânghie, sfoară
+gentle - blând, delicat
+headline - titlu, mancheta
+narrative - naraţiune, narativ
+consist - a consta (din), a fi compus (din)
+shake - scuturătură, zdruncinătură
+silly - caraghios, prostesc
+mild - uşor, blând
+fur - blană, păr
+fence - gard, împrejmuire
+breathing - respirație
+divide - a împărți, a separa
+tent - cort
+qualification - calificare, competență
+consequence - consecință, urmări
+earthquake - cutremur, seism
+poet - poet, poetă
+organizer - organizator, planificator
+reject - a respinge, a refuza
+peaceful - pașnic, liniștit
+conclude - a încheia, a concluziona
+talented - talentat, înzestrat
+horrible - îngrozitor, groaznic
+dressed - îmbrăcat
+intend - intenționa, avea de gând
+bite - mușca, mușcătură
+mud - noroi
+grateful - recunoscător, mulțumit
+shine - străluci, luci
+explosion - explozie
+concentrate - a se concentra, concentra
+keen - dornic, entuziast, interesat
+needle - ac
+generous - generos, darnic
+climb - cățărare, urcare
+fascinating - fascinant, captivant
+educated - educat, instruit
+pale - palid, deschis la culoare
+stranger - necunoscut, străin
+painful - dureros, chinuitor
+remind - reaminti, aminti
+annoying - enervant, deranjant
+upset - supărat, tulburat
+helicopter - elicopter
+freeze - îngheța, congela
+unnecessary - inutil, nenecesar
+disappointed - dezamăgit
+excitement - entuziasm, emoție
+sail - plimbare cu barca, călătorie cu barca
+brave - curajos
+favour - favoare
+knock - bătaie, lovitură (la ușă)
+ours - al nostru, a noastră, ai noștri, ale noastre
+flour - făină
+gentleman - domn,cavaler
+prisoner - deținut,prizonier
+bother - deranja,supăra
+poison - otravă,a otrăvi
+countryside - mediul rural,zona rurală
+incredibly - foarte,extrem de,incredibil de
+similarity - similaritate,asemănare
+ingredient - ingredient,componentă
+curtain - perdea,cortină
+expedition - expediție,excursie de cercetare
+sailor - marinar,marin
+statue - statuie,monument
+quotation - citat,fragment
+relaxing - relaxant,liniștitor
+emotion - emoție,sentiment
+educate - educa, instrui, învăța
+glove - mănușă, mănuși
+slice - felie, felie subțire
+relaxed - relaxat, liniștit, destins
+unfair - nedrept, incorect, inechitabil
+fry - prăji, prăji în ulei
+servant - servitor, slujitor
+clue - indiciu, pistă, dovadă
+shy - timid, rușinos, retras
+cruel - cruel, nemilos, crud
+warn - convinge, determina
+convince - convinge, determina
+alcoholic - alcoolic, alcoolică
+breathe - respira
+coloured - colorat, colorată
+bake - coace, a coace
+symptom - simptom, semn
+unemployed - șomer, fără loc de muncă
+definite - clar, sigur
+immigrant - imigrant
+neighbourhood - cartier, vecinătate
+weigh - cântări, a cântări
+hurry - grăbi, a se grăbi, grabă
+retire - ieși la pensie, a se pensiona
+sensible - rațional, rezonabil, cumpătat
+revise - revizui, a revizui
+backwards - înapoi, invers
+competitor - competitor, rival
+analyse - analiza, a analiza
+ambitious - ambiţios, ambițioasă
+pretend - a se prefăcea, a pretinde
+shiny - lucios, strălucitor
+spicy - picant, iute
+consume - a consuma, a folosi
+amazed - uimit, surprins
+uncomfortable - incomod, inconfortabil
+bury - a îngropa
+entertain - a distra, a amuza
+supporter - susținător, fan
+ambition - ambiție, aspirație
+apologize - a cere scuze, a-și cere iertare
+politician - politician, om politic
+disadvantage - dezavantaj, inconvenient
+indoors - în interior, înăuntru
+disappointing - dezamăgitor, frustrant
+statistic - statistică,cifră
+imaginary - imaginar,ireal
+fashionable - la modă,elegant
+admire - admira,respecta
+summarize - rezuma,sumariza
+theirs - a lor
+decorate - decora,împodobi
+dislike - a nu plăcea,antipatie
+punish - pedepsi
+persuade - convinge
+tyre - anvelopă,cauciuc
+explode - exploda
+unpleasant - neplăcut
+cheerful - vesel,optimist
+embarrassing - jenant,stânjenitor
+annoyed - iritat, supărat, deranjat
+confuse - confuza, deruta
+frightened - speriat, înspăimântat
+embarrassed - jenat, rușinat
+frightening - înfricoșător, înspăimântător
+annoy - irita, supăra
+poisonous - otravitor, toxic
+careless - neglijent, neatent
+injure - răni, vătăma
+fasten - prinde, fixa, închide
+frighten - speria, înspăimânta
+bank - mal, țărm
+close - aproape
+content - conținut
+kind - amabil, bun, binevoitor
+lead - plumb
+lie - minți, minciună
+like - plăcere, preferință
+live - în direct
+mine - mină
+old-fashioned - demodat, învechit
+plus - plus, în plus
+race - rasă
+ring - inel
+row - rând, șir
+set - a pune, a așeza
+set - set
+stick - lipi, înfige
+stick - băț, bețișor
+used - obișnuit, familiar
+used - obișnuit,acostumat
+free - elibera,slobozi
+but - în afară de,exceptând
+time - stabili momentul,cronometra
+price - stabili prețul,fixa prețul
+date - ieși cu,avea o relație cu
+back - susține,sprijini
+make - marcă,producător
+high - vârf,euforie
+very - foarte,chiar
+privacy - intimitate,viață privată
+map - cartografia,reprezenta pe hartă
+way - mult,foarte
+line - alinea,așeza în rând
+national - cetățean
+address - a se adresa, a aborda, a trata
+subject - supus, susceptibil, dependent de
+even - neted, plat, egal
+being - ființă, existență
+file - a arhiva, a clasifica, a înregistra
+project - a estima, a proiecta, a planifica
+found - a înființa, a fonda, a crea
+house - a adăposti, a găzdui, a caza
+county - județ, comitat
+power - a alimenta, a furniza energie
+following - după, în urma
+current - curent
+rate - a evalua, a aprecia, a nota
+account - a explica, a justifica
+level - a nivela, a egaliza, a aduce la același nivel
+title - intitula, denumi
+insurance - asigurare, poliță
+low - minim, nivel scăzut
+value - aprecia, evalua
+print - copie tipărită, imprimare
+process - procesează, prelucrează
+stock - stoc, inventar
+credit - crede, atribui merite
+estate - moșie, avere, domeniu
+select - selecta, alege
+register - înregistra, a se înscrie, registru
+model - modela, exemplifica
+feedback - feedback, comentarii, păreri
+additional - suplimentar, adițional
+latest - ultimele noutăți, cel mai recent
+status - statut, stare, poziție
+issue - emite, publica, anunța
+range - varia, cuprinde, acoperi
+picture - descrie, imagina, închipui
+professional - profesionist, specialist
+yet - însă, totuși
+committee - comisie, comitet
+delivery - livrare, distribuire
+term - numi, denumi
+try - încercare, tentativă
+cell - celulă, cameră mică
+self - sine, eu
+council - consiliu, sfat
+track - urmări, monitoriza
+edition - ediție, tiraj, variantă
+association - asociație, legătură
+display - afișa, expune, afișaj, ecran
+limited - limitat, restrâns
+means - mijloc, mijloace, metodă, resurse
+official - oficial, funcționar
+district - cartier, sector, zonă
+document - documenta, înregistra, nota
+material - material, concret
+bill - a factura, a trimite factura, a taxa
+via - prin, via, pe calea
+finance - finanțe, finanțare, a finanța
+edit - edita, corecta, modifica
+function - funcționa, opera
+submit - trimite, depune, transmite
+amount - a se ridica la, a însuma, a ajunge la
+feel - senzație, impresie, atingere
+construction - construcție, construire
+protection - protecție, apărare
+loan - împrumut, credit
+position - poziționa, plasa
+step - a păși, a face un pas
+annual - anual, anuală
+corporate - corporativ, al firmei
+purchase - a cumpăra, cumpărare, achiziție
+figure - a da seama, a afla, a rezolva
+speed - a merge prea repede, a depăși viteza
+discount - a reduce prețul, a acorda reducere
+stuff - a băga, a umple
+agency - agenție, autonomie
+income - venit, venituri
+overall - în general,per ansamblu,în ansamblu
+commission - comision,comisie
+package - împacheta,ambala
+regional - regional,pe regiune
+administration - administrație,conducere,gestiune
+bar - exclude,împiedica,interzice
+institute - institut,instituție
+screen - verifica,filtra,depista
+selection - selecție,alegere
+volume - volum,mărime
+executive - executiv,director,manager
+lower - coborî,reduce,scădea
+bush - tufă,arbust
+military - militar,armată,forțe armate
+leave - concediu,permisiune
+cable - cablu, cabluri
+division - diviziune, împărțire, secțiune, departament
+object - a obiecta, a se opune
+appropriate - potrivit, adecvat, corespunzător
+sample - a gusta, a încerca, a testa
+investment - investiție, plasament
+flash - sclipire, clipă, a arăta, a clipi
+structure - a structura, a organiza
+fund - fond, fonduri, a finanța
+contract - contract, acord, a încheia
+multiple - multiplu, mai multe, numeroase
+distribution - distribuție, repartizare, împărțire
+industrial - industrial, de industrie
+potential - potențial, posibil
+associated - asociat, legat, conex
+cancer - cancer, malignitate
+schedule - programa, stabili
+approach - abordare, apropiere
+hold - ține, prindere
+unique - unic, singular, deosebit
+survey - chestiona, ancheta
+feed - furaj, hrană
+secure - asigura, securiza, sigur
+round - rundă, etapă
+master - maestru, stăpân, stăpâni
+transfer - transfera, mutare
+ship - expedia, trimite, transporta
+classic - clasic, consacrat
+command - poruncă, comandă, ordona
+assessment - evaluare, apreciere
+ensure - asigura, garanta
+thus - astfel, deci
+budget - buget, plan financiar
+maximum - maxim
+forward - înainte
+significant - semnificativ, important
+housing - locuințe, case
+senior - senior, mai experimentat, cu rang mai înalt
+grand - impunător, grandios, măreț
+trial - test, proces
+entire - întreg, complet
+positive - pozitiv, aspect pozitiv
+publication - publicație, ediție
+trust - încredere
+session - sesiune, ședință
+academic - academic, cadru universitar
+grade - nota, evalua
+panel - panou, comisie, juriu
+otherwise - altfel, în caz contrar
+mission - misiune, sarcină
+sense - simți, percepe, intui
+stage - a pune în scenă, a organiza
+internal - intern, interior
+detailed - detaliat, minuțios
+target - a viza, a ținti
+debt - datorie, restanță
+medium - mediu, mijloc, mărime medie
+core - miez, nucleu, esențial
+fee - taxă, tarif, comision
+virtual - virtual, în mediul virtual
+external - extern, exterior
+aid - ajutor, asistență, sprijin
+minimum - minim
+visual - vizual
+host - găzdui, organiza
+civil - politicos, civil
+steel - oțel
+wrong - nedreptate, greșeală
+sector - sector, domeniu
+capacity - capacitate
+fully - complet, pe deplin
+unknown - necunoscut
+trip - a se poticni, a se împiedica
+worth - valoare
+progress - a progresa, a avansa
+funding - finanțare, fonduri
+lord - stăpân, nobil, Domnul
+grant - acorda, grant, subvenție
+beyond - dincolo de, peste, după
+former - fost, anterior
+zone - zonă, sector
+complex - complex, ansamblu
+scale - scară, scală
+stand - stand, târabă
+critical - critic, esențial
+chief - principal, șef
+detail - detalia, descrie în detaliu
+switch - întrerupător, comutator
+relevant - relevant, pertinent
+justice - justiție, echitate
+demand - cerere, a cere, cerință
+advance - progres, avans, a avansa, anticipat
+firm - firmă, societate
+species - specie, soi
+resort - stațiune, recurs
+facility - facilitate, instalație, dotare
+minister - ministru
+monitor - monitor, ecran, a monitoriza
+vision - vedere, viziune
+patient - răbdător, calm
+actual - real, efectiv
+satellite - satelit
+root - rădăcină
+shot - împușcătură, doză, păhărel
+initial - inițial, la început
+league - ligă, alianță
+chair - prezida, conduce
+phase - fază, etapă, stadiu
+motor - motor, motorizat, motocicletă
+install - instala, monta
+mass - masă, mulțime, în masă
+breast - piept, sân, piept de pasăre
+surgery - chirurgie, operație
+component - componentă, element, piesă
+enable - permite, face posibil, activa
+guarantee - garanta, garanție, asigura
+fuel - combustibil, alimenta
+freedom - libertate, independență
+stream - pârâu, flux, curent
+pick - alegere, selecție, preferință
+hearing - auz, audiție, audiență
+therapy - terapie, tratament
+upper - superior, de sus, mai înalt
+prime - de primă calitate, principal, important
+urban - urban, orașenesc
+load - încărcătură, sarcină, încărca
+finding - descoperire, constatare, rezultat
+challenge - provoca, contesta
+intended - intenționat, destinat, planificat
+hire - angajare, închiriere
+mount - urca, monta, crește
+rank - rang, clasament, clasifica, a ordona
+procedure - procedură, procedeu
+leadership - conducere, abilități de conducere
+faith - credință, încredere
+chain - a lega, a înlănțui, a fixa
+domestic - domestic, intern, casnic
+reach - distanță, rază de acțiune, acces
+sequence - secvență, succesiune, ordine
+inch - inch, inchi
+opening - deschidere, început, post vacant
+reserve - rezervă, a rezerva, a păstra
+produce - produse agricole, legume și fructe
+failure - eșec, insucces
+approval - aprobarea, acord, acceptare
+draft - ciornă, schiță, a redacta
+chart - a reprezenta grafic, a trasa un grafic
+equal - egal, egalitate, egali
+matching - asortat, potrivit, similar
+disc - disc, placă
+sponsor - sponsor, sponsorizator, a sponsoriza
+cast - a arunca, a distribui, distribuție
+soul - suflet, spirit
+maintain - a menține, a păstra, întreține
+priority - prioritate, prioritar
+brief - scurt, succint, pe scurt
+fix - a repara, soluție, remediu
+handle - a manevra, a se ocupa de, mâner
+associate - a asocia, a se asocia
+gain - a câștiga, a obține, creștere
+depth - adâncime, profunzime
+concept - concept, idee
+origin - origine, proveniență, început
+battle - a lupta, bătălie, confruntare
+wire - fir, sârmă
+rural - rural, sătesc
+obtain - obţine, procura, dobândi
+negative - negativ, răspuns negativ
+proposal - propunere, ofertă, plan
+conduct - conduce, efectua, comportament
+representative - reprezentant, reprezentativ
+frequency - frecvenţă
+minor - minor, neînsemnat
+extreme - extrem, extremitate
+creation - creaţie, creare
+chairman - preşedinte, preşedinte de şedinţă
+violence - violenţă
+permanent - permanent, definitiv
+seat - a aşeza, a pune pe scaun
+philosophy - filosofie
+regulation - reglementare, regulament, normă
+reduction - reducere, scădere
+junior - junior, mai tânăr
+whom - pe cine, pe care
+presence - prezență
+majority - majoritate, majoritatea
+scheme - schemă, plan
+combination - combinație, amestec
+comfort - confort, alinare, a alina, a consola
+appeal - apel, cerere, a face apel, a atrage
+beat - ritm, bătaie
+household - gospodărie, familie
+arms - arme
+contemporary - contemporan, modern
+spot - observa, zări, detecta
+reasonable - rezonabil, just, rațional
+relief - ușurare, alinare
+permit - a permite, permis, autorizație
+proof - dovadă, probă
+instance - exemplu, caz
+ideal - ideal, perfect, model
+evil - rău, malefic, vicios
+shape - a modela, a forma, a contura
+concerned - îngrijorat, preocupat
+mixed - amestecat, mixt, combinat
+preparation - pregătire, preparare
+attempt - încercare, a încerca, tentativă
+accurate - exact, corect, precis
+raw - crud, neprelucrat, necopt
+establish - a înființa, a stabili, a crea
+extent - amplitudine, amploare, extindere
+aircraft - avion, aeronavă, aparat de zbor
+conflict - conflict, dispută, confruntare
+concern - îngrijorare, preocupare, problemă
+trouble - a cauza probleme, a deranja, necaz
+spread - a se răspândi, răspândire, extindere
+specialist - specialist, expert
+investigation - investigație, anchetă, cercetare
+institution - instituție, organizație, entitate
+seek - a căuta, a urmări, a încerca să obțină
+agenda - agenda, ordinea de zi, program
+psychology - psihologie
+wildlife - viață sălbatică, faună sălbatică, natură
+plain - simplu, neornamentat, modest
+launch - a lansa, lansare, a demara
+holy - sfânt, sacru
+bond - legătură, legământ
+requirement - cerință, condiție
+border - a învecina, a se învecina
+debate - dezbatere, a dezbate
+efficient - eficient, productiv
+commitment - angajament, devotament
+constant - constant, permanent
+pure - pur, curat
+hell - iad, infern
+assume - a presupune, a crede
+confidence - încredere
+consistent - consecvent, constant
+objective - obiectiv, scop
+crew - echipaj, echipă
+genre - gen, stil
+slide - aluneca, glisa, alunecare
+enhance - îmbunătăți, spori, amplifica
+contribute - contribui, dona, participa
+tank - rezervor, tanc
+estimate - estima, aproxima, estimare
+cancel - anula, renunța, suspenda
+delay - amâna, întârzia, întârziere
+initiative - inițiativă, demers, impuls
+examination - examinare, examen, control
+modify - modifica, ajusta, schimba
+truly - cu adevărat, într-adevăr, sincer
+universe - univers, cosmos
+perspective - perspectivă, punct de vedere, abordare
+consideration - considerare, atenție, reflecție
+broad - larg, lat, extins, cuprinzător
+labour - muncă, forță de muncă
+saving - economii, economisire
+vary - varia, diferi, se schimba
+contest - concurs, competiție, a contesta
+sum - sumă, total, a aduna
+significantly - semnificativ, considerabil, substanțial
+temporary - temporar, provizoriu, de scurtă durată
+contribution - contribuție, aport
+measurement - măsurătoare, măsurare, măsură
+solar - solar, al soarelui, fotovoltaic
+catch - prindere, a prinde, captură
+transition - tranziție, trecere
+split - a împărți, a separa, despărțire, divizare
+heaven - rai, paradis
+pregnant - însărcinată, gravidă
+spiritual - spiritual, sufletesc
+hunting - vânătoare
+shift - schimba, muta
+flexible - flexibil, maleabil
+numerous - numeroase, multe
+relatively - relativ, destul de
+crisis - criză
+massive - masiv, uriaș
+revolution - revoluție
+landscape - peisaj
+rapid - rapid
+sensitive - sensibil, delicat
+calculate - calcula, a calcula
+broadcast - difuza, transmite
+anniversary - aniversare, zi aniversară
+resident - rezident, locuitor
+plot - a plănui, a complota
+regard - a considera, respect, atenție
+strike - a lovi, grevă, a intra în grevă
+narrow - a îngusta, a restrânge
+threat - amenințare, pericol
+willing - dispus, dornic, gata
+operate - a funcționa, a opera, a manevra
+stable - stabil, constant
+severe - sever, grav, puternic
+generate - a genera, a produce, a crea
+capture - a captura, a prinde, a înregistra
+desire - dorință, a dori
+rubber - cauciuc, gumă
+inner - interior, lăuntric
+tone - ton, intonație
+alarm - a alarma, a îngrijora, a speria
+angle - unghi, perspectivă
+worst - cel mai rău, cea mai rea
+convert - a converti, a transforma
+principle - principiu, regulă
+gang - bandă, gașcă
+fellow - coleg, camarad
+blind - orb, nevăzător
+capable - capabil, în stare
+victory - victorie, câștig
+joy - bucurie, fericire
+parliament - parlament
+citizen - cetățean
+absolute - absolut, total
+concentration - concentrare, atenție
+evaluate - evalua, aprecia
+tropical - tropical, din tropice
+bet - paria, pariu
+existence - existență
+apparently - aparent, se pare
+surrounding - din jur, înconjurător
+popularity - popularitate
+desert - părăsi, abandona
+worse - mai rău
+fundamental - fundamental, de bază
+somewhat - oarecum, puțin
+emphasis - accent, importanță
+aspect - aspect, latură
+crash - accident,coliziune,prăbușire,ciocnire
+shadow - umbră
+infection - infecție
+expense - cheltuială,cheltuieli,cost
+extend - extinde,prelungi,mări
+entirely - în întregime,complet,total
+rescue - salva,salvare
+closely - îndeaproape,aproape,atent
+shooting - împușcare,filmare
+elsewhere - în altă parte,altundeva
+conservative - conservator,tradicionalist
+shock - șoc,șocare
+demonstrate - demonstra,arăta,prezenta
+rush - grăbi,grabă,aglomerare,entuziasm
+whereas - pe când,în timp ce
+acceptable - acceptabil,adecvat
+satisfied - mulțumit,împlinit
+sentence - condamna
+wealth - bogăţie,averi
+venue - loc,locație
+vital - vital,esențial,crucial
+obligation - obligație,datorie
+insight - înțelegere,percepție
+outcome - rezultat,consecință
+armed - înarmat
+partly - parțial,în parte
+hunt - vânătoare,căutare
+moral - moral,învățătură
+burn - arsură
+tough - dur,rezistent,dificil
+incident - incident, eveniment
+decrease - scădere, reduce
+minority - minoritate, grup minoritar
+defence - apărare, defensă
+wise - înțelept, înțeleaptă
+vitamin - vitamină
+widely - pe scară largă, răspândit
+emotional - emoțional, emoționat/emoționată
+fault - vină, defect, greșeală
+silk - durere, supărare
+hurt - durere, suferință, vătămare
+slip - martor, a fi martor
+witness - martor, a fi martor, a depune mărturie
+assess - evalua, estima, aprecia
+loose - slăbit, larg, lejer
+increasingly - din ce în ce mai mult, tot mai mult, din ce în ce
+routine - de rutină, obișnuit
+basically - practic, în esență, în principiu
+pace - ritm, pas, viteză
+wage - salariu, remunerație, câștig
+observation - observație, constatare, supraveghere
+opposition - opoziție, rezistență, împotrivire
+recall - a-și aminti, a rememora
+rapidly - rapid, repede, rapidmente
+vast - uriaș, vast, imens
+outline - schiță, contur, plan sumar
+wrap - a înveli, a împacheta, a înfășura
+licence - permis, licență, autorizație
+discipline - disciplină, ordine, antrenament
+commonly - adesea, frecvent, în mod obișnuit
+inform - informa, anunţa, comunica
+cry - plâns, strigăt
+largely - în mare parte, în principal
+stretch - întinde, extinde, porțiune, perioadă
+furthermore - în plus, mai mult
+decline - refuza, scădere
+adopt - adopta, primi, implementa
+outer - exterior, din exterior
+crop - cultură, recoltă
+reputation - reputație, renume
+curve - curbă, a curba
+passage - pasaj, fragment, trecere
+logical - logic, rațional
+criticism - critică, comentariu
+initially - inițial, la început
+pointed - ascuțit, ascuțită
+mistake - greși, confunda
+mineral - mineral, minerale
+fortune - noroc, avere
+exploration - explorare, cercetare
+tune - melodie, cântec
+slave - sclav, rob
+ethical - etic, moral
+struggle - luptă, a se strădui
+ultimately - în cele din urmă, în final
+artificial - artificial, sintetic
+constantly - constant, mereu
+resolve - rezolva, hotărî
+bunch - mănunchi, grup
+lung - plămân
+tale - poveste, basm
+opposed - opus, împotriva
+cure - vindeca, leac, tratament
+harm - vătămare, prejudiciu, a răni
+engage - angaja, implica, participa
+suspect - suspecta, suspect, bănuit
+crucial - crucial, esențial
+pitch - ton, tonalitate, înălțimea sunetului
+offensive - jignitor, ofensator
+dozen - duzină, douăsprezece
+occasionally - ocazional, uneori, din când în când
+apparent - aparent, evident
+recover - a se recupera, recuperare, reveni
+fold - pliu, îndoit
+approve - aproba, accepta
+desperate - disperat, fără speranță
+participant - participant, participantă
+drag - trage, târî
+rely - a se baza, a conta
+silence - liniște, tăcere
+organ - organ
+satisfy - a satisface, a mulțumi
+shelter - adăpost, a adăposti
+preserve - a conserva, a păstra
+praise - laudă, a lăuda
+realistic - realist, pragmatic
+float - a pluti
+acquire - a dobândi, a achiziționa, a obține
+retain - a păstra, a reține
+tunnel - tunel
+distribute - distribui, împărți
+dramatic - dramatic, spectaculos
+nevertheless - totuși, cu toate acestea
+flame - flacără
+elderly - vârstnic, în vârstă
+extraordinary - extraordinar, deosebit
+illustration - ilustraţie, desen explicativ
+construct - construi, ridica
+detect - detecta, descoperi
+complicated - complicat, complex
+collapse - prăbuşi(-se), colaps
+barrier - barieră, obstacol
+arise - apărea, ivi-se
+reveal - dezvălui, revela
+strict - strict, sever
+enquiry - întrebare, cerere de informații
+intense - intens, puternic
+steady - constant, stabil, regulat
+blame - învinovăți, învinuire, vină
+decent - decent, acceptabil, destul de bun
+anger - furie, mânie, supărare
+rid - scăpa de, elibera, a scăpa de
+alter - modifica, schimba, altera
+reward - recompensă, răsplată, a recompensa
+artistic - artistic, creativ
+slight - mic, ușor, nesemnificativ
+deeply - profund, adânc, foarte mult
+pursue - urmări, urmări să obții, a urmări
+grab - apuca, prinde, lua rapid
+observe - observa, a observa, supraveghea
+bacteria - bacterii, bacterie
+transform - transforma, schimba
+bullet - glonț, proiectil
+encounter - întâlni, întâmpina, întâlnire
+notion - noțiune, idee
+defend - apăra, proteja
+aggressive - agresiv, ostil
+dig - săpa
+deny - nega, refuza
+folding - pliabil, rabatabil
+prospect - perspectivă, posibilitate
+cite - cita, menționa
+imagination - imaginație, fantezie
+shade - umbră
+rhythm - ritm
+unexpected - neașteptat, surprinzător
+characteristic - caracteristic, trăsătură, specific
+defeat - înfrângere, învinge
+shame - rușine, jenă
+wherever - oriunde, unde
+surround - a înconjura, a înconjura de
+divide - diviziune, separare, prăpastie
+deserve - a merita, merita
+nerve - curaj, nerv
+acknowledge - a recunoaște, a admite
+impressed - impresionat, impresionată
+slope - pantă, înclinare
+lean - a se apleca, a se sprijini
+excuse - scuză, pretext, a scuza
+courage - curaj, vitejie
+settle - a se linişti, a rezolva, a se stabili
+propose - a propune, a sugera
+criterion - criteriu, normă
+phenomenon - fenomen, manifestare
+conscious - conştient, treaz
+remark - remarcă, observaţie, a remarca
+convinced - convins, sigur
+gradually - treptat, gradual
+afterwards - după aceea, mai târziu
+opponent - oponent, adversar
+wound - rană, a răni
+elect - a alege
+sticky - lipicios, aderent
+delight - plăcere, delectare, a încânta
+declare - a declara, a anunţa
+affair - afacere,aventură,chestiune,întâmplare
+heel - călcâi,toc
+justify - justifica,motiva
+possess - deține,poseda,avea
+hollow - gol,scobit
+harmful - dăunător,nociv,periculos
+mysterious - misterios,enigmatic
+pose - pune,așeza,prezenta
+nightmare - coșmar,vis terifiant
+impose - impune,institui
+favour - favoriza,prefera,sprijini
+urge - îndemna,sfătui
+creature - creatură,ființă,animal
+sympathy - compasiune,simpatie
+resist - rezista,opune-se
+bent - îndoit, curbat
+interpret - interpreta, explica
+bitter - amar, amărât, acru
+honour - onoare, a onora, respect
+illustrate - ilustra, exemplifica
+shallow - puțin adânc, superficial
+pile - grămadă, teanc, a grămădi
+humour - umor, simțul umorului
+offence - ofensă, infracțiune
+decoration - decorațiune, ornament, decor
+adapt - adapta, a se adapta
+neat - ordonat, îngrijit, curat
+imply - sugera, implica
+critic - critic, recenzent
+enthusiasm - entuziasm, zel
+confusing - confuz, derutant, încurcător
+weakness - slăbiciune, punct slab
+scream - a țipa, țipăt, strigăt
+emerge - a apărea, a ieși la iveală
+pupil - elev, pupilă
+expectation - așteptare, speranță
+interrupt - a întrerupe, a deranja
+shocked - șocat, uimit
+delighted - încântat, foarte fericit
+judgement - judecată, apreciere
+regret - a regreta, părere de rău
+oppose - a se opune, a împotrivi
+lively - animat, plin de viață, vivoșie
+sweep - a mătura, a curăța
+expose - a expune, a dezvălui
+inspire - inspira, motiva, încuraja
+stiff - rigid, înțepenit, tare
+accompany - însoți, acompania
+hesitate - ezita, sta pe gânduri
+rub - freca, mângâia
+emphasize - sublinia, accentua, evidenția
+steep - abrup, înclinat, cu pantă accentuată
+forgive - ierta, scuza
+depressed - deprimat, trist, fără speranță
+wealthy - bogat, înstărit, avuț
+govern - guverna, conduce, administra
+feather - pană
+owe - datora, datorez
+melt - topi, se topi
+curved - curbat, arcuit, rotunjit
+swear - a jură, a înjura
+threaten - a amenința
+enthusiastic - entuziasmat, entuziast
+anxious - anxios, îngrijorat
+insist - a insista
+deliberately - intenționat, deliberat
+obey - a se supune, a respecta
+multiply - a înmulți, a multiplica
+humorous - amuzant, umoristic
+dominate - a domina, a stăpâni
+abandon - a abandona, a părăsi
+psychologist - psiholog
+beg - a implora, a ruga
+sincere - sincer, sinceră
+dismiss - a da liber, a respinge
+deliberate - deliberat, intenționat
+impress - a impresiona, impresiona
+circumstance - circumstanță, situație
+whisper - a șopti, șoaptă
+unconscious - inconștient
+ashamed - rușinat, jenat
+stare - a privi fix, a se uita fix
+upwards - în sus, spre înălțime
+depressing - deprimant, trist
+offend - jigni, ofensa
+criticize - a critica, critica
+accuse - a acuza, acuza
+dishonest - necinstit, mincinos
+impatient - nerăbdător, nerăbdătoare
+downwards - în jos, spre partea de jos
+bear - a suporta, a îndura
+close - încheiere, sfârșit, final
+long-term - pe termen lung, de durată
+pension - pensie
+plus - plus, în plus, însoțitor, adițional
+tear - a rupe, a sfâșia, a smulge
+tear - lacrimă
+wind - a încolăci, a înfășura, a șerpuie
+can - a putea, conservă, cutie
+one - unu, unul, un
+do - a face, a efectua
+like - a plăcea, ca, asemănător
+last - ultim, ultimul, a dura
+long - lung, îndelungat
+live - a locui, a trăi, în direct
+second - al doilea, a doua, secund
+light - ușor, luminos, lumină
+close - aproape, închis, a închide
+bank - bancă
+kind - amabil, blând, fel
+match - meci, potrivi, chibrit
+minute - mic, mărunt, minut
+lie - minciună, a minți
+o'clock - fix, la ora
+info - informații, date
+terms - termeni, condiții
+forum - forum
+index - index, cuprins alfabetic
+rating - rating, evaluare
+password - parolă, cod
+audio - audio, sunet
+making - realizare, creare
+id - id, instinct
+format - format, aranjament
+electronics - electronice, electronică
+database - bază de date
+federal - federal
+mortgage - ipotecă, credit ipotecar
+corporation - corporație, societate
+teens - adolescenți, adolescență
+bid - ofertă, licita, a oferi
+logo - logo, siglă
+registration - înregistrare, înscriere
+mode - mod, manieră
+super - super, excelent, foarte bun
+foundation - fundație,temelie
+prior - anterior,prior
+navigation - navigație,orientare
+kit - kit,trusă,set
+retail - vânzare cu amănuntul,retail
+input - input,contribuție,intrare
+valid - valid,valabil
+testing - testare,testări
+abstract - abstract,teoretic
+output - ieșire,rezultat,producție
+resolution - hotărâre,rezoluție,soluție
+assistance - asistență,ajutor,sprijin
+graphics - grafică,imagini
+protein - proteină,proteine
+transportation - transport,transportare,transport public
+membership - calitate de membru, apartenență, abonament
+moving - emoționant, mișcător
+programming - programare, scriere de cod
+evaluation - evaluare, apreciere
+monthly - lunar, pe lună
+basket - coș, coș de cumpărături
+weekly - săptămânal, pe săptămână
+installation - instalare, montare
+auction - licitație, vânzare publică
+random - aleator, întâmplător, la întâmplare
+certificate - certificat, atestat
+motion - mișcare, propunere
+trading - comerț, tranzacționare
+coverage - acoperire, protecție, cuprindere
+naked - gol, dezbrăcat, neacoperit
+publishing - editare, publicare, tipărire
+palm - palmă
+manufacturing - producție, fabricație
+fantasy - fantezie
+bug - insectă, eroare
+rose - trandafir
+joint - comun, articulație
+reporting - relatare, raportare
+nursing - asistență medicală, îngrijire medicală
+recovery - recuperare, refacere
+comprehensive - cuprinzător, complet
+universal - universal
+counter - tejghea, contor, a contracara
+automatically - automat, în mod automat
+workshop - atelier, seminar practic
+extension - extensie, prelungire, anexă
+golden - auriu, de aur, prețios
+lighting - iluminare, iluminat, lumină
+gene - genă, gen
+icon - pictogramă, simbol, icoană
+delete - șterge, elimina
+aids - ajutoare, suport, asistență
+graphic - grafic, explicit, ilustrativ
+tag - etichetă, eticheta, etichete, marca
+framework - cadru, structură, schemă
+disk - disc, disc de stocare, unitate
+revenue - venit, încasări, venituri
+gaming - jocuri video, gaming, jocuri
+clip - clemă, agrafă, clips
+partnership - parteneriat, colaborare, asociere
+editorial - editorial
+economics - economie
+acid - acid
+failed - eșuat, ratat
+ultimate - ultim, final, suprem
+forecast - prognoză, previziune
+accuracy - acuratețe, precizie
+dynamic - dinamic, dinamica
+gender - gen
+agriculture - agricultură
+infrastructure - infrastructură
+nutrition - nutriție, alimentație
+instant - instant, imediat
+automatic - automatic
+healthcare - asistență medicală, îngrijire medicală
+participation - participare, implicare
+convention - convenție, congres, reuniune
+principal - principal, director
+cruise - croazieră, a naviga
+dealer - dealer, comerciant, vânzător, traficant
+nearby - aproape, în apropiere, din apropiere
+exposure - expunere, contact
+signature - semnătură, parafă
+circuit - circuit, traseu
+hip - șold
+promotion - promovare, avansare, promoție
+dot - punct, bulină, punctuleț
+hidden - ascuns, secret
+revision - revizuire, modificare
+conservation - conservare, protecție
+evolution - evoluție, dezvoltare
+operator - operator, furnizor
+usage - utilizare, folosire, uz
+ink - cerneală, tuș
+lane - bandă, sens, cale
+sporting - sportiv, fair-play
+organic - organic, natural
+equivalent - echivalent, egal
+curriculum - curriculum, program școlar, plan de învățământ
+investor - investitor, finanțator
+elementary - elementar, simplu, de bază
+exit - ieșire, ieși
+highway - autostradă, șosea principală
+booking - rezervare, programare
+portion - porție, parte, porțiune
+notebook - caiet,carnet
+disabled - cu dizabilitate,invalid
+retirement - pensie,pensionare
+visa - viză
+lens - lentilă,obiectiv
+democratic - democratic
+bound - legat,obligat,limitat
+recognition - recunoaștere
+territory - teritoriu,zonă
+disability - dizabilitate,handicap
+extensive - extins,amplu,vast
+affordable - accesibil,la preț rezonabil
+outstanding - remarcabil,excelent,deosebit
+tournament - turneu,competiție
+terminal - terminal,final
+empire - imperiu
+newly - recent, proaspăt
+expansion - extindere, expansiune
+downtown - centru, centrul orașului
+implement - implementa, pune în aplicare
+sufficient - suficient, destul
+awareness - conștientizare, conștiință
+governor - guvernator
+democracy - democrație
+insert - introduce, insera
+biological - biologic
+romance - romanță, poveste de dragoste
+bargain - chilipir, ofertă
+satisfaction - satisfacție, mulțumire
+intellectual - intelectual
+carbon - carbon
+interaction - interacţiune,comunicare
+dependent - dependent
+mechanical - mecanic,automat
+applicant - aplicant,candidat
+diversity - diversitate,varietate
+deposit - depozit,avans
+seminar - seminar
+specify - specifica,preciza
+concrete - concret,beton
+completion - finalizare,terminare
+voting - votare,vot
+consumption - consum
+consultant - consultant,consilier
+ownership - proprietate,posesie
+sustainable - sustenabil, durabil
+innovation - inovație, noutate
+parallel - paralel, analog
+bold - curajos, îndrăzneț
+opera - operă, spectacol liric
+asset - activ, avere, avantaj
+exception - excepție
+duration - durată, timp
+fabric - material, țesătură, structură
+primarily - în principal, preponderent, mai ales
+recruitment - recrutare, angajare
+cute - drăguț, dulce
+expertise - expertiză, competență, pricepere
+mechanism - mecanism, sistem, metodă
+welfare - bunăstare, asistență socială, protecție
+peer - egal, coleg, contemporan
+innovative - inovator, inovativ, original
+legend - legendă, mit, personaj legendar
+monster - monstru, creatură înfricoșătoare, bestie
+formation - formare, formație, configurație
+rail - șină, balustradă, bară
+determination - determinare, hotărâre, perseverență
+animation - animație, desen animat, film de animație
+rob - jefui, fura
+ongoing - în desfășurare, continuu, neterminat
+era - eră, epocă, perioadă
+analyst - analist, specialist, evaluator
+attachment - atașament, anexă, fișier atașat
+comic - comic, amuzant, bandă desenată
+jet - jet, avion cu reacție, avion rapid
+crack - fisură, crăpătură, crăpa
+craft - meșteșug, artizanat, confecționa, realiza
+terrorism - terorism
+ethnic - etnic
+vertical - vertical
+interpretation - interpretare, explicație
+deck - terasă, punte, platformă
+temple - templu, tâmplă
+genetic - genetic
+immigration - imigrație
+inquiry - întrebare, anchetă
+exhibit - exponat, a expune, expoziție
+visible - vizibil, observabil
+receiver - destinatar, receptor
+progressive - progresist, progresiv
+championship - campionat, competiție
+depression - depresie, criză economică
+tissue - șervețel, batistă
+fraud - fraudă, înșelăciune, escrocherie
+workplace - loc de muncă, serviciu
+clinic - clinică, dispensar
+packet - pachet, plic, pachețel
+placement - plasare, poziționare, repartizare
+subsequent - ulterior, următor
+mayor - primar, primăriță
+adequate - adecvat, suficient, potrivit
+hence - prin urmare, de aceea, astfel
+occupation - ocupație, profesie, meserie
+radiation - radiație, radiații
+overseas - în străinătate, peste mări, extern
+globe - glob, pământ
+medication - medicament, tratament
+pride - mândrie, satisfacție
+independence - independență, autonomie
+survival - supraviețuire
+screening - screening, depistare
+lifetime - viață, durată de viață
+puzzle - puzzle, enigmă
+penalty - penalitate, amendă
+casual - lejer, neformal
+divorce - divorț, a divorța
+boost - impuls, creștere, a stimula
+scholarship - bursă
+pension - pensie
+diverse - divers, variat
+genuine - autentic, sincer, veritabil
+overnight - peste noapte, pe timp de noapte
+exceed - depăși, a trece de
+probability - probabilitate, șansă
+literary - literar, de carte
+pill - pastilă, pilulă, comprimat
+theft - furt
+seeker - căutător, solicitant
+wisdom - înțelepciune
+deadline - termen limită, dată limită
+shore - țărm, mal
+destruction - distrugere, devastare
+disorder - tulburare, afecțiune, dereglare
+conventional - convențional, tradițional, obișnuit
+habitat - habitat, mediu de viață
+punk - punk,punker
+besides - în plus,pe lângă,în afară de
+collector - colector,colecționar
+convenience - comoditate,confort,ușurință
+terror - teroare,groază,teamă intensă
+clerk - funcționar,casier,angajat
+orchestra - orchestră,orchestră simfonică
+moreover - în plus,mai mult,pe deasupra
+lottery - loterie
+aside - într-o parte,la o parte,deoparte
+trace - urmă,semn,urme
+voluntary - voluntar,benevol
+consult - consulta,cere sfatul
+greatly - foarte mult,enorm,foarte
+arrow - săgeată,indicator
+weird - ciudat,straniu,bizar
+oxygen - oxigen
+stroke - lovitură,accident vascular cerebral
+headquarters - sediu,cartier general
+hook - cârlig,agățătoare,prag
+proceed - continua,proceda
+timing - sincronizare,temporizare,moment
+donation - donație,contribuție
+workforce - forță de muncă,personal,angajați
+founder - fondator,întemeietor
+steam - abur
+restore - restaura,repara,reînnoi
+variation - variație,modificare,diferență
+chase - urmărire,goană,alergare
+fame - faimă,renume,glorie
+extract - extras, fragment, extrage
+eliminate - elimina, înlătura
+preference - preferință, opțiune
+shaped - cu formă, conturat
+instantly - instantaneu, imediat
+artwork - operă de artă, lucrare de artă
+terrorist - terorist
+suffering - suferință, chin
+neutral - neutru, imparțial
+rat - șobolan
+spectacular - spectaculos, impresionant
+jury - juriu
+potentially - potențial, posibil
+considerable - considerabil, substanțial
+alien - extraterestru, străin
+thesis - teză, lucrare de diplomă, disertație
+frequent - frecvent, deseori, adesea
+distinct - distinct, clar diferit
+hopefully - sperăm, cu speranță
+differ - a diferi, a fi diferit, a se deosebi
+candle - lumânare, candelă
+formerly - anterior, odinioară, în trecut
+comparative - comparativ, de comparație
+strictly - strict, riguros, în mod strict
+psychological - psihologic, psihic
+elegant - elegant, rafinat, distins
+margin - margine, marjă, spațiu la margine
+fake - fals, contrafăcut
+commander - comandant, șef, lider militar
+interval - interval, pauză, perioadă
+spare - de rezervă,în plus,cruță,economisi
+proportion - proporție,pondere,raport
+significance - semnificație,importanță
+scenario - scenariu,situație posibilă,variantă
+exotic - exotic,neobișnuit,străin
+mate - prieten,tovarăș,partener,împerechea
+grocery - magazin alimentar,produse alimentare,cumpărături
+emission - emisie,degajare,evacuare
+balanced - echilibrat,bine proporționat,stabil
+exclude - exclude,a lăsa afară,a elimina
+anxiety - anxietate,neliniște
+prompt - determina,provoca,stimula
+precious - prețios,valoros,scump
+annually - anual,în fiecare an,pe an
+essentially - în esență, practic, în fond
+isolated - izolat, singur
+compound - compus, amestec
+technological - tehnologic, tehnic
+demonstration - demonstrație, protest
+addiction - dependență, adicție
+identical - identic, la fel
+observer - observator, privitor
+somehow - cumva, într-un fel
+adjust - ajusta, regla, adapta
+sophisticated - sofisticat, rafinat
+darkness - întuneric
+manufacture - a fabrica, a produce
+challenging - provocator, dificil
+landing - aterizare, palier
+composer - compozitor
+bias - părtinire, prejudecată
+dairy - lactate, produse lactate
+tap - robinet, a atinge ușor
+additionally - în plus, suplimentar, de asemenea
+martial - militar, de război, marțial
+wheat - grâu
+unity - unitate, solidaritate
+parade - paradă, defilare
+trigger - declanșa, declanșator, cauză
+fever - febră
+inflation - inflație
+reasonably - rezonabil, într-un mod rezonabil, destul de
+treasure - comoară, tezaur
+limitation - limitare, restricție, limită
+curious - curios, dornic să afle
+stunning - uimitor, uluitor, spectaculos
+ton - tonă, ton
+immune - imun, protejat
+incorrect - incorect, greșit, eronat
+perception - percepție, viziune, modul de înțelegere
+canal - canal, canal navigabil
+dive - scufundare, aruncare, salt
+assumption - presupunere, ipoteză, considerare
+incentive - incentiv, stimulent, recompensă
+assure - asigura, garanta, liniști
+brick - cărămidă, bloc de zidărie
+shortly - curând, în scurt timp, imediat
+cabin - cabană, colibă, cabină
+journalism - jurnalism, presă
+interact - interacționa, comunica, colabora
+gorgeous - superb, minunat, foarte frumos
+tribe - trib, clan
+skilled - priceput, calificat
+confusion - confuzie, neînțelegere
+medal - medalie
+harbour - port, adăpost
+bat - liliac, bâtă
+precise - precis, exact
+cave - peșteră
+creativity - creativitate, originalitate
+overcome - depăși, învinge
+inspector - inspector, controlor
+trap - capcană, cursă
+fool - prost, păcălici
+racial - rasial, legat de rasă
+integrate - integra, încorpora, asimila
+jail - închisoare, arest, încarcera
+scratch - zgârietură, a zgâria
+rocket - rachetă, rachetă spațială
+nasty - neplăcut, urât, răutăcios
+invasion - invazie, pătrundere
+strengthen - întări, consolida, fortifica
+motivation - motivație, impuls, stimulent
+consistently - consecvent, constant, în mod consecvent
+subsequently - ulterior, apoi, în continuare
+thumb - deget mare, policel
+restriction - restricție, limitare, interdicție
+incorporate - încorpora, include, integra
+dominant - dominant, predominant, principal
+sponsorship - sponsorizare, patronaj, finanțare
+fraction - fracțiune, parte
+uncertainty - incertitudine, nesiguranță
+marker - marker, cariocă
+beneficial - benefic, folositor, avantajos
+fabulous - fabulos, minunat, extraordinar
+literally - literalmente, la propriu
+spice - condiment, mirodenie
+tension - tensiune, stres
+envelope - plic
+remarkable - remarcabil, deosebit
+assign - atribui, aloca, desemna
+accommodate - găzdui, acomoda, adapta
+lyric - vers, versuri
+dump - arunca, abandona, descărca
+warming - încălzire
+entrepreneur - antreprenor,întreprinzător
+excessive - excesiv,prea mult
+consequently - prin urmare,așadar
+freely - liber,fără restricții
+briefly - pe scurt,scurt
+genius - geniu,prodigiu
+barely - abia,aproape deloc
+balloon - balon
+urgent - urgent,imediat
+indication - indicație,semn,indiciu
+roughly - aproximativ,cam
+accurately - cu acuratețe,exact,corect
+thoroughly - temeinic,amănunțit
+questionnaire - chestionar,formular
+dare - îndrăzni,avea curaj
+conspiracy - conspirație, complot
+evident - evident, clar
+tackle - a aborda, placaj
+panic - panică
+basement - subsol, pivniță
+efficiently - eficient
+textbook - manual
+entertaining - distractiv, amuzant
+hypothesis - ipoteză
+precisely - exact, precis, tocmai
+widespread - fără adăpost
+homeless - fără adăpost, fără locuință
+publicity - maraton
+marathon - insignă, ecuson
+badge - ecuson, insignă
+wrist - încheietură
+civilization - civilizație
+helmet - cască
+tsunami - tsunami, val uriaș
+scholar - cărturar, savant, erudit
+accomplish - realiza, îndeplini, duce la bun sfârșit
+myth - mit, legendă
+gig - concert, reprezentație, job scurt
+accent - accent
+fare - tarif, taxă
+herb - plantă aromatică, plantă medicinală, iarbă
+cliff - stâncă, faleză
+ballet - balet, dans clasic
+distant - îndepărtat, distant
+worm - vierme
+deadly - letal, mortal, ucigător
+necessity - necesitate, nevoie
+obesity - obezitate
+survivor - supraviețuitor, supraviețuitoare
+undertake - întreprinde, asuma, prelua
+tear - lacrimă, rupe, sfâșia
+tragedy - tragedie
+lately - recent, în ultima vreme
+likewise - la fel, de asemenea, în același fel
+charming - fermecător, încântător, plăcut
+restrict - restricționa, limita
+beside - lângă, alături de
+ladder - scară
+dramatically - dramatic, în mod dramatic, considerabil
+negotiation - negociere, tratative
+controversial - controversat, disputat
+blanket - pătură, plapumă
+pursuit - urmărire, căutare
+greenhouse - seră
+colony - colonie
+temporarily - temporar, provizoriu
+transmit - transmite, trimite
+hunger - foame
+surgeon - chirurg
+magnificent - magnific, splendid
+norm - normă, standard
+fossil - fosilă
+therapist - terapeut, psihoterapeut
+promising - promițător, încurajator
+thorough - temeinic, amănunțit, complet, riguros
+cope - a face față, a se descurca
+controversy - controversă, dispută
+choir - cor
+spokesman - purtător de cuvânt, reprezentant
+sufficiently - suficient, în mod suficient
+racism - rasism
+modest - modest, sobr
+clarify - a clarifica, a lămuri
+activate - a activa, a pune în funcțiune
+depart - a pleca, a porni (în călătorie)
+considerably - considerabil, substanțial
+useless - inutil, fără folos
+enjoyable - plăcut, agreabil
+negotiate - a negocia, a purta negocieri
+exploit - a exploata, a profita (de)
+permanently - permanent, definitiv
+distinguish - a distinge, a deosebi
+patience - răbdare
+sometime - cândva, la un moment dat
+alongside - alături de, lângă
+probable - probabil, posibil
+appropriately - adecvat, corespunzător
+withdraw - a retrage, a scoate
+pause - pauză, oprire
+globalization - globalizare, mondializare
+corridor - coridor, hol
+rebuild - reconstrui, reclădi
+memorable - memorabil, de neuitat
+monument - monument, statuie
+loyal - loial, fidel
+spite - răutate,supărare
+guideline - ghid,îndrumare,orientare
+tendency - tendință,înclinație,obicei
+embrace - îmbrățișa,accepta
+purely - doar,exclusiv,pur
+skull - craniu
+adequately - adecvat,suficient
+fragment - fragment,ciob,bucată
+recruit - recrut,angaja,recruta
+ambulance - ambulanță
+scandal - scandal,controversă
+rival - rival,competitor,adversar
+accountant - contabil
+offender - infractor,făptuitor
+refugee - refugiat
+mechanic - mecanic, mecanic auto
+firmly - ferm, cu fermitate
+outfit - ţinută, costum, echipament vestimentar
+altogether - în întregime, complet, în total
+equip - echipa, dota
+compulsory - obligatoriu
+severely - grav, sever
+whoever - oricine, orice persoană
+regulate - reglementa, controla
+shortage - lipsă, penurie
+spill - vărsa, scurge accidental
+goodness - bunătate, Doamne
+bombing - bombardament, bombardare
+inevitable - inevitabil
+swallow - înghiţi, a înghiţi
+cue - semnal, indiciu, semn
+drought - secetă
+heal - vindeca, cicatriza, recupera
+passionate - pasionat, entuziast, pasional
+economist - economist
+litter - gunoi, gunoaie, deșeuri
+viewpoint - punct de vedere, perspectivă, opinie
+cheer - aplauze, încurajare, aplauda, încuraja
+extensively - pe larg, extensiv, în detaliu
+ridiculous - ridicol, absurd, penibil
+elbow - cot
+specialize - specializa, a se specializa
+stimulate - stimula, încuraja, activa
+hilarious - foarte amuzant, hilar, comic
+unfortunate - nefericit, regretabil
+defender - apărător, protector
+racist - rasist
+convey - transmite, comunica, reda
+fond - îndrăgostit de, atașat de, afectuos
+prohibit - interzice, prohiba, opri oficial
+suspend - suspenda, întrerupe temporar, atârna
+illusion - iluzie, impresie falsă, aparență
+tragic - tragic, dureros, fatal
+stance - poziție, atitudine, postură
+derive - deriva, proveni din, extrage
+dull - plictisitor, monoton, tocit
+critically - în mod critic, critic, evaluativ
+fortunate - norocos, fericit, privilegiat
+unacceptable - inacceptabil, inadmisibil, nepermis
+honesty - onestitate, sinceritate, corectitudine
+suburb - periferie, suburbie, cartier rezidențial
+relieve - alina, ameliora, ușura
+evolve - evolua, dezvolta-se, transforma-se
+scare - speria, sperietură, înspăimântare
+historian - istoric, specialist în istorie
+comprise - cuprinde, include, constitui
+referee - arbitru
+broadly - în linii mari, în general
+speculation - speculație, presupunere, ipoteză
+shocking - șocant, tulburător, cutremurător
+anticipate - uni, a uni, a se uni
+unite - ruină, distruge, strica
+ruin - ruină, distrugere, a ruina
+openly - în mod deschis, deschis, pe față
+convincing - convingător, credibil, persuasiv
+optimistic - optimist, încrezător
+certainty - certitudine, siguranță
+cheek - obraj, obraz, fesa
+predictable - previzibil, predictibil
+pity - milă, compătimire, păcat
+accidentally - din greșeală, accidental, întâmplător
+steadily - constant, în mod constant, regulat
+undergo - a suferi, a experimenta, a trece prin
+troop - unitate de soldați, trupă, grup
+inevitably - inevitabil, neevitabil
+nowadays - în zilele noastre, astăzi, în prezent
+perceive - a percepe, a observa, a înțelege
+disappointment - dezamăgire, deziluzie
+robbery - jaf, tâlhărie
+amusing - amuzant, distractiv, plăcut
+risky - riscant, periculos
+desperately - disperat, cu disperare
+reinforce - întări, consolida
+emotionally - emoțional, din punct de vedere emoțional
+absorb - absorbi, reține, înmagazina
+occupy - ocupa, lua (spațiul)
+chop - tăia, toca, tăia mărunt
+compose - compune, alcătui, scrie
+miner - miner, lucrător în mină
+spectator - spectator, privitor
+obstacle - obstacol, piedică
+gesture - gest, semn
+litre - litru
+fundamentally - în mod fundamental,esențial
+metaphor - metaforă,figura de stil
+furious - furios, furioasă
+sympathetic - înțelegător, compătimitor
+isolate - a izola, a separa
+remarkably - remarcabil, în mod remarcabil
+stall - tarabă, stand, blocaj
+miserable - nefericit, mizerabil, jalnic
+trillion - trilion
+apology - scuză, scuze
+awkward - stânjenitor, incomod, neîndemânatic
+wander - a hoinări, a rătăci, a colinda
+relieved - ușurat, liniștit
+ancestor - strămoș, înaintaș
+mosque - moschee
+terribly - teribil, foarte, extrem de
+implication - implicație, consecință
+sibling - frate, soră
+genuinely - cu adevărat, sincer
+flavour - gust, aromă
+motivate - motiva, încuraja
+coincidence - coincidență, întâmplare
+confess - mărturisi, recunoaște
+fulfil - îndeplini, realiza
+disagreement - neînțelegere, dezacord
+firefighter - pompier
+slogan - slogan, lozincă
+classify - clasifica, grupa
+leaflet - pliant, fluturaș
+trait - trăsătură, caracteristică
+spokesperson - purtător de cuvânt, reprezentant
+resign - a demisiona, a-și da demisia
+recession - recesiune, criză economică
+astonishing - uimitor, surprinzător, impresionant
+devote - dedica, aloca, consacra
+discourage - descuraja, demoraliza
+colourful - colorat, viu, plin de culoare
+novelist - romancier, scriitor de romane
+inherit - moșteni, primi (moștenire)
+spoil - strica, deteriora, răsfăța
+invade - invada, ocupa
+ethic - etică, morală
+spokeswoman - purtătoare de cuvânt, reprezentantă
+broadcaster - radiodifuzor, post de televiziune
+disturb - deranja, tulbura, întrerupe
+forbid - interzice, a nu permite
+reckon - crede, considera, socoti
+infer - deduce, trage concluzii
+unfold - desfășura, deschide
+speculate - specula, presupune
+tonne - tonă
+distract - distrage, abate atenția
+disappoint - dezamăgi
+precede - preceda, veni înainte
+settler - colonist, pionier, așezător
+starve - înfometa, muri de foame
+firework - foc de artificii, artificiu
+erupt - erupa, izbucni
+inhabitant - locuitor, rezident
+protester - protestatar, demonstrant
+terrify - terifia, îngrozi
+full-time - cu normă întreagă
+make-up - machiaj, produse de machiaj
+part-time - part-time, cu jumătate de normă
+short-term - pe termen scurt, temporar
+so-called - așa-numit, pretins
+rock - piatră, stâncă
+lead - conducere, avans, a conduce
+ring - inel, suna
+rest - odihnă, pauză, a se odihni
+race - cursă, a concura
+wind - vânt, a înfășura
+bear - urs, a suporta, a purta
+mine - mină, al meu, a mea
+refuse - a refuza
+copyright - drept de autor, copyright
+shipping - transport, expediere, livrare
+directory - director,listă,dosar
+listing - listă,anunț,ofertă
+thread - fir,fir de discuție,discuție
+archive - arhivă
+log - jurnal,registru
+auto - mașină,automat
+newsletter - buletin,buletin informativ
+domain - domeniu,domeniu web
+license - autoriza,licenția
+hardware - hardware,echipament
+kingdom - regat
+storage - stocare,spațiu de stocare
+availability - disponibilitate
+bay - golf
+casino - cazinou
+mature - matur, matură, a se maturiza
+rental - închiriere, chirie
+browser - browser, navigator web
+interface - interfață, interfață de utilizator
+enterprise - întreprindere, companie, proiect mare
+processing - procesare, prelucrare
+republic - republică
+filter - filtru, a filtra
+default - implicit, predefinit, valoare implicită
+faculty - personal didactic, corp profesoral, facultate
+maintenance - întreținere, mentenanță
+desktop - desktop, ecran principal
+implementation - implementare, punere în aplicare
+respective - corespunzător, respectiv
+suite - suită, pachet, suită de camere
+skip - sări peste, omite
+gear - angrenaj, echipament
+documentation - documentație
+clinical - clinic
+commerce - comerț
+amateur - amator, neprofesionist
+oral - oral, vorbit
+functional - funcțional, practic
+patch - petic, pată, zonă
+saint - sfânt
+premium - premium, supliment
+attorney - avocat, reprezentant legal
+upgrade - actualizare, îmbunătățire, a actualiza
+administrative - administrativ
+integrated - integrat, combinat
+configuration - configurație, aranjament, compoziție
+merchant - negustor, comerciant, vânzător
+compliance - conformitate, respectare, obediență
+marine - marin, de mare, marinăresc
+acceptance - acceptare, aprobare, primire
+abuse - abuz, maltratare, utilizare abuzivă
+interactive - interactiv, participativ, comunicativ
+offering - ofertă, ofrandă, propunere
+variable - variabil, schimbător, variabilă
+applicable - aplicabil, valabil, utilizabil
+laser - laser, fascicul laser
+dedicated - dedicat, devotat, angajat
+assembly - adunare, asamblare, montaj
+personnel - personal, angajați, personalul
+anonymous - anonim, necunoscut, nesemnat
+alert - atent, vigilent, alertă, a avertiza
+integration - integrare, încorporare
+vice - viciu, obicei rău, deprindere nocivă
+ray - rază, fascicul
+eligible - eligibil, îndreptățit, apt
+handling - manipulare, gestionare, tratare
+residential - rezidențial, de locuit
+protocol - protocol, procedură, regulament
+query - interogare, întrebare, solicitare
+replacement - înlocuire, înlocuitor, substitut
+strategic - strategic, tactic
+spam - spam, mesaje nedorite, junk
+ministry - minister, ministerul
+legislation - legislație, lege, reglementare
+administrator - administrator, manager, responsabil
+dual - dual,dublu
+crystal - cristal
+academy - academie,institut
+portfolio - portofoliu,dosar
+exclusive - exclusiv,rezervat
+toll - taxă,taxă de trecere,tarif
+prevention - prevenire,prevenție
+utility - utilitate,serviciu public
+amendment - amendament,modificare
+standing - în picioare,vertical
+bonus - bonus,primă
+subscription - abonament,subscripție
+gambling - pariuri,jocuri de noroc
+provision - provizie,furnizare,prevedere
+removal - îndepărtare,eliminare
+trademark - marcă înregistrată, marcă, siglă
+interior - interior, partea interioară, interiorul
+optical - optic, optică
+conversion - conversie, transformare, convertire
+serial - serial, în serie
+broadband - bandă largă, internet de mare viteză
+ratio - raport, proporție
+bass - bas, biban (pește)
+prescription - rețetă, prescripție, prescripție medicală
+marketplace - piață, platformă, târg
+remains - rămășițe, resturi, urme
+generic - generic, general, nespecific
+peak - vârf, apogeu, maxim
+transit - tranzit, transport, transport public
+angel - înger, persoană bună, ajutor
+accordance - conformitate, în conformitate
+width - lățime, lărgime
+array - tablou, șir, matrice
+compensation - compensație, despăgubire, remunerare
+backup - copie de rezervă, backup, salvgardare
+heritage - moștenire, patrimoniu
+agricultural - agricol
+plug - dop, ștecher, a închide, a conecta
+transmission - transmisie, transmitere
+logic - logică, raționament
+identification - identificare, act de identitate
+guidance - îndrumare, ghidare, sfaturi
+trail - potecă, urmă, traseu, a urmări
+enforcement - aplicare, punere în aplicare, executare
+buddy - prieten, tovarăș, camarad
+poll - sondaj, anchetă
+notify - notifica, anunța, informa
+scope - anvergură, domeniu, sferă
+pregnancy - sarcină, graviditate
+biography - biografie
+upcoming - viitor, următor, iminent
+efficiency - eficiență, eficacitate
+linear - liniar, drept
+reform - reformă, a reforma
+alliance - alianță, coaliție, parteneriat
+suck - a suge, suge, a fi groaznic (informal)
+rear - din spate, posterior, spate
+parameter - parametru, setare
+processor - procesor, cip
+supreme - suprem, cel mai înalt, maxim
+submission - depunere, predare
+regulatory - de reglementare, reglementator
+inspection - inspecție, control
+transaction - tranzacție, operațiune
+outlet - punct de vânzare, canal, organ de presă, ieșire
+execution - executare, punere în aplicare, execuție
+contractor - contractor, antreprenor, prestator
+patent - brevet, patent
+slot - fanta, loc, interval
+catalogue - catalog, listă
+behalf - în numele, în favoarea
+loop - buclă, ciclu
+resume - a relua, reluare, a continua
+premier - principal, de top, cel mai bun
+consent - consimțământ, acord, permisiune
+audit - audit, verificare, control
+chamber - cameră, sală
+province - provincie, regiune
+formula - formulă, rețetă, expresie
+constitution - constituție, lege fundamentală
+consultation - consultație, consultare, întâlnire de consultanță
+resistance - rezistență, opoziție
+memorial - memorial, monument
+forth - înainte, de acum înainte
+spy - spion, a spiona
+classification - clasificare, încadrare
+physician - medic, doctor, physician
+cutting - decupaj, tăiere, fragment tăiat
+superior - superior, mai bun, de rang înalt
+magnetic - magnetic, magnetizat
+outlook - perspectivă, atitudine, punct de vedere
+echo - ecou, reverberație
+grid - grilă, rețea
+experimental - experimental, de încercare
+earnings - venituri, câștiguri
+banner - pancartă, banner
+charter - cartă, statut, act constitutiv
+acquisition - achiziție, dobândire, cumpărare
+reverse - invers, contrar, opus
+pulse - puls, bătaie
+strip - fâșie, bandă, înlătura, dezbrăca
+specification - specificație, precizare, cerință
+accessible - accesibil, ușor de folosit, la îndemână
+representation - reprezentare, portretare
+pump - pompă, a pompa
+legislative - legislativ
+trailer - remorcă, trailer
+residence - reședință, domiciliu
+density - densitate
+statistical - statistic
+bulk - majoritatea, vrac
+sin - păcat
+adoption - adopţie
+grace - graţie, eleganţă, bunătate
+collaboration - colaborare, cooperare
+detection - detectare, depistare
+entity - entitate
+settlement - înţelegere, aşezare
+operational - operațional, funcțional
+liberal - liberal, deschis
+corresponding - corespondent, corespunzător
+excess - exces, surplus
+mining - exploatare minieră, minerit
+liberty - libertate
+commissioner - comisar, comisionar
+reliability - fiabilitate, încredere
+respectively - respectiv
+productivity - productivitate, randament
+crown - coroană, vârf
+diagnosis - diagnostic
+gross - dezgustător, brut
+admission - admitere, mărturisire
+seal - focă, sigila
+structural - structural, de structură
+municipal - municipal, al orașului
+simulation - simulare, model, exercițiu
+layout - aranjament, aspect, machetă
+cabinet - dulap, sertar, mobilier
+dose - doză, dozare
+composition - compoziție, structură, lucrare
+nationwide - la nivel național, național
+buffer - tampon, amortizor, protecție
+commentary - comentariu, explicație, cronică
+mutual - reciproc, mutual, comun
+pipeline - conductă, flux, rețea
+attribute - atribut, caracteristică, atribui
+coordinator - coordonator, organizator, responsabil
+summit - vârf, summit, întâlnire de nivel înalt
+substantial - substanțial, considerabil, important
+glance - privire, aruncare de ochi; a privi pe scurt
+foster - a încuraja, a promova, a crește (temporar)
+passing - trecere, pasaj
+spectrum - spectru, gamă
+venture - întreprindere, aventură, a risca
+involvement - implicare, participare
+disclosure - dezvăluire, divulgare
+establishment - instituție, unitate, stabiliment
+senator - senator
+yield - randament, recoltă, a produce, a ceda
+radar - radar
+undergraduate - student de licență, student universitar
+combat - luptă, a combate
+effectiveness - eficacitate, eficiență
+ward - secție, circumscripție
+beast - bestie, fiară, creatură
+absence - absență, lipsă
+cluster - grup, aglomerare, cluster
+partial - parțial, incomplet
+ranking - clasament, poziție, rang
+verify - verifica, confirma
+copper - cupru
+warehouse - depozit, magazie, hală de depozitare
+violation - încălcare, contravenție
+stability - stabilitate, echilibru
+institutional - instituțional, al instituției
+solo - singur, solo, individual
+excellence - excelență, calitate superioară
+vacuum - aspirator, vid
+quest - căutare, misiune, căutare îndelungată
+pioneer - pionier, deschizător, inițiator; a deschide calea
+coastal - de coastă,litoral,maritim
+segment - segment,secțiune,porțiune
+regardless - indiferent,indiferent de,oricum
+latter - ultimul,al doilea,acesta din urmă
+syndrome - sindrom,complex de simptome
+attendance - prezență,participare,asistență
+ease - ușurință,alinare,a ușura
+arena - arenă,stadion,salon
+deputy - adjunct,locțiitor,vice
+governance - guvernanță,conducere,gestiune
+mill - moară,fabrică,uzină
+chronic - cronic,pe termen lung
+tobacco - tutun,frunze de tutun
+worship - închinare,venerare,cult
+capability - capabilitate,capacitate,aptitudine
+precision - precizie, acuratețe
+reproduction - reproducere, reproducție
+sole - singur, unic, exclusiv
+franchise - franciză
+rehabilitation - reabilitare, recuperare
+odds - șanse, probabilitate
+insider - insider, persoană din interior
+integrity - integritate, onestitate
+discrimination - discriminare, tratament discriminatoriu
+legacy - moștenire, patrimoniu
+intermediate - intermediar, mediu
+pad - pad, pernă, burete, tampon
+glory - glorie, faimă
+versus - contra, versus
+rod - tijă, bară, băț
+preliminary - preliminar, provizoriu
+suspension - suspendare, întrerupere temporară
+correction - corectare, corecție
+supplement - supliment, adaos
+infant - bebeluş, sugar
+fluid - lichid, fluid
+machinery - utilaj, mașini
+equation - ecuație
+dimension - dimensiune, măsură, aspect
+devil - diavol, drac
+comply - a respecta, a se conforma
+funeral - înmormântare, funeralii
+orientation - orientare, inițiere
+swing - leagăn, a se leagăna, a balansa
+flexibility - flexibilitate, adaptabilitate
+boundary - graniță, limită, hotar
+elite - elită, vârf, minoritate privilegiată
+spin - învârtire, rotație, învârti
+jurisdiction - jurisdicție, competență, autoritate
+declaration - declarație, anunț, comunicat
+noble - nobil, onorabil, distins
+recipient - destinatar, beneficiar, receptor
+migration - migrație, migrare, deplasare
+judicial - judiciar, juridic, al instanței
+adjustment - ajustare, reglare, modificare
+collective - colectiv, comun, colectivă
+coalition - coaliție, alianță, alianță temporară
+dawn - zori, răsărit, dimineață devreme
+torture - tortură, chin, supliciu
+restoration - restaurare, refacere, restaurație
+confirmation - confirmare, dovadă, confirmare scrisă
+supervisor - supervizor, supraveghetor, șef
+liver - ficat
+liable - răspunzător, responsabil, probabil
+petition - petiție, cerere
+literacy - alfabetizare, literație
+intervention - intervenție, intervenire
+modification - modificare, ajustare, schimbare
+moderate - moderat, temperat
+assurance - asigurare, garanție, încredere
+beam - grindă, fascicul, rază de lumină
+minimal - minimal, minim, foarte mic
+allocation - alocare, repartizare, alocare de resurse
+disposal - eliminare, aruncare, eliminare deșeuri
+mask - mască, mască facială, înfățișare
+intent - intenție, scop
+engagement - angajament, întâlnire, implicare
+blade - lamă
+merely - doar, numai
+cooperative - cooperant, colaborativ
+transformation - transformare, schimbare
+facilitate - facilita, ușura
+subscriber - abonat, abonent
+organizational - organizațional, de organizare
+dispute - dispută, conflict, contesta
+adverse - advers, nefavorabil, dăunător
+discharge - externa, descărca, vărsa
+acute - acut, intens, ascuțit
+methodology - metodologie, metodă
+sue - da în judecată, acționa în justiție
+creator - creator, creatoare
+underlying - de bază, ascuns
+suicide - sinucidere
+gathering - adunare, întâlnire
+projection - proiecție, estimare
+mathematical - matematic
+specialized - specializat, specializată
+courtesy - politețe, curtoazie
+injection - injecție
+protective - de protecție, protector
+indicator - indicator, semn
+canvas - pânză
+threshold - prag, limită
+parish - parohie
+cemetery - cimitir
+stem - tulpină, tijă
+opt - opta, alege
+bishop - episcop
+constitutional - constituțional
+mobility - mobilitate, mobilitate socială
+prospective - potențial, viitor, posibil
+coordination - coordonare, organizare
+activation - activare, pornire
+charm - farmec, șarm
+lawn - gazon, peluză
+complexity - complexitate, dificultate
+presidential - prezidențial
+legislature - legislatură, parlament
+fleet - flotă
+theoretical - teoretic
+surveillance - supraveghere, monitorizare
+substitute - înlocuitor, substitut
+inclusion - incluziune, includere
+civic - civic, cetățenesc
+authentic - autentic, veritabil, original
+regime - regim, regim politic
+architectural - arhitectural, de arhitectură
+situated - situat, amplasat, poziționat
+expenditure - cheltuială, cheltuieli
+solely - doar, exclusiv, numai
+spotlight - reflector, lumina reflectoarelor, atenție publică
+assault - atac, agresiune, asalt
+junction - intersecție, joncțiune, nod
+intensive - intensiv, intens
+noon - amiază, ora 12
+correspondence - corespondență, comunicare
+supervision - supraveghere, coordonare
+separation - separare, despărțire, divizare
+testimony - mărturie, declarație
+mandatory - obligatoriu, compulsoriu
+adjacent - adiacent, alăturat, vecin
+tuition - taxă de școlarizare, taxă de studii
+spouse - soț/soție, partener
+surgical - chirurgical, operator
+deployment - desfășurare, implementare, instalare
+cargo - marfă, încărcătură
+burden - povară, sarcină, grijă
+blend - amestec, a amesteca, a combina
+bow - fundă, arcuș, a se înclina
+probe - anchetă, sondă, a investiga
+timely - oportun, la timp, punctual
+explicit - explicit, clar, neechivoc
+calculation - calcul, operație de calcul, calcul numeric
+exceptional - excepțional, remarcabil, extraordinar
+whilst - în timp ce, pe când
+sensitivity - sensibilitate, receptivitate
+preservation - conservare, păstrare
+interim - provizoriu, interimar, temporar
+divine - divin, dumnezeiesc
+intensity - intensitate, tărie, forță
+abortion - avort, întrerupere de sarcină
+blast - explozie, rafală, a exploda, a difuza
+pole - stâlp, bară, tijă
+harvest - recoltă, a recolta
+constitute - a constitui, a forma, a reprezenta
+sacred - sfânt, sacru
+synthesis - sinteză, combinație
+pond - iaz, baltă
+dam - baraj, dig
+warrant - mandat, autorizație, justificare
+rally - miting, adunare, a se mobiliza, a-și reveni
+strain - tensiune, presiune, efort
+provincial - provincial, de provincie
+treaty - tratat, acord
+vocal - vocal, expresiv
+toxic - toxic, otrăvitor, nociv
+span - distanță, durată, a acoperi, a se întinde
+vulnerability - vulnerabilitate, sensibilitate, slăbiciune
+accountability - responsabilitate, răspundere
+bench - bancă, bancă de lucru, masă de lucru
+accordingly - în consecință, astfel
+nursery - creşă, grădiniţă
+ash - cenuşă
+tender - blând, fraged, sensibil
+discretion - discreţie
+veteran - veteran, veteran de război, experimentat
+integral - integral, esenţial, indispensabil
+congressional - congresional, al congresului
+sword - sabie
+absent - absent, lipsă
+contrary - contrar, opus
+vessel - navă, vas, recipient
+equality - egalitate
+companion - tovarăş, însoţitor
+squad - echipă, pluton
+execute - executa, pune în aplicare, îndeplini
+chaos - haos, dezordine
+accused - acuzat, inculpat
+indigenous - indigen, autohton, nativ
+anchor - ancoră, sprijin
+corruption - corupție
+transcript - transcriere, stenogramă, copie scrisă
+bare - gol, desculț, gol-goluț
+cattle - vite, bovine, animale de fermă
+radical - radical, profund, extrem
+pit - groapă, puț, prăpastie
+coordinate - coordona, sincroniza, organiza
+exclusively - exclusiv, doar, numai
+compile - compila, aduna, întocmi
+inspiration - inspirație, motivație, sursă de inspirație
+tribal - tribal, al tribului
+tribute - tribut, omagiu
+thereby - astfel, prin aceasta, prin urmare
+circulation - circulație, răspândire, circulație sanguină
+cognitive - cognitiv, mental, intelectual
+closure - închidere, încheiere
+raid - raid, incursiune, atac, descindere
+timber - lemn, cherestea, material lemnos
+ruling - decizie, hotărâre, sentință
+withdrawal - retragere, scoatere, retragere (de pe piață)
+screw - șurub, înșurubare, șurubare
+intake - consum, aport, admisie
+relevance - relevanță, importanță, legătură
+reflection - reflecție, gândire, imagine
+grip - prindere, strângere, priză, control
+naval - naval, maritim
+medieval - medieval, din Evul Mediu
+warrior - războinic, luptător
+consensus - consens, acord general
+horn - corn, coarne, claxon
+hazard - pericol, risc
+mainland - continent, uscat
+snap - a pocni, a se rupe, a închide brusc
+substantially - substanţial, considerabil
+bizarre - bizar, ciudat
+handy - util, la îndemână
+correlation - corelaţie, legătură
+superb - superb, excelent
+transparent - transparent, limpede
+boom - bubuitură, creştere
+inappropriate - inadecvat, nepotrivit
+harmony - armonie, concordie
+rip - rupe, sfâșia
+amend - modifica, corecta
+hydrogen - hidrogen
+comparable - comparabil, asemănător
+advocate - susținător, apărător, susține
+vulnerable - vulnerabil, expus
+breed - rasă, crește, înmulți
+mainstream - principal, convențional, acceptat
+colonial - colonial
+embassy - ambasadă
+proceeds - venituri, încasări, sume obținute
+horizon - orizont, perspectivă
+tolerance - toleranță, acceptare, răbdare
+reminder - memento, reamintire, notificare
+simultaneously - simultan, în același timp
+kidney - rinichi
+verse - vers, strofă
+custody - custodie, tutelă
+alignment - aliniere, aliniament, poziționare
+consciousness - conștiință, conștiență
+beneath - sub, dedesubtul
+mere - doar, simplu, pur
+surplus - excedent, surplus, în plus
+appreciation - apreciere, recunoștință
+gravity - gravitație, forța gravitațională
+essence - esență, miez, substanță
+humanity - umanitate, omenire, bunătate
+twist - răsucire, întorsătură, răsuci, învârti
+partially - parțial, în parte
+minimize - minimiza, reduce, micșora
+debut - debut, primă apariție
+trio - trio, grup de trei
+proceeding - procedură, proces, ședință oficială
+breakdown - defecțiune, defalcare, prăbușire
+reconstruction - reconstrucție, refacere, restaurare
+clarity - claritate, limpezime
+encouraging - încurajator, promițător, stimulant
+fate - soartă, destin
+robust - robust, rezistent, solid
+battlefield - câmp de luptă, front
+ecological - ecologic, de mediu
+donor - donator, binefăcător, donator de sânge
+homeland - patrie, țară natală, țară
+eternal - etern, veșnic, nesfârșit
+rotation - rotație, rotire
+productive - productiv, eficient, rodnic
+varied - variat, divers
+isolation - izolare, singurătate
+rational - rațional, logic
+grave - grav, serios, mormânt
+legitimate - legitim, legal, justificat
+investigator - anchetator, investigator
+footage - material filmat, înregistrare video, imagini filmate
+worthy - demn, vrednic
+duo - duo, duet, pereche
+lobby - hol, a face lobby
+punch - pumn, lovitură, a lovi cu pumnul
+distinction - diferență, distincție
+tenant - chiriaș,locatar
+mercy - milă,compasiune
+readily - cu ușurință,ușor,de bunăvoie
+revolutionary - revoluționar,novator,radical
+civilian - civil,cetățean,necombatant
+fatal - fatal,letal,mortal
+remedy - remediu,leac,soluție
+meaningful - semnificativ,plin de sens,important
+flesh - carne,țesut,pulpă
+retreat - retragere,refugiu,a se retrage
+meditation - meditație,contemplare
+instrumental - instrumental,esențial,contributiv
+shed - a pierde,a lepăda,a scăpa
+memo - memo,notă,memorandum
+tide - maree,flux,reflux
+invisible - invizibil, nevăzut
+sheer - abrupt, pur, total
+commodity - marfă, produs, materie primă
+bind - lega, fixa, obliga
+buck - cerb, dolar
+acre - acre, unitate de teren
+revenge - răzbunare, revanșă
+patrol - patrulă, a patrula
+consecutive - consecutiv, succesiv
+parliamentary - parlamentar, legislativ
+barrel - butoi, baril
+deficit - deficit, lipsă
+renew - reînnoi, prelungi
+texture - textură, structură
+caution - prudență, avertisment
+namely - adică,și anume,respectiv
+rebel - rebel,insurgent,revotat
+systematic - sistematic,metodic,organizat
+magnitude - mărime,amplitudine,magnitudine
+fundraising - strângere de fonduri,colectare de fonduri,finanțare
+theology - teologie,studiul religiei
+sake - scop,interes,de dragul
+merit - merit,valoare,calitate
+arbitrary - arbitrar,aleatoriu,la întâmplare
+prominent - proeminent,remarcabil,important
+retrieve - recupera,prelua,recupera înapoi
+occasional - ocazional,sporadic,întâmplător
+drain - goli,scurge,evacua
+explicitly - explicit,în mod explicit,clar
+citizenship - cetățenie,naționalitate
+strand - șuviță, fir, element
+lawsuit - proces, acțiune în justiție
+hierarchy - ierarhie
+complement - completa, complementa
+cult - cult, sectă
+passive - pasiv
+lap - poală, șezut
+doctrine - doctrină, învățătură
+consistency - consecvență, consistență
+rage - furie, mânie
+incidence - incidență, frecvență
+alike - asemănător, la fel
+interference - interferență, perturbare
+parental - părintesc, parental
+lesser - mai mic, inferior
+proposition - propunere, ofertă
+allowance - alocație, sumă alocată, permisiune
+denial - negare, refuz
+tremendous - imens, uriaș, extraordinar
+ballot - buletin de vot, vot
+validity - validitate, valabilitate
+trustee - administrator, curator, fiduciar
+realm - regat, domeniu, sferă
+ambassador - ambasador, reprezentant
+striking - remarcabil, izbitor, impresionant
+weed - buruiană, plantă nedorită
+utilize - utiliza, folosi, întrebuința
+pledge - angajament, jurământ, promisiune
+merger - fuziune, comasare
+hint - indiciu, sugestie, pont
+reasoning - raționament, argumentație, gândire logică
+merge - fuziona, uni, combina
+privilege - privilegiu, avantaj special, prerogativă
+breach - breșă, încălcare, încălca, pătrunde
+benchmark - reper, punct de referință, criteriu de evaluare
+competent - competent, priceput, capabil
+momentum - impuls, avânt
+pastor - păstor, pastor
+contributor - contribuitor, donator, colaborator
+desirable - de dorit, atractiv, dorit
+dip - scufunda, înmuia, băga
+magical - magic, fermecător, mirific
+miracle - miracol, minune
+conviction - convingere, condamnare
+apparatus - aparatură, dispozitiv, echipament
+terrain - teren, relief
+nomination - nominare, propunere
+empirical - empiric, bazat pe observație
+dependence - dependență
+remainder - rest, rămășiță
+intimate - intim, apropiat, personal
+exclusion - excludere, excludere (act)
+brutal - brutal, dur, crud
+selective - selectiv, exigent, restrictiv
+sacrifice - sacrificiu, jertfă, renunțare
+suburban - suburban, periurban
+humanitarian - umanitar, caritabil
+nest - cuib
+tribunal - tribunal, instanță
+cop - polițist, agent (de poliție)
+adolescent - adolescent, adolescentă, tânăr
+occurrence - eveniment, întâmplare, caz
+disclose - dezvălui, divulga, face public
+mentor - mentor, îndrumător, consilier
+sphere - sferă, glob, bilă
+maximize - maximiza, mări, optimiza
+workout - antrenament, exercițiu, ședință de exerciții
+likelihood - probabilitate, şansă, posibilitate
+compromise - compromis, înțelegere, cedare
+align - alinia, potrivi, aranja
+bless - binecuvânta, a binecuvânta, binecuvântare
+engaging - atrăgător, captivant, interesant
+triumph - triumf, victorie, succes mare
+electoral - electoral, de vot, legat de alegeri
+surge - creștere bruscă, val, avânt
+trauma - traumă
+defensive - defensiv, pe picior de apărare
+practitioner - practician, practicant, profesionist
+dumb - mut, prost
+revelation - revelație, dezvăluire
+delegation - delegație, delegare
+backing - sprijin, susținere, finanțare
+transparency - transparență, claritate
+endless - nesfârșit, interminabil
+spine - coloana vertebrală, spină
+feat - performanță, ispravă, realizare
+endorsement - susținere, aprobare, recomandare
+missile - rachetă, proiectil
+persistent - persistent, perseverent
+adaptation - adaptare, adaptament
+continually - continuu, în mod continuu, constant
+communist - comunist
+verbal - verbal, oral
+presently - în curând, momentan, în prezent
+render - face, transforma, furniza
+thereafter - după aceea, de atunci încolo
+forge - forja, falsifica, construi
+dense - dens, gros, compact
+harassment - hărțuire
+aluminium - aluminiu
+subtle - subtil, fin, delicat
+legendary - legendar, faimos, renumit
+wit - istețime, spirit, agudețe
+virtue - virtute, calitate morală, merit
+burst - izbucni, exploda, sparge
+mandate - mandat, dispoziție
+fibre - fibră, fibre
+reproduce - reproduce, copia, (a) se înmulți
+crude - rudimentar, brut, grosolan
+compute - calcula, determina
+insertion - inserare, inserție, introducere
+constraint - restricție, constrângere, limitare
+asylum - azil, refugiu, azil politic
+stake - miza, participație, pariu
+cocktail - cocktail, băutură mixtă
+costly - costisitor, scump
+rifle - pușcă, armă lungă
+notable - remarcabil, notabil, deosebit
+warfare - război, lupte, operațiuni militare
+forthcoming - iminent, viitor, disponibil
+detention - detenție, reținere
+gallon - galon
+psychiatric - psihiatric
+distinctive - distinctiv, caracteristic
+supportive - susținător, încurajator
+enforce - aplica, impune
+landlord - proprietar
+leak - scurgere
+compelling - convingător, captivant
+turnover - cifră de afaceri, rotație
+imagery - imagini, imagistică
+competence - competență, abilitate
+inadequate - inadecvat, insuficient
+scattered - împrăștiat, răspândit
+abundance - abundență, belșug
+insufficient - insuficient, neîndeajuns
+spark - stârni, declanșa, aprinde
+pathway - traseu, cale, drum
+stir - amesteca, învârti
+tactical - tactic, strategic
+prosecution - urmărire penală, acuzare
+viable - viabil, fezabil
+defect - defect, defecțiune
+loyalty - loialitate, fidelitate
+beloved - iubit, drag, scump
+whatsoever - deloc, nicidecum
+leap - salt, a sări
+manipulation - manipulare, manevră
+trophy - trofeu, cupă, premiu
+profitable - profitabil, rentabil, avantajos
+prejudice - prejudecată, părtinire
+evolutionary - evoluționar, evolutiv
+tenure - mandat, perioadă, titularizare
+regulator - regulator, organism de reglementare, autoritate de control
+carriage - vagon, trăsură, suport
+terminate - termina, încheia, întrerupe, rezilia
+landmark - reper, monument, punct de reper
+idiot - idiot, prost, tâmpit
+symbolic - simbolic, emblematic, figurativ
+demon - demon, duh rău
+renowned - renumit, celebru, faimos
+philosophical - filosofic, reflexiv
+justification - justificare, motivare, explicație
+manuscript - manuscris, text scris, ciornă
+inherent - inherent, înnăscut, intrinsec
+grief - durere, doliu, tristeţe
+taxpayer - contribuabil, plătitor de taxe
+deficiency - deficienţă, lipsă
+wholly - complet, în întregime
+initiate - iniţia, demara, începe
+critique - critică, recenzie
+prevalence - prevalenţă, frecvenţă, răspândire
+authorize - autoriza, permite, aproba
+bounce - sări, ricoşa, a sări în sus
+dedication - dăruire, dedicare, angajament
+marginal - marginal, nesemnificativ, minor
+collision - coliziune, ciocnire, accident
+pirate - pirat, corsar
+propaganda - propagandă, agitatie
+melody - melodie, cântec, temă
+burial - înmormântare, înhumare
+neglect - neglijare, neglijență
+discourse - discurs, dezbatere, discuție
+socialist - socialist
+slavery - sclavie
+credibility - credibilitate, încredere
+deed - faptă, act
+sustain - susține, întreține, menține
+rejection - respingere, refuz
+shareholder - acționar
+eager - dornic, nerăbdător, entuziast
+counselling - consiliere, terapie
+profound - profund, adânc
+strive - a se strădui, a încerca din greu, tinde
+sketch - schiță, desen, schițare
+harsh - aspru,dur,sever
+substitution - a înlocui,substituire,înlocuire
+cease - a înceta,a se opri
+overwhelming - copleșitor,covarșitor
+dignity - demnitate,stima de sine
+accumulation - acumulare,adunare
+activist - activist,activistă
+exploitation - exploatare,abuz
+surrender - a se preda,a renunța
+dub - a numi,denumi
+niche - nișă,segment specializat
+nonetheless - totuși,cu toate acestea
+liberation - eliberare
+blessing - binecuvântare,noroc
+presidency - președinție,mandat prezidențial
+delicate - delicat, fragil
+intact - intact, neavariat, întreg
+delegate - delegat, reprezentant
+refuge - refugiu, adăpost, sanctuar
+prestigious - prestigios, renumit, de prestigiu
+deploy - desfășura, implementa, plasa
+drift - deriva, pluti, rătăci
+inability - incapacitate, imposibilitate
+theatrical - teatral, dramatic
+ritual - ritual, ceremonie, obicei
+slam - trânti, izbi, închide zgomotos
+correspond - coincide, corespunde, comunica în scris
+straightforward - simplu, clar, direct
+monopoly - monopol, control exclusiv
+debris - resturi, moloz, dărâmături
+widow - văduvă
+troubled - îngrijorat, tulburat, cu probleme
+vibrant - plin de viață, viu, vibrant
+corrupt - corupt, viciat, imoral
+correspondent - corespondent, reporter
+ignorance - ignoranță, necunoaștere
+explosive - exploziv, periculos, detonant
+prosperity - prosperitate, bunăstare, înflorire
+seemingly - aparent, se pare, în aparență
+breakthrough - descoperire, progres major, avans
+administer - administra, gestiona, aplica
+glorious - glorios, splendid, minunat, strălucitor
+bail - cauțiune, garanție
+endorse - susține, aproba, recomanda
+objection - obiecție, opoziție, refuz
+appoint - numi, desemna
+humble - umil, modest
+hostile - ostil, neprietenos, potrivnic
+diplomatic - diplomatic, cu tact, abil
+ego - ego, stima de sine
+conception - concepţie, idee, început
+willingness - disponibilitate, dorinţă, bunăvoinţă
+terrific - fantastic, grozav, puternic
+congregation - congregaţie, adunare, enoriaşi
+misleading - înşelător, inducător în eroare
+predator - prădător, carnivor
+whereby - prin care, conform căruia
+capitalism - capitalism, sistem capitalist
+inequality - inegalitate, inechitate
+educator - educator, profesor, formator
+interfere - interveni, se amesteca, deranja, perturba
+guilt - vinovăție, vină
+fade - se estompa, păli, slăbi
+scrutiny - examinare atentă, analiză, control
+nonsense - prostie, absurditate, nonsens
+mob - mulțime, hoardă, turmă
+monk - călugăr, monah
+conscience - conștiință, simț moral
+crush - zdrobi, strivi, înfrânge
+enthusiast - entuziast, pasionat
+meantime - între timp, pe durata
+revival - renaștere, revigorare, reînviere
+specimen - exemplar, probă, specimen
+councillor - consilier local, consilier, membru al consiliului
+influential - influent, cu influență, important
+beneficiary - beneficiar, destinatar, receptor
+offspring - pui, urmaș, descendent
+clash - ciocnire, conflict, dispută
+emergence - apariție, ivire, emergență
+feminist - feminist, susținător al egalității de gen
+compassion - compasiune, milă, empatie
+pronounced - pronunțat, accentuat, evident
+reign - domnie, domnire, a domni
+accountable - responsabil, răspunzător
+appealing - atrăgător, tentant, plăcut
+stark - evident, sever, aspru
+consolidate - consolida, unifica, întări
+refusal - refuz, respingere
+secular - secular, laic, non-religios
+distress - suferință, supărare, stres
+notably - în mod remarcabil,în mod notabil,mai ales
+presumably - probabil,cel mai probabil,se presupune că
+plea - apel,rugăminte,cerere
+prey - pradă,victimă
+violate - încălca,viola
+whip - biciui,lovi,mișca rapid
+lifelong - pe viață,pe tot parcursul vieții
+handful - o cantitate mică,câteva,un pumn
+expire - expira,înceta a fi valabil
+midst - mijloc,centru
+appetite - apetit,poftă,dorință
+sensation - senzație,simțire,impression
+morality - moralitate,etică
+successor - succesor,înlocuitor,urmaș
+prosecutor - procuror,avocat al acuzării
+aide - asistent, ajutor
+columnist - columnist, editorialist
+elaborate - detaliat, elaborat, complex
+descent - coborâre, descendență, origine
+disturbing - tulburător, neliniștitor, deranjant
+notorious - notoriu, faimos (negativ), cunoscut pentru ceva rău
+residue - reziduu, rest, rămășiță
+assert - afirma, susține, pretinde
+inspect - inspecta, verifica, examina
+casualty - victimă, persoană rănită, pierdere
+designate - desemna, numi
+grasp - înțelegere, prindere, apucare
+irrelevant - irelevant, neimportant, fără legătură
+shrink - micșora, se micșorează, reduce
+fairness - corectitudine, echitate, justiție
+quota - cotă, contingent
+unprecedented - fără precedent, nemaivăzut, fără egal
+frustration - frustrare, supărare
+ally - aliat, partener
+solidarity - solidaritate, unitate
+frustrated - frustrat, iritat, supărat
+verdict - verdict, sentință, hotărâre
+nominee - nominalizat, candidat, propus
+allegedly - se presupune, potrivit unor afirmații
+rhetoric - retorică, vorbire persuasivă
+accelerate - accelera, grăbi, mări viteza
+hatred - ură, aversiune, detestare
+manifest - manifesta, arăta, demonstra
+smash - sfărâma, sparge, zdrobi
+destructive - distrugător, dăunător
+countless - nenumărat, nenumărate, foarte multe
+sigh - oftat, suspinare
+frankly - sincer, franc
+encouragement - încurajare, susținere
+cooperate - colabora, coopera, lucra împreună
+premise - premisă, presupunere
+epidemic - epidemie, focar
+realization - conștientizare, realizare
+reportedly - se pare că, potrivit relatărilor, se spune că
+dilemma - dilemă, problemă dificilă
+aesthetic - estetic, estetică
+outbreak - izbucnire, focar
+vein - venă, venă (în piatră)
+lethal - letal, mortal, fatal
+succession - succesiune, serie
+allocate - aloca, repartiza, distribui
+aftermath - urmări, consecințe
+squeeze - stoarce, strânge, înghesui
+amid - în mijlocul, între, printre
+worthwhile - care merită, util
+ideology - ideologie
+gut - abdomen, burtă, intuiție
+suspicious - suspect, dubios
+imprisonment - închisoare, detenție
+halt - oprire, opri, sista
+autonomy - autonomie
+slash - tăia, reduce drastic, secera
+assertion - afirmație, susținere
+dismissal - concediere, respingere, revocare
+supposedly - se presupune, aparent, probabil
+patron - patron, mecena, client, susținător
+induce - induce, provoca, determina, cauza
+sovereignty - suveranitate, independență, autonomie
+credible - credibil, convingător, demn de încredere
+crawl - se târăște, târâi, merge foarte încet
+rotate - roti, învârti, alterna
+fragile - fragil, delicat, sensibil, ușor de rupt
+wipe - șterge, curăța, șterge cu o cârpă
+referendum - referendum, plebiscit, vot popular
+subsidy - subvenție, ajutor financiar, sprijin financiar
+exile - exil, deportare, exilare
+reside - locui, rezida, a trăi
+hail - aclama, saluta, lăuda
+genocide - genocid, exterminare în masă
+seldom - rareori, rar, aproape niciodată
+vague - vag, neclar
+diagnose - a diagnostica, a stabili diagnosticul
+curiosity - curiozitate
+thoughtful - atent, grijuliu, considerat
+damaging - dăunător, nociv, prejudiciabil
+successive - succesiv, consecutiv
+philosopher - filosof
+lengthy - îndelungat, lung, amplu
+undoubtedly - fără îndoială, cu siguranță
+reluctant - reticent, ezitant, neîncrezător
+inclined - înclinat, predispus
+utterly - complet, total, întru totul
+solicitor - avocat, consilier juridic
+glimpse - privire fugară, privire scurtă
+attain - atinge, realiza, dobândi
+riot - răscoală,revoltă,tulburare
+adhere - a adera,a se lipi,a respecta
+enquire - a întreba,a se informa,a solicita informații
+toss - a arunca,ușor,a arunca la întâmplare
+aspire - a aspira (la),a tinde,a dori
+fixture - element fix,instalație,eveniment regulat
+massacre - masacru,ucidere în masă
+problematic - problematic,dificil,provocator
+assemble - a asambla,a aduna,a monta
+predominantly - predominant,în principal,mai ales
+restraint - reținere,autocontrol,limitare
+disruption - perturbare,întrerupere,deranj
+manipulate - a manipula,a controla,a influența
+collaborate - a colabora,a coopera,a lucra împreună
+fierce - feroce,violent,intens
+resignation - demisie, renunţare
+sack - concedia, pune în sac
+aggression - agresiune, agresivitate
+halfway - pe jumătate, la mijloc
+compensate - compensa, despăgubi
+suspicion - suspiciune, bănuială
+privatization - privatizare
+peculiar - ciudat, bizar, neobişnuit
+commence - a începe, a demara
+obsession - obsesie, preocupare
+grind - măcina, munci din greu
+albeit - deşi, cu toate că
+rebellion - rebeliune, revoltă
+misery - mizerie, suferinţă
+sentiment - sentiment, părere
+frustrating - frustrant, enervant
+coup - lovitură de stat, puci
+dominance - dominare, supremație, dominanță
+overly - prea, excesiv, excesiv de
+chunk - bucată, fragment, porțiune
+limb - membru, braț, picior
+immense - imens, enorm, uriaș
+capitalist - capitalist
+affection - afecțiune, atașament, dragoste
+vicious - crunt, feroce, vicios
+stimulus - stimul, impuls
+constituency - circumscripție, alegători
+invoke - invoca, apela la
+memoir - memorii, autobiografie
+dispose - arunca, elimina, scăpa de
+intriguing - captivant, intrigant, fascinant
+flaw - defect, cusur, slăbiciune
+conquer - cuceri, învinge
+testify - mărturisi, depune mărturie, declara
+analogy - analogie, comparație, asemănare
+irony - ironie
+concession - concesie, compromis
+nod - a da din cap, încuviința
+suppress - a suprima, a reprima, a cenzura
+precedent - precedent, model, exemplu anterior
+steer - conduce, ghida, direcționa
+confession - mărturisire, confesie
+absurd - absurd, ridicol, ilogic
+motive - motiv, motivație, rațiune
+infamous - notoriu, infam, cunoscut negativ
+gaze - privire, a privi
+assassination - asasinat, asasinare
+lad - băiat, tânăr
+characterize - a caracteriza, a descrie
+hostage - ostatic, prizonier
+contention - controversă, dispută, dezacord
+cater - a furniza mâncare, a asigura catering
+simulate - a simula, a reproduce
+grin - zâmbet larg, a zâmbi larg
+contempt - dispreţ, dispreţuire
+erect - a ridica, a înălţa, a construi
+confront - a înfrunta, a confrunta
+inmate - deţinut, condamnat, prizonier
+thrilled - extrem de încântat, foarte entuziasmat, încântat
+indictment - rechizitoriu, acuzare oficială, învinuire
+flawed - defectuos, imperfect
+imminent - iminent, aproape
+injustice - nedreptate, injustiție
+slap - a pălmui, a da o palmă
+prescribe - a prescrie
+nominate - a nominaliza, a propune
+firearm - armă de foc, armă
+ideological - ideologic
+bleed - a sângera
+incur - a suporta, a atrage asupra sa
+hopeful - optimist, plin de speranță
+predecessor - predecesor, predecesoare
+discard - a arunca, a renunța la
+weave - a țese, a se strecura
+insult - jignire, a jigni, insultă
+differentiate - a diferenția, a distinge, a deosebi
+instinct - instinct, intuiție
+empower - a împuternici, a da putere, a încuraja
+prevail - a învinge, a prevala, a triumfa
+undermine - a submina, a slăbi, a eroda
+endure - a îndura, a suporta, a rezista
+inhibit - a inhiba, a împiedica, a frâna
+oversee - a supraveghea, a coordona, a superviza
+contradiction - contradicție, opoziție, inconsistență
+tolerate - a tolera, a suporta, a îngădui
+neighbouring - vecin, învecinat, adiacent
+seize - a apuca, a prinde, a confisca
+decisive - hotărâtor, decisiv, hotărât
+accomplishment - realizare, împlinire, performanță
+cautious - precaut, prudent, circumspect
+counterpart - contraparte, corespondent, om echivalent
+militia - miliție, forță armată locală, gardă civilă
+formulate - formula, elabora, enunța, exprima
+arguably - probabil, se poate susține, după cum se poate spune
+endeavour - efort, încercare, strădanie, întreprindere
+thrive - prospera, înflori, se dezvolta
+turnout - participare, prezență, număr de participanți
+persist - persista, continua, se menține
+creep - se strecura, se furișa, crește treptat
+supervise - supraveghea, superviza, coordona, conduce
+confrontation - confruntare, conflict, înfruntare
+backdrop - fundal, decor, cadru, pano
+articulate - exprima clar, articula, enunța, expune
+ironic - ironic, ironică, paradoxal
+await - aștepta, a sta în așteptare, a veghea
+soar - se înalță,urcă
+flee - fugi,părăsi în grabă
+favourable - favorabil,avantajos
+optimism - optimism,încredere
+accumulate - acumula,strânge,aduna
+ironically - ironic,în mod ironic
+regain - recâștiga,recupera
+soak - înmuia,scufunda
+infect - infecta,contamina
+outing - excursie,ieșire
+instruct - instrui,îndruma,învăța
+plunge - se scufundă,plonja,coborî brusc
+resemble - se asemăna,semăna cu
+yell - țipa,striga
+intervene - interveni,se implica
+tactic - tactică,strategie,metodă
+stab - înjunghia,înfige,înțepa
+sanction - sancțiune,aprobare,permisiune,pedeapsă
+magistrate - magistrat,judecător,funcționar judiciar
+faction - facțiune,tabără,grup
+bureaucracy - birocrație,sistem birocratic,proceduri
+conserve - conserva,păstra,economisi
+overlook - neglija,trece cu vederea,ierta
+militant - militant, combativ
+outrage - indignare, a indigna, a scandaliza
+encompass - încorpora,include,cuprinde,acoperi
+contend - susține,argumenta,pretinde,afirma
+indulge - răsfăța,îngădui,ceda
+coincide - coincide,concorda,se suprapune
+enrich - îmbogăți,îmbunătăți,îmbelșuga
+preach - predica, ţine predici
+thankfully - din fericire, spre noroc
+depict - înfățișa, reprezenta, descrie
+confer - consulta, discuta, se consulta
+dictate - dictează, dicta, impune
+condemn - condamna, osândi, critica
+cynical - cinic, neîncrezător
+diminish - diminua, reduce, micșora
+originate - origina, proveni, lua naștere
+peasant - țăran, muncitor agricol, țăran sărac
+spectacle - spectacol, priveliște impresionantă
+hostility - ostilitate, dușmănie
+tighten - strânge, înăspri, fixa mai ferm
+dictator - dictator, conducător autoritar
+disrupt - perturba, întrerupe, deranja
+deem - a considera, a crede, a socoti
+guerrilla - guerilă, luptător de gherilă, partizan
+diplomat - diplomat, reprezentant diplomatic, atașat diplomatic
+loom - se ivi, se profila, amenința
+devise - a inventa, a concepe, a elabora
+uphold - a susține, a menține, a respecta
+dissolve - a dizolva, a se dizolva, a topi
+allegation - acuzație, afirmație, imputare
+conceive - a concepe, a forma o idee, a rămâne însărcinată
+disastrous - dezastruos, catastrofal
+presume - a prezuma, a presupune, a considera
+enact - a adopta, a promulga, a institui
+revive - a readuce la viață, a revigora, a reînvia
+embarrassment - rușine, jenă, stânjeneală
+boast - a se lăuda, a se mândri
+embed - încorpora, insera, fixa
+flourish - prospera, înflori, se dezvolta
+stabilize - stabiliza, echilibra, consolida
+inject - injecta, administra, introduce
+widen - lărgi, mări, extinde
+outsider - persoană din afară, outsider
+drown - îneca, a se îneca, inunda
+aspiration - aspirație, dorință, țel
+cultivate - cultiva, crește, dezvolta
+plead - implora, ruga, pleda
+vow - a jura, a promite
+commentator - comentator, analist, cronicar
+conceal - ascunde, camufla, a tăinui
+congratulate - felicita, a felicita, ura
+stumble - poticni, împiedica-se, ezita
+exert - exercita, depune, folosi
+portray - portretiza, reprezenta, prezenta
+prosecute - prosecuta, urmări penal, intenta acțiuni legale
+embark - porni, începe, a se îmbarca
+descend - coborî, a se deplasa în jos
+contender - pretendent, candidat, concurent
+correlate - corela, corelație
+weaken - slăbi, diminua
+complication - complicație, dificultate, problemă
+stun - uimi, șoca, stupefia
+compel - obliga, forța, constrânge
+divert - devia, distrage, redirecționa
+proclaim - proclama, anunța, declara
+haunt - bântui, chinuie, urmări
+circulate - circula, se răspândi, distribui
+provoke - provoca, stârni, incita
+carve - sculptează, taie, cioplește
+cling - a se agăța, a se lipi, a ține strâns
+rumour - zvon, bârfă, informație neconfirmată
+foreigner - străin, persoană din altă țară
+extremist - extremist, radical
+contemplate - contempla, medita, reflecta
+applaud - aplauda, bate din palme
+abolish - aboli, desființa, elimina
+counsellor - consilier, sfătuitor, psiholog (consilier)
+vanish - dispărea, se evapora, pieri
+postpone - amâna, reprograma, întârzia
+enrol - a se înscrie, a matricula, a înregistra
+mobilize - mobiliza, concentra resurse, organiza
+stereotype - stereotip, clișeu, idee fixă
+accusation - acuzație, învinuire
+convict - condamna, găsi vinovat
+recount - povesti, relata
+evoke - evoca, trezi
+elevate - ridica, înălța, promova
+defy - sfida, ignora, refuza
+unveil - dezvălui, prezenta, devoala
+concede - recunoaște, ceda
+intensify - intensifica, amplifica
+shrug - ridica din umeri
+deprive - priva, lipsi
+evacuate - evacua, îndepărta
+linger - rămâne, persista, zăbovi
+distort - deforma, denatura, distorsiona
+inflict - provoca, produce, inflige
+allege - susține, pretinde, afirmă
+unify - uni, unifica, reuni
+motorist - șofer, conducător auto
+overturn - răsturna, anula
+reassure - liniști, asigura
+embody - întruchipa, reprezenta, exprima
+confine - ține, limita, restrânge
+betray - trăda, divulga
+villager - sătean, locuitor al satului
+deteriorate - se deteriorează, degrada, înrăutăți
+youngster - tânăr, adolescent, copil
+kidnap - răpi, sechestra
+escalate - agrava, intensifica, escalada
+shatter - sfărâma, sparge, zdrobi
+overwhelm - copleși, copleșit
+preside - prezida, conduce
+tempt - a ispiti, a tenta
+displace - deplasa, înlocui, strămuta
+detain - reține, aresta
+denounce - denunța, condamna, critica
+entitle - a da dreptul, a acorda
+sceptical - sceptic, neconvins
+oblige - obliga, ajuta
+heighten - intensifica, amplifica
+ensue - urmări, rezulta, surveni
+atrocity - atrocitate
+exaggerate - a exagera, a mări
+imprison - încarcera, închide
+devastate - devasta, distruge
+obsess - obseda, preocupa excesiv
+decision-making - luarea deciziilor, proces decizional
+film-maker - regizor, producător, realizator de film
+high-profile - de mare vizibilitate, foarte mediatizat, important
+large-scale - pe scară largă, de mare amploare
+line-up - componență, program, selecție
+long-standing - îndelungat, de lungă durată
+long-time - de mult timp, îndelungat
+non-profit - fără scop lucrativ, non-profit
+post-war - postbelic, de după război
+set-up - aranjament, configurare, instalare
+thought-provoking - care provoacă reflecție, provocator
+well-being - bunăstare, stare de bine
+used - second-hand, folosit, uzat
+set - set, ansamblu, așeza, a pune
+content - conținut, mulțumit, stare de satisfacție
+plus - plus,în plus
+row - rând,șir
+stick - băț,lipi,fixa

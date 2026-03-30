@@ -1,0 +1,5312 @@
+the - den, det, de
+of - av, från, om
+and - och
+to - till, att
+a - en, ett
+in - i, inne i
+for - för
+on - på
+that - den, det, att, som
+by - av, vid, med
+this - denna, det här
+with - med
+I - jag
+you - du, ni
+it - det, den
+not - inte, ej
+or - eller
+be - vara, finnas
+from - från
+at - på, vid, hemma, klockan
+as - som
+your - din, ditt, dina
+all - alla, allt
+have - ha
+new - ny, nytt, nya
+more - mer, mera
+an - en, ett
+we - vi
+will - ska, kommer att
+home - hem, hemma
+us - oss
+about - om, omkring, ungefär
+if - om
+page - sida
+my - min, mitt, mina
+free - gratis, ledig, fri
+but - men
+our - vår, vårt, våra
+other - annan, annat, andra
+no - nej, ingen
+information - information, upplysning
+time - tid
+they - de, dem
+he - han
+up - upp, uppåt, uppför
+May - maj
+what - vad, vilken
+which - vilken, vilket, vilka
+their - deras
+news - nyheter
+out - ute, ut
+use - använda, använda sig av
+any - någon, något, några
+there - där, dit
+see - se, titta
+only - endast, bara
+so - så, därför
+his - hans
+when - när
+here - här
+business - företag, affär, verksamhet
+who - vem
+also - också, dessutom
+now - nu
+help - hjälp, hjälpa, bistå
+get - få, skaffa, bli
+online - online, på nätet
+first - första, först
+would - skulle
+how - hur
+me - mig
+some - några, lite, något
+its - dess, sin
+than - än
+find - hitta, finna
+price - pris, kostnad
+date - datum, dejt
+back - rygg, tillbaka
+people - människor, folk
+list - lista, förteckning
+name - namn, döpa
+just - just, precis, nyss
+over - över, slut
+year - år
+day - dag
+into - in i, i
+email - e-post, mejl
+two - två
+health - hälsa
+world - värld
+next - nästa
+go - gå, åka
+work - arbeta, jobba, arbete
+most - flesta, mest, de flesta
+music - musik
+buy - köpa
+make - göra, skapa, tillverka
+them - dem
+should - borde
+product - produkt
+post - posta, inlägg, skicka
+her - henne, hennes
+city - stad
+add - lägga till, tillsätta, addera
+number - nummer, tal
+please - snälla, var snäll
+message - meddelande, budskap
+after - efter
+best - bäst, bästa
+then - då, sedan
+good - bra, god
+video - video, videoklipp
+well - bra, frisk, nåväl
+where - var, vart, där
+high - hög, högt
+school - skola
+through - genom, igenom
+each - varje, respektive, var
+she - hon
+order - beställning, beställa, order
+very - mycket, väldigt
+book - bok
+company - företag, sällskap
+read - läsa
+group - grupp
+need - behöva
+many - många
+under - under
+university - universitet
+January - januari
+full - full, fylld
+map - karta
+life - liv
+know - veta, känna till
+way - sätt, väg, metod
+part - del, stycke
+could - kunde
+great - bra, utmärkt, fantastisk
+hotel - hotell
+real - verklig, äkta, riktig
+must - måste
+travel - resa, fara
+report - rapport, redogörelse
+off - av, bort
+member - medlem
+line - linje, rad, kö
+before - före, innan
+send - skicka, sända
+right - rätt, höger
+type - typ, sort, slag
+because - eftersom, därför att
+local - lokal, i närområdet, närliggande
+office - kontor
+car - bil
+design - design, utformning, designa, utforma
+take - ta, ta med
+internet - internet, nätet
+address - adress
+area - område, yta
+want - vilja, vilja ha, önska
+phone - telefon, ringa
+DVD - DVD, skiva
+subject - ämne
+between - mellan
+family - familj, släkt, familje-
+show - visa, föreställning, program, uppvisning
+even - till och med, ens, jämnt
+black - svart
+check - kontrollera, kolla, undersöka
+special - speciell, särskild
+website - webbplats, hemsida
+much - mycket
+open - öppen, öppna
+today - idag
+south - söder, sydlig, söderut
+project - projekt
+same - samma
+section - avsnitt, sektion, del
+own - egen, sin egen
+house - hus
+both - båda
+photo - foto,fotografi
+game - spel
+down - ner,ned,nerför
+computer - dator
+three - tre
+place - plats,ställe
+end - slut,ända
+him - honom
+without - utan
+think - tänka,tycka
+north - norr,nordlig,norrut
+big - stor
+water - vatten
+history - historia
+art - konst,bildkonst
+personal - personlig,privat
+shop - affär,butik
+change - ändra,förändra,förändring
+white - vit
+text - text,meddelande
+small - liten,litet
+during - under,under tiden
+return - återvända,återlämna,återkomst
+shopping - shopping,shoppa,inköp
+form - form,blankett,forma
+love - älska,kärlek
+old - gammal,åldrig
+main - huvudsaklig,huvud
+call - ringa,kalla,telefonsamtal
+title - titel, rubrik
+description - beskrivning
+another - en annan, ytterligare, annan
+why - varför
+class - klass
+CD - CD, cd-skiva
+still - fortfarande, ändå
+money - pengar
+every - varje
+country - land
+little - liten, lite
+visit - besöka, besök
+customer - kund
+December - december
+compare - jämföra
+include - inkludera, omfatta, innefatta
+college - högskola, universitet
+article - artikel
+man - man, manlig person
+card - kort, plastkort
+food - mat, föda
+different - olika, annorlunda
+learn - lära sig, lära
+around - runt, omkring
+course - kurs
+job - jobb, arbete
+room - rum
+too - för mycket, också
+point - punkt, poäng, synpunkt
+join - ansluta, gå med, delta
+science - vetenskap
+west - väst, väster, västra, västlig
+look - titta, se
+left - vänster, vänstra, vänsterut
+team - lag
+box - låda, kartong
+week - vecka
+note - anteckning, lapp
+large - stor
+table - bord
+however - dock, emellertid
+June - juni
+October - oktober
+November - november
+market - marknad, torg
+library - bibliotek
+really - verkligen, faktiskt
+action - handling, åtgärd, aktivitet
+start - börja, starta, påbörja
+model - modell, förebild, prototyp
+air - luft
+plan - plan, planera
+TV - TV, teve
+yes - ja
+hot - het, varm
+cost - kostnad, kosta, pris
+movie - film
+March - mars
+September - september
+better - bättre
+say - säga
+July - juli
+test - test, prov, testa
+friend - vän
+come - komma
+study - studera, studier, studietid
+again - igen
+play - leka, spela, pjäs
+April - april
+never - aldrig
+complete - komplett, fullständig, slutföra, avsluta
+street - gata
+topic - ämne
+person - person, människa
+below - under,nedanför
+blog - blogg
+party - fest,kalas
+student - student,elev
+let - låta,tillåta
+above - ovan,ovanför,ovanifrån
+park - park,parkera
+problem - problem,svårighet
+red - röd,röd färg
+give - ge,lämna
+August - augusti
+language - språk
+story - berättelse,historia
+sell - sälja
+create - skapa,framställa
+key - nyckel, viktig, avgörande
+body - kropp
+young - ung
+important - viktig
+few - få
+east - öster, östra, österut
+paper - papper
+age - ålder
+club - klubb
+example - exempel
+something - något
+road - väg
+question - fråga
+night - natt
+hard - svår, hårt
+pay - betala
+four - fyra
+building - byggnad, hus
+February - februari
+always - alltid
+result - resultat, följd, utfall
+write - skriva, anteckna
+blue - blå
+easy - lätt, enkel
+event - händelse, evenemang, tillställning
+picture - bild, foto, teckning
+possible - möjlig, möjligt
+month - månad
+star - stjärna
+future - framtid
+space - utrymme, plats
+hand - hand
+sun - sol
+meeting - möte
+become - bli
+interest - intresse, ränta
+child - barn
+keep - behålla, ha kvar
+share - dela
+similar - lik, liknande
+garden - trädgård
+million - miljon
+baby - baby, spädbarn
+run - springa
+popular - populär
+film - film
+put - sätta, lägga, ställa
+try - försöka, prova
+welcome - välkommen, välkomna, ta emot
+head - huvud
+radio - radio
+until - tills, ända till, till
+away - borta, iväg
+once - en gång, en gång i tiden
+sure - säker, visst
+tell - säga, berätta, meddela
+fun - roligt, skoj, nöje
+green - grön
+common - vanlig, gemensam
+drive - köra, köra bil
+short - kort
+lot - mycket, många, en massa, en hel del
+ask - fråga, be
+beach - strand
+past - tidigare, förfluten, förbi
+natural - naturlig
+five - fem
+period - period, tidsperiod
+weather - väder
+land - land, mark
+window - fönster
+island - ö
+style - stil
+front - framsida, fram, främre
+statement - uttalande, påstående
+ever - någonsin
+early - tidig, tidigt
+sound - ljud, låta
+present - närvarande, nuvarande, present
+ago - sedan
+word - ord
+bill - räkning, nota
+talk - prata, tala
+final - slutlig, sista, final
+adult - vuxen
+thing - sak, grej
+centre - centrum, mitten
+cheap - billig
+true - sann
+else - annat, annars
+third - tredje
+reading - läsning, att läsa
+bad - dålig, illa
+usually - vanligtvis, ofta
+together - tillsammans, ihop
+fast - snabb, snabbt
+fact - faktum, fakta
+meet - träffa, möta
+far - långt, långt bort
+player - spelare
+often - ofta
+watch - titta på, klocka, armbandsur
+feel - känna, känna sig
+thanks - tack, tacksamhet
+everything - allt, alltihop
+town - stad, samhälle
+choose - välja, välja ut
+magazine - tidning, magasin
+camera - kamera
+girl - flicka, tjej
+half - hälften, halv, halva
+quick - snabb, rask
+Friday - fredag
+later - senare
+practice - övning, träning
+fire - eld, brand
+holiday - semester, lov, helgdag
+enough - tillräckligt, nog
+writing - skrivande
+face - ansikte
+remember - komma ihåg, minnas
+yellow - gul
+near - nära, i närheten av, närliggande
+oh - åh, oj
+stay - stanna kvar, stanna, bo
+turn - svänga, vända, tur
+mean - betyda, mena
+Monday - måndag
+activity - aktivitet, sysselsättning
+river - flod, älv
+stop - stanna, sluta, hållplats
+dog - hund
+build - bygga, konstruera, uppföra
+soon - snart
+across - över, tvärs över
+someone - någon, någon person
+anything - något, någonting, vad som helst
+believe - tro, tro på
+Sunday - söndag
+menu - meny
+anyone - någon, vem som helst
+hope - hoppas
+nothing - ingenting, inget
+fine - bra, okej, fint
+hour - timme
+six - sex
+advice - råd
+career - karriär, yrkesbana
+leave - lämna, gå iväg, gå hemifrån
+woman - kvinna
+move - flytta, röra (på), förflytta sig
+Tuesday - tisdag
+object - föremål, objekt
+machine - maskin
+nice - trevlig, snäll
+OK - okej, ok
+capital - huvudstad, kapital, versal
+follow - följa
+Saturday - lördag
+culture - kultur
+band - band, musikgrupp
+Thursday - torsdag
+hi - hej
+airport - flygplats
+artist - konstnär, artist
+outside - ute, utanför
+letter - brev
+Wednesday - onsdag
+summer - sommar
+song - sång,låt
+late - sen,sent
+fall - ramla,falla
+idea - idé,tanke
+win - vinna
+reason - orsak,anledning
+spring - vår
+answer - svar,svara
+friendly - vänlig,trevlig
+bed - säng
+police - polis,polisen
+everyone - alla,allihopa
+brown - brun, brunton
+glass - glas
+happy - glad, nöjd
+thank - tacka
+telephone - telefon, telefonera
+sport - sport, idrott
+ready - redo, färdig
+animal - djur
+station - station, hållplats
+understand - förstå
+probably - troligen, antagligen
+sea - hav
+cut - skära, klippa
+improve - förbättra
+kitchen - kök
+strong - stark, kraftig
+hospital - sjukhus
+perfect - perfekt
+hair - hår
+tree - träd
+wall - vägg, mur
+extra - extra, ytterligare
+success - framgång, succé
+quite - ganska, helt
+boy - pojke, kille
+beautiful - vacker, fin
+wine - vin
+horse - häst
+useful - nyttig, användbar
+son - son
+rule - regel
+bring - ta med, föra med sig
+mother - mamma, mor
+traffic - trafik
+programme - program, schema
+modern - modern, samtida
+door - dörr
+cool - cool, häftig, sval
+positive - positiv
+opinion - åsikt, uppfattning
+football - fotboll
+vacation - semester, lov
+century - sekel, århundrade
+mountain - berg
+behind - bakom, efter
+floor - golv
+morning - morgon
+plant - växt, planta
+pool - pool, bassäng
+partner - partner, kompanjon
+fish - fisk
+eye - öga
+born - födas, född
+maybe - kanske
+pretty - vacker, ganska
+yourself - dig själv
+winter - vinter
+television - TV, teve
+interested - intresserad
+break - slå sönder, paus
+dance - dans, dansa
+reader - läsare
+dark - mörk
+apple - äpple
+enjoy - njuta av, tycka om
+wrong - fel, felaktig
+beginning - början, inledning
+fat - tjock, fet
+father - far, pappa
+driver - förare, chaufför
+restaurant - restaurang
+trip - resa, utflykt
+poor - fattig, dålig
+teacher - lärare
+farm - gård, bondgård
+agree - hålla med,vara överens,komma överens,instämma
+hear - höra,uppfatta
+sometimes - ibland,emellanåt
+museum - museum,museer
+interesting - intressant,spännande
+wife - hustru,maka
+ten - tio
+cat - katt
+die - dö,avlida
+flat - lägenhet,bostad
+parent - förälder,föräldrar
+stand - stå,stå upp
+detail - detalj,uppgift
+begin - börja,starta
+clean - ren,städa,rengöra
+cup - kopp,mugg,bägare
+diet - kost,kosthållning
+difference - skillnad
+correct - rätt,korrigera
+piece - bit,stycke
+seven - sju
+ball - boll,klot
+listen - lyssna,lyssna på
+discuss - diskutera,prata om
+situation - situation,läge
+difficult - svår
+village - by,litet samhälle
+coffee - kaffe
+ice - is
+pink - rosa
+bus - buss
+dictionary - ordbok
+cold - kall, förkylning
+chair - stol
+bag - väska, påse
+shirt - skjorta
+foot - fot
+quickly - snabbt, fort
+miss - sakna, missa
+doctor - läkare
+exercise - träning, övning
+flight - flyg, flygning
+walk - gå, promenad
+wait - vänta
+orange - apelsin, orange
+rich - rik, förmögen
+guitar - gitarr
+quarter - fjärdedel, 25-centmynt
+breakfast - frukost
+moment - ögonblick, stund
+sorry - ledsen, förlåt
+snow - snö, snöfall
+weekend - helg, veckoslut
+dollar - dollar
+fill - fylla, fylla i
+chart - diagram, tabell
+yesterday - igår
+funny - rolig, lustig
+brother - bror
+boat - båt
+theatre - teater
+evening - kväll
+mouse - mus
+false - falsk, felaktig
+flower - blomma
+carry - bära, ta med
+hello - hej
+eight - åtta
+interview - intervju
+desk - skrivbord
+festival - festival, folkfest
+train - tåg
+speak - tala, prata
+cent - cent
+apartment - lägenhet
+bath - bad, badkar
+negative - negativ
+healthy - hälsosam, frisk
+married - gift
+birthday - födelsedag
+wear - ha på sig, bära
+finish - slutföra, avsluta
+sleep - sova
+bird - fågel
+famous - känd
+writer - författare, skribent
+drink - dryck, dricka
+eat - äta
+colour - färg
+meaning - betydelse
+wonderful - underbar, fantastisk
+ticket - biljett
+guess - gissa, gissning
+fly - flyga
+daughter - dotter
+hey - hej, hallå
+tea - te
+dress - klänning, klä (på)
+happen - hända
+clothes - kläder
+newspaper - tidning
+slow - långsam, seg
+nine - nio
+spend - spendera, tillbringa
+grow - växa, odla
+amazing - fantastisk, otrolig, häpnadsväckande
+clock - klocka, väggklocka
+feeling - känsla
+rain - regn, regna
+tennis - tennis
+bedroom - sovrum
+ride - åka, rida, cykla
+pair - par
+dinner - middag
+cream - grädde
+yeah - ja, japp, visst
+fourth - fjärde
+euro - euro
+salt - salt
+forget - glömma
+sister - syster
+explain - förklara
+paragraph - stycke
+describe - beskriva
+cook - laga mat
+hat - hatt
+bike - cykel
+blonde - blond
+favourite - favorit
+lose - tappa, förlora
+cooking - matlagning
+arm - arm
+chocolate - choklad
+husband - make
+concert - konsert
+mouth - mun
+fruit - frukt
+draw - rita
+warm - varm, ljummen
+sugar - socker
+mile - mile, engelsk mil
+paint - måla, färg
+dish - tallrik, skål
+painting - målning, tavla
+hate - hata
+rice - ris
+twenty - tjugo
+prepare - förbereda
+tomorrow - imorgon
+milk - mjölk
+decide - bestämma, besluta
+boot - stövel, stövlar
+lunch - lunch
+chicken - kyckling, höna
+shower - dusch
+tonight - ikväll, i natt
+dear - kära, älskad
+beer - öl
+swimming - simning
+classroom - klassrum
+visitor - besökare
+twice - två gånger
+sit - sitta
+piano - piano
+journey - resa
+teach - undervisa, lära ut
+afternoon - eftermiddag
+exam - prov, examen
+hundred - hundra
+grey - grå, grått
+bathroom - badrum, toalett
+lesson - lektion
+cinema - biograf, bio
+expensive - dyr, kostsam
+plane - flygplan, plan
+bottle - flaska
+thousand - tusen
+meat - kött
+busy - upptagen, sysselsatt
+fantastic - fantastisk, jättebra
+imagine - föreställa sig,tänka sig
+leg - ben
+jacket - jacka
+dangerous - farlig
+exciting - spännande
+nurse - sjuksköterska
+quiet - tyst
+cheese - ost
+cake - tårta
+cafe - kafé
+pen - penna
+shoe - sko
+actor - skådespelare
+fifth - femte
+dirty - smutsig
+worker - arbetare, arbetstagare
+prefer - föredra, tycka bättre om
+sick - sjuk, illamående
+purple - lila, purpur
+skill - färdighet, skicklighet
+dad - pappa, far
+tourist - turist
+ear - öra
+everybody - alla, allihopa
+nobody - ingen
+sentence - mening
+tall - lång, hög
+dancing - dans
+wake - vakna, väcka
+repeat - upprepa, repetera
+pound - pund, slag
+bread - bröd
+conversation - samtal
+geography - geografi
+phrase - fras, uttryck
+introduce - presentera, introducera
+sad - ledsen
+meal - måltid
+egg - ägg
+wash - tvätta
+routine - rutin
+coat - rock, kappa
+singer - sångare, sångerska
+thirty - trettio
+opposite - motsatt, motsats, mittemot
+jeans - jeans, jeansbyxor
+arrive - ankomma, komma fram
+dialogue - dialog, samtal
+midnight - midnatt
+lion - lejon
+twelve - tolv
+tired - trött
+sing - sjunga
+somebody - någon
+photograph - fotografi, foto
+juice - juice, fruktjuice
+afraid - rädd, ängslig
+mistake - misstag, fel
+farmer - bonde
+soup - soppa
+nose - näsa
+skirt - kjol
+gym - gym
+laugh - skratta, skratt
+butter - smör
+pepper - paprika, peppar
+autumn - höst
+toilet - toalett
+excited - uppspelt, exalterad
+angry - arg
+passport - pass
+homework - läxor, hemläxa
+sheep - får
+salad - sallad
+relax - koppla av, slappna av
+swim - simma
+terrible - fruktansvärd, hemsk, förfärlig
+scientist - forskare, vetenskapsman
+spell - stava, bokstavera
+bicycle - cykel
+cow - ko
+hobby - hobby, fritidsintresse
+fifty - femtio
+uncle - farbror, morbror
+snake - orm
+delicious - utsökt, god
+vegetable - grönsak
+forty - fyrtio
+spelling - stavning
+taxi - taxi
+pig - gris
+actress - skådespelerska
+boring - tråkig
+bye - hej då, adjö
+potato - potatis
+onion - lök
+sandwich - smörgås, macka
+girlfriend - flickvän
+fifteen - femton
+hungry - hungrig
+elephant - elefant
+eleven - elva
+climb - klättra
+tomato - tomat
+banana - banan
+tooth - tand
+pencil - penna, blyertspenna
+bored - uttråkad
+sixty - sextio
+boyfriend - pojkvän
+goodbye - adjö, hejdå
+aunt - moster, faster
+cousin - kusin
+umbrella - paraply
+dancer - dansare
+grandfather - farfar, morfar
+trousers - byxor
+sweater - tröja
+mum - mamma
+grandmother - mormor, farmor
+sixteen - sexton
+thirteen - tretton
+eighteen - arton
+fourteen - fjorton
+teenager - tonåring, ungdom
+supermarket - stormarknad, mataffär
+seventy - sjuttio
+ninety - nittio
+upstairs - uppe, upp, på övervåningen
+eighty - åttio
+metre - meter
+seventeen - sjutton
+carrot - morot
+neighbour - granne
+downstairs - nere, ner, på nedre våningen
+practise - öva, träna
+nineteen - nitton
+waiter - servitör, servitris
+policeman - polis, manlig polis
+thirsty - törstig
+grandparent - far- eller morförälder
+kilometre - kilometer
+cannot - kan inte, kan ej
+bank - bank
+can - kunna, kan
+close - stänga, stäng
+do - göra
+have to - måste
+ice cream - glass
+kind - sort, typ
+last - sista
+lie - ligga
+light - ljus, lätt
+like - som, lik
+like - gilla, tycka om
+live - bo, leva
+long - lång, länge, långt
+match - match, matcha, passa
+minute - minut
+next to - bredvid, intill
+no one - ingen
+o’clock - klockan
+one - en, ett
+second - andra
+second - sekund
+T-shirt - T-shirt, T-tröja
+as - som, medan
+all - helt, alldeles
+have - ha, äga
+home - hem, hemma
+search - söka, leta, sökning
+free - gratis, fri
+site - plats, område, webbplats
+may - kan, få, kanske
+use - användning, använda
+any - någon, något
+his - hans
+web - spindelnät, webb
+view - utsikt, vy
+first - första, först
+service - service, tjänst
+back - bakre, längst bak
+top - topp, översta, högst
+state - tillstånd, stat
+data - data, uppgifter
+system - system
+number - numrera, räkna
+such - sådan, sådant, sådana
+please - behaga, glädja, tillfredsställa
+available - tillgänglig, ledig
+support - stödja, stöd, stötta
+after - efter, senare
+best - bäst
+good - nytta, fördel
+public - offentlig, allmän, allmänheten
+high - hög,högt
+review - recension,granska,granskning
+book - boka,reservera
+need - behov,nöd
+user - användare,brukare
+general - allmän,generell
+research - forskning,undersöka
+mail - post,skicka
+program - program,programvara
+united - enad,förenad
+item - artikel,post
+international - internationell,internationellt
+store - affär,butik
+report - rapportera,anmälan
+before - före,tidigare
+education - utbildning
+national - nationell
+community - samhälle, gemenskap
+between - mellan
+based - baserad, grundad
+code - kod, lösenkod
+check - kontroll, kolla
+sign - tecken, skylt, skriva under
+link - länk, länka, koppla
+technology - teknik, teknologi
+case - fall, fodral
+own - äga
+power - makt, kraft, energi
+while - medan
+care - omsorg, vård, omtanke
+network - nätverk,nät
+following - följande,nästa
+download - ladda ner,nedladdning,hämta
+per - per,för varje
+media - media,medier
+law - lag,lagstiftning
+control - kontroll,styra,kontrollera
+size - storlek,mått
+since - sedan,eftersom
+including - inklusive,inbegripet
+guide - guide,guidebok,vägleda
+board - tavla,bräda
+text - smsa,skicka sms,skriva meddelande
+rate - hastighet,takt,frekvens
+government - regering,styre
+level - nivå, plan
+digital - digital, elektronisk
+profile - profil, presentation
+image - bild, bildfil
+department - avdelning, sektion
+shall - skall, ska
+quality - kvalitet
+little - liten, lite
+save - spara, rädda
+low - låg, lågt
+reply - svara, svar
+provide - ge, tillhandahålla
+source - källa
+author - författare
+sale - rea, försäljning
+print - skriva ut, trycka
+process - process, förlopp
+training - träning, utbildning
+credit - kredit, erkännande
+look - titt, blick
+gallery - galleri, konsthall
+start - start, början
+series - serie, följd
+industry - industri, bransch
+human - mänsklig, människa
+better - bättre
+medical - medicinsk
+comment - kommentar, anmärkning
+working - arbetande, i arbete
+against - mot, emot
+mobile - rörlig, mobil, mobiltelefon
+less - mindre
+equipment - utrustning
+recent - nylig, senaste
+side - sida
+act - agera, handla
+memory - minne
+social - social, sällskaplig
+experience - erfarenhet, upplevelse
+field - fält, åker
+single - enkel, singel
+gift - gåva, present
+question - fråga, förhöra
+pay - lön, betalning
+war - krig
+offer - erbjuda, erbjudande
+request - begäran, förfrågan
+might - kan, kanske
+professional - professionell, yrkesmässig
+yet - än, ännu
+major - stor, viktig
+star - spela huvudrollen, ha huvudrollen
+future - framtida, framtid
+enter - gå in, komma in
+learning - lärande, inlärning
+energy - energi, kraft
+run - löpning, löprunda
+term - term, begrepp, termin
+film - filma, spela in
+welcome - välkomnande, välkomsthälsning
+president - president, statschef, ordförande
+notice - märka, lägga märke till, notera
+god - gud, gudom
+original - originell, ursprunglig, original
+track - spår, bana, stig
+discussion - diskussion, samtal, debatt
+least - minst
+society - samhälle
+sure - visst, säker, självklart
+further - ytterligare, vidare, längre
+able - kapabel, kunna
+fun - kul, roligt, skoj
+already - redan
+drive - biltur, bilresa, körning
+specific - specifik, särskild, bestämd
+several - flera,några
+gold - guld,gyllene,guldig
+director - direktör,regissör,chef
+daily - daglig
+past - tidigare,förr,förbi
+land - landa,gå i land
+average - genomsnittlig,medel,genomsnitt
+region - region,område
+record - register,anteckning,upptagning,journal
+direct - direkt
+conference - konferens,möte
+environment - miljö,naturmiljö,omgivning
+present - ge,överlämna
+either - antingen,endera,heller
+document - dokument,handling
+material - material, tyg
+talk - samtal, prat
+final - slutprov, final
+adult - vuxen, myndig
+mark - märka, markera, märke, fläck
+third - tredje, tredjedel
+individual - individ, enskild, individuell
+cover - täcka, skydda
+unit - enhet, avdelning
+amount - mängd, summa
+included - inkluderad, medräknad
+weight - vikt, tyngd
+heart - hjärta, sinne
+advertising - reklam, annonsering
+knowledge - kunskap, vetskap
+error - fel, misstag
+clear - klar, tydlig
+golf - golf
+receive - ta emot, få, mottaga
+wide - bred, vid
+manager - chef, manager
+position - position, läge, ställning
+sort - sort, typ, slag
+half - hälften, halv
+step - steg, kliv
+simple - enkel, simpel
+none - ingen, inget
+lake - sjö
+whole - hel, hela
+later - senare
+church - kyrka
+method - metod, sätt
+active - aktiv, energisk
+response - svar, reaktion
+figure - figur, person
+chat - chatta, prata, pratstund
+along - längs, med, tillsammans med
+among - bland, mitt ibland
+death - död, dödsfall, bortgång
+speed - hastighet, fart
+oil - olja
+bit - bit, liten mängd
+increase - öka, ökning, höjning
+advertise - annonsera, göra reklam
+thought - tanke, åsikt, tänkande
+stay - vistelse, uppehåll
+nature - natur
+king - kung, monark
+copy - kopiera, kopia
+although - fastän, även om
+drug - läkemedel, drog
+cash - kontanter
+engine - motor, maskin
+bar - bar, pub
+double - dubbel, dubbelt, fördubbla, det dubbla
+screen - skärm
+electronic - elektronisk
+continue - fortsätta
+season - säsong, årstid
+apply - ansöka, applicera
+printer - skrivare
+condition - tillstånd, skick
+organization - organisation, förening, företag
+effect - effekt, verkan, följd
+mind - sinne, bry sig om
+lost - vilse, förlorad, försvunnen
+tour - rundtur, guidad tur, tur
+cross - korsa, gå över, kors
+hope - hopp, hoppas
+silver - silver, silverfärgad
+wish - önska, önskan
+inside - in, inne, insida, inuti
+solution - lösning
+role - roll, uppgift
+rather - hellre, ganska, snarare
+certain - säker, viss, bestämd
+running - löpning
+necessary - nödvändig
+clothing - kläder, plagg
+particular - särskild, speciell, bestämd
+gas - gas, gasol
+decision - beslut
+huge - enorm, jättestor
+middle - mitten, mitt, mellersta
+actually - faktiskt, egentligen
+score - göra mål, få poäng, poäng, resultat
+choice - val, valmöjlighet
+foreign - utländsk, främmande
+outside - utanför, utomhus, yttre, utsida
+furniture - möbler, möbel
+structure - struktur, uppbyggnad
+allow - tillåta, låta
+degree - grad, examen
+button - knapp, tryckknapp
+male - manlig, hane, man
+matter - sak, fråga, spela roll
+almost - nästan
+cause - orsaka, orsak
+focus - fokusera, fokus
+fall - höst
+female - kvinnlig, hona, kvinna
+tool - verktyg, redskap
+voice - röst
+schedule - schema, tidsschema
+purpose - syfte, avsikt, ändamål
+feature - funktion, egenskap, kännetecken
+independent - självständig, oberoende
+physical - fysisk, kroppslig
+hill - kulle, backe, höjd
+medicine - medicin, läkemedel
+deal - sköta, hantera, göra affärer
+hold - hålla, hålla i, hålla fast
+safe - säker, trygg
+survey - undersökning, enkät
+feed - mata, föda
+population - befolkning, invånarantal
+regular - regelbunden, regelmässig, vanlig
+evidence - bevis, belägg
+round - rund, runt, omkring
+option - alternativ, valmöjlighet, val
+valley - dal, dalgång
+recently - nyligen, för nyligt
+blood - blod
+hall - hall, entréhall
+earth - jord, jorden
+introduction - introduktion, inledning
+wedding - bröllop
+ground - mark, jord
+ship - skepp, fartyg
+disease - sjukdom
+excellent - utmärkt, utomordentlig
+opportunity - möjlighet, chans
+express - uttrycka, framföra
+award - pris, utmärkelse
+distance - avstånd, distans
+especially - särskilt, framför allt
+forward - framåt, fram
+owner - ägare
+strategy - strategi, taktik
+bin - soptunna, papperskorg
+teaching - undervisning
+instead - istället
+normal - vanlig, normal
+metal - metall
+likely - sannolikt, troligt
+develop - utveckla, utvecklas
+alternative - alternativ, annan möjlighet
+guest - gäst
+pass - passera, räcka
+van - skåpbil, transportbil
+skin - hud
+pop - smäll,pop
+vehicle - fordon
+consider - överväga
+deep - djup
+plant - plantera
+hit - slå,träffa
+fish - fiska
+sense - sinne,förmåga
+pack - packa
+stage - etapp,scen
+background - bakgrund
+target - mål,måltavla
+except - utom,förutom
+character - karaktär,figur
+ability - förmåga, skicklighet
+wood - trä, ved
+itself - sig självt, sig själv
+device - enhet, apparat
+dark - mörker
+remove - ta bort, avlägsna, ta av
+variety - urval, mångfald
+repair - reparera, laga
+fair - rättvis, rimlig
+understanding - förståelse, insikt
+finally - äntligen, till sist
+fat - fett
+electric - elektrisk
+officer - officer, polis
+dead - död, avliden
+relationship - relation, förhållande
+farm - bruka, odla, föda upp
+peace - fred, lugn
+traditional - traditionell, gammaldags
+creative - kreativ, uppfinningsrik
+coast - kust, strand
+benefit - fördel, nytta
+progress - framsteg, utveckling
+fiction - fiktion, skönlitteratur
+themselves - sig, sig själva
+fan - fan, fläkt
+transport - transport, transportmedel
+flat - platt, jämn, plan
+helpful - hjälpsam, nyttig
+musical - musikalisk, musikal
+secretary - sekreterare, assistent
+employee - anställd, medarbetare
+bottom - botten, nedersta
+pet - husdjur
+guy - kille, man
+connect - ansluta, koppla ihop
+square - fyrkant, kvadrat, fyrkantig
+attention - uppmärksamhet
+army - armé, militären
+sheet - lakan, ark
+jump - hoppa, hopp
+fashion - mode, trend
+forest - skog
+whose - vems
+couple - par, ett par, några
+chance - chans,möjlighet,tillfälle
+ending - slut,avslutning
+accept - acceptera,godta,ta emot
+goal - mål,syfte
+successful - framgångsrik,lyckad
+appear - dyka upp,verka,synas
+temperature - temperatur,värmegrad
+patient - patient,vårdtagare
+stone - sten,stenbit
+perhaps - kanske,möjligen
+fit - passa,vara i form
+pain - smärta,värk
+easily - lätt,enkel,utan svårighet
+poster - affisch,poster
+closed - stängd,stängt
+architecture - arkitektur, byggnadsstil
+thinking - tänkande, tanke
+recommend - rekommendera, tipsa om
+fishing - fiske
+professor - professor, universitetslärare
+context - sammanhang, kontext
+crime - brott
+count - räkna, räkna ihop
+driving - körning, bilkörning
+permission - tillåtelse, tillstånd
+heat - värme, värma
+wild - vild, vilt
+task - uppgift, arbetsuppgift
+reduce - minska, reducera
+himself - sig, honom själv, han själv
+leader - ledare, chef
+soft - mjuk, len
+alone - ensam, på egen hand
+wait - väntan, väntetid
+pocket - ficka
+argument - argument, oenighet
+competition - tävling, konkurrens
+fresh - färsk, fräsch
+factor - faktor, orsak
+pick - välja, plocka
+serious - seriös, allvarlig
+quantity - mängd, kvantitet
+myself - mig själv, jag själv, själv
+platform - plattform, perrong
+immediately - omedelbart, genast
+heavy - tung
+expert - expert, sakkunnig
+protect - skydda, försvara
+drop - släppa, tappa
+prevent - förhindra, förebygga
+seem - verka, tyckas
+touch - röra, ta på
+towards - mot
+suggest - föreslå, rekommendera
+serve - servera, betjäna
+avoid - undvika
+manage - hantera, sköta, klara av
+corner - hörn
+birth - födelse
+virus - virus
+separate - separat, åtskild, skild
+column - pelare, kolumn, spalt
+identify - identifiera, känna igen
+missing - borta, saknad, försvunnen
+reach - nå, nå fram till, komma fram till
+attack - attack, anfall, angripa
+lab - labb, laboratorium
+plastic - plast, av plast
+produce - producera, framställa, odla
+camp - läger, tälta
+bridge - bro
+movement - rörelse, förflyttning
+baseball - baseboll
+adventure - äventyr
+assistant - assistent, biträde, biträdande
+advertisement - annons, reklam
+expect - förvänta sig, vänta, räkna med
+parking - parkering, parkeringsplats
+completely - helt, fullständigt
+electrical - elektrisk, el-
+pattern - mönster, mönsterbild
+classical - klassisk, traditionell
+direction - riktning, håll
+basketball - basket, basketboll
+criminal - brottsling, kriminell
+brain - hjärna
+dream - dröm, drömma
+advantage - fördel, nytta
+tourism - turism, reseindustri
+straight - rakt, rak, direkt
+queen - drottning, kungens hustru
+clearly - tydligt, klart
+fix - laga, reparera, fixa
+sweet - söt, snäll, sötsak
+truck - lastbil
+ocean - ocean, hav
+laptop - laptop, bärbar dator
+train - träna, lära upp, utbilda
+exactly - exakt, precis
+dry - torr, torka
+nearly - nästan
+billion - miljard
+route - rutt, väg
+broken - trasig, sönder
+blow - blåsa, pusta
+expression - uttryck, ansiktsuttryck, minspel
+speech - tal, anförande
+fight - slåss, bråka, kamp, strid
+height - höjd, längd
+zero - noll
+speaker - talare, högtalare
+designer - designer, formgivare
+secret - hemlig, hemlighet
+perform - utföra, framföra, uppträda
+injury - skada
+lawyer - advokat, jurist
+fail - misslyckas, misslyckande
+jazz - jazz
+finish - slut, mål, avslut
+physics - fysik
+extreme - extrem, ytterlig
+cycle - cykel, kretslopp, cykla, växla
+contain - innehålla, rymma
+rise - stiga, resa sig, öka
+sleep - sömn
+scene - scen, plats
+lady - dam, kvinna
+seat - säte, stol, plats
+recording - inspelning
+tip - tips, dricks
+ski - skida, skidor, åka skidor
+soccer - fotboll
+connected - ansluten, förbundet, sammankopplad
+moon - måne
+fly - fluga
+manner - sätt, fason, maner
+fear - rädsla, fruktan
+beat - slå, besegra, vispa
+smoking - rökning
+achieve - uppnå, nå
+sky - himmel
+hide - gömma, dölja, gömma sig
+refer - hänvisa, referera, syfta
+certainly - säkert, visst, absolut
+toy - leksak
+mostly - mestadels, för det mesta, huvudsakligen
+factory - fabrik
+onto - på, upp på
+planet - planet
+recipe - recept
+empty - tom, tomt, tomma
+hole - hål, grop
+ride - tur, åktur, resa
+ideal - ideal, perfekt, optimalt
+stress - stress, press; betona, understryka, stressa
+discover - upptäcka, hitta
+shape - form, utformning
+exist - finnas, existera
+wheel - hjul
+noise - ljud, oväsen, buller
+climate - klimat
+instruction - instruktion, anvisning
+kill - döda
+mathematics - matematik
+employer - arbetsgivare, anställare
+trouble - problem, trubbel, bekymmer
+coach - tränare, coach, instruktör
+audience - publik, åhörare, åskådare
+cook - kock, matlagare
+affect - påverka, inverka på
+plate - tallrik, fat
+extremely - extremt, ytterst, mycket
+chemistry - kemi
+anyway - i alla fall, hur som helst, ändå
+circle - cirkel, cirkla, kretsa
+anywhere - varsomhelst, någonstans, vart som helst
+wet - våt, blöt
+respond - svara, reagera
+wave - våg, vågskvalp
+symbol - symbol, tecken, märke
+celebrity - kändis, celebritet
+pub - pub, krog
+biology - biologi
+ancient - forntida, antik
+crazy - galen, tokig
+comedy - komedi
+gun - skjutvapen, pistol
+discovery - upptäckt
+neither - varken, ingen av
+engineer - ingenjör
+lifestyle - livsstil
+replace - ersätta, byta ut
+exact - exakt, precis
+formal - formell, officiell
+lock - låsa, lås
+hockey - hockey, ishockey
+storm - storm, oväder
+bowl - skål, bunke
+kid - barn, unge
+pilot - pilot, flygare
+novel - roman
+winner - vinnare
+mirror - spegel
+salary - lön
+raise - höja, lyfta
+drama - drama
+push - trycka, putta
+typical - typisk, vanlig
+tower - torn
+yours - din, ditt, dina, er
+attend - gå på,delta i,närvara
+dear - oj då,åh nej
+catch - fånga,ta
+sir - herr,sir
+earn - tjäna,förtjäna
+twin - tvilling,tvilling-
+drawing - teckning
+instrument - instrument,verktyg
+normally - vanligtvis,normalt
+suit - kostym
+chip - flisa,chips
+wow - wow,oj
+cartoon - tecknad serie,tecknad film
+comfortable - bekväm,skön
+bright - ljus,skarpröd
+pull - dra, dra i
+accident - olycka
+airline - flygbolag
+narrow - smal, trång
+castle - slott, borg
+strange - konstig, märklig, underlig
+mention - nämna, omnämna
+blank - tom, ofylld, fält
+flying - flygning, flygande
+camping - camping, tälta
+jewellery - smycken
+bone - ben
+gate - grind, port
+neck - hals, nacke
+taste - smak, smaka
+gap - mellanrum, glipa
+belt - bälte, skärp
+disaster - katastrof
+instructor - instruktör, lärare, handledare
+usual - vanlig, vanligt
+worst - värst, sämst
+possibility - möjlighet, chans
+unfortunately - tyvärr, olyckligtvis
+pants - byxor
+luck - tur, otur
+carefully - försiktigt, noggrant
+underground - underjordisk, tunnelbana
+appearance - utseende, yttre
+smoke - rök, röka
+prize - pris, belöning, utmärkelse
+lecture - föreläsning, föreläsa
+ill - sjuk
+alive - levande, vid liv
+promise - lova, löfte
+thin - tunn, smal
+collect - samla, samla på
+definitely - definitivt, absolut
+prison - fängelse
+everyday - vardaglig, vanlig
+throw - kasta, slänga
+desert - öken
+worse - sämre
+impossible - omöjlig
+explanation - förklaring
+electricity - elektricitet, el
+lift - lyfta, höja, skjuts
+motorcycle - motorcykel, hoj
+diary - dagbok
+pollution - förorening, miljöförorening
+abroad - utomlands
+tie - knyta, binda, slips
+roof - tak
+experiment - experiment, försök
+surprise - överraskning, överraska
+lamp - lampa
+palace - palats, slott
+ordinary - vanlig, normal
+boss - chef, boss
+reporter - reporter, journalist
+uniform - uniform, arbetsklädsel
+somewhere - någonstans, någon annanstans
+recognize - känna igen
+publish - publicera, ge ut
+behaviour - beteende, uppförande
+charity - välgörenhet, hjälporganisation
+intelligent - intelligent, smart, begåvad
+stupid - dum, korkad
+realize - inse, förstå
+lucky - lyckligt lottad, lyckosam
+thick - tjock, tät
+lovely - härlig, underbar, vacker
+smile - le, leende
+tradition - tradition, sed
+finger - finger
+burn - bränna, brinna
+ourselves - oss, oss själva
+wooden - trä-, av trä, i trä
+herself - sig själv, henne själv, själv
+solve - lösa, finna lösning på
+ah - ah, åh, aha
+weak - svag, klen
+reception - reception, mottagning
+correctly - rätt, korrekt, på rätt sätt
+worry - oroa (sig), bekymra (sig)
+pleased - nöjd, belåten, glad
+danger - fara, risk
+slowly - långsamt, sakta
+communicate - kommunicera, förmedla, meddela
+hurt - skada, göra ont, såra
+grass - gräs
+passenger - passagerare,resenär
+wash - tvätt
+illness - sjukdom,åkomma
+teenage - tonårig,tonårs-
+soap - tvål
+jam - sylt
+unusual - ovanlig,osedvanlig
+hero - hjälte
+carpet - matta
+app - app,applikation
+shoulder - axel
+invite - bjuda in,invitera
+suppose - anta,tro
+involve - innefatta,involvera
+attractive - attraktiv,tilltalande
+careful - försiktig, noggrann
+essay - uppsats, essä
+shut - stänga, stängd
+cry - gråta, skrika
+suddenly - plötsligt
+arrangement - arrangemang, överenskommelse, upplägg
+beef - nötkött, biff
+crowd - folkmassa, publik
+personality - personlighet
+skiing - skidåkning, åkning på skidor
+cloud - moln
+knife - kniv
+incredible - otrolig, fantastisk
+everywhere - överallt
+photograph - fotografera, ta bild av
+sauce - sås
+railway - järnväg
+flu - influensa
+tablet - surfplatta, tablett
+anybody - någon
+singing - sång
+brilliant - lysande, briljant
+depend - bero på, beroende av
+surprised - förvånad
+suggestion - förslag
+soldier - soldat
+brush - borsta, borste
+monkey - apa
+oven - ugn
+destroy - förstöra
+stamp - frimärke
+chef - kock
+spider - spindel
+sailing - segling
+compete - tävla, konkurrera
+belong - tillhöra, höra till
+possession - ägodel
+trainer - tränare, instruktör
+lemon - citron
+joke - skämt, vits, skämta
+celebrate - fira
+architect - arkitekt
+bean - böna
+loud - hög, högljudd
+knee - knä
+argue - argumentera, gräla
+invention - uppfinning
+washing - tvätt, tvättning
+informal - informell, avslappnad
+invitation - inbjudan
+frog - groda
+disagree - vara oenig, hålla inte med
+nervous - nervös, orolig
+farming - jordbruk, lantbruk
+fork - gaffel
+organize - organisera, ordna
+arrange - ordna, arrangera
+succeed - lyckas
+runner - löpare
+stomach - mage, magsäck
+penny - centmynt, cent
+cigarette - cigarett
+enormous - enorm, jättestor
+shake - skaka
+smell - lukta, lukt
+worried - orolig
+nut - nöt
+steal - stjäla
+predict - förutspå, förutsäga
+differently - annorlunda, på ett annat sätt
+musician - musiker
+researcher - forskare
+traveller - resenär
+journalist - journalist
+employ - anställa, sysselsätta
+lazy - lat, slö
+nowhere - ingenstans
+scary - läskig, skrämmande
+surprising - överraskande, förvånande
+fridge - kylskåp
+detective - detektiv
+colleague - kollega
+badly - dåligt, illa, verkligen
+sail - segla
+awful - fruktansvärd, hemsk, förfärlig
+knock - knacka, slå
+continent - kontinent
+scared - rädd, skrämd
+athlete - idrottare, atlet
+towel - handduk
+habit - vana, bruk
+clever - smart, kvick
+dentist - tandläkare
+complain - klaga
+insect - insekt
+marry - gifta sig
+headache - huvudvärk
+smartphone - smartphone, smarttelefon
+painter - målare
+cooker - spis, kokare
+ankle - fotled
+borrow - låna
+react - reagera
+spoon - sked
+fortunately - lyckligtvis, som tur är
+asleep - sovande, sover
+shout - ropa, skrika
+sadly - sorgset, tyvärr
+quietly - tyst, stilla
+laughter - skratt
+sock - strumpa
+noisy - högljudd, bullrig
+petrol - bensin
+rude - oartig, oförskämd
+disappear - försvinna
+listener - lyssnare
+secondly - för det andra
+happily - glatt, lyckligt
+crowded - fullsatt, trångt
+maths - matematik
+behave - bete sig, uppföra sig
+thief - tjuv
+lend - låna ut, låna
+unhappy - olycklig, ledsen
+recycle - återvinna
+rubbish - sopor, skräp
+upstairs - uppe, på övervåningen
+firstly - för det första, först
+divorced - skild
+boil - koka
+curly - lockig
+polite - artig, hövlig
+hers - hennes
+stair - trappsteg, trappa
+greet - hälsa, hälsa på
+tidy - städat, prydligt
+businessman - affärsman
+biscuit - kaka, småkaka
+downstairs - nere, på nedervåningen
+loudly - högt
+invent - uppfinna
+cupboard - skåp, köksskåp
+pronounce - uttala
+lorry - lastbil
+according to - enligt
+all right - okej, bra
+any more - inte längre, längre
+bear - björn
+can - burk, konservburk
+close - nära
+last - sist, sista
+last - vara, räcka
+lead - leda, styra
+light - tända, göra ljust
+light - lätt
+mine - min, mitt, mina
+per cent - procent
+race - tävling, lopp, tävla
+refuse - avböja, vägra
+rest - resten, det som återstår
+rest - vila
+ring - ring
+ring - ringa
+rock - sten, klippa
+rock - rock, rockmusik
+second - sedan, för det andra
+used to - brukade
+wind - vind
+that - så
+by - av, vid
+this - detta, så
+IT - IT, informationsteknik
+will - vilja
+contact - kontakt, kontakta
+now - nu
+view - titta på, se, betrakta
+click - klicka, klick
+state - uttala, ange, fastställd
+next - nästa
+go - försök, tur
+policy - policy, riktlinje, strategi
+software - programvara, mjukvara, program
+need - behöva, måste
+program - programmera, koda, skriva program
+management - ledning, företagsledning, förvaltning
+store - lagra, förvara, spara
+development - utveckling, framsteg
+type - skriva, knappa in, skriva på tangentbordet
+local - lokal, lokalinvånare, person från området
+within - inom, på högst
+file - fil, dokument, akt
+version - version, utgåva, variant
+related - relaterad, besläktad, kopplad
+security - säkerhet, skydd, trygghet
+while - stund
+total - total, summa, slutsumma
+place - placera, ställa, lägga
+following - anhängare, följare, följarskara
+access - åtkomst, tillgång, komma åt
+current - nuvarande, aktuell
+water - vattna, bevattna
+since - sedan
+board - stiga på, gå ombord
+location - plats, läge
+account - konto, redogörelse
+level - i nivå, jämn, lugn
+previous - tidigare, föregående
+property - egendom, fastighet
+still - stilla, still, orörlig
+private - privat
+value - värde
+press - pressa,trycka,pressen
+point - peka
+advanced - avancerad
+category - kategori
+note - anteckna,notera
+market - marknadsföra,sälja
+better - det bättre
+application - ansökan,applikation
+staff - personal,anställda
+comment - kommentera
+financial - finansiell,ekonomisk
+standard - standard,norm
+tax - skatt,beskatta
+payment - betalning, inbetalning
+legal - laglig, juridisk
+act - handling, gärning
+performance - prestation, uppträdande
+quote - citat, citera
+experience - uppleva, erfara
+key - mata in, knappa in
+young - ungdom, ung person
+age - åldras, bli äldre
+latest - senaste, nyaste
+issue - problem, fråga, ärende
+range - utbud, intervall, räckvidd
+court - domstol
+result - resultera, leda till
+release - släppa, frige, släpp, utgivning
+analysis - analys, undersökning
+request - be om, begära
+hand - ge, räcka över, lämna över
+share - andel, del
+reference - referens, källa
+net - nät
+journal - dagbok, journal
+central - central
+original - original, ursprungsexemplar
+head - leda, vara chef för
+once - när, så snart som
+entertainment - underhållning, nöjen
+agreement - överenskommelse, avtal
+safety - säkerhet, trygghet
+trade - handel, handla, byta
+marketing - marknadsföring, marknadsarbete
+further - längre, ytterligare
+living - levande, uppehälle
+collection - samling
+daily - dagligen, daglig
+whether - om, huruvida
+due - fällig
+upon - på, vid
+planning - planering
+official - officiell
+average - i genomsnitt, medel
+technical - teknisk
+direct - leda, regissera, direkt
+update - uppdatera, uppdatering
+resource - resurs
+written - skriven, skriftlig, nedskriven
+centre - centrera, placera i mitten, fokusera
+cheap - billigt, till låg kostnad
+cover - överdrag, skydd, omslag
+function - funktion, uppgift, syfte
+global - global, världsomspännande, internationell
+far - långt, avlägset, långt borta
+economic - ekonomisk, finansiell
+though - fastän, även om, ändå
+risk - risk, riskera
+various - olika, diverse, flera
+production - produktion, tillverkning, framställning
+commercial - kommersiell, reklam
+treatment - behandling, vård
+currently - för närvarande, för tillfället, just nu
+clear - klar, tydlig, rensa, röja
+chapter - kapitel, avsnitt
+beauty - skönhet, det vackra
+sort - sortera, dela in
+engineering - teknik, ingenjörsvetenskap
+whole - helhet, hel
+basic - grundläggande, enkel
+fire - tända, skjuta
+loss - förlust
+face - stå inför, hantera
+brand - märke, varumärke, märka, marknadsföra
+discount - rabatt, prisnedsättning
+political - politisk
+base - bas, grund, basera, grunda
+environmental - miljörelaterad, miljö-
+stuff - saker, grejer
+entry - post, anteckning
+summary - sammanfattning, resumé
+growth - tillväxt, växande
+western - västerländsk, västlig
+force - kraft, tvång, tvinga
+employment - anställning, arbete
+ad - annons, reklam
+package - paket, försändelse
+port - hamn
+album - album, fotoalbum, skiva
+double - dubbelt, tvåfaldigt
+exchange - utbyte, byta, växla
+effective - effektiv, verkningsfull
+tour - rundvandra, resa runt, turnera
+addition - tillägg
+supply - tillgång, leverans, förnödenhet
+union - sammanslutning, fackförening, union
+move - flytt, rörelse, drag
+length - längd
+client - kund, klient
+sample - prov, provbit
+consumer - konsument
+channel - kanal
+custom - sed, sedvana, tradition
+located - belägen, placerad
+editor - redaktör, korrekturläsare
+responsible - ansvarig
+win - seger, vinst
+primary - primär, huvudsaklig, främsta
+spring - hoppa, kasta sig, rycka till
+communication - kommunikation, kontakt
+feature - innehålla, ha som funktion, presentera
+deal - affär, avtal, överenskommelse
+therefore - därför, alltså, således
+simply - enkelt, helt enkelt, bara
+cut - sår, skärsår, snitt
+worldwide - världsomspännande, global, världsomfattande
+connection - koppling, förbindelse, samband
+impact - påverkan, inverkan, påverka
+accommodation - boende, logi, inkvartering
+basis - grund, bas, utgångspunkt
+award - tilldela, utdela, belöna
+involved - involverad, engagerad, delaktig
+extra - extra, ytterligare, tillägg
+operation - operation, verksamhet
+warning - varning, varsel
+vote - röst, rösta
+directly - direkt, genast, rakt
+rule - styra, härska, reglera
+authority - auktoritet, befogenhet
+agent - agent, ombud, representant
+charge - avgift, ta betalt, kostnad
+cool - kyla, svalna, svalka
+normal - normalt, normal
+educational - utbildande, lärorik, pedagogisk
+leading - ledande, främsta
+fitness - kondition, fysisk form, träning
+alternative - alternativ, alternativt, annan möjlighet
+responsibility - ansvar, skyldighet
+pass - pass,busskort,biljett
+photography - fotografering,fotografi
+academic - akademisk,skolrelaterad
+expected - förväntad,väntad
+grade - betyg,poäng
+northern - nordlig,norra
+require - kräva,behöva,fordra
+outdoor - utomhus,frilufts
+deep - djupt
+politics - politik
+string - snöre,tråd,rep
+pack - paket,flock
+goods - varor,gods
+unless - om inte
+except - utom,förutom
+southern - södra,sydlig
+battery - batteri
+youth - ungdom,unga
+pressure - tryck,press,påtryckning
+medium - medel,medium
+throughout - genom,under hela,över hela
+studio - studio,ateljé
+rent - hyra,hyresavgift
+remote - avlägsen,fjärran
+theory - teori
+surface - yta
+host - värd,programledare
+block - kloss,block,blockera
+repair - reparation,lagning
+fixed - fast,fastställd
+wrong - fel, felaktigt
+respect - respekt, aktning, hänsyn
+worth - värd, värdefull
+campus - campus, universitetsområde
+benefit - dra nytta av, gynnas av, ha nytta av
+transport - transportera, frakta, föra
+complex - komplex, invecklad, sammansatt
+flow - flyta, flöda, rinna
+literature - litteratur
+setting - miljö, plats, bakgrund
+economy - ekonomi, näringsliv
+frame - ram, inramning, rama in
+musical - musikal, musikalföreställning
+definition - definition, förklaring
+path - stig, väg, gångstig
+royal - kunglig, kungahusrelaterad
+switch - byta, växla
+nation - nation, land, stat
+highly - mycket, starkt, i hög grad
+emergency - nödsituation, akutfall
+currency - valuta, betalningsmedel
+leather - läder, skinn
+determine - bestämma, avgöra, fastställa
+historical - historisk
+scientific - vetenskaplig
+particularly - särskilt, i synnerhet
+cultural - kulturell
+edge - kant, rand, ytterkant
+balance - balans, balansera, jämvikt
+graduate - ta examen, utexaminerad, alumn
+label - etikett, märka, etikettera, märkning
+waste - avfall, slöseri
+effort - ansträngning, möda
+generally - vanligtvis, i allmänhet
+count - antal, räkning
+religion - religion, tro
+claim - påstå, påstående, krav
+generation - generation, släktled
+chemical - kemisk, kemikalie
+nor - inte heller, varken
+diamond - diamant
+fuel - bränsle
+eastern - östlig, östra
+limit - gräns, begränsa
+essential - viktig, nödvändig, väsentlig
+covered - täckt, belagd
+drop - droppe
+solid - fast, stadig, fast ämne
+presentation - presentation, föredrag, redovisning
+theme - tema, ämne
+campaign - kampanj, aktion
+improvement - förbättring
+spirit - anda, ande, entusiasm
+challenge - utmaning, prövning
+touch - beröring, kontakt
+hire - anställa, hyra in
+election - val
+branch - gren, filial
+magic - magi, magisk
+smart - smart, klok, intelligent
+element - element, del, beståndsdel
+separate - separera, skilja åt, skilja
+define - definiera, beskriva, förklara
+racing - kapplöpning, racing, lopp
+religious - religiös, andlig
+chain - kedja, kätting, kedjeföretag
+approximately - ungefär, cirka
+comparison - jämförelse, jämförande
+mental - mental, psykisk
+damage - skada, förstörelse
+truth - sanning
+native - infödd, inhemsk, ursprunglig
+printing - tryckning, tryck, tryckeriverksamhet
+equal - lika, jämställd, jämlik
+profit - vinst, förtjänst, avkastning
+determined - bestämd, beslutsam
+nuclear - kärn-, nukleär
+signal - signal, tecken, signalera
+criminal - kriminell, brottslig
+powerful - kraftfull, mäktig, stark
+promote - främja, marknadsföra, stödja
+flag - flagga, fana
+iron - järn, stryka
+script - manus, manuskript
+prepared - förberedd, redo
+mix - blanda, blandning
+frequently - ofta, frekvent
+measure - mäta, mått, åtgärd
+duty - plikt, uppgift, skyldighet
+laboratory - laboratorium, labb
+lack - brist,sakna
+whatever - vad som helst,vilken som helst,vilket som helst
+explore - utforska,upptäcka,undersöka
+reality - verklighet
+destination - destination,mål
+intelligence - intelligens,begåvning
+battle - slag,strid,batalj
+tape - tejp,band
+judge - domare,döma,bedöma
+remain - förbli,stanna kvar,kvarstå
+marriage - äktenskap,giftermål
+roll - rulla,rulle,fralla
+translation - översättning
+slightly - lite,något,en aning
+assist - hjälpa,assistera,bistå
+rare - sällsynt, ovanlig
+rise - ökning, uppgång
+practical - praktisk, användbar
+originally - ursprungligen, från början, först
+aim - sikta, avse, mål
+tip - ge dricks, dricksa
+secondary - sekundär, mindre viktig
+import - import, importera, införsel
+ahead - framför, före, i förväg
+despite - trots, trots att
+strength - styrka, kraft
+proper - lämplig, korrekt, riktig
+fear - frukta, vara rädd för
+previously - tidigare, förut
+outdoors - utomhus, i det fria
+luxury - lyx
+indeed - verkligen, faktiskt
+layer - lager, skikt
+slow - sakta ner, bromsa
+spot - fläck, ställe
+relative - relativ, släkting
+identity - identitet
+influence - påverkan, inflytande, påverka
+importance - betydelse, vikt
+empty - tömma
+specifically - specifikt, särskilt
+represent - representera, företräda
+cream - krämfärgad, gräddfärgad, beige
+aware - medveten, insatt
+cap - keps, lock
+competitive - tävlingsinriktad,konkurrensutsatt,konkurrenskraftig
+poetry - poesi,dikter
+bell - klocka,bjällra,ringklocka
+pin - nål,stift,fästa
+alcohol - alkohol,alkoholhaltig dryck
+sharp - vass,skarp,spetsig
+export - export,exportera
+occur - inträffa,hända,uppstå
+percentage - procentandel,procent,andel
+immediate - omedelbar,omgående,genast
+spread - sprida,bre,breda ut
+coach - coacha,träna,coach
+expand - expandera,utvidga,öka
+participate - delta,deltaga,deltar
+experienced - erfaren,rutinerad,skicklig
+totally - helt, totalt, fullständigt
+indicate - visa, ange, tyda på
+prince - prins
+soil - jord, mark
+wave - vinka
+cotton - bomull
+border - gräns
+leisure - fritid, ledig tid
+historic - historisk, historiebetydande
+reflect - reflektera, spegla, tänka över
+deliver - leverera, lämna
+wonder - undra, undran, förundran
+qualified - kvalificerad, behörig
+confirm - bekräfta, intyga
+warm - värma, göra varm
+neither - inte heller
+relation - relation, samband, förhållande
+volunteer - volontär, frivillig
+encourage - uppmuntra, peppa
+continuous - kontinuerlig, oavbruten
+pan - stekpanna, panna
+episode - avsnitt, episod
+candidate - kandidat, sökande
+hate - hat
+liquid - vätska, flytande
+reservation - bokning, reservation
+guard - vakt, vakta
+properly - ordentligt, korrekt
+illegal - olaglig, illegal
+keyboard - tangentbord
+suitable - lämplig, passande
+absolutely - helt, absolut
+push - knuff, tryck
+muscle - muskel, muskelmassa
+shell - skal, snäcka
+reliable - pålitlig, tillförlitlig
+doubt - tvivel, tvekan
+unable - oförmögen, inte kunna
+fighting - slagsmål, strid
+suit - passa, kostym
+shift - förändring, skift
+spending - utgifter, spenderande
+effectively - effektivt, verkningsfullt
+treat - behandla, bjuda
+poverty - fattigdom, nöd
+mystery - mysterium,gåta
+pull - drag,ryck
+technique - teknik,metod
+plot - handling,intrig
+possibly - möjligtvis,kanske
+typically - vanligtvis,typiskt
+smooth - slät,jämn,smidig
+mention - omnämnande,omnämning
+scan - skanna,skumma,kolla igenom
+reaction - reaktion,respons
+aged - åldrad,lagrad,äldre
+successfully - framgångsrikt,med framgång
+tight - tajt,tätt,åtsittande
+contrast - kontrast,kontrastera,skillnad
+recommendation - rekommendation,förslag,råd
+organized - organiserad, ordnad, strukturerad
+seed - frö
+eventually - så småningom, till slut, slutligen
+conclusion - slutsats, slut, avslut
+valuable - värdefull, dyrbar
+forever - för alltid, för evigt
+captain - kapten, befälhavare
+heating - uppvärmning, värme
+wing - vinge
+commit - förplikta sig, begå
+tiny - pytteliten, mycket liten, liten
+tube - rör, tub, slang
+proud - stolt
+giant - jätte, jättestor
+alarm - larm, väckarklocka
+worst - värst, sämst
+garage - garage, bilverkstad
+pleasure - nöje, glädje
+prayer - bön, förbön
+appointment - tid, möte, bokad tid
+hurricane - orkan
+producer - producent
+apart - isär, åtskilt
+mad - arg, upprörd
+strongly - starkt, bestämt
+horror - skräck, fasa
+familiar - bekant, välkänd
+till - till, tills, fram till
+sand - sand
+mainly - huvudsakligen, mestadels
+substance - substans, ämne, material
+pipe - rör, pipa, ledning
+lay - lägga, lägga ner, placera
+donate - donera, skänka, ge bort
+prove - bevisa, visa
+exhibition - utställning
+necessarily - nödvändigtvis
+trend - trend, tendens, utveckling
+obviously - uppenbarligen, självklart
+worse - sämre, värre
+escape - fly, undkomma, flykt
+obvious - uppenbar, tydlig
+folk - folk, människor
+arrival - ankomst
+princess - prinsessa
+mall - galleria, shoppingcentrum
+yard - gård, trädgård
+murder - mord, mörda
+pour - hälla
+dust - damm
+seriously - seriöst, allvarligt
+atmosphere - atmosfär, stämning
+kiss - kyssa, kyss
+experiment - experimentera, experiment
+assignment - uppgift, läxa
+glad - glad, nöjd, lycklig
+receipt - kvitto
+ghost - spöke, ande
+champion - mästare, förespråkare
+personally - personligen, personligt
+plenty - gott om, mycket
+throat - hals, svalg
+ignore - ignorera, strunta i
+toe - tå
+whenever - när som helst, varje gång
+fairly - ganska, rätt så
+enemy - fiende, motståndare
+repeat - upprepning, repetera
+drum - trumma
+flood - översvämning, översvämma
+announcement - meddelande, tillkännagivande
+appreciate - uppskatta, värdesätta
+clause - sats, klausul
+indoor - inomhus
+regularly - regelbundet, ofta
+tend - ha för vana att, tendera, vara benägen att
+hunt - jaga, leta efter
+complaint - klagomål, reklamation
+locate - lokalisera, hitta
+chest - bröst, kista
+passion - passion, lidelse
+sight - syn, synförmåga, synintryck, sevärdhet
+worry - oro, bekymmer
+leaf - blad, löv
+combine - kombinera, förena, slå ihop
+romantic - romantisk, kärleksfull
+examine - undersöka, granska
+rugby - rugby
+kick - sparka, spark
+unlike - olikt, annorlunda än, till skillnad från
+pot - gryta,kastrull,kruka
+achievement - prestation,bedrift,framgång
+convenient - praktisk,bekväm,lämplig
+silent - tyst,tystlåten
+childhood - barndom
+talent - talang,begåvning
+shoot - skjuta,sparka,kasta
+robot - robot
+powder - pulver,damm
+entrance - ingång,entré
+attitude - attityd,inställning
+engaged - upptagen,engagerad
+difficulty - svårighet,problem
+container - behållare,kärl,förpackning
+departure - avgång,avresa,avfärd
+belief - tro, övertygelse
+killing - mord, dödande
+attraction - attraktion, lockelse, dragning
+ban - förbjuda, förbud
+odd - udda, konstig
+mood - humör, stämning
+occasion - tillfälle, anledning
+victim - offer, drabbad
+photographer - fotograf
+coal - kol, stenkol
+pleasant - behaglig, trevlig
+announce - tillkännage, meddela
+rough - grov, ojämn, hård
+shelf - hylla, hyllplan
+decade - årtionde, decennium
+honest - ärlig
+hang - hänga, hänga upp
+retired - pensionerad
+stadium - stadion, arena
+translate - översätta
+costume - dräkt, kostym, utklädnad
+perfectly - perfekt, fullkomligt
+tin - tenn, plåtburk
+portrait - porträtt
+equally - lika, i lika hög grad
+guilty - skyldig
+naturally - naturligt, naturligtvis
+tail - svans
+violent - våldsam, brutal
+underwear - underkläder
+cottage - stuga
+drunk - berusad, full
+documentary - dokumentär
+ceiling - tak
+afford - ha råd, ha råd med
+quit - sluta, säga upp sig
+highlight - framhäva, markera, höjdpunkt
+spoken - talad, muntlig
+grain - spannmål, korn
+breath - andetag
+similarly - på samma sätt, likaså
+coin - mynt
+bomb - bomb, bomba
+investigate - undersöka, utreda
+repeated - upprepad, återkommande
+tongue - tunga
+invest - investera
+cheat - fuska, bedra
+celebration - firande, fest
+viewer - tittare, åskådare
+cloth - tyg, trasa
+weapon - vapen
+fold - vika, fälla
+qualify - kvalificera, uppfylla kraven
+diagram - diagram, skiss
+attach - fästa, bifoga
+bend - böja, svänga, kurva
+unemployment - arbetslöshet
+profession - yrke, profession
+friendship - vänskap
+frozen - frusen, fryst
+ceremony - ceremoni, högtid
+nail - spik, nagel
+mixture - blandning
+impressive - imponerande, häpnadsväckande
+poem - dikt
+hardly - knappt, knappast
+bubble - bubbla
+admit - erkänna, medge
+fancy - sugen på, fin
+relate - känna igen sig i, relatera till
+swim - simning, dopp
+suffer - lida
+confused - förvirrad, osäker
+bee - bi
+bride - brud
+surely - säkert, visst
+pray - be
+injured - skadad
+unlikely - osannolik
+rarely - sällan
+advise - råda, rekommendera
+survive - överleva
+protest - protest, protestera
+trick - knep, trick, lura
+dirt - smuts, jord
+heavily - kraftigt, starkt
+sink - sjunka
+meanwhile - under tiden, samtidigt
+innocent - oskyldig
+intention - avsikt, intention
+happiness - lycka, glädje
+impression - intryck
+calm - lugn, lugna
+lip - läpp
+gather - samla, samlas
+indirect - indirekt
+wool - ull
+arrest - gripa, anhålla, arrestera
+attract - locka, attrahera
+lonely - ensam
+confident - självsäker, säker
+ought - borde, bör
+ugly - ful
+priest - präst
+queue - kö, köa
+sculpture - skulptur
+punishment - straff
+prediction - förutsägelse
+mess - röra, oreda, stök
+sudden - plötslig
+rope - rep
+gentle - mild, mjuk, försiktig
+headline - rubrik, huvudrubrik
+narrative - berättelse, berättande
+consist - bestå av, utgöras av
+shake - skakning, ryckning
+silly - dum, fånig
+mild - mild, svag, lindrig
+fur - päls
+fence - staket, stängsel
+breathing - andning
+divide - dela, dela upp, dela in
+tent - tält
+qualification - kvalifikation, behörighet
+consequence - konsekvens, följd
+earthquake - jordbävning
+poet - poet, diktare
+organizer - organisatör, arrangör, planeringsverktyg
+reject - avvisa, förkasta, nobba
+peaceful - fridfull, lugn, fredlig
+conclude - avsluta, dra slutsats
+talented - begåvad, talangfull
+horrible - hemsk, fruktansvärd, förfärlig
+dressed - klädd, påklädd
+intend - avse, ha för avsikt
+bite - bita, bett
+mud - lera, gegga
+grateful - tacksam
+shine - skina, glänsa
+explosion - explosion, detonation
+concentrate - koncentrera (sig), fokusera
+keen - ivrig, intresserad
+needle - nål
+generous - generös, givmild
+climb - klättring, bestigning
+fascinating - fascinerande, fängslande
+educated - utbildad, välutbildad
+pale - blek, ljus
+stranger - främling, okänd person
+painful - öm, smärtsam, plågsam
+remind - påminna
+annoying - irriterande, störande
+upset - upprörd, uppröra, störa
+helicopter - helikopter
+freeze - frysa
+unnecessary - onödig
+disappointed - besviken
+excitement - spänning, förväntan, entusiasm
+sail - segling
+brave - modig, tapper
+favour - tjänst, favör
+knock - knackning, knack
+ours - vår, vårt, våra
+flour - mjöl
+gentleman - gentleman, herre
+prisoner - fånge
+bother - störa, besvära, bekymra
+poison - gift, förgifta
+countryside - landsbygd
+incredibly - otroligt, oerhört
+similarity - likhet
+ingredient - ingrediens, beståndsdel
+curtain - gardin, draperi
+expedition - expedition, forskningsresa
+sailor - sjöman, matros
+statue - staty, skulptur
+quotation - citat
+relaxing - avkopplande, lugnande
+emotion - känsla, emotion
+educate - undervisa, utbilda, lära
+glove - handske
+slice - skiva, bit
+relaxed - avslappnad, lugn
+unfair - orättvis, orätt
+fry - steka, fritera
+servant - tjänare, betjänt, tjänstefolk
+clue - ledtråd, spår, antydan
+shy - blyg, tillbakadragen
+cruel - grym, elak
+warn - varna, förvarna
+convince - övertala, övertyga
+alcoholic - alkoholhaltig, alkoholberoende, alkoholist
+breathe - andas
+coloured - färgad, färgrik, färggrann
+bake - baka, grädda
+symptom - symptom, tecken
+unemployed - arbetslös
+definite - bestämd, tydlig, säker
+immigrant - invandrare, immigrant
+neighbourhood - kvarter, område, stadsdel
+weigh - väga
+hurry - skynda, brådska
+retire - gå i pension, pensionera sig
+sensible - förnuftig, klok, rimlig
+revise - revidera, bearbeta, ändra
+backwards - baklänges, åt fel håll
+competitor - konkurrent, tävlande
+analyse - analysera, granska
+ambitious - ambitiös, målmedveten
+pretend - låtsas, låtsas som om
+shiny - glänsande, blank
+spicy - kryddig, stark
+consume - konsumera, förbruka, använda
+amazed - förvånad, häpen, imponerad
+uncomfortable - obekväm, obehaglig
+bury - begrava, gräva ner
+entertain - underhålla, roa
+supporter - anhängare, supporter
+ambition - ambition, strävan, mål
+apologize - be om ursäkt, ursäkta sig
+politician - politiker
+disadvantage - nackdel, minus
+indoors - inomhus
+disappointing - besvikande, nedslående
+statistic - statistik,siffra
+imaginary - påhittad,inbillad,fiktiv
+fashionable - moderiktig,trendig
+admire - beundra,respektera
+summarize - sammanfatta,summera
+theirs - deras
+decorate - dekorera,pynta
+dislike - ogilla,avsky
+punish - straffa,bestraffa
+persuade - övertala,förmå
+tyre - däck
+explode - explodera,detonera
+unpleasant - obehaglig
+cheerful - glad,munter
+embarrassing - pinsamt,genant
+annoyed - irriterad, förargad
+confuse - förvirra
+frightened - skrämd, rädd
+embarrassed - generad, skamsen
+frightening - skrämmande
+annoy - irritera, störa
+poisonous - giftig
+careless - slarvig, oaktsam
+injure - skada, såra
+fasten - fästa, knäppa
+frighten - skrämma
+bank - flodbank, strandkant
+close - nära
+content - innehåll
+kind - snäll, vänlig
+lead - bly
+lie - ljuga, lögn
+like - gillande, tycke
+live - direktsänd, direkt
+mine - gruva
+old-fashioned - gammaldags, omodern
+plus - plus
+race - ras
+ring - ring
+row - rad
+set - sätta, placera, ställa
+set - uppsättning, set
+stick - fästa, sticka in
+stick - pinne, käpp
+used - van, van vid, vant
+used - van vid, vant
+free - befria, frigöra, släppa fri
+but - utom, förutom
+time - tima, tajma
+price - prissätta, ange pris
+date - dejta, gå på dejt med
+back - stötta, stödja, backa
+make - märke, fabrikat, modell
+high - topp, höjdpunkt, rus
+very - just, precis, själva, yttersta
+privacy - integritet, privatliv, sekretess
+map - kartlägga, göra karta över
+way - mycket, långt, avsevärt
+line - köa, ställa sig i kö, rada upp
+national - medborgare
+address - tala till,adressera,ta itu med,tilltala
+subject - utsatt,beroende,underkastad
+even - jämn,platt,lika
+being - varelse,väsen,levande varelse
+file - arkivera,sortera,föra in
+project - planera,beräkna,projicera
+found - grunda,starta,etablera
+house - inhysa,hysa,förvara
+county - län,grevskap
+power - driva,förse med energi,ge kraft åt
+following - efter, i följd av
+current - ström,strömning
+rate - betygsätta,bedöma,rank
+account - förklara,redogöra för,vara orsaken till
+level - utjämna,jämna till,planera
+title - döpa, titulera, ge namn åt
+insurance - försäkring
+low - lågpunkt, botten, dal
+value - värdera, uppskatta, värdesätta
+print - utskrift, tryck, kopia
+process - bearbeta, behandla
+stock - lager, förråd, lagerhållning
+credit - tro på, tillskriva, ge erkännande
+estate - egendom, gods, kvarlåtenskap
+select - välja, välja ut, utse
+register - registrera, anmäla, register
+model - modellera, visa som exempel, förebilda
+feedback - återkoppling, respons, feedback
+additional - ytterligare, extra, tilläggs-
+latest - senaste nytt, det senaste, nyheter
+status - status, ställning
+issue - utfärda, ge ut, meddela
+range - variera, omfatta
+picture - föreställa sig, skildra, beskriva
+professional - yrkesperson, professionell
+yet - ändå, dock
+committee - kommitté, utskott
+delivery - leverans
+term - kalla, benämna
+try - försök, prövning
+cell - cell, fängelsecell
+self - själv, jaget
+council - råd, nämnd
+track - spåra, följa
+edition - utgåva, upplaga
+association - förening, samband
+display - visa, visning, skärm
+limited - begränsad
+means - sätt, medel
+official - tjänsteman, ämbetsman
+district - distrikt, område
+document - dokumentera, anteckna
+material - materiell, materiellt
+bill - fakturera, debitera
+via - via, genom
+finance - finansiering, ekonomi, finansiera
+edit - redigera, bearbeta
+function - fungera
+submit - lämna in, skicka in
+amount - uppgå till, motsvara
+feel - känsla, intryck
+construction - byggande, konstruktion, byggarbete
+protection - skydd, beskydd
+loan - lån, kredit
+position - placera, ställa, positionera
+step - kliva, stiga
+annual - årlig
+corporate - företags-, bolags-, koncern-
+purchase - köp, inköp, köpa
+figure - lista ut, räkna ut, förstå
+speed - öka fart, köra för fort
+discount - rabattera, sänka priset på
+stuff - stoppa, trycka in, stoppa ner
+agency - byrå, agentur, myndighet, handlingsfrihet
+income - inkomst, intäkt
+overall - övergripande, totalt, sammanlagt, överlag
+commission - provision, kommission, uppdrag
+package - packa, paketera
+regional - regional
+administration - administration, förvaltning
+bar - stänga ute, förbjuda, hindra
+institute - institut, institution
+screen - granska, kontrollera, undersöka
+selection - urval, val
+volume - volym, mängd
+executive - chef, ledande, verkställande
+lower - sänka, sänka ner, göra lägre
+bush - buske
+military - militär, militären, försvarsmakten
+leave - ledighet, permission
+cable - kabel, ledning
+division - indelning, avdelning, fördelning
+object - invända, protestera
+appropriate - lämplig, passande
+sample - prova, smaka, testa
+investment - investering, satsning
+flash - blixt, blixtra, blinka
+structure - strukturera, organisera, bygga upp
+fund - fond, medel, finansiera
+contract - kontrakt, avtal, ingå
+multiple - flera, många
+distribution - fördelning, spridning
+industrial - industriell, industrirelaterad
+potential - potentiell, potential, möjlig
+associated - associerad, förknippad, kopplad
+cancer - cancer
+schedule - schemalägga, planera
+approach - närma sig, tillvägagångssätt
+hold - grepp, fattning, håll
+unique - unik, enastående
+survey - undersöka, göra en enkät
+feed - foder, djurfoder
+secure - säkra, trygg
+round - omgång, runda
+master - mästare, herre, behärska
+transfer - överföra, flytta
+ship - skicka, skeppa
+classic - klassisk, tidlös
+command - befalla, kommando, order
+assessment - bedömning, utvärdering
+ensure - säkerställa, försäkra
+thus - således, därför, så
+budget - budget, ekonomisk plan
+maximum - maximal, högsta, maksimum
+forward - framåt, framåtriktad
+significant - betydande, viktig, signifikant
+housing - bostäder, boende
+senior - överordnad, äldre, mer erfaren
+grand - storslagen, imponerande, magnifik
+trial - test, rättegång, prövning
+entire - hel, hela, komplett
+positive - positiv, fördel
+publication - publikation, utgivning
+trust - förtroende, lita på, tillit
+session - session, möte, pass
+academic - akademisk, akademiker
+grade - betygsätta, bedöma
+panel - panel, kommitté
+otherwise - annars, på annat sätt
+mission - uppdrag, mission
+sense - ana, känna
+stage - sätta upp, iscensätta
+internal - intern, inre
+detailed - detaljerad, utförlig
+target - rikta in sig på, sikta på
+debt - skuld
+medium - medium, medel
+core - kärna, kärn-, centrum
+fee - avgift
+virtual - virtuell, digital
+external - yttre, utvändig, extern
+aid - hjälp, bistånd, stöd
+minimum - minsta, minimal, minimum
+visual - visuell, synlig
+host - vara värd, arrangera, värd
+civil - hövlig, civil
+steel - stål
+wrong - fel, orätt
+sector - sektor, område
+capacity - kapacitet, förmåga
+fully - fullt, helt, fullständigt
+unknown - okänd, obekant
+trip - snubbla, snava
+worth - värde
+progress - göra framsteg, utvecklas, förbättras
+funding - finansiering, bidrag, medel
+lord - lord, herre, Herren
+grant - bevilja, bidrag, anslag
+beyond - bortom, utöver, förbi
+former - tidigare, före detta
+zone - zon, område
+complex - komplex, anläggning
+scale - skala, måttstock
+stand - stånd, lucka
+critical - kritisk, avgörande
+chief - huvudsaklig, främsta, chef, ledare
+detail - detaljera, beskriva i detalj
+switch - strömbrytare, brytare
+relevant - relevant, väsentlig
+justice - rättvisa, rättsskipning
+demand - kräva, efterfrågan, begäran
+advance - framsteg, förskott, avancera, förköpt
+firm - firma, företag
+species - art, sort
+resort - semesterort, sista utväg
+facility - anläggning, faciliteter, utrustning
+minister - minister
+monitor - monitor, skärm, övervaka
+vision - syn, vision
+patient - tålmodig, patient
+actual - faktisk, verklig
+satellite - satellit
+root - rot
+shot - skott, shot
+initial - inledande, initial
+league - liga, förbund, allians
+chair - vara ordförande i, leda, presidiera
+phase - fas, stadium, etapp
+motor - motor, motor-, motordriven
+install - installera, sätta upp, montera
+mass - massa, mass-
+breast - bröst, bröstfilé
+surgery - kirurgi, operation
+component - komponent, del, delkomponent
+enable - möjliggöra, göra möjligt, tillåta
+guarantee - garantera, försäkra, garanti
+fuel - driva, ge bränsle, förse med energi
+freedom - frihet
+stream - bäck, ström, flöde
+pick - val, urval, pick
+hearing - hörsel, förhandling, förhör
+therapy - terapi, behandling
+upper - övre, översta, högre
+prime - förstklassig, främsta, viktig
+urban - stadsmässig, urban, stads-
+load - lasta, last, börda
+finding - resultat, fynd, upptäckt
+challenge - utmana, ifrågasätta, överklaga
+intended - avsedd, tänkt, avsedd för
+hire - hyra, uthyrning, anställning
+mount - sätta sig upp på, montera, öka
+rank - rang, placering, rangordna
+procedure - förfarande, procedur, rutin
+leadership - ledarskap, ledning
+faith - tro, förtroende
+chain - kedja, länka
+domestic - inhemsk, hushålls-, inrikes
+reach - räckvidd, räckhåll, nåbarhet
+sequence - sekvens, följd, ordningsföljd
+inch - tum
+opening - öppning, start, ledig tjänst
+reserve - reservera, reserv
+produce - frukt och grönsaker, jordbruksprodukter
+failure - misslyckande
+approval - godkännande, bifall
+draft - utkast, skissa
+chart - kartlägga, rita diagram
+equal - jämlike, jämlik
+matching - matchande, passande
+disc - skiva, disk
+sponsor - sponsor, sponsra, finansiär
+cast - kasta, rollbesättning, ensemble
+soul - själen, själ
+maintain - underhålla, behålla, upprätthålla
+priority - prioritet, prioritering
+brief - kort, kortfattad, kortvarig
+fix - laga, fixa, lösning
+handle - hantera, handtag
+associate - associera, förknippa, samarbeta
+gain - få, vinna, öka
+depth - djup, djuphet
+concept - begrepp, koncept, idé
+origin - ursprung, härkomst, källa
+battle - kämpa, strid, slåss
+wire - tråd, kabel, ledning
+rural - lantlig, på landsbygden
+obtain - få, erhålla, skaffa
+negative - nej, negativt svar
+proposal - förslag, plan
+conduct - leda, genomföra, uppförande, beteende
+representative - representant, företrädare, typisk
+frequency - frekvens, förekomst
+minor - mindre, obetydlig
+extreme - extrem, ytterlighet
+creation - skapelse, skapande
+chairman - ordförande, styrelseordförande
+violence - våld
+permanent - permanent, bestående, varaktig
+seat - sätta, placera
+philosophy - filosofi, livsåskådning
+regulation - föreskrift, regel, förordning, bestämmelse
+reduction - minskning, reducering, sänkning
+junior - junior, yngre
+whom - vem, som
+presence - närvaro, närhet
+majority - majoritet, flertal, de flesta
+scheme - plan, schema, system
+combination - kombination, blandning
+comfort - tröst, komfort, bekvämlighet
+appeal - överklagande, vädjan, tilltala
+beat - slag, takt, rytm
+household - hushåll, hem, familj
+arms - vapen
+contemporary - samtida, modern, nutida
+spot - upptäcka, få syn på, se
+reasonable - rimlig, förnuftig, vettig
+relief - lättnad
+permit - tillåta, tillstånd, tillåtelse
+proof - bevis, belägg
+instance - exempel, fall
+ideal - ideal, förebild, perfekt mål
+evil - ond, elak, ondska
+shape - forma, påverka, form
+concerned - bekymrad, oroad
+mixed - blandad, mixad
+preparation - förberedelse, förberedelser
+attempt - försök, försöka
+accurate - korrekt, exakt, noggrann
+raw - rå, okokt, obehandlad
+establish - etablera, skapa, inrätta
+extent - utsträckning, omfattning, grad
+aircraft - flygplan, luftfarkost
+conflict - konflikt, strid, motsättning
+concern - oro, bekymmer, angelägenhet
+trouble - stör, orsaka problem, bekymra
+spread - spridning, sprida, breda ut
+specialist - specialist, expert, sakkunnig
+investigation - utredning, undersökning, utredning
+institution - institution, anstalt, organisation
+seek - söka, eftersträva, försöka få
+agenda - dagordning, agenda, program
+psychology - psykologi
+wildlife - vilt, vilda djur, vilda växter
+plain - enkel, slät, odekorerad
+launch - lansera, starta, sätta igång
+holy - helig, helgad
+bond - band, förbindelse
+requirement - krav, förutsättning
+border - gränsa, ligga intill
+debate - debatt, debattera, diskutera
+efficient - effektiv, ändamålsenlig
+commitment - engagemang, åtagande
+constant - ständig, konstant
+pure - ren, oblandad
+hell - helvete
+assume - anta, förutsätta
+confidence - självförtroende, förtroende
+consistent - konsekvent, stadig
+objective - mål, objektiv
+crew - besättning, team
+genre - genre, genré, typ
+slide - glida, slida, glidning
+enhance - förbättra, öka, förstärka
+contribute - bidra, skänka, medverka
+tank - tank, cistern, stridsvagn
+estimate - uppskatta, beräkna, uppskattning, beräkning
+cancel - avboka, annullera, ställa in
+delay - fördröja, försena, dröjsmål, försening
+initiative - initiativ, drivkraft, initiativförmåga
+examination - prov, undersökning, examination
+modify - modifiera, ändra, anpassa
+truly - verkligen, uppriktigt, sannerligen
+universe - universum, världsalltet, kosmos
+perspective - perspektiv, synvinkel, synsätt
+consideration - övervägning, hänsyn, eftertanke
+broad - bred, omfattande
+labour - arbete, arbetskraft
+saving - sparande, besparing
+vary - variera, skilja sig
+contest - tävling, tävla om
+sum - summa, summera
+significantly - avsevärt, betydligt
+temporary - tillfällig, temporär
+contribution - bidrag, insats
+measurement - mätning, mått
+solar - sol-, solenergi
+catch - fångst
+transition - övergång
+split - dela, delning, splittra
+heaven - himlen, paradis
+pregnant - gravid, med barn
+spiritual - andlig, spirituell
+hunting - jakt
+shift - flytta, förskjuta, skifta
+flexible - flexibel, följsam, böjlig
+numerous - många, talrika
+relatively - relativt, hyfsat
+crisis - kris
+massive - massiv, enorm
+revolution - revolution, uppror
+landscape - landskap, miljö
+rapid - snabb, hastig
+sensitive - känslig, ömtålig
+calculate - beräkna, räkna ut, kalkylera
+broadcast - sända, sända ut, sändning
+anniversary - årsdag,jubileum
+resident - invånare,boende,bosatt
+plot - planera,lägga upp,konspirera
+regard - anse,respekt,betrakta
+strike - slå,strejka,strejk
+narrow - göra smalare,avsmalna,begränsa
+threat - hot,fara
+willing - villig,beredd
+operate - driva,använda,fungera
+stable - stabil,stadig
+severe - allvarlig,svår,kraftig
+generate - generera,skapa,framkalla
+capture - fånga,gripa,spela in
+desire - önskan,längtan,vilja
+rubber - gummi,av gummi
+inner - inre
+tone - ton, tonfall, stämning
+alarm - alarmera, larma, väcka oro
+angle - vinkel, synvinkel
+worst - det värsta, värst, värsta
+convert - omvandla, konvertera
+principle - princip, grundsats, regel
+gang - gäng, liga
+fellow - kamrat, kollega, medstudent, medarbetare
+blind - blind, synskadad
+capable - kapabel, duglig
+victory - seger, vinst
+joy - glädje, lycka
+parliament - parlament, riksdag
+citizen - medborgare
+absolute - absolut, fullständig, total
+concentration - koncentration, fokus
+evaluate - utvärdera, bedöma, värdera
+tropical - tropisk
+bet - satsa, slå vad, lägga ett vad
+existence - existens, tillvaro
+apparently - uppenbarligen, tydligen
+surrounding - omgivande, omkringliggande
+popularity - popularitet, uppskattning
+desert - överge, lämna
+worse - värre, sämre
+fundamental - grundläggande, fundamental, basal
+somewhat - något, till viss del, lite
+emphasis - betoning, fokus, vikt
+aspect - aspekt, sida, synsätt
+crash - krock, krascha, krasch
+shadow - skugga
+infection - infektion
+expense - kostnad, utgift
+extend - förlänga, utöka
+entirely - helt, fullständigt
+rescue - rädda, räddning
+closely - noggrant, nära
+shooting - skjutning, inspelning
+elsewhere - annanstans
+conservative - konservativ, traditionsbunden
+shock - chock, chockera
+demonstrate - demonstrera, visa
+rush - skynda, rusa, rusning
+whereas - medan, däremot
+acceptable - acceptabel, godtagbar
+satisfied - nöjd, tillfreds
+sentence - döma, utdöma
+wealth - rikedom, förmögenhet
+venue - evenemangsplats, lokal, plats
+vital - viktig, livsviktig, avgörande
+obligation - skyldighet, plikt, åtagande
+insight - insikt, förståelse
+outcome - resultat, utfall
+armed - beväpnad, utrustad
+partly - delvis, till viss del
+hunt - jakt, sökande
+moral - moraliskt, moralisk, moral
+burn - brännskada, brännmärke
+tough - tålig, svår, tuff
+incident - händelse, incident, tillbud
+decrease - minska, minskning, sjunka, nedgång
+minority - minoritet, mindretal
+defence - försvar, skydd
+wise - klok, vis, förståndig
+vitamin - vitamin, vitaminer
+widely - brett, allmänt, i stor utsträckning
+emotional - känslosam, känslomässig, emotionell
+fault - fel, skuld, ansvar
+silk - siden
+hurt - smärta, värk, sår
+slip - glida, slinta, smyga in
+witness - vittne, bevittna
+assess - bedöma, uppskatta, utvärdera
+loose - lös, slapp
+increasingly - alltmer, i allt högre grad
+routine - rutinmässig, vardaglig
+basically - i huvudsak, i grunden
+pace - tempo, takt, gå fram och tillbaka
+wage - lön, timlön
+observation - observation, iakttagelse
+opposition - motstånd, opposition
+recall - minnas, erinra
+rapidly - snabbt, hastigt
+vast - vidsträckt, enorm, mycket stor
+outline - översikt, skiss, skissera, redogöra för
+wrap - slå in, linda, täcka
+licence - licens, tillstånd, körkort
+discipline - disciplin, ordning, självkontroll
+commonly - vanligtvis, ofta, allmänt
+inform - informera, meddela, underrätta
+cry - gråt, rop
+largely - till stor del, huvudsakligen, mestadels
+stretch - sträcka, tänja, sträcka ut, period
+furthermore - dessutom, vidare
+decline - avböja, minska, nedgång, försämring
+adopt - adoptera, ta till sig, anta
+outer - yttre, utvändig
+crop - gröda, skörd
+reputation - rykte, anseende
+curve - kurva, krökning, sväng
+passage - avsnitt, gång, passage
+logical - logisk, rimlig
+criticism - kritik, omdöme
+initially - inledningsvis, initialt, först
+pointed - spetsig,vass
+mistake - förväxla,ta fel på,missta sig
+mineral - mineral,mineraler
+fortune - lycka,förmögenhet,öde
+exploration - utforskning,upptäcktsresa,utflykt
+tune - melodi,låt,tonföljd
+slave - slav
+ethical - etisk,moraliskt
+struggle - kämpa,kamp,strid,ansträngning
+ultimately - i slutändan,till slut,slutligen
+artificial - konstgjord,artificiell
+constantly - ständigt,hela tiden,konstant
+resolve - lösa,bestämma (sig),avgöra
+bunch - klase,bunt,grupp
+lung - lunga
+tale - saga, berättelse
+opposed - emot, mot
+cure - bota, botemedel, kur
+harm - skada, vålla skada
+engage - engagera sig, delta, involvera
+suspect - misstänka, misstänkt
+crucial - avgörande,mycket viktigt
+pitch - tonhöjd,ljudnivå
+offensive - stötande,förolämpande
+dozen - dussin,tolv
+occasionally - ibland,då och då, emellanåt
+apparent - uppenbar, tydlig
+recover - återhämta sig, tillfriskna, återfå
+fold - veck, vikning
+approve - godkänna, godkännande
+desperate - desperat, förtvivlad
+participant - deltagare
+drag - dra, släpa
+rely - lita (på), förlita sig på
+silence - tystnad, tysthet
+organ - organ
+satisfy - tillfredsställa, göra nöjd
+shelter - skydd, tillflykt, härbärge
+preserve - bevara, skydda
+praise - beröm, lovord
+realistic - realistisk, verklighetstrogen
+float - flyta, sväva
+acquire - förvärva, skaffa, få
+retain - behålla, bevara
+tunnel - tunnel
+distribute - dela ut, distribuera, sprida
+dramatic - dramatisk, spännande, teatralisk
+nevertheless - ändå, trots det, emellertid
+flame - flamma, låga
+elderly - äldre, åldrig
+extraordinary - extraordinär, ovanlig, enastående
+illustration - illustration, bild, exempel
+construct - konstruera, bygga, skapa
+detect - upptäcka, känna av, identifiera
+complicated - komplicerad, invecklad, svår
+collapse - falla ihop, kollapsa, rasa
+barrier - barriär, hinder, spärr
+arise - uppstå, uppkomma, dyka upp
+reveal - avslöja, visa, göra känt
+strict - sträng, strikt, hård
+enquiry - förfrågan, fråga
+intense - intensiv, stark
+steady - stadig, jämn
+blame - skylla, skuld
+decent - anständig, hyfsad
+anger - ilska, vrede
+rid - bli av med, befria
+alter - ändra
+reward - belöning, belöna
+artistic - konstnärlig, kreativ
+slight - liten, svag, lätt
+deeply - djupt, starkt
+pursue - sträva efter, förfölja, följa
+grab - greppa, ta, fånga
+observe - observera, iaktta, se
+bacteria - bakterier
+transform - förvandla,omvandla,transformera
+bullet - kula,projektil,patronkula
+encounter - möta,stöta på
+notion - idé,uppfattning,föreställning
+defend - försvara,skydda
+aggressive - aggressiv,angripande
+dig - gräva
+deny - förneka,neka
+folding - hopfällbar,fällbar
+prospect - utsikt,möjlighet,framtidsutsikt
+cite - citera,ange,hänvisa till
+imagination - fantasi,föreställningsförmåga
+shade - skugga,nyans
+rhythm - rytm
+unexpected - oväntad, överraskande
+characteristic - kännetecken, egenskap, typisk
+defeat - besegra, nederlag
+shame - skam
+wherever - varhelst, vart du än, var som helst
+surround - omge, omringa
+divide - klyfta, delning, skiljelinje
+deserve - förtjäna, vara värd
+nerve - nerv, mod
+acknowledge - erkänna, bekräfta, medge
+impressed - imponerad
+slope - sluttning, lutning, luta
+lean - luta sig, luta
+excuse - ursäkt, ursäkta, förlåta
+courage - mod, tapperhet
+settle - lugna, lösa, vänja sig, avgöra
+propose - föreslå, framlägga
+criterion - kriterium, måttstock
+phenomenon - fenomen, företeelse
+conscious - medveten, vaken
+remark - anmärkning, påpeka
+convinced - övertygad, säker
+gradually - gradvis, successivt
+afterwards - efteråt, senare
+opponent - motståndare, motspelare
+wound - sår, såra, skada
+elect - välja, utse
+sticky - klibbig, kladdig
+delight - glädja, förtjusning, glädje
+declare - förklara, tillkännage, deklarera
+affair - affär, angelägenhet, förhållande
+heel - häl, klack
+justify - rättfärdiga, motivera, försvara
+possess - äga, inneha, besitta
+hollow - ihålig, tom, urholkad
+harmful - skadlig, farlig
+mysterious - mysterisk, gåtfull
+pose - ställa, utgöra, skapa
+nightmare - mardröm, mardrömsupplevelse
+impose - införa, påtvinga, ålägga
+favour - föredra, gynna, stödja
+urge - uppmana, uppmuntra, driva på
+creature - varelse, djur
+sympathy - sympati, medkänsla, medlidande
+resist - motstå, stå emot, kämpa emot
+bent - böjd, krökt
+interpret - tolka, förklara
+bitter - bitter, besk
+honour - ära, heder, hedra
+illustrate - illustrera, visa, förklara
+shallow - grund, ytlig
+pile - hög, stapel, stapla, samla
+humour - humor, komik
+offence - förseelse, brott, förolämpning
+decoration - dekoration, prydnad, utsmyckning
+adapt - anpassa, anpassa sig, omarbeta
+neat - prydlig, snygg, ordnad
+imply - antyda, insinuera
+critic - kritiker, recensent
+enthusiasm - entusiasm, iver
+confusing - förvirrande, svår att förstå
+weakness - svaghet, brist
+scream - skrika, skrik
+emerge - framträda, dyka upp, komma fram
+pupil - elev, pupill
+expectation - förväntning, förväntan
+interrupt - avbryta, störa
+shocked - chockad, förskräckt
+delighted - förtjust, mycket glad
+judgement - omdöme, bedömning
+regret - ångra, ånger
+oppose - motsätta sig, vara emot
+lively - livlig, livfull, pigg
+sweep - sopa, sopa undan
+expose - avslöja, utsätta, exponera
+inspire - inspirera, motivera
+stiff - stel, styv
+accompany - följa med, åtfölja
+hesitate - tveka
+rub - gnugga, gnida
+emphasize - betona, framhäva
+steep - brant
+forgive - förlåta
+depressed - deprimerad, nedstämd
+wealthy - rik, förmögen
+govern - regera, styra
+feather - fjäder
+owe - vara skyldig, vara skyldig pengar
+melt - smälta
+curved - böjd, krökt, kurvad
+swear - svära, svära på, svära (fult ord)
+threaten - hota, hota med
+enthusiastic - entusiastisk, ivrig
+anxious - ängslig, orolig, nervös
+insist - insistera, insistera på
+deliberately - avsiktligt, med flit, medvetet
+obey - lyda, följa
+multiply - multiplicera, gångra, föröka
+humorous - humoristisk, rolig, skämtsam
+dominate - dominera, styra, behärska
+abandon - överge, lämna, avstå från
+psychologist - psykolog
+beg - be, tigga, bönfalla
+sincere - uppriktig, ärlig
+dismiss - avvisa, avskeda, avfärda
+deliberate - avsiktlig, genomtänkt, medveten
+impress - imponera, göra intryck
+circumstance - omständighet, förhållande
+whisper - viska, viskning
+unconscious - medvetslös, omedveten
+ashamed - skamsen, generad
+stare - stirra, glo
+upwards - uppåt, uppåtgående
+depressing - deprimerande, dyster
+offend - såra, förolämpa
+criticize - kritisera, anmärka på
+accuse - anklaga, beskylla
+dishonest - oärlig, ohederlig
+impatient - otålig
+downwards - nedåt, neråt
+bear - stå ut, uthärda, tolerera
+close - slut, avslutning, slutet
+long-term - långsiktig, långsiktigt, på lång sikt
+pension - pension, ålderspension
+plus - plus, extra, dessutom
+tear - riva sönder, slita sönder, reva
+tear - reva, slit, hål
+wind - vrida, slingra, snurra runt
+can - konservburk, burk, kunna
+one - en, ett, man
+do - göra, utföra
+like - gilla, tycka om, som, favorit
+last - sista, sist, vara kvar, fortsätta
+long - lång, länge
+live - bo, leva, direktsänd
+second - andra, sekund
+light - lätt, ljus, tända
+close - nära, stänga, slut
+bank - banken, bank
+kind - vänlig, snäll, sort
+match - match, tävling, passa
+minute - minut, mycket liten
+lie - ljuga, lögn
+o'clock - klockan
+info - info, information
+terms - villkor, termer
+forum - forum, diskussionsforum
+index - index, register
+rating - betyg, omdöme, rankning
+password - lösenord
+audio - ljud, ljudspår, ljudupptagning
+making - tillverkning, skapande, framställning
+id - detet, id
+format - format, utformning, formatering
+electronics - elektronik, elektronikapparater
+database - databas
+federal - federal, statlig
+mortgage - bolån, inteckning
+corporation - företag, bolag, aktiebolag
+teens - tonåren, tonåringar
+bid - bud, anbud, bjuda
+logo - logotyp, logga
+registration - registrering, anmälan, inskrivning
+mode - läge, modus
+super - super, jättebra, toppen
+foundation - grund, fundament, stiftelse
+prior - tidigare, föregående
+navigation - navigering, navigation
+kit - kit, sats, uppsättning
+retail - detaljhandel, återförsäljning
+input - inmatning, bidrag, synpunkter
+valid - giltig, giltigt
+testing - testning, provning, tester
+abstract - abstrakt, teoretisk
+output - utdata, produktion, resultat
+resolution - beslut, lösning, upplösning
+assistance - hjälp, bistånd, assistans
+graphics - grafik, bildmaterial, bilder
+protein - protein
+transportation - transport, transporter, transportmedel
+membership - medlemskap
+moving - rörande, gripande
+programming - programmering
+evaluation - utvärdering
+monthly - månatlig, månadsvis
+basket - korg
+weekly - veckovis, veckovis
+installation - installation, uppsättning
+auction - auktion
+random - slumpmässig, slumpartad
+certificate - certifikat, intyg
+motion - rörelse, förslag
+trading - handel
+coverage - täckning, omfattning
+naked - naken, oskyddad
+publishing - publicering, utgivning, förlagsverksamhet
+palm - handflata, handens innerdel
+manufacturing - tillverkning, produktion
+fantasy - fantasy, fantasi
+bug - insekt, fel, bugg
+rose - ros
+joint - gemensam, led
+reporting - rapportering, rapport
+nursing - omvårdnad, sjuksköterskeyrket
+recovery - återhämtning, återställning
+comprehensive - omfattande, heltäckande, grundlig
+universal - universell, allmän, allomfattande
+counter - disk, bänk, räknare, bemöta
+automatically - automatiskt
+workshop - workshop, verkstad, seminarium
+extension - tillägg, förlängning
+golden - guldfärgad, gyllene, värdefull
+lighting - belysning, ljussättning
+gene - gen
+icon - ikon, symbol, förebild
+delete - radera, ta bort
+aids - hjälpmedel, hjälp
+graphic - grafisk, tydlig, chockerande
+tag - etikett, tagg, märka
+framework - ramverk, struktur
+disk - disk, skiva
+revenue - intäkt, inkomst
+gaming - spelande, datorspelande
+clip - klämma, clips
+partnership - partnerskap, samarbete
+editorial - ledare, ledarartikel, redaktionell
+economics - ekonomi, nationalekonomi
+acid - syra, frätande
+failed - misslyckad, underkänd
+ultimate - yttersta, slutgiltig, slutlig
+forecast - prognos, förutsägelse, förutspå
+accuracy - noggrannhet, exakthet
+dynamic - dynamisk, dynamik
+gender - kön, genus
+agriculture - jordbruk, lantbruk
+infrastructure - infrastruktur
+nutrition - näring, kost
+instant - omedelbar, omedelbart, ögonblicklig
+automatic - automatisk, automatiserad, självgående
+healthcare - sjukvård, hälsovård
+participation - deltagande, medverkan
+convention - kongress, konvent, möte
+principal - rektor, viktigast, främst
+cruise - kryssning, kryssa
+dealer - handlare, återförsäljare, langare
+nearby - nära, närliggande, i närheten
+exposure - exponering, utsatthet
+signature - underskrift, signatur
+circuit - krets, slinga, runda
+hip - höft
+promotion - befordran, kampanj
+dot - punkt, prick
+hidden - gömd, dold
+revision - revidering, ändring
+conservation - bevarande, skydd, naturvård
+evolution - utveckling, evolution
+operator - operatör, företag
+usage - användning, bruk
+ink - bläck
+lane - fil, körfält
+sporting - sportslig, rättvis
+organic - ekologisk, organisk
+equivalent - motsvarande, ekvivalent
+curriculum - läroplan, kursplan
+investor - investerare, placerare
+elementary - grundläggande, enkel
+exit - utgång, lämna
+highway - motorväg, huvudväg
+booking - bokning, reservation
+portion - del, portion
+notebook - anteckningsbok, anteckningsblock
+disabled - funktionsnedsatt, funktionshindrad, avaktiverad
+retirement - pension, pensionering
+visa - visum
+lens - lins, objektiv
+democratic - demokratisk
+bound - bunden, knuten, begränsad
+recognition - igenkänning, erkännande
+territory - territorium, område, revir
+disability - funktionsnedsättning, funktionshinder
+extensive - omfattande, omfattlig
+affordable - prisvärd, överkomlig
+outstanding - utmärkt, enastående
+tournament - turnering, tävling
+terminal - terminal, ändstation
+empire - imperium, rike
+newly - nyligen, alldeles nyss
+expansion - utvidgning, expansion
+downtown - centralt, centrum, innerstad
+implement - genomföra, införa, verkställa
+sufficient - tillräcklig, nog
+awareness - medvetenhet, kunskap
+governor - guvernör, landshövding
+democracy - demokrati
+insert - sätta in, föra in, infoga
+biological - biologisk
+romance - romantik, kärlekshistoria
+bargain - fynd, kap
+satisfaction - tillfredsställelse, belåtenhet
+intellectual - intellektuell, bildad person
+carbon - kol
+interaction - interaktion, samspel
+dependent - beroende
+mechanical - mekanisk, maskinell
+applicant - sökande
+diversity - mångfald, variation
+deposit - insättning, handpenning, deposition
+seminar - seminarium
+specify - specificera, ange
+concrete - konkret, betong
+completion - slutförande, färdigställande
+voting - omröstning, röstande
+consumption - konsumtion, förbrukning
+consultant - konsult, rådgivare
+ownership - ägande, äganderätt, ansvar
+sustainable - hållbar, uthållig
+innovation - innovation, nyskapelse, nyhet
+parallel - parallell, likartad
+bold - modig, djärv, vågad
+opera - opera, operaföreställning
+asset - tillgång, resurs, värde
+exception - undantag
+duration - varaktighet, längd, tid
+fabric - tyg, material, struktur
+primarily - huvudsakligen, främst, i första hand
+recruitment - rekrytering, anställning
+cute - söt, gullig, charmig
+expertise - expertis, sakkunskap, kompetens
+mechanism - mekanism, system, funktion
+welfare - välfärd, socialbidrag, välmående
+peer - jämnårig, kamrat, jämlike
+innovative - innovativ, nyskapande
+legend - legend, sägen, legendfigur
+monster - monster, odjur
+formation - formation, bildning, utformning
+rail - räls, räcke, ledstång
+determination - beslutsamhet, uthållighet, målmedvetenhet
+animation - animation, tecknad film, animerad film
+rob - råna, stjäla från, plundra
+ongoing - pågående, fortlöpande
+era - era, tidsålder, epok
+analyst - analytiker, expert
+attachment - bilaga, bifogad fil, anknytning
+comic - rolig, komisk, serie, serietidning
+jet - jetflygplan, strålflygplan, jet
+crack - spricka, spräcka
+craft - hantverk, tillverka, utforma
+terrorism - terrorism, terrorhandlingar
+ethnic - etnisk
+vertical - lodrät, vertikal
+interpretation - tolkning
+deck - däck, altan, terrass
+temple - tempel, tinning
+genetic - genetisk
+immigration - invandring
+inquiry - förfrågan, fråga
+exhibit - ställa ut, utställning, föremål
+visible - synlig
+receiver - mottagare
+progressive - progressiv
+championship - mästerskap
+depression - depression,nedstämdhet
+tissue - näsduk,servett
+fraud - bedrägeri,fusk
+workplace - arbetsplats
+clinic - klinik,mottagning
+packet - paket,påse,förpackning
+placement - placering,utplacering
+subsequent - efterföljande,senare
+mayor - borgmästare
+adequate - tillräcklig,adekvat
+hence - därför,alltså,således
+occupation - yrke,befattning
+radiation - strålning
+overseas - utomlands, utländsk, över havet
+globe - jordglob, glob
+medication - medicin, läkemedel
+pride - stolthet
+independence - självständighet, oberoende
+survival - överlevnad
+screening - screening, kontroll, undersökning
+lifetime - livstid, livslängd
+puzzle - pussel, gåta
+penalty - straff, påföljd, böter
+casual - avslappnad, ledig, informell
+divorce - skilsmässa, skilja sig
+boost - ökning, förstärkning, öka, höja
+scholarship - stipendium
+pension - pension, ålderspension
+diverse - varierad, mångfaldig, blandad
+genuine - äkta, uppriktig
+overnight - över natten, under natten
+exceed - överskrida, överstiga
+probability - sannolikhet, chans
+literary - litterär
+pill - tablett, piller
+theft - stöld
+seeker - sökare, sökande
+wisdom - visdom
+deadline - deadline, sista dag
+shore - strand, kust
+destruction - förstörelse, förintelse
+disorder - störning, rubbning
+conventional - konventionell, traditionell, vanlig
+habitat - livsmiljö, habitat, naturlig miljö
+punk - punk, punkare
+besides - dessutom, förutom
+collector - samlare
+convenience - bekvämlighet, enkelhet
+terror - skräck, terror
+clerk - expedit, kontorist
+orchestra - orkester, symfoniorkester
+moreover - dessutom, vidare
+lottery - lotteri, lott
+aside - åt sidan
+trace - spår, spåra
+voluntary - frivillig, frivilligt
+consult - rådfråga, konsultera
+greatly - mycket, i hög grad
+arrow - pil, pilspets
+weird - konstig, underlig, märklig
+oxygen - syre
+stroke - slag, slaganfall, stroke
+headquarters - huvudkontor, huvudkvarter
+hook - krok, hake
+proceed - fortsätta, gå vidare
+timing - tidpunkt, tajming
+donation - donation, gåva
+workforce - arbetsstyrka, personal
+founder - grundare, grundläggare
+steam - ånga
+restore - återställa, restaurera
+variation - variation, avvikelse
+chase - jaga, förfölja, jakt
+fame - berömmelse, kändhet
+extract - utdrag, extrakt, ta ut
+eliminate - eliminera, ta bort, utrota
+preference - preferens, förkärlek, val
+shaped - formad, formgiven
+instantly - omedelbart, genast, direkt
+artwork - konstverk, målning, konst
+terrorist - terrorist
+suffering - lidande, plåga
+neutral - neutral, opartisk
+rat - råtta
+spectacular - spektakulär, imponerande, storslagen
+jury - jury, nämnd
+potentially - potentiellt, eventuellt, möjligtvis
+considerable - betydande, avsevärd, omfattande
+alien - utomjording, utomjordisk, främmande
+thesis - avhandling, uppsats
+frequent - frekvent, ofta
+distinct - distinkt, tydlig, olika
+hopefully - förhoppningsvis
+differ - skilja sig, avvika, vara olika
+candle - ljus, stearinljus
+formerly - tidigare, förr
+comparative - jämförande, komparativ, jämförelsevis
+strictly - strängt, strikt
+psychological - psykologisk, psykisk
+elegant - elegant, stilfull, graciös
+margin - marginal, kant
+fake - falsk, fejkad, oäkta
+commander - befälhavare, kommendör, befäl
+interval - uppehåll, intervall, mellanrum
+spare - reserv, extra, avvara, skona
+proportion - andel, proportion
+significance - betydelse, innebörd
+scenario - scenario, situation
+exotic - exotisk, främmande
+mate - kompis, partner, para sig
+grocery - mataffär, matvaror, livsmedelsaffär
+emission - utsläpp, emission
+balanced - balanserad, jämviktig
+exclude - utesluta, exkludera
+anxiety - ångest, oro
+prompt - uppmana, få, sätta igång
+precious - dyrbar, värdefull
+annually - årligen, varje år
+essentially - i huvudsak, i grunden, i princip
+isolated - isolerad, avskild, ensam
+compound - förening, sammansättning, kemisk förening
+technological - teknologisk, teknisk
+demonstration - demonstration, protest
+addiction - beroende, missbruk
+identical - identisk, exakt likadan
+observer - observatör, iakttagare
+somehow - på något sätt, på något vis
+adjust - justera, anpassa, ställa in
+sophisticated - sofistikerad, avancerad, förfinad
+darkness - mörker
+manufacture - tillverka, producera, framställa
+challenging - utmanande, krävande
+landing - landning, avsats, ankomst
+composer - kompositör, tonsättare
+bias - partiskhet, fördom, snedvridning
+dairy - mejeriprodukter, mejeri, mjölkprodukter
+tap - kran, knacka, trycka lätt
+additionally - dessutom, därutöver
+martial - militär, strids-, krigs-
+wheat - vete
+unity - enhet, enighet, samhörighet
+parade - parad, procession
+trigger - utlösare, utlösa, orsak
+fever - feber
+inflation - inflation, prisstegring
+reasonably - rimligt, ganska, någorlunda
+treasure - skatt, dyrbarhet, skattkista
+limitation - begränsning, inskränkning
+curious - nyfiken, frågvis
+stunning - häpnadsväckande, fantastisk, slående
+ton - ton
+immune - immun, skyddad
+incorrect - felaktig, inkorrekt, fel
+perception - uppfattning, perception
+canal - kanal
+dive - dykning, dopp, dyka
+assumption - antagande, förmodan
+incentive - incitament, belöning
+assure - försäkra, intyga
+brick - tegelsten, tegel
+shortly - snart, inom kort
+cabin - stuga, koja
+journalism - journalistik, pressarbete
+interact - interagera, samspela
+gorgeous - praktfull, fantastisk, väldigt vacker
+tribe - stam, folkgrupp
+skilled - skicklig, duktig, erfaren
+confusion - förvirring, oklarhet
+medal - medalj
+harbour - hamn
+bat - fladdermus, slagträ
+precise - precis, exakt
+cave - grotta, håla
+creativity - kreativitet
+overcome - övervinna, klara av
+inspector - inspektör, kontrollant
+trap - fälla, fånga
+fool - dumbom, narr, dåre
+racial - rasrelaterad, ras-
+integrate - integrera, förena, sammanfoga
+jail - fängelse, häkte
+scratch - repa, skrapa, rivsår
+rocket - raket
+nasty - otrevlig, elak, äcklig
+invasion - invasion, angrepp
+strengthen - stärka, förstärka
+motivation - motivation, drivkraft
+consistently - konsekvent, stadigt, regelbundet
+subsequently - därefter, senare, efteråt
+thumb - tumme
+restriction - begränsning, restriktion
+incorporate - införliva, inkludera, integrera
+dominant - dominerande, ledande
+sponsorship - sponsring, sponsorstöd
+fraction - bråk, del, bråkdel
+uncertainty - osäkerhet, tvekan
+marker - tuschpenna, markeringspenna, märkpenna
+beneficial - fördelaktig, nyttig, gynnsam
+fabulous - fantastisk, underbar, strålande
+literally - bokstavligen, ordagrant
+spice - krydda, kryddämne, kryddor
+tension - spänning, oro, anspänning
+envelope - kuvert, omslag
+remarkable - anmärkningsvärd, enastående, märkvärdig
+assign - tilldela, ge, uppdra
+accommodate - inrymma, rymma, tillgodose
+lyric - låttext, text, sångtext
+dump - slänga, kasta, dumpa
+warming - uppvärmning, värmning
+entrepreneur - entreprenör,företagare
+excessive - överdriven,för mycket
+consequently - följaktligen,därför
+freely - fritt,utan begränsning
+briefly - kort,kortfattat
+genius - geni,begåvning
+barely - knappt,nätt och jämnt
+balloon - ballong
+urgent - brådskande,akut
+indication - tecken,indikation
+roughly - ungefär,cirka
+accurately - noggrant,exakt
+thoroughly - grundligt,noggrant
+questionnaire - enkät,frågeformulär
+dare - våga,töras
+conspiracy - konspiration, sammansvärjning
+evident - uppenbar, tydlig
+tackle - ta itu med, tackla, angripa
+panic - panik
+basement - källare
+efficiently - effektivt
+textbook - lärobok, kursbok
+entertaining - underhållande, rolig
+hypothesis - hypotes, antagande
+precisely - precis, exakt
+widespread - utbredd, allmän
+homeless - hemlös, bostadslös
+publicity - publicitet, uppmärksamhet
+marathon - maraton, långlopp
+badge - märke, bricka, namnbricka
+wrist - handled
+civilization - civilisation
+helmet - hjälm
+tsunami - tsunami
+scholar - forskare,lärd,akademiker
+accomplish - uppnå,åstadkomma
+myth - myt
+gig - spelning,gig
+accent - accent,uttal
+fare - biljettpris,avgift
+herb - ört
+cliff - klippa
+ballet - balett
+distant - avlägsen,fjärran
+worm - mask
+deadly - dödlig, livsfarlig
+necessity - nödvändighet, nöd
+obesity - fetma, svår övervikt
+survivor - överlevande, överlevare
+undertake - åta sig, ta på sig, påbörja
+tear - tår, riva, slita
+tragedy - tragedi, katastrof
+lately - på sistone, nyligen
+likewise - likaså, också, detsamma
+charming - charmig, förtjusande, attraktiv
+restrict - begränsa, inskränka
+beside - bredvid, intill, vid sidan av
+ladder - stege
+dramatically - dramatiskt, markant, kraftigt
+negotiation - förhandling, förhandlingar
+controversial - omstridd, kontroversiell
+blanket - filt, täcke
+pursuit - strävan, jakt
+greenhouse - växthus
+colony - koloni
+temporarily - tillfälligt, provisoriskt
+transmit - sända, överföra, vidarebefordra
+hunger - hungerkänsla, hunger
+surgeon - kirurg
+magnificent - magnifik, storslagen, praktfull
+norm - norm, standard
+fossil - fossil
+therapist - terapeut, psykolog
+promising - lovande, hoppfull
+thorough - grundlig, noggrann, heltäckande
+cope - klara (sig), hantera
+controversy - kontrovers, debatt
+choir - kör
+spokesman - talesperson, talesman
+sufficiently - tillräckligt, nog
+racism - rasism
+modest - blygsam, anspråkslös, måttlig
+clarify - klargöra, förklara, tydliggöra
+activate - aktivera, sätta igång, starta
+depart - lämna, avgå, avresa
+considerably - betydligt, avsevärt, markant
+useless - värdelös, oanvändbar
+enjoyable - trevlig, underhållande, njutbar
+negotiate - förhandla, förhandla om, diskutera
+exploit - utnyttja, exploatera, dra nytta av
+permanently - permanent, för alltid
+distinguish - skilja, urskilja
+patience - tålamod
+sometime - någon gång, vid något tillfälle
+alongside - bredvid, tillsammans med
+probable - sannolik, trolig
+appropriately - lämpligt, passande
+withdraw - ta ut, dra tillbaka, dra sig ur
+pause - paus, uppehåll, pausa
+globalization - globalisering
+corridor - korridor, gång
+rebuild - återuppbygga, bygga om
+memorable - minnesvärd, minnesvärt
+monument - monument, minnesmärke
+loyal - lojal, trogen
+spite - ondska, illvilja, trots
+guideline - riktlinje, vägledning, anvisning
+tendency - tendens, benägenhet, lutning
+embrace - omfamna, omfatta, krama
+purely - endast, enbart, uteslutande
+skull - skalle, kranium
+adequately - tillräckligt, adekvat
+fragment - fragment, bit, stycke
+recruit - rekrytera, rekryt, nyanställd
+ambulance - ambulans
+scandal - skandal, affär
+rival - rival, konkurrent
+accountant - revisor, bokförare, ekonom
+offender - förbrytare, gärningsman, lagöverträdare
+refugee - flykting, asylsökande
+mechanic - mekaniker,reparatör
+firmly - fast,stadigt,bestämt
+outfit - outfit,klädsel,klädset
+altogether - helt,totalt,sammanlagt
+equip - utrusta,förse
+compulsory - obligatorisk,tvingande
+severely - allvarligt,kraftigt
+whoever - den som,vem som helst
+regulate - reglera,kontrollera,styra
+shortage - brist,underskott
+spill - spilla,välta ut
+goodness - godhet,herregud
+bombing - bombning
+inevitable - oundviklig,ofrånkomlig
+swallow - svälja
+cue - signal, ledtråd
+drought - torka, torkperiod
+heal - läka, bota
+passionate - passionerad, entusiastisk
+economist - ekonom, nationalekonom
+litter - skräp, nedskräpning
+viewpoint - synpunkt, ståndpunkt, perspektiv
+cheer - jubel, hejande; heja, uppmuntra
+extensively - omfattande, ingående, i stor utsträckning
+ridiculous - löjlig, orimlig, absurd
+elbow - armbåge, armbågsled
+specialize - specialisera sig på, inrikta sig på
+stimulate - stimulera, uppmuntra, väcka intresse
+hilarious - jätterolig, hysteriskt rolig
+unfortunate - olycklig, oturlig, olyckligt
+defender - försvarare, beskyddare
+racist - rasist, rasistisk
+convey - förmedla, uttrycka
+fond - förtjust, förtjust i
+prohibit - förbjuda, hindra
+suspend - avstänga, tillfälligt stoppa, hänga
+illusion - illusion, synvilla
+tragic - tragisk
+stance - hållning, ståndpunkt, ställning
+derive - härröra från, härleda, få
+dull - tråkig, trubbig, slö
+critically - kritiskt
+fortunate - lyckligt lottad, tursam, lycklig
+unacceptable - oacceptabel, oacceptabelt
+honesty - ärlighet
+suburb - förort, bostadsområde
+relieve - lindra, avlasta
+evolve - utvecklas, förändras gradvis
+scare - skräck, skrämma
+historian - historiker
+comprise - omfatta, bestå av
+referee - domare, matchdomare
+broadly - i stora drag, i stort sett
+speculation - spekulation, gissning
+shocking - chockerande, upprörande
+anticipate - förvänta sig, räkna med
+unite - förenas, förena
+ruin - ruin, förstöra
+openly - öppet, uppriktigt
+convincing - övertygande, trovärdig
+optimistic - optimistisk, hoppfull
+certainty - visshet, säkerhet
+cheek - kind, skinka
+predictable - förutsägbar, väntad
+pity - medlidande, synd
+accidentally - av misstag, oavsiktligt
+steadily - stadigt, jämnt
+undergo - genomgå, utsättas för
+troop - trupp, grupp
+inevitably - oundvikligen, oundvikligt
+nowadays - nu för tiden, nuförtiden
+perceive - uppfatta, uppleva, förstå
+disappointment - besvikelse
+robbery - rån, stöld med våld
+amusing - rolig, underhållande
+risky - riskabel, riskfylld, farlig
+desperately - desperat, förtvivlat
+reinforce - förstärka, stärka, befästa
+emotionally - emotionellt, känslomässigt
+absorb - absorbera, suga upp, ta upp
+occupy - uppta, ockupera, besätta
+chop - hacka, hugga, finhacka
+compose - komponera, skapa, skriva
+miner - gruvarbetare
+spectator - åskådare
+obstacle - hinder, svårighet
+gesture - gest, handrörelse, tecken
+litre - liter
+fundamentally - grundläggande, i grunden, fundamentalt
+metaphor - metafor, bildlig jämförelse
+furious - rasande, ursinnig
+sympathetic - medkännande, sympatisk
+isolate - isolera, avskilja
+remarkably - anmärkningsvärt, förvånansvärt
+stall - stånd, bås, stopp
+miserable - olycklig, eländig
+trillion - biljon
+apology - ursäkt, beklagande
+awkward - obekväm, pinsam, klumpig
+wander - vandra, strosa, irra omkring
+relieved - lättad, befriad
+ancestor - förfader, anfader, föregångare
+mosque - moské
+terribly - fruktansvärt, hemskt, väldigt
+implication - implikation, antydning, följd
+sibling - syskon
+genuinely - verkligen, uppriktigt
+flavour - smak
+motivate - motivera, peppa
+coincidence - tillfällighet, slump
+confess - erkänna, bekänna
+fulfil - uppfylla, fullfölja
+disagreement - oenighet, meningsskiljaktighet
+firefighter - brandman
+slogan - slogan, slagord
+classify - klassificera, sortera
+leaflet - flygblad, broschyr
+trait - egenskap, karaktärsdrag
+spokesperson - talesperson
+resign - avgå, säga upp sig
+recession - lågkonjunktur
+astonishing - häpnadsväckande, förbluffande, imponerande
+devote - ägna, tillägna
+discourage - avskräcka, hämma
+colourful - färgglad, färgrik, färgstark
+novelist - romanförfattare, författare
+inherit - ärva
+spoil - förstöra, skämma bort
+invade - invadera, tränga in i
+ethic - etik, moral
+spokeswoman - taleskvinna, talesperson
+broadcaster - sändningsföretag, sändare
+disturb - störa, rubba
+forbid - förbjuda
+reckon - anta, tro, räkna med
+infer - sluta sig till,dra slutsats
+unfold - veckla ut,utvecklas
+speculate - spekulera,anta
+tonne - ton,tonne
+distract - distrahera,avleda
+disappoint - göra besviken,svika
+precede - föregå,komma före
+settler - nybyggare,bosättare
+starve - svälta,svälta ihjäl
+firework - fyrverkeri,fyrverkeripjäs
+erupt - utbryta,eruptera
+inhabitant - invånare,innevånare
+protester - demonstrant,protesterande
+terrify - skrämma,förskräcka
+full-time - på heltid,heltids
+make-up - smink
+part-time - deltid, på deltid
+short-term - kortvarig, kortsiktig
+so-called - så kallad, så kallade
+rock - sten, gunga
+lead - leda, ledning
+ring - ring, ringa
+rest - vila
+race - tävling, tävla
+wind - vind, linda
+bear - björn, bära, tåla
+mine - gruva, min
+refuse - vägra
+copyright - upphovsrätt
+shipping - frakt, leverans
+directory - katalog, adressbok, mapp
+listing - annons, lista
+thread - tråd, diskussionstråd
+archive - arkiv, arkivsamling
+log - logg, dagbok, journal
+auto - bil, autoläge
+newsletter - nyhetsbrev, informationsbrev
+domain - domän, område
+license - licensiera, ge licens, utfärda
+hardware - hårdvara, maskinvara
+kingdom - kungarike, rike
+storage - lagring, förvaring, utrymme
+availability - tillgänglighet, tillgång
+bay - bukt, vik
+casino - casino, spelhall
+mature - mogen, fullvuxen
+rental - hyra, uthyrning
+browser - webbläsare
+interface - gränssnitt
+enterprise - företag, verksamhet
+processing - bearbetning, behandling
+republic - republik
+filter - filter, sil
+default - standard, förinställning, standardinställning
+faculty - fakultet, lärarkår
+maintenance - underhåll, skötsel
+desktop - skrivbord, skrivbordsyta
+implementation - implementering, genomförande, införande
+respective - respektive, vardera
+suite - svit, paket
+skip - hoppa över, skippa
+gear - växel, utrustning, redskap
+documentation - dokumentation, instruktioner, handlingar
+clinical - klinisk
+commerce - handel, kommers, affärsverksamhet
+amateur - amatör, icke-professionell, hobbyutövare
+oral - muntlig, oral
+functional - funktionell, fungerande, praktisk
+patch - lapp, plåster, fläck
+saint - helgon, skyddshelgon
+premium - premie, extraavgift, förmån
+attorney - advokat, ombud, jurist
+upgrade - uppgradera, uppgradering, förbättra
+administrative - administrativ, förvaltnings-
+integrated - integrerad, sammankopplad, sammansatt
+configuration - konfiguration, inställning
+merchant - handlare, köpman
+compliance - efterlevnad, överensstämmelse
+marine - marin, sjö-
+acceptance - acceptans, godkännande
+abuse - misshandel, övergrepp, missbruk
+interactive - interaktiv, deltagande
+offering - erbjudande, gåva
+variable - variabel, föränderlig
+applicable - tillämpbar, tillämplig
+laser - laser, laserstråle
+dedicated - hängiven, engagerad
+assembly - sammankomst, montering
+personnel - personal, personalstyrka
+anonymous - anonym, namnlös
+alert - vaksam, alert, uppmärksam
+integration - integration, sammanslagning, införlivande
+vice - last, dålig vana, synd
+ray - stråle, strå
+eligible - behörig, berättigad, kvalificerad
+handling - hantering, handhavande, skötsel
+residential - bostads-, bostadsområde, bostads-
+protocol - protokoll, rutin, föreskrift
+query - fråga, förfrågan
+replacement - ersättare, ersättning, utbyte
+strategic - strategisk, taktisk
+spam - skräppost, spam, oönskad e-post
+ministry - ministerium, departement
+legislation - lagstiftning, lagar
+administrator - administratör, chef, ansvarig
+dual - tvådelad,dubbel
+crystal - kristall
+academy - akademi
+portfolio - portfolio,portfölj
+exclusive - exklusiv,unik
+toll - avgift,vägtull
+prevention - förebyggande,förebyggelse
+utility - nytta,tjänst
+amendment - ändring,tillägg
+standing - stående
+bonus - bonus,tilläggsbelopp
+subscription - prenumeration,abonnemang
+gambling - vadslagning,spel om pengar
+provision - försörjning,förnödenhet
+removal - borttagning,avlägsnande
+trademark - varumärke,kännetecken
+interior - inre,interiör,insida
+optical - optisk
+conversion - omvandling,konvertering
+serial - seriemässig,följd
+broadband - bredband
+ratio - kvot,förhållande,proportion
+bass - bas,abborre
+prescription - recept,läkarrecept
+marketplace - marknadsplats,marknad,handelsplats
+remains - rester,kvarlevor
+generic - generisk,allmän,icke-märkes
+peak - topp,höjdpunkt
+transit - transit,transport,kollektivtrafik
+angel - ängel,välgörare
+accordance - överensstämmelse, i enlighet med
+width - bredd
+array - fält, array
+compensation - ersättning, kompensation
+backup - säkerhetskopia, backup
+heritage - arv, kulturarv
+agricultural - jordbruks-, lantbruks-
+plug - propp, kontakt, stoppa, ansluta
+transmission - överföring, transmission
+logic - logik
+identification - identifikation, identifiering, ID
+guidance - vägledning, handledning, råd
+trail - stig, spår, följa efter
+enforcement - tillämpning, upprätthållande
+buddy - kompis, vän, polare
+poll - undersökning, opinionsundersökning
+notify - informera, underrätta, meddela
+scope - omfattning, räckvidd
+pregnancy - graviditet
+biography - biografi, levnadsteckning
+upcoming - kommande, stundande
+efficiency - effektivitet
+linear - linjär, rak
+reform - reform, förändring
+alliance - allians, förbund, samarbete
+suck - suga, suga in, vara dålig
+rear - bakre, bakdel, baksida
+parameter - parameter, gräns, inställning
+processor - processor, centralenhet
+supreme - högsta, översta
+submission - inlämning, förslag
+regulatory - reglerande, tillsyns-
+inspection - inspektion, kontroll
+transaction - transaktion, affär
+outlet - kanal, utlopp, försäljningsställe
+execution - utförande, avrättning
+contractor - entreprenör, uppdragstagare
+patent - patent, patenträtt
+slot - spalt, plats, tidslucka
+catalogue - katalog, förteckning
+behalf - på uppdrag av, på vägnar, räkning
+loop - slinga, krets, loop
+resume - återuppta, fortsätta
+premier - förstklassig, främsta, ledande
+consent - samtycke, tillåtelse, godkännande
+audit - revision, granskning
+chamber - kammare, rum
+province - provins, län
+formula - formel, metod
+constitution - grundlag, konstitution
+consultation - konsultation, rådgivning
+resistance - motstånd, resistans
+memorial - minnesmärke, minnesplats
+forth - framåt, fram
+spy - spion, spionera
+classification - klassificering, indelning
+physician - läkare, doktor
+cutting - skärning, utklipp
+superior - överlägsen, bättre
+magnetic - magnetisk
+outlook - utsikt, inställning, framtidssyn
+echo - eko, efterklang, eka
+grid - rutnät, galler, nät
+experimental - experimentell, prövande
+earnings - inkomst, intäkt, vinst
+banner - banderoll, vepa, skylt
+charter - stadga, charter, fördrag
+acquisition - förvärv, anskaffning, köp
+reverse - omvänd, motsatt, back
+pulse - puls, hjärtslag, slag
+strip - remsa, remsa, list
+specification - specifikation, kravspecifikation, teknisk specifikation
+accessible - åtkomlig, tillgänglig, lättillgänglig
+representation - representation, återgivning, företrädarskap
+pump - pump, pumpa, pumpar
+legislative - lagstiftande, lagstiftande församling
+trailer - släpvagn, trailer, filmtrailer
+residence - bostad, residens
+density - täthet, densitet
+statistical - statistisk, statistiskt
+bulk - större delen, bulk, volym
+sin - synd
+adoption - adoption, adoptering
+grace - nåd, elegans, värdighet
+collaboration - samarbete, samverkan
+detection - upptäckt, detektion
+entity - enhet, aktör, juridisk person
+settlement - uppgörelse, bosättning
+operational - operativ, i drift, fungerande
+liberal - liberal, frisinnad, frihetlig
+corresponding - motsvarande, korrelerande
+excess - överskott, överflöd
+mining - gruvdrift, gruvbrytning
+liberty - frihet, självbestämmande
+commissioner - kommissionär, tillsyningsman, chef
+reliability - pålitlighet, tillförlitlighet
+respectively - respektive, i nämnd ordning
+productivity - produktivitet, arbetskapacitet
+crown - krona, huvudbonad, topp
+diagnosis - diagnos, sjukdomsbedömning
+gross - äcklig, motbjudande, brutto
+admission - inträde, antagning, erkännande
+seal - säl, försegla
+structural - strukturell, byggnads-
+municipal - kommunal, stadlig
+simulation - simulering, modell, övning
+layout - layout, sidlayout, upplägg
+cabinet - skåp, förvaringsskåp
+dose - dos, portion
+composition - sammansättning, komposition, uppsats
+nationwide - nationell, landsomfattande, i hela landet
+buffer - buffert, skydd, dämpare
+commentary - kommentar, kommentartext
+mutual - ömsesidig, gemensam
+pipeline - rörledning, pipeline, processkedja
+attribute - egenskap, tillskriva
+coordinator - samordnare, koordinator
+summit - topp, bergstopp, toppmöte
+substantial - betydande, väsentlig, rejäl
+glance - blick, ögonkast, snegla, titta snabbt
+foster - främja, fostra, vårda
+passing - passering, förlopp
+spectrum - spektrum, spann
+venture - satsning, företag, våga
+involvement - inblandning, deltagande, engagemang
+disclosure - avslöjande, offentliggörande
+establishment - inrättning, etablering
+senator - senator, ledamot i senaten
+yield - avkastning, ge, ge vika
+radar - radar
+undergraduate - grundstudent, kandidatstudent
+combat - strid, bekämpa
+effectiveness - effektivitet, verkningsgrad
+ward - avdelning, distrikt
+beast - odjur, vilddjur, best
+absence - frånvaro, avsaknad
+cluster - klunga, kluster, grupp
+partial - partiell, delvis
+ranking - placering, rankning, rangordning
+verify - verifiera, kontrollera
+copper - koppar
+warehouse - lager, lagerlokal, lagerhus
+violation - överträdelse, brott, regelbrott
+stability - stabilitet, jämvikt
+institutional - institutionell, institutions-
+solo - solo, ensam
+excellence - excellens, utmärkhet, hög kvalitet
+vacuum - dammsugare
+quest - sökande, strävan, uppdrag
+pioneer - pionjär, banbrytare, banbryta
+coastal - kustnära,kust-
+segment - segment,del,avsnitt
+regardless - oavsett,utan hänsyn till
+latter - den senare,senare,sista
+syndrome - syndrom,sjukdomsbild
+attendance - närvaro,uppslutning
+ease - lätthet,lindra
+arena - arena,evenemangsplats
+deputy - ställföreträdare,vice
+governance - styrning,ledning,förvaltning
+mill - kvarn,stålverk
+chronic - kronisk,långvarig
+tobacco - tobak
+worship - dyrkan,tillbedjan,dyrka
+capability - förmåga,kapacitet
+precision - noggrannhet, precision
+reproduction - reproduktion, fortplantning, kopia
+sole - enda, ensam
+franchise - franchise, franchiseföretag, licens
+rehabilitation - rehabilitering, återhämtning, återanpassning
+odds - sannolikhet, odds, chanser
+insider - insider, person inom gruppen
+integrity - integritet, ärlighet, hederlighet
+discrimination - diskriminering, särbehandling
+legacy - arv, kvarlåtenskap, eftermäle
+intermediate - mellannivå, mellanliggande
+pad - dyna, vaddering, rengöringspad
+glory - ära, berömmelse, glans
+versus - mot, kontra, jämfört med
+rod - stång, pinne
+preliminary - inledande, preliminär, förberedande
+suspension - avstängning, uppehåll, paus
+correction - korrigering, rättelse, rättning
+supplement - tillägg, kosttillskott, komplement, supplement
+infant - spädbarn, nyfödd, baby
+fluid - vätska, fluid, flytande ämne
+machinery - maskiner, maskineri, maskinpark
+equation - ekvation, likhet
+dimension - dimension, mått, aspekt
+devil - djävul, ond ande, satan
+comply - följa, efterleva, lyda
+funeral - begravning, jordfästning
+orientation - orientering, introduktion, introduktionsmöte
+swing - gungning, svängning, gunga
+flexibility - flexibilitet, anpassningsförmåga, smidighet
+boundary - gräns, gränslinje
+elite - elit, överklass
+spin - snurra, snurr
+jurisdiction - jurisdiktion, behörighet, domsrätt
+declaration - deklaration, uttalande, förklaring
+noble - ädla, adlig, ädel
+recipient - mottagare
+migration - migration, flytt, förflyttning
+judicial - juridisk, rättslig, judiciell
+adjustment - justering, anpassning, ändring
+collective - kollektiv, gemensam
+coalition - koalition, sammanslutning, allians
+dawn - gryning, daggry, morgonrodnad
+torture - tortyr, plåga
+restoration - restaurering, återställande, återuppbyggnad
+confirmation - bekräftelse
+supervisor - handledare, arbetsledare, övervakare
+liver - lever
+liable - ansvarig, skyldig, sannolikt
+petition - petition, namninsamling
+literacy - läs- och skrivkunnighet
+intervention - ingripande, intervention
+modification - ändring, modifiering
+moderate - måttlig, lagom, moderat
+assurance - försäkran, trygghet, garanti
+beam - balk, stråle
+minimal - minimal, minsta möjliga
+allocation - tilldelning, fördelning
+disposal - bortskaffning, avfallshantering
+mask - mask, ansiktsmask, förklädnad
+intent - avsikt, syfte
+engagement - engagemang, åtagande
+blade - blad, egg
+merely - bara, blott
+cooperative - samarbetsvillig, samverkande
+transformation - förvandling, omvandling
+facilitate - underlätta, förenkla
+subscriber - prenumerant, abonnent
+organizational - organisatorisk, organisatoriskt
+dispute - tvist, bestrida
+adverse - ogynnsam, skadlig
+discharge - skriva ut, släppa ut, tömma
+acute - akut, skarp
+methodology - metodik, metodologi
+sue - stämma
+creator - skapare, upphovsperson
+underlying - underliggande, grundläggande
+suicide - självmord
+gathering - samling, träff, möte
+projection - prognos, uppskattning, beräkning
+mathematical - matematisk
+specialized - specialiserad, nischad
+courtesy - hövlighet, artighet
+injection - injektion, spruta
+protective - skyddande, skyddsinriktad
+indicator - indikator, tecken, mått
+canvas - duk, canvas
+threshold - tröskel, gräns
+parish - församling, socken
+cemetery - kyrkogård, begravningsplats
+stem - stjälk, stam, ursprung
+opt - välja, besluta
+bishop - biskop
+constitutional - konstitutionell, grundlags-
+mobility - rörlighet, mobilitet
+prospective - blivande, potentiell, framtida
+coordination - samordning, koordinering
+activation - aktivering, igångsättning
+charm - charm, tjusning, lockelse
+lawn - gräsmatta
+complexity - komplexitet, svårighet
+presidential - presidentiell, president-
+legislature - lagstiftande församling, parlament
+fleet - flotta, fordonspark
+theoretical - teoretisk, hypotetisk
+surveillance - övervakning, videoövervakning, spaning
+substitute - ersättare, vikarie, substitut
+inclusion - inkludering, upptagande
+civic - medborgerlig, kommunal
+authentic - äkta, genuin, riktig
+regime - regim, styre
+architectural - arkitektonisk
+situated - belägen, placerad, liggande
+expenditure - utgift, kostnad, utlägg
+solely - endast, enbart, bara
+spotlight - strålkastarljus, fokus, strålkastare
+assault - överfall, angrepp, attack
+junction - korsning, vägkorsning, knutpunkt
+intensive - intensiv, koncentrerad
+noon - middagstid, klockan tolv
+correspondence - korrespondens, brevväxling
+supervision - tillsyn, handledning, övervakning
+separation - separation, åtskillnad, uppdelning
+testimony - vittnesmål, vittnesutsaga, bevis
+mandatory - obligatorisk, tvingande
+adjacent - intilliggande, angränsande, intill
+tuition - undervisningsavgift, terminsavgift, studieavgift
+spouse - make, maka, äkta hälft, partner
+surgical - kirurgisk, operations-
+deployment - utplacering, driftsättning, införande
+cargo - last, gods, frakt
+burden - börda, belastning, ansvar
+blend - blandning, mix, blanda
+bow - rosett, båge, buga, böja sig
+probe - utredning, sond, undersöka, granska
+timely - i rätt tid, lämplig, passande
+explicit - tydlig, explicit, klar
+calculation - beräkning, uträkning, kalkyl
+exceptional - enastående, exceptionell, ovanlig
+whilst - medan, under tiden som
+sensitivity - känslighet, sensitivitet
+preservation - bevarande, konservering, skydd
+interim - tillfällig, interim, provisorisk
+divine - gudomlig, helig, gudomligt
+intensity - intensitet, styrka, kraft
+abortion - abort, abortering
+blast - explosion, smäll, explodera, blåsning
+pole - stång, påle, stolpe
+harvest - skörd, skörda
+constitute - utgöra, bilda
+sacred - helig, vördad
+synthesis - syntes, sammanställning
+pond - damm, tjärn
+dam - damm, fördämning
+warrant - skäl, fullmakt, husrannsakningsorder
+rally - möte, samla sig, återhämta sig
+strain - påfrestning, ansträngning
+provincial - provinsiell, regional, landsorts-
+treaty - fördrag, avtal
+vocal - vokal, röststark
+toxic - toxisk, giftig, skadlig
+span - spännvidd, omfatta, sträcka sig över
+vulnerability - sårbarhet, svag punkt
+accountability - ansvarsskyldighet, ansvar
+bench - bänk, arbetsbänk
+accordingly - därefter, följaktligen, därför
+nursery - förskola, daghem, barnkammare
+ash - aska
+tender - mjuk, öm, mört, ömsint
+discretion - diskretion, omdöme
+veteran - veteran, erfaren
+integral - väsentlig, nödvändig, oumbärlig
+congressional - kongress-, kongressrelaterad
+sword - svärd
+absent - frånvarande, saknad, borta
+contrary - motsatt, tvärtemot, konträr
+vessel - fartyg, kärl, behållare
+equality - jämlikhet, likhet
+companion - sällskap, följeslagare, kompanjon
+squad - grupp, pluton, patrull
+execute - utföra, verkställa, genomföra
+chaos - kaos, oordning
+accused - åtalad, anklagad, tilltalad
+indigenous - ursprunglig, inhemsk
+anchor - ankare, förankring, stöd
+corruption - korruption, ohederlighet
+transcript - transkript, utskrift, avskrift
+bare - bar, naken, blottad
+cattle - boskap, nötkreatur, kor
+radical - radikal, drastisk, genomgripande
+pit - grop, hål, schakt
+coordinate - samordna, koordinera, ordna
+exclusively - endast, enbart, exklusivt
+compile - sammanställa, kompilera, samla
+inspiration - inspiration, idé, drivkraft
+tribal - stam-, som hör till en stam
+tribute - hyllning, tribut
+thereby - därigenom, därmed
+circulation - cirkulation, omlopp
+cognitive - kognitiv, tankemässig
+closure - stängning, avslut
+raid - razzia, tillslag
+timber - virke, timmer
+ruling - dom, beslut
+withdrawal - uttag, tillbakadragande
+screw - skruv, skruva
+intake - intag, upptag
+relevance - relevans, betydelse
+reflection - reflektion, eftertanke, spegling
+grip - grepp, gripa
+naval - marin, sjömilitär
+medieval - medeltida
+warrior - krigare, krigsman
+consensus - konsensus, enighet
+horn - horn, signalhorn
+hazard - risk, fara
+mainland - fastland, fastlandet
+snap - knäcka, knäppa igen, smälla till
+substantially - avsevärt, väsentligt, betydligt
+bizarre - bisarr, udda, märklig
+handy - praktisk, användbar, lättillgänglig
+correlation - korrelation, samband
+superb - utmärkt, suverän, fantastisk
+transparent - transparent, genomskinlig, öppen, tydlig
+boom - dån, uppsving, kraftig ökning
+inappropriate - olämplig, opassande
+harmony - harmoni, samklang
+rip - riva sönder, slita sönder
+amend - ändra, förbättra, rätta
+hydrogen - väte
+comparable - jämförbar, likvärdig
+advocate - förespråkare, förespråka, stödja
+vulnerable - sårbar, utsatt
+breed - ras, uppföda, avla
+mainstream - etablerad, vedertagen, mainstream
+colonial - kolonial
+embassy - ambassad
+proceeds - intäkter, inkomster
+horizon - horisont
+tolerance - tolerans, acceptans, tålamod
+reminder - påminnelse
+simultaneously - samtidigt
+kidney - njure
+verse - vers
+custody - vårdnad
+alignment - justering, överensstämmelse, inriktning
+consciousness - medvetande
+beneath - under
+mere - bara, enbart, blott
+surplus - överskott
+appreciation - uppskattning, tacksamhet
+gravity - tyngdkraft, gravitation
+essence - kärna, väsen
+humanity - mänsklighet, medmänsklighet
+twist - vändning, vridning
+partially - delvis, partiellt, till viss del
+minimize - minimera, minska, göra så liten som möjligt
+debut - debut, premiär
+trio - trio, treklang
+proceeding - förfarande, förhandling
+breakdown - haveri, sammanbrott, uppdelning
+reconstruction - återuppbyggnad, rekonstruktion
+clarity - klarhet, tydlighet
+encouraging - uppmuntrande, hoppfull
+fate - öde, förutbestämmelse
+robust - robust, stark, tålig
+battlefield - slagfält, stridsfält
+ecological - ekologisk, miljömässig
+donor - givare, donator
+homeland - hemland, fosterland
+eternal - evig,oändlig
+rotation - rotation,vridning,omsättning
+productive - produktiv,givande,fruktbar
+varied - varierad,omväxlande,blandad
+isolation - isolation,isolering,ensamhet
+rational - rationell,förnuftig,logisk
+grave - allvarlig,grav
+legitimate - legitim,laglig,giltig
+investigator - utredare,undersökare,detektiv
+footage - inspelat material,filmklipp,film
+worthy - värdig,värd,förtjänt
+duo - duo,par,duett
+lobby - foajé,lobba,påverka
+punch - slag,knytnävsslag,stansa
+distinction - skillnad,distinktion,skiljelinje
+tenant - hyresgäst, inneboende
+mercy - barmhärtighet, nåd
+readily - gärna, lätt, villigt
+revolutionary - revolutionerande, nyskapande
+civilian - civil, civilperson, icke-militär
+fatal - dödlig, förödande
+remedy - botemedel, lösning
+meaningful - meningsfull, betydelsefull
+flesh - kött, fruktkött
+retreat - reträtt, tillflykt, dra sig tillbaka
+meditation - meditation
+instrumental - avgörande, instrumental
+shed - tappa, fälla
+memo - memo, tjänsteanteckning
+tide - tidvatten
+invisible - osynlig
+sheer - brant, ren
+commodity - råvara, handelsvara
+bind - binda, knyta
+buck - hjort, dollar
+acre - acre, tunnland
+revenge - hämnd
+patrol - patrull, patrullera
+consecutive - i följd, följande
+parliamentary - parlamentarisk
+barrel - fat, tunna
+deficit - underskott, brist
+renew - förnya, förlänga
+texture - textur, struktur
+caution - försiktighet, varning
+namely - nämligen, det vill säga
+rebel - rebell, upprorsman
+systematic - systematisk, metodisk
+magnitude - storlek, omfattning, magnitud
+fundraising - insamling, välgörenhetsinsamling
+theology - teologi
+sake - skäl, skull
+merit - förtjänst, merit
+arbitrary - godtycklig, slumpmässig
+prominent - framträdande, framstående
+retrieve - hämta, återfå, återfinna
+occasional - tillfällig, sporadisk
+drain - sila av, tömma
+explicitly - uttryckligen, tydligt
+citizenship - medborgarskap
+strand - tråd, sträng, hårstrå, del
+lawsuit - stämning, rättegång, rättssak
+hierarchy - hierarki, rangordning
+complement - komplettera, fullända
+cult - sekt, kult
+passive - passiv
+lap - knä, famn
+doctrine - doktrin, lära
+consistency - följdriktighet, konsekvens, stadighet
+rage - raseri, vrede
+incidence - förekomst, incidens, frekvens
+alike - lika
+interference - störning, inblandning, interferens
+parental - föräldra-, föräldralig
+lesser - mindre, mindre betydelsefull, mindre viktig
+proposition - förslag, erbjudande, proposition
+allowance - bidrag, ersättning, veckopeng, tillåtelse
+denial - förnekelse, nekande, avslag
+tremendous - enorm, väldig, fantastisk
+ballot - röstsedel, valsedel
+validity - giltighet, riktighet
+trustee - förvaltare, förtroendeman
+realm - rike, område, sfär, domän
+ambassador - ambassadör, sändebud, representant
+striking - slående, iögonfallande, imponerande
+weed - ogräs, oönskad växt
+utilize - använda, utnyttja, nyttja
+pledge - löfte, åtagande, förpliktelse
+merger - fusion, sammanslagning
+hint - ledtråd, antydan, tips
+reasoning - resonemang, slutledning
+merge - slå ihop, förena, gå samman
+privilege - privilegium, förmån, rättighet
+breach - överträdelse, intrång, bryta mot
+benchmark - riktmärke, referensvärde, jämförelsestandard
+competent - kompetent, skicklig, duglig
+momentum - momentum, drivkraft, fart
+pastor - pastor, präst, församlingsledare
+contributor - bidragsgivare, medarbetare, bidragare
+desirable - önskvärd, attraktiv, eftersträvansvärd
+dip - doppa, sänka ner
+magical - magisk, förtrollande, förunderlig
+miracle - mirakel, underverk
+conviction - övertygelse, fällande dom
+apparatus - apparatur, apparat, utrustning
+terrain - terräng, mark
+nomination - nominering, förslag
+empirical - empirisk, erfarenhetsbaserad
+dependence - beroende
+remainder - rest, återstod
+intimate - intim, nära, privat
+exclusion - uteslutning, exkludering
+brutal - brutal, grym
+selective - selektiv, kräsen
+sacrifice - uppoffring, offra
+suburban - förorts-, förortsmässig
+humanitarian - humanitär
+nest - bo, fågelbo
+tribunal - tribunal, domstol
+cop - polis, snut
+adolescent - tonåring, ung person, adolescent
+occurrence - företeelse, händelse, tilldragelse
+disclose - avslöja, offentliggöra, lämna ut
+mentor - mentor, handledare, rådgivare
+sphere - klot, sfär, boll
+maximize - maximera, optimera, göra så stor som möjligt
+workout - träningspass, träning, workout
+likelihood - sannolikhet, trolighet, chans
+compromise - kompromiss, gå med på, kompromissa
+align - justera, anpassa, rada upp
+bless - välsigna, be om Guds hjälp
+engaging - fängslande, engagerande, intressant
+triumph - triumf, seger, framgång
+electoral - val-, röstnings-, electoral
+surge - ökning, uppsving, våg
+trauma - trauma, chock
+defensive - defensiv, försvarsinriktad
+practitioner - praktiker, utövare, yrkesutövare
+dumb - dum, stum, korkad
+revelation - avslöjande, uppenbarelse, ny upptäckt
+delegation - delegation, delegering, utsänd grupp
+backing - stöd, uppbackning, finansiering
+transparency - transparens, öppenhet, tydlighet
+endless - ändlös, oändlig, utan slut
+spine - ryggrad, kotpelare
+feat - bedrift, prestation, bravur
+endorsement - rekommendation, stöd, godkännande
+missile - missil, robot, projektil
+persistent - ihärdig, långvarig, enveten
+adaptation - anpassning, bearbetning, omarbetning
+continually - ständigt, kontinuerligt
+communist - kommunistisk, kommunist
+verbal - muntlig, verbal
+presently - snart, för närvarande
+render - göra, orsaka, återge, tillhandahålla
+thereafter - därefter, efter det
+forge - smedja, skapa, förfalska
+dense - tät, komplex
+harassment - trakasserier
+aluminium - aluminium
+subtle - subtil, fin, diskret
+legendary - legendarisk, mytomspunnen, berömd
+wit - kvickhet, fyndighet
+virtue - dygd, god egenskap
+burst - spricka, brista, explodera
+mandate - mandat,påbud,föreskrift
+fibre - fiber,fibrer,kostfiber
+reproduce - återskapa,kopiera,fortplanta sig
+crude - grov,oförfinad,rå
+compute - beräkna,räkna ut
+insertion - insättning,infogning
+constraint - begränsning,restriktion
+asylum - asyl,fristad,skydd
+stake - insats,andel,spel
+cocktail - cocktail,mixdrink,drink
+costly - kostsam,dyr,omkostsam
+rifle - gevär,riffel
+notable - anmärkningsvärd,framstående,noterbar
+warfare - krigföring,krig
+forthcoming - kommande,tillgänglig,öppen
+detention - kvarsittning,häktning
+gallon - gallon
+psychiatric - psykiatrisk
+distinctive - särpräglad,distinkt,karaktäristisk
+supportive - stödjande,uppmuntrande
+enforce - upprätthålla,genomdriva
+landlord - hyresvärd
+leak - läcka,läckage
+compelling - övertygande,fängslande
+turnover - omsättning,personalomsättning
+imagery - bildspråk,bilder
+competence - kompetens,skicklighet
+inadequate - otillräcklig,bristfällig
+scattered - utspridd,spridd
+abundance - överflöd,riklig mängd
+insufficient - otillräcklig, inte tillräcklig
+spark - framkalla, utlösa, tända
+pathway - stig, väg, kanal
+stir - röra om, blanda
+tactical - taktisk, genomtänkt
+prosecution - åtal, åtalsförfarande
+viable - genomförbar, livskraftig, hållbar
+defect - fel, defekt, brist
+loyalty - lojalitet, trohet
+beloved - älskad, kär, omtyckt
+whatsoever - överhuvudtaget, alls
+leap - hopp, språng, hoppa
+manipulation - manipulation, påverkan
+trophy - trofé, pokal, pris
+profitable - lönsam, vinstgivande
+prejudice - fördom, förutfattad mening
+evolutionary - evolutionär, utvecklings-
+tenure - tjänstetid, anställningstid, tillsvidareanställning
+regulator - reglerare, tillsynsmyndighet, kontrollorgan
+carriage - vagn, skrivarvagn, släde
+terminate - avsluta, säga upp, upphöra
+landmark - landmärke, kännemärke
+idiot - idiot, dumskalle
+symbolic - symbolisk
+demon - demon, ond ande
+renowned - berömd, välkänd, ansedd
+philosophical - filosofisk
+justification - motivering, rättfärdigande, förklaring
+manuscript - manuskript, manus
+inherent - inneboende, naturlig
+grief - sorg
+taxpayer - skattebetalare
+deficiency - brist, underskott
+wholly - helt, fullständigt
+initiate - inleda, initiera, starta
+critique - kritik, granskning
+prevalence - förekomst, utbredning
+authorize - auktorisera, godkänna, tillåta
+bounce - studsa
+dedication - engagemang, hängivenhet
+marginal - marginell, liten, obetydlig
+collision - kollision, krock, sammanstötning
+pirate - pirat
+propaganda - propaganda
+melody - melodi, sångmelodi, tonföljd
+burial - begravning, jordfästning
+neglect - försummelse, försummande, försumma
+discourse - diskurs, samtal, diskussion
+socialist - socialistisk, socialist
+slavery - slaveri, träldom
+credibility - trovärdighet, tillförlitlighet
+deed - gärning, handling, dåd
+sustain - upprätthålla, hålla igång, försörja
+rejection - aktieägare
+shareholder - aktieägare, aktionär
+eager - ivrig, angelägen, entusiastisk
+counselling - rådgivning, samtalsterapi, stöd
+profound - djup, djupgående, genomgripande
+strive - sträva, försöka, kämpa
+sketch - skiss, utkast, skissa
+harsh - hård, sträng, barsk
+substitution - ersättning, byte, utbyte
+cease - upphöra, sluta, avsluta
+overwhelming - överväldigande, överväldigad
+dignity - värdighet, anständighet
+accumulation - ansamling, uppbyggnad, ackumulering
+activist - aktivist
+exploitation - utnyttjande, exploatering
+surrender - ge upp, kapitulera, överlämna sig
+dub - döpa, kalla, utse
+niche - nisch, specialområde
+nonetheless - ändå, trots det, likväl
+liberation - befrielse, frigörelse
+blessing - välsignelse, gåva
+presidency - presidentskap, presidentsämbete
+delicate - ömtålig, känslig
+intact - intakt
+delegate - ombud, delegat
+refuge - tillflykt, skydd
+prestigious - prestigefylld, ansedd
+deploy - sätta in, utplacera, använda
+drift - driva, driva iväg
+inability - oförmåga
+theatrical - teatrisk, scenisk
+ritual - ritual, ceremoni
+slam - smälla igen, slå ner
+correspond - överensstämma, korrespondera
+straightforward - tydlig, okomplicerad
+monopoly - monopol
+debris - bråte, skräp
+widow - änka
+troubled - orolig, bekymrad, problemfylld
+vibrant - livlig, färgstark, energisk
+corrupt - korrupt, mutad, fördärvad
+correspondent - korrespondent, fältreporter
+ignorance - okunskap, ignorans
+explosive - explosiv, sprängämne
+prosperity - välstånd, framgång
+seemingly - skenbart, till synes, tydligen
+breakthrough - genombrott, framsteg
+administer - administrera, ge, sköta
+glorious - praktfull, härlig, strålande
+bail - borgen
+endorse - stödja, rekommendera, godkänna
+objection - invändning, protest
+appoint - utse, utnämna
+humble - ödmjuk, anspråkslös
+hostile - fientlig, fientligt inställd
+diplomatic - diplomatisk, finkänslig
+ego - ego, självbild
+conception - uppfattning, idé, tillkomst
+willingness - vilja, beredskap
+terrific - fantastisk, kraftig
+congregation - församling, samling
+misleading - missledande, vilseledande
+predator - rovdjur
+whereby - varigenom, genom vilket
+capitalism - kapitalism, marknadsekonomi
+inequality - ojämlikhet
+educator - utbildare, lärare
+interfere - lägga sig i, blanda sig i, störa
+guilt - skuld, samvetskval
+fade - blekna, avta, mattas
+scrutiny - granskning, inspektion
+nonsense - nonsens, strunt, trams
+mob - folkmassa, pöbel
+monk - munk
+conscience - samvete
+crush - krossa, pressa, besegra
+enthusiast - entusiast, fan
+meantime - under tiden, däremellan
+revival - återupplivning, renässans, återuppvaknande
+specimen - prov, exemplar, specimen
+councillor - ledamot, kommunalråd
+influential - inflytelserik, påverkande, betydelsefull
+beneficiary - mottagare, förmånstagare
+offspring - avkomma, ungar
+clash - konflikt, sammandrabbning, krock
+emergence - framväxt, uppkomst
+feminist - feminist, jämställdhetsförespråkare
+compassion - medkänsla, medlidande
+pronounced - uttalad, tydlig, markant
+reign - regeringstid, välde, härska
+accountable - ansvarig, ansvarsskyldig
+appealing - lockande, tilltalande, attraktiv
+stark - markant, tydlig, stark
+consolidate - slå ihop, förena, konsolidera
+refusal - avslag, vägran
+secular - sekulär, icke-religiös
+distress - ångest, nöd, oro, plåga
+notably - särskilt, framför allt
+presumably - förmodligen, antagligen
+plea - vädjan, anhållan
+prey - byte
+violate - bryta mot, kränka
+whip - piska, vispa, svinga
+lifelong - livslång
+handful - handfull, en handfull, fåtal
+expire - gå ut, upphöra gälla
+midst - mitt i, bland
+appetite - aptit, hunger
+sensation - känsla, sensation
+morality - moral, moralitet
+successor - efterträdare, efterföljare
+prosecutor - åklagare
+aide - assistent, biträde
+columnist - kolumnist, krönikör
+elaborate - utförlig, detaljerad, omfattande
+descent - nedstigning, ursprung, härkomst
+disturbing - störande, oroande, upprörande
+notorious - beryktad, ökänd
+residue - rester, avlagring
+assert - hävda, påstå, försäkra
+inspect - inspektera, granska, kontrollera
+casualty - offer, skadad, dödsoffer
+designate - utse, beteckna, ange
+grasp - grepp, förståelse, greppa
+irrelevant - irrelevant, oviktig, ovidkommande
+shrink - krympa, minska, krympa ihop
+fairness - rättvisa, opartiskhet
+quota - kvot, andel
+unprecedented - utan motstycke, aldrig tidigare skedd
+frustration - frustration, irritation
+ally - allierad, bundsförvant
+solidarity - solidaritet, samhörighet
+frustrated - frustrerad, irriterad
+verdict - dom, utslag
+nominee - nominerad, kandidat
+allegedly - påstås, enligt uppgift
+rhetoric - retorik, övertygande språk
+accelerate - accelerera, påskynda
+hatred - hat, avsky
+manifest - visa, manifesteras
+smash - krossa, slå sönder
+destructive - förstörande, destruktiv
+countless - oräknelig, otalig
+sigh - suck, sucka
+frankly - ärligt, uppriktigt, ärligt talat
+encouragement - uppmuntran, stöd
+cooperate - samarbeta
+premise - premiss, utgångspunkt
+epidemic - epidemi, farsot
+realization - insikt, förverkligande
+reportedly - enligt rapporter, enligt uppgifter, påstås
+dilemma - dilemma, svårt val
+aesthetic - estetisk, estetik
+outbreak - utbrott
+vein - ven, åder, ådring
+lethal - dödlig, livsfarlig
+succession - följd, rad
+allocate - fördela, avsätta
+aftermath - efterverkningar, följder, efterdyningar
+squeeze - klämma, pressa, tränga in
+amid - mitt i, bland, i mitten av
+worthwhile - värt, lönsamt, meningsfullt
+ideology - idéologi, åskådning
+gut - mage, tarmar, magkänsla
+suspicious - misstänksam, suspekt, tvivelaktig
+imprisonment - fängelse, fängelsestraff
+halt - stopp, avstanna, stoppa
+autonomy - autonomi, självstyre, självständighet
+slash - skära, hugga, sänka
+assertion - påstående, hävdande
+dismissal - avsked, avvisande, avskrivning
+supposedly - tydligen, enligt uppgift, antagligen
+patron - beskyddare, gynnare, kund
+induce - framkalla, orsaka, inducera
+sovereignty - suveränitet, självstyre
+credible - trovärdig, pålitlig
+crawl - krypa, åla, kräla
+rotate - rotera, snurra, vrida
+fragile - skör, bräcklig, ömtålig
+wipe - torka av, torka, avtorka
+referendum - folkomröstning, referendum
+subsidy - subvention, bidrag, stöd
+exile - exil, landsflykt
+reside - bo, vara bosatt, vistas
+hail - hylla, prisa, berömma
+genocide - folkmord, massmord
+seldom - sällan, knappast
+vague - vag, oklar
+diagnose - diagnostisera, fastställa
+curiosity - nyfikenhet
+thoughtful - omtänksam, eftertänksam
+damaging - skadlig, skadande
+successive - successiv, på varandra följande
+philosopher - filosof
+lengthy - lång, långdragen, omfattande
+undoubtedly - utan tvekan, tveklöst, utan tvivel
+reluctant - ovillig, motvillig
+inclined - benägen, lutande
+utterly - helt, fullständigt, totalt
+solicitor - jurist, advokat
+glimpse - glimt, skymt, hastig titt
+attain - uppnå, nå
+riot - upplopp, kravall
+adhere - fästa, hålla fast vid, följa
+enquire - fråga, höra sig för
+toss - kasta, slänga
+aspire - sträva efter, aspirera, sikta på
+fixture - fast inredning, fast installation, återkommande händelse
+massacre - massaker, slakt
+problematic - problematiskt, besvärligt
+assemble - sätta ihop, montera, samla
+predominantly - huvudsakligen, mestadels, övervägande
+restraint - återhållsamhet, behärskning, begränsning
+disruption - störning, avbrott
+manipulate - manipulera, påverka, utnyttja
+collaborate - samarbeta, samverka, arbeta tillsammans
+fierce - vild, våldsam, intensiv
+resignation - avgång, uppsägelse
+sack - lägga i säck, avskeda
+aggression - aggression, aggressivitet
+halfway - halvvägs
+compensate - kompensera, ersätta
+suspicion - misstanke, misstänksamhet
+privatization - privatisering
+peculiar - egendomlig, märklig, underlig
+commence - påbörja, inleda, börja
+obsession - besatthet, fixering
+grind - mala, arbeta hårt
+albeit - om än, fastän, även om
+rebellion - uppror, revolt
+misery - elände, lidande, misär
+sentiment - känsla, åsikt
+frustrating - frustrerande, irriterande
+coup - kupp, statskupp
+dominance - dominans, överlägsenhet
+overly - alltför, överdrivet
+chunk - bit, klump, stycke
+limb - lem, kroppsdel
+immense - enorm, oerhörd
+capitalist - kapitalistisk
+affection - tillgivenhet, ömhet
+vicious - grym, våldsam, illvillig
+stimulus - stimulans, retning
+constituency - valkrets, väljarkår
+invoke - åberopa, åkalla
+memoir - memoar, självbiografi
+dispose - göra sig av med, kasta bort
+intriguing - fängslande, spännande, intressant
+flaw - fel, brist, svag punkt
+conquer - erövra, besegra, övervinna
+testify - vittna, intyga
+analogy - analogi, jämförelse
+irony - ironi, ironiskt sammanträffande
+concession - eftergift, medgivande
+nod - nicka
+suppress - undertrycka, kväva, stoppa
+precedent - prejudikat, tidigare exempel, tidigare avgörande
+steer - styra, leda, lotsa
+confession - bekännelse, erkännande
+absurd - absurt, orimligt, löjligt
+motive - motiv, anledning
+infamous - beryktad, ökänd
+gaze - blick, stirra
+assassination - attentat, politiskt mord
+lad - kille, pojke
+characterize - karaktärisera, beskriva, känneteckna
+hostage - gisslan
+contention - oenighet, konflikt, tvist
+cater - catera, servera mat
+simulate - simulera, efterlikna
+grin - leende, flin, flina
+contempt - förakt
+erect - resa, uppföra, bygga
+confront - konfrontera, möta
+inmate - fånge, intagen
+thrilled - upprymd, jätteglad, exalterad
+indictment - åtal, åtalsanklagelse
+flawed - bristfällig, felaktig, ofullkomlig
+imminent - omedelbar, överhängande, nära förestående
+injustice - orättvisa, orätt
+slap - smälla till, slå, slå till
+prescribe - förskriva, ordinera
+nominate - nominera, utse
+firearm - eldvapen, skjutvapen
+ideological - ideologisk
+bleed - blöda
+incur - ådra sig, dra på sig
+hopeful - hoppfull, förhoppningsfull
+predecessor - föregångare, företrädare
+discard - kasta bort, slänga, förkasta
+weave - väva, slingra sig
+insult - förolämpning, förolämpa, kränkning, kränka
+differentiate - skilja (mellan), särskilja, urskilja
+instinct - instinkt, intuition
+empower - ge makt åt, stärka, ge befogenhet
+prevail - segra, råda, vinna
+undermine - underminera, försvaga
+endure - uthärda, stå ut, utstå
+inhibit - hämma, hindra, begränsa
+oversee - övervaka, leda, ansvara för
+contradiction - motsägelse, kontradiktion
+tolerate - tolerera, acceptera, uthärda
+neighbouring - angränsande, närliggande, grann
+seize - gripa, ta, beslagta
+decisive - beslutsam, avgörande
+accomplishment - bedrift, prestation, uppnåelse
+cautious - försiktig, aktsam
+counterpart - motsvarighet, motpart
+militia - milis
+formulate - formulera, utforma
+arguably - kan man hävda, möjligen
+endeavour - ansträngning, försök
+thrive - blomstra, frodas, trivas
+turnout - uppslutning, valdeltagande
+persist - fortsätta, kvarstå
+creep - smyga, krypa, stiga
+supervise - övervaka, handleda
+confrontation - konfrontation, uppgörelse
+backdrop - bakgrund, fond
+articulate - formulera, uttrycka, artikulera
+ironic - ironisk
+await - vänta på, invänta
+soar - sväva, stiga, skjuta i höjden
+flee - fly, fly undan, flykta
+favourable - gynnsam, fördelaktig, positiv
+optimism - optimism, tillförsikt, hoppfullhet
+accumulate - samla, ackumulera, samla på sig
+ironically - ironiskt nog, paradoxalt nog
+regain - återfå, få tillbaka
+soak - blötlägga, genomdränka
+infect - smitta, infektera
+outing - utflykt, dagsutflykt
+instruct - instruera, ge instruktioner, anvisa
+plunge - dyka, sjunka hastigt, kasta sig
+resemble - likna, påminna om
+yell - skrika, ropa
+intervene - ingripa, lägga sig i
+tactic - taktik, strategi
+stab - sticka, knivhugga
+sanction - sanktion, godkännande, straff
+magistrate - magistrat, domare
+faction - fraktion, gruppering
+bureaucracy - byråkrati, förvaltning
+conserve - spara, bevara
+overlook - förbise, bortse från
+militant - militant, stridslysten
+outrage - upprördhet, förfäran
+encompass - omfatta, innefatta
+contend - hävda, påstå
+indulge - unna sig, skämma bort
+coincide - sammanfalla, inträffa samtidigt
+enrich - berika, förbättra
+preach - predika, hålla predikan
+thankfully - tack och lov, som tur är
+depict - skildra, avbilda, återge
+confer - rådgöra, konferera, samråda
+dictate - diktera, bestämma, föreskriva
+condemn - fördöma, kritisera
+cynical - cynisk, misstrogen
+diminish - minska, förminska, avta
+originate - ha sitt ursprung, härstamma, uppstå
+peasant - bonde, jordbrukare, småbonde
+spectacle - spektakel, skådespel, uppvisning
+hostility - fientlighet, ovänlighet
+tighten - dra åt, strama åt, skärpa
+dictator - diktator, envåldshärskare
+disrupt - störa, avbryta, rubba
+deem - anse, bedöma
+guerrilla - gerillakämpe, gerillakrigare
+diplomat - diplomat, sändebud
+loom - dyka upp, torna upp sig
+devise - tänka ut, utforma, planera
+uphold - upprätthålla, stödja, bevara
+dissolve - lösa upp, upplösa
+allegation - påstående, anklagelse
+conceive - föreställa sig, bli gravid, tänka ut
+disastrous - katastrofal, förödande
+presume - förmoda, anta
+enact - stifta, anta, föreskriva
+revive - återuppliva, återuppta, väcka till liv
+embarrassment - förlägenhet, skam, pinsamhet
+boast - skryta, skryta om, framhäva sig
+embed - inbädda, infoga
+flourish - blomstra, frodas
+stabilize - stabilisera, göra stabil
+inject - injicera, spruta in
+widen - bredda, vidga
+outsider - utomstående, outsider
+drown - drunkna, översvämma
+aspiration - ambition, strävan
+cultivate - odla, vårda, utveckla
+plead - bönfalla, vädja
+vow - lova, svära
+commentator - kommentator, kommenterare
+conceal - dölja, gömma
+congratulate - gratulera, hylla
+stumble - snubbla, komma av sig
+exert - utöva, använda, anstränga
+portray - skildra, framställa, porträttera
+prosecute - åtala, föra åtal mot
+embark - påbörja, ge sig ut på, inleda
+descend - gå ner, stiga ner, sjunka
+contender - utmanare, kandidat, aspirant
+correlate - korrelera, hänga ihop, samvariera
+weaken - försvaga, göra svagare
+complication - komplikation, svårighet, problem
+stun - förbluffa, chockera, bedöva
+compel - tvinga, tvinga fram, tvinga på
+divert - leda om, avleda, styra om
+proclaim - tillkännage, förkunna, proklamera
+haunt - hemsöka, plåga, spöka
+circulate - cirkulera, sprida, gå runt
+provoke - provocera, väcka, reta
+carve - skära ut, karva, forma
+cling - klänga sig fast, hålla fast, sitta fast
+rumour - rykte
+foreigner - utlänning, person från annat land
+extremist - extremist
+contemplate - begrunda, överväga, fundera på
+applaud - applådera, klappa
+abolish - avskaffa, upphäva
+counsellor - rådgivare, kurator
+vanish - försvinna
+postpone - skjuta upp, senarelägga
+enrol - registrera sig, anmäla sig
+mobilize - mobilisera, samla
+stereotype - stereotyp, fördom
+accusation - anklagelse, anklagande
+convict - döma, fälla
+recount - återberätta, berätta, återge
+evoke - framkalla, väcka
+elevate - höja, lyfta
+defy - trotsa, utmana
+unveil - avtäcka, avslöja
+concede - erkänna, medge
+intensify - intensifiera, tillta
+shrug - rycka på axlarna, rycka
+deprive - beröva, frånta
+evacuate - evakuera, utrymma
+linger - dröja kvar, stanna kvar
+distort - förvränga, förvanska
+inflict - åsamka, tillfoga, påföra
+allege - påstå,hävda
+unify - förena,ena
+motorist - bilist,fordonsförare
+overturn - välta,upphäva
+reassure - lugna,försäkra
+embody - förkroppsliga,gestalta
+confine - begränsa,hålla inne
+betray - förråda,svika
+villager - bybo,byinvånare
+deteriorate - försämras,förfalla
+youngster - ungdom,unge
+kidnap - kidnappa,röva bort
+escalate - eskalera,trappa upp
+shatter - krossa,splittra
+overwhelm - överväldiga,överrumpla
+preside - leda, vara ordförande
+tempt - fresta, locka
+displace - flytta, tränga undan, ersätta
+detain - hålla kvar, anhålla
+denounce - fördöma, kritisera
+entitle - berättiga, ge rätt
+sceptical - skeptisk, tvivlande
+oblige - tvinga, göra en tjänst
+heighten - förstärka, öka, intensifiera
+ensue - uppstå, följa, inträffa
+atrocity - grymhet, övergrepp
+exaggerate - överdriva
+imprison - sätta i fängelse, fängsla
+devastate - förstöra, drabba hårt, ödelägga
+obsess - fixera sig vid, bli besatt av
+decision-making - beslutsfattande, beslutsprocess
+film-maker - filmskapare, filmregissör, filmproducent
+high-profile - mycket uppmärksammad, högprofilerad
+large-scale - storskalig
+line-up - uppställning, program, lista
+long-standing - långvarig
+long-time - långvarig
+non-profit - ideell, icke vinstdrivande
+post-war - efterkrigstida, efter kriget
+set-up - uppsättning, arrangemang, uppställning
+thought-provoking - tankeväckande
+well-being - välbefinnande, välmående
+used - begagnad, använd
+set - uppsättning, serie, sätta, ställa
+content - innehåll, nöjd, tillfreds
+plus - plus, dessutom, plustecken, tillsammans med
+row - rad
+stick - pinne, stav, fästa, klistra

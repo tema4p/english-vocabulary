@@ -1,0 +1,5312 @@
+the - se, tuo
+of - jonkin
+and - ja
+to - kohti, luo, (infinitiivi)
+a - eräs, yksi
+in - sisällä, -ssa
+for - varten, varten
+on - päällä, -lla
+that - se, että, tuo
+by - luona, toimesta
+this - tämä
+with - kanssa
+I - minä
+you - sinä, te
+it - se
+not - ei
+or - tai
+be - olla
+from - kotoisin, -sta/-stä
+at - luona, -lla/-llä, kello
+as - kuin, -na/-nä
+your - sinun, teidän
+all - kaikki, koko
+have - olla, omistaa
+new - uusi
+more - enemmän, lisää
+an - eräs, yksi
+we - me
+will - tulla, aikoa
+home - koti, kotiin, kotona
+us - me, meitä, meille
+about - noin, aiheesta, koskien
+if - jos
+page - sivu
+my - minun, mun
+free - ilmainen, vapaa
+but - mutta
+our - meidän
+other - toinen, muu
+no - ei, ei mitään
+information - tieto, tiedot
+time - aika
+they - he, ne
+he - hän
+up - ylös, ylöspäin
+May - toukokuu
+what - mikä, mitä
+which - kumpi, mikä
+their - heidän
+news - uutiset
+out - ulos, ulkona
+use - käyttää, hyödyntää
+any - mikä tahansa, mitään
+there - siellä, tuolla
+see - nähdä
+only - vain, ainoa
+so - niin, joten
+his - hänen
+when - milloin, kun
+here - täällä, tässä
+business - yritys, liiketoiminta
+who - kuka
+also - myös, lisäksi
+now - nyt, tällä hetkellä
+help - apu, auttaa, avustaa
+get - saada, hankkia, tulla
+online - verkossa, netissä, verkkokauppa
+first - ensimmäinen, eka
+would - haluaisi, olisi
+how - miten
+me - minut, minua, minulle
+some - jotain, joitakin, vähän
+its - sen
+than - kuin
+find - löytää, saada selville
+price - hinta
+date - päivämäärä, treffit
+back - selkä, takaisin
+people - ihmiset
+list - lista, listata
+name - nimi, nimetä
+just - juuri, juuri äsken
+over - yli, ohi
+year - vuosi
+day - päivä
+into - sisään
+email - sähköposti, sähköpostittaa
+two - kaksi
+health - terveys
+world - maailma
+next - seuraava, seuraavaksi
+go - mennä, käydä
+work - työskennellä, työ
+most - useimmat, suurin osa, eniten
+music - musiikki
+buy - ostaa
+make - tehdä, valmistaa
+them - heidät, heille
+should - pitäisi
+product - tuote
+post - postaus, julkaista, postittaa
+her - hänen, hänet, hänelle
+city - kaupunki
+add - lisätä
+number - numero, luku
+please - ole hyvä, kiitos
+message - viesti, sanoma
+after - jälkeen
+best - paras, parhain
+then - sitten, silloin
+good - hyvä
+video - video, videokuva
+well - hyvin, terve, no
+where - missä, mihin
+high - korkea
+school - koulu
+through - läpi, kautta
+each - jokainen, kukin
+she - hän
+order - tilata, tilaus
+very - erittäin, todella
+book - kirja
+company - yritys, firma
+read - lukea
+group - ryhmä, joukko
+need - tarvita
+many - monta, monia, useita
+under - alla, alle, alapuolella
+university - yliopisto
+January - tammikuu
+full - täysi, täynnä
+map - kartta
+life - elämä
+know - tietää, tuntea
+way - tapa, tie, keino
+part - osa, osa-alue
+could - voi, pystyi, voisi
+great - erinomainen, mahtava, suuri
+hotel - hotelli
+real - todellinen, aito, oikea
+must - täytyy, pitää, on pakko
+travel - matkustaa, matkailu
+report - raportti, kertomus
+off - pois, pois päältä, irti
+member - jäsen
+line - viiva, jono, rivi
+before - ennen
+send - lähettää
+right - oikea, oikein, oikealle
+type - tyyppi, laji
+because - koska, sillä
+local - paikallinen, lähialueen
+office - toimisto
+car - auto
+design - suunnittelu, muotoilu, malli
+take - ottaa, viedä
+internet - internet, verkko
+address - osoite
+area - alue
+want - haluta, tarvita
+phone - puhelin, soittaa
+DVD - DVD-levy, DVD
+subject - aihe, oppiaine
+between - välissä, välillä
+family - perhe, suku
+show - näyttää, osoittaa
+even - jopa, tasan
+black - musta
+check - tarkistaa, tarkastaa
+special - erityinen, erikoinen
+website - verkkosivusto, sivusto
+much - paljon, kovin
+open - avoin, avata
+today - tänään
+south - etelä
+project - projekti, hanke
+same - sama, samanlainen, samoin
+section - osio, osa, jakso
+own - oma
+house - talo, koti
+both - molemmat
+photo - valokuva, kuva
+game - peli
+down - alas, alaspäin
+computer - tietokone
+three - kolme
+place - paikka
+end - loppu, päättää
+him - hänet, häntä
+without - ilman
+think - ajatella, miettiä
+north - pohjoinen, pohjoiseen
+big - iso, suuri
+water - vesi
+history - historia
+art - taide, kuvataide
+personal - henkilökohtainen, oma
+shop - kauppa, myymälä, ostaa
+change - muuttaa, vaihtaa, muutos
+white - valkoinen
+text - teksti, viesti
+small - pieni
+during - aikana, kuluessa
+return - palata, palauttaa, paluu
+shopping - ostokset, shoppailu
+form - lomake, muoto, muodostaa
+love - rakkaus, rakastaa
+old - vanha
+main - tärkein, pää-
+call - soittaa, kutsua, puhelu
+title - otsikko, nimi
+description - kuvaus, selostus
+another - toinen, lisää
+why - miksi
+class - tunti, luokka
+CD - CD, levy
+still - yhä, vielä, silti
+money - raha
+every - jokainen, joka
+country - maa, valtio
+little - pieni, vähän
+visit - vierailla, käydä, vierailu
+customer - asiakas, ostaja
+December - joulukuu
+compare - verrata, vertailla
+include - sisältää, sisällyttää
+college - yliopisto, korkeakoulu
+article - artikkeli
+man - mies
+card - kortti
+food - ruoka
+different - erilainen, eri
+learn - oppia, opiskella
+around - ympärillä, ympäri, ympyrässä
+course - kurssi
+job - työ, työpaikka
+room - huone
+too - liian, myös
+point - piste, ajatus
+join - liittyä, tulla mukaan
+science - tiede, luonnontiede
+west - länsi, länteen
+look - katsoa, vilkaista
+left - vasen, vasemmalle
+team - joukkue, tiimi
+box - laatikko, rasia
+week - viikko
+note - muistiinpano, lappu
+large - suuri, iso
+table - pöytä
+however - kuitenkin, siitä huolimatta
+June - kesäkuu
+October - lokakuu
+November - marraskuu
+market - tori, markkinat
+library - kirjasto
+really - todella, oikeasti
+action - teko, toiminta
+start - aloittaa, alkaa
+model - malli, esikuva
+air - ilma
+plan - suunnitelma, suunnitella
+TV - televisio, tv
+yes - kyllä
+hot - kuuma, lämmin
+cost - kustannus, hinta, maksaa
+movie - elokuva
+March - maaliskuu
+September - syyskuu
+better - parempi
+say - sanoa,kertoa
+July - heinäkuu
+test - koe,testi
+friend - ystävä,kaveri
+come - tulla,saapua
+study - opiskella,opiskelu
+again - uudelleen,taas
+play - leikkiä,pelata,näytelmä
+April - huhtikuu
+never - ei koskaan,koskaan
+complete - täydellinen,valmis,saada valmiiksi
+street - katu
+topic - aihe
+person - henkilö,ihminen
+below - alla, alhaalla
+blog - blogi,weblogi
+party - juhla,bileet
+student - opiskelija,oppilas
+let - antaa,sallia
+above - yläpuolella,ylempänä,ylöspäin
+park - puisto,pysäköidä
+problem - ongelma,pulma
+red - punainen
+give - antaa
+August - elokuu
+language - kieli
+story - tarina,kertomus
+sell - myydä
+create - luoda,tehdä
+key - avain, keskeinen, tärkeä
+body - keho, ruumis
+young - nuori
+important - tärkeä
+few - muutama, harva
+east - itä
+paper - paperi
+age - ikä
+club - klubi, kerho
+example - esimerkki
+something - jotain, jokin
+road - tie
+question - kysymys
+night - yö
+hard - vaikea, kova
+pay - maksaa
+four - neljä
+building - rakennus
+February - helmikuu
+always - aina
+result - tulos
+write - kirjoittaa
+blue - sininen
+easy - helppo
+event - tapahtuma
+picture - kuva
+possible - mahdollinen
+month - kuukausi
+star - tähti
+future - tulevaisuus
+space - tila
+hand - käsi,kädet
+sun - aurinko
+meeting - kokous,tapaaminen
+become - tulla,muuttua
+interest - kiinnostus,korko
+child - lapsi
+keep - pitää,säilyttää
+share - jakaa
+similar - samanlainen,samankaltainen
+garden - puutarha,piha
+million - miljoona
+baby - vauva,imeväinen
+run - juosta,juoksu
+popular - suosittu
+film - elokuva,filmi
+put - laittaa, panna, asettaa
+try - kokeilla, yrittää
+welcome - tervetuloa, toivottaa tervetulleeksi
+head - pää
+radio - radio
+until - asti, kunnes
+away - pois, kauas
+once - kerran
+sure - varma
+tell - kertoa, sanoa
+fun - hauskuus, hauskanpito
+green - vihreä
+common - yleinen, tavallinen
+drive - ajaa
+short - lyhyt
+lot - paljon, suuri määrä
+ask - kysyä, pyytää
+beach - ranta
+past - mennyt, menneisyys, ohi
+natural - luonnollinen, luonnonmukainen
+five - viisi
+period - jakso, hetki
+weather - sää
+land - maa, maa-alue
+window - ikkuna
+island - saari
+style - tyyli
+front - etuosa, edessä
+statement - lausuma, ilmoitus, väite
+ever - koskaan
+early - aikainen,aikaisin
+sound - ääni,soida
+present - lahja,läsnä,nykyinen
+ago - sitten
+word - sana
+bill - lasku
+talk - puhua,jutella
+final - viimeinen
+adult - aikuinen
+thing - asia,esine,juttu
+centre - keskusta,keskikohta
+cheap - halpa
+true - tosi,totta
+else - muu,muuta
+third - kolmas
+reading - lukeminen, luku
+bad - huono, paha
+usually - yleensä, tavallisesti
+together - yhdessä, yhteisesti
+fast - nopea, nopeasti
+fact - tosiasia, fakta
+meet - tavata, kohdata
+far - kaukana, etäällä
+player - pelaaja
+often - usein, monesti
+watch - katsoa, katsella, kello, rannekello
+feel - tuntea, tuntea olonsa
+thanks - kiitos, kiitokset
+everything - kaikki, jokainen asia
+town - pikkukaupunki, taajama
+choose - valita, päättää
+magazine - aikakauslehti, lehti
+camera - kamera
+girl - tyttö
+half - puoli, puolikas
+quick - nopea, pikainen
+Friday - perjantai
+later - myöhemmin, jälkeenpäin
+practice - harjoittelu, harjoitus
+fire - tuli, tulipalo
+holiday - loma, vapaapäivä
+enough - riittää, riittävästi, tarpeeksi
+writing - kirjoittaminen, kirjoitus
+face - kasvot, naama
+remember - muistaa, pitää mielessä
+yellow - keltainen
+near - lähellä, läheinen
+oh - ai, oi, voi
+stay - jäädä, pysyä, asua
+turn - kääntyä, vuoro
+mean - tarkoittaa
+Monday - maanantai
+activity - toiminta, aktiviteetti
+river - joki
+stop - pysähtyä, lopettaa, pysäkki
+dog - koira
+build - rakentaa
+soon - pian
+across - poikki, toiselle puolelle
+someone - joku
+anything - mitään,mikään
+believe - uskoa,luulla
+Sunday - sunnuntai
+menu - ruokalista,menu
+anyone - kukaan,kuka tahansa
+hope - toivoa
+nothing - ei mitään,mitään
+fine - hyvä,kunnossa,okei
+hour - tunti
+six - kuusi,6
+advice - neuvo,ohje
+career - ura,ammatti
+leave - lähteä,jättää
+woman - nainen
+move - liikkua,muuttaa paikkaa,siirtää
+Tuesday - tiistai
+object - esine, tavara
+machine - kone, laite
+nice - mukava, kiva, ystävällinen
+OK - okei, ok, sopii
+capital - pääkaupunki, pääoma, iso kirjain
+follow - seurata, noudattaa
+Saturday - lauantai
+culture - kulttuuri
+band - yhtye, bändi
+Thursday - torstai
+hi - hei, moi
+airport - lentokenttä
+artist - taiteilija, artisti
+outside - ulkona, ulkopuolella
+letter - kirje
+Wednesday - keskiviikko
+summer - kesä
+song - laulu,kappale
+late - myöhässä,myöhäinen,myöhään
+fall - pudota,kaatua
+idea - ajatus,idea
+win - voittaa
+reason - syy
+spring - kevät
+answer - vastaus, vastata
+friendly - ystävällinen
+bed - sänky
+police - poliisi,poliisit
+everyone - kaikki
+brown - ruskea, tummanruskea, ruskeanvärinen
+glass - lasi
+happy - onnellinen, iloinen
+thank - kiittää
+telephone - puhelin, soittaa
+sport - urheilu, urheilulaji
+ready - valmis
+animal - eläin
+station - asema
+understand - ymmärtää
+probably - todennäköisesti, ehkä
+sea - meri
+cut - leikata
+improve - parantaa
+kitchen - keittiö
+strong - vahva
+hospital - sairaala
+perfect - täydellinen
+hair - hiukset, hius
+tree - puu
+wall - seinä
+extra - ylimääräinen, lisä
+success - menestys, onnistuminen
+quite - melko, täysin
+boy - poika
+beautiful - kaunis
+wine - viini
+horse - hevonen
+useful - hyödyllinen
+son - poika
+rule - sääntö,määräys
+bring - tuoda,ottaa mukaan
+mother - äiti
+traffic - liikenne
+programme - ohjelma
+modern - moderni,nykyaikainen
+door - ovi
+cool - siisti,viileä
+positive - positiivinen,myönteinen
+opinion - mielipide
+football - jalkapallo
+vacation - loma
+century - vuosisata
+mountain - vuori
+behind - takana,jäljessä
+floor - lattia
+morning - aamu
+plant - kasvi
+pool - uima-allas,allas
+partner - kumppani,työkumppani
+fish - kala
+eye - silmä
+born - syntyä
+maybe - ehkä
+pretty - kaunis,melko
+yourself - itse,itsesi
+winter - talvi
+television - televisio,TV
+interested - kiinnostunut
+break - rikkoa, särkeä, tauko, taukohetki
+dance - tanssi,tanssia
+reader - lukija
+dark - pimeä,tumma
+apple - omena
+enjoy - nauttia,pitää
+wrong - väärä,virheellinen
+beginning - alku
+fat - lihava,rasvainen
+father - isä
+driver - kuljettaja
+restaurant - ravintola
+trip - matka,reissu
+poor - köyhä,huono
+teacher - opettaja
+farm - maatila,tila
+agree - olla samaa mieltä, suostua, sopia
+hear - kuulla
+sometimes - joskus, toisinaan
+museum - museo
+interesting - kiinnostava, mielenkiintoinen
+wife - vaimo, puoliso
+ten - kymmenen
+cat - kissa
+die - kuolla
+flat - asunto, huoneisto
+parent - vanhempi, vanhemmat
+stand - seisoa
+detail - yksityiskohta
+begin - aloittaa, alkaa
+clean - puhdas, siivota
+cup - kuppi,muki
+diet - ruokavalio,dieetti
+difference - ero,erilaisuus
+correct - oikea,korjata
+piece - pala,osa
+seven - seitsemän
+ball - pallo
+listen - kuunnella
+discuss - keskustella
+situation - tilanne
+difficult - vaikea
+village - kylä
+coffee - kahvi
+ice - jää
+pink - vaaleanpunainen,pinkki
+bus - bussi, linja-auto
+dictionary - sanakirja
+cold - kylmä, flunssa
+chair - tuoli
+bag - laukku, pussi
+shirt - paita
+foot - jalka
+quickly - nopeasti, pikaisesti
+miss - kaipata, myöhästyä
+doctor - lääkäri
+exercise - liikunta, harjoitella
+flight - lento
+walk - kävellä, kävely
+wait - odottaa
+orange - appelsiini, oranssi
+rich - rikas,varakas
+guitar - kitara
+quarter - neljännes,25 sentin kolikko
+breakfast - aamiainen
+moment - hetki,silmänräpäys
+sorry - anteeksi,pahoillani
+snow - lumi,sataa lunta
+weekend - viikonloppu
+dollar - dollari
+fill - täyttää
+chart - kaavio,diagrammi
+yesterday - eilen
+funny - hauska,huvittava
+brother - veli
+boat - vene
+theatre - teatteri
+evening - ilta
+mouse - hiiri
+false - epätosi, väärä
+flower - kukka
+carry - kantaa, kuljettaa
+hello - hei, moi, terve
+eight - kahdeksan
+interview - haastattelu, haastatella
+desk - pöytä, työpöytä
+festival - festivaali, juhla
+train - juna
+speak - puhua
+cent - sentti
+apartment - asunto, huoneisto
+bath - kylpy, kylpyamme
+negative - negatiivinen, kielteinen
+healthy - terve, terveellinen
+married - naimisissa
+birthday - syntymäpäivä, synttärit
+wear - pitää, käyttää
+finish - lopettaa, saada valmiiksi
+sleep - nukkua
+bird - lintu
+famous - kuuluisa, tunnettu
+writer - kirjailija, kirjoittaja
+drink - juoma, juoda
+eat - syödä
+colour - väri
+meaning - merkitys, tarkoitus
+wonderful - ihana, upea, mahtava
+ticket - lippu, tiketti
+guess - arvata, arvaus
+fly - lentää
+daughter - tytär
+hey - hei, heippa
+tea - tee
+dress - mekko, pukea, pukeutua
+happen - tapahtua
+clothes - vaatteet
+newspaper - sanomalehti, lehti
+slow - hidas
+nine - yhdeksän
+spend - käyttää, viettää
+grow - kasvaa, kasvattaa
+amazing - upea,hämmästyttävä
+clock - kello
+feeling - tunne,tunnetila
+rain - sade,vesisade
+tennis - tennis,tennispeli
+bedroom - makuuhuone
+ride - ajaa,ratsastaa,matkustaa
+pair - pari,kaksikko
+dinner - illallinen,päivällinen
+cream - kerma
+yeah - joo,kyllä
+fourth - neljäs
+euro - euro
+salt - suola
+forget - unohtaa
+sister - sisko, sisar
+explain - selittää
+paragraph - kappale
+describe - kuvata, kuvailla
+cook - laittaa ruokaa, keittää, kokata
+hat - hattu
+bike - pyörä, polkupyörä
+blonde - vaalea, vaaleahiuksinen
+favourite - suosikki, lempi
+lose - kadottaa, menettää, hävitä
+cooking - ruoanlaitto, kokkaaminen
+arm - käsivarsi
+chocolate - suklaa
+husband - aviomies
+concert - konsertti
+mouth - suu
+fruit - hedelmä
+draw - piirtää
+warm - lämmin
+sugar - sokeri
+mile - maili
+paint - maalata, maali
+dish - astia, lautanen
+painting - maalaus
+hate - vihata
+rice - riisi
+twenty - kaksikymmentä
+prepare - valmistella, valmistautua
+tomorrow - huomenna, huominen
+milk - maito
+decide - päättää
+boot - saapas, saappaat
+lunch - lounas
+chicken - kana, kananliha
+shower - suihku
+tonight - tänä iltana, tänä yönä
+dear - rakas
+beer - olut
+swimming - uinti, uiminen
+classroom - luokkahuone, luokka
+visitor - vieras, kävijä
+twice - kahdesti, kaksi kertaa
+sit - istua
+piano - piano
+journey - matka
+teach - opettaa
+afternoon - iltapäivä
+exam - tentti, koe
+hundred - sata
+grey - harmaa, hopeanharmaa
+bathroom - kylpyhuone, vessa
+lesson - oppitunti, tunti
+cinema - elokuvateatteri, kino
+expensive - kallis
+plane - lentokone
+bottle - pullo
+thousand - tuhat
+meat - liha
+busy - kiireinen, varattu
+fantastic - fantastinen, upea, mahtava
+imagine - kuvitella, ajatella
+leg - jalka
+jacket - takki, jakku
+dangerous - vaarallinen
+exciting - jännittävä, innostava
+nurse - sairaanhoitaja
+quiet - hiljainen, rauhallinen
+cheese - juusto
+cake - kakku
+cafe - kahvila
+pen - kynä
+shoe - kenkä
+actor - näyttelijä
+fifth - viides
+dirty - likainen
+worker - työntekijä
+prefer - pitää enemmän, suosia
+sick - sairas
+purple - violetti, purppura, liila
+skill - taito, osaaminen
+dad - isä
+tourist - turisti
+ear - korva
+everybody - kaikki, kaikki ihmiset
+nobody - ei kukaan, kukaan
+sentence - lause
+tall - pitkä, korkea
+dancing - tanssi, tanssiminen
+wake - herätä
+repeat - toistaa
+pound - pauna, punta, isku
+bread - leipä
+conversation - keskustelu, jutelu
+geography - maantieto
+phrase - ilmaus, fraasi, lauseke
+introduce - esitellä, tutustuttaa, ottaa käyttöön
+sad - surullinen, alakuloinen
+meal - ateria
+egg - muna
+wash - pestä
+routine - rutiini, kaava
+coat - takki
+singer - laulaja
+thirty - kolmekymmentä
+opposite - vastakkainen, päinvastainen, vastapäinen
+jeans - farkut,farkkuhousut
+arrive - saapua,tulla
+dialogue - dialogi,keskustelu
+midnight - keskiyö
+lion - leijona
+twelve - kaksitoista,12
+tired - väsynyt
+sing - laulaa
+somebody - joku
+photograph - valokuva,kuva
+juice - mehu
+afraid - pelokas,peloissaan
+mistake - virhe,moka
+farmer - maanviljelijä,viljelijä
+soup - keitto
+nose - nenä
+skirt - hame
+gym - kuntosali
+laugh - nauraa, nauru
+butter - voi
+pepper - paprika, pippuri
+autumn - syksy
+toilet - vessa, WC
+excited - innostunut, innoissaan
+angry - vihainen
+passport - passi
+homework - läksy, kotitehtävä
+sheep - lammas
+salad - salaatti
+relax - rentoutua
+swim - uida
+terrible - kauhea,hirveä
+scientist - tutkija,tiedemies
+spell - tavata,kirjoittaa
+bicycle - polkupyörä
+cow - lehmä
+hobby - harrastus
+fifty - viisikymmentä
+uncle - eno,setä
+snake - käärme
+delicious - herkullinen,maukas
+vegetable - vihannes
+forty - neljäkymmentä
+spelling - oikeinkirjoitus,tavutus
+taxi - taksi
+pig - sika
+actress - näyttelijä
+boring - tylsä
+bye - hei hei,näkemiin
+potato - peruna
+onion - sipuli
+sandwich - voileipä
+girlfriend - tyttöystävä
+fifteen - viisitoista
+hungry - nälkäinen
+elephant - norsu,elefantti
+eleven - yksitoista
+climb - kiivetä
+tomato - tomaatti
+banana - banaani
+tooth - hammas
+pencil - kynä
+bored - tylsistynyt, tylsä
+sixty - kuusikymmentä
+boyfriend - poikaystävä
+goodbye - hyvästi, näkemiin, hei hei
+aunt - täti
+cousin - serkku
+umbrella - sateenvarjo
+dancer - tanssija
+grandfather - isoisä, vaari
+trousers - housut
+sweater - villapaita, neule
+mum - äiti
+grandmother - isoäiti, mummo
+sixteen - kuusitoista
+thirteen - kolmetoista
+eighteen - kahdeksantoista
+fourteen - neljätoista
+teenager - teini, teini-ikäinen
+supermarket - supermarketti, marketti
+seventy - seitsemänkymmentä
+ninety - yhdeksänkymmentä
+upstairs - yläkerrassa, yläkertaan
+eighty - kahdeksankymmentä
+metre - metri
+seventeen - seitsemäntoista
+carrot - porkkana
+neighbour - naapuri
+downstairs - alakerrassa, alakertaan
+practise - harjoitella
+nineteen - yhdeksäntoista
+waiter - tarjoilija
+policeman - poliisi
+thirsty - janoinen
+grandparent - isovanhempi
+kilometre - kilometri
+cannot - ei voi, ei pysty
+bank - pankki
+can - voi, voida
+close - sulkea
+do - tehdä
+have to - täytyä, pitää
+ice cream - jäätelö
+kind - laji, tyyppi
+last - viimeinen
+lie - maata
+light - valo, kevyt
+like - kuin
+like - tykätä, pitää
+live - elää, asua
+long - pitkä, pitkään
+match - ottelu, sopia
+minute - minuutti
+next to - vieressä
+no one - kukaan
+o’clock - kello
+one - yksi
+second - toinen
+second - sekunti
+T-shirt - T-paita
+as - kuin, kun
+all - täysin, kokonaan
+have - olla
+home - koti, koti-
+search - etsiä, etsintä
+free - ilmainen, ilmaiseksi
+site - paikka, sivusto
+may - saattaa, saanko
+use - käyttö
+any - mitään, milloin tahansa
+his - hänen
+web - verkko, seitti
+view - näkymä, näköala
+first - ensimmäinen
+service - palvelu,huolto
+back - taka,takana
+top - yläosa,huippu,paras
+state - tila,valtio
+data - data,tiedot
+system - järjestelmä,systeemi
+number - numeroida,merkitä numerolla
+such - tällainen,sellainen
+please - miellyttää,ilahduttaa
+available - saatavilla,saatavissa
+support - tukea,tuki
+after - jälkeen,sen jälkeen,myöhemmin
+best - parhaiten,paras,parhaaksi
+good - hyöty,etu
+public - julkinen, yleinen, avoin
+high - korkea, korkealla, ylhäällä
+review - arvostelu, tarkistaa, käydä läpi
+book - varata, varaus
+need - tarve
+user - käyttäjä
+general - yleinen, yleisesti
+research - tutkimus, tutkia
+mail - posti, postittaa
+program - ohjelma, ohjelmisto
+united - yhtenäinen, yhtynyt, yhdistetty
+item - esine, tuote, kohta
+international - kansainvälinen
+store - kauppa, varasto
+report - ilmoittaa, raportoida
+before - ennen, ennen kuin, aiemmin
+education - koulutus, opetus
+national - kansallinen
+community - yhteisö, asuinalue
+between - välissä, välillä
+based - perustuva, pohjautuva
+code - koodi, salakoodi
+check - tarkistus, tarkastus
+sign - merkki, kyltti, allekirjoittaa
+link - yhteys, linkki, yhdistää
+technology - teknologia, tekniikka
+case - tapaus, kotelo
+own - omistaa
+power - valta, voima, virta
+while - kun, samalla kun
+care - hoito, huolenpito, välittää
+network - verkko, verkosto
+following - seuraava
+download - ladata, lataus
+per - per, jokaista kohti
+media - media, tiedotusvälineet
+law - laki, sääntö
+control - hallinta, kontrolli, hallita, ohjata
+size - koko, mitta
+since - siitä lähtien, koska
+including - mukaan lukien, sisältäen
+guide - opas, opastaa, ohjata
+board - lauta, taulu
+text - tekstata, lähettää viesti
+rate - tahti, nopeus, määrä
+government - hallitus, valtionjohto
+level - taso,määrä
+digital - digitaalinen,sähköinen
+profile - profiili,esittely
+image - kuva,valokuva
+department - osasto,laitos
+shall - tulee,pitää
+quality - laatu
+little - vähän,pieni määrä
+save - tallentaa,säästää
+low - matala,alhainen
+reply - vastata,vastaus
+provide - tarjota,toimittaa
+source - lähde,alkuperä
+author - kirjailija,tekijä
+sale - alennusmyynti,myynti
+print - tulostaa, printata
+process - prosessi, käsittely
+training - koulutus, harjoittelu
+credit - luotto, tunnustus
+look - katse, vilkaisu
+gallery - galleria, näyttelytila
+start - alku, lähtö
+series - sarja
+industry - teollisuus, ala
+human - ihminen, inhimillinen
+better - paremmin
+medical - lääketieteellinen
+comment - kommentti, huomautus
+working - työskentelevä, työssä
+against - vastaan, vasten
+mobile - liikkuva, matkapuhelin
+less - vähemmän
+equipment - varusteet, laitteet
+recent - viimeaikainen, äskettäinen
+side - puoli, sivu
+act - toimia, näytellä
+memory - muisti, muistikuva
+social - sosiaalinen
+experience - kokemus
+field - pelto, kenttä
+single - yksittäinen, naimaton, sinkku
+gift - lahja
+question - kysyä, kuulustella
+pay - palkka
+war - sota
+offer - tarjota, tarjous
+request - pyyntö, anomus
+might - saattaa, ehkä
+professional - ammattimainen, ammattitaitoinen
+yet - vielä, tähän mennessä
+major - suuri, merkittävä
+star - esiintyä pääosassa, tähdittää
+future - tuleva, tulevaisuuden
+enter - mennä sisään, astua sisään
+learning - oppiminen, opiskelu
+energy - energia, voima
+run - juosta, juoksu, lenkki
+term - termi, lukukausi
+film - kuvata, filmata
+welcome - tervehdys, vastaanotto
+president - presidentti
+notice - huomata, ilmoitus
+god - jumala
+original - alkuperäinen, omaperäinen
+track - polku, ura, raide
+discussion - keskustelu
+least - vähiten, pienin
+society - yhteiskunta
+sure - toki, tietysti, varma
+further - lisä, kauempana
+able - pystyä, osata, kykenevä
+fun - hauska, mukava
+already - jo
+drive - ajelu, automatka, ajaminen
+specific - tarkka, erityinen
+several - useita, useat
+gold - kulta, kultainen
+director - johtaja, ohjaaja
+daily - päivittäinen, päivittäin
+past - ohi, ohitse
+land - laskeutua, tulla maahan
+average - keskimääräinen, keskiverto, keskiarvo
+region - alue, seutu
+record - tallenne, kirjaus, asiakirja
+direct - suora, välitön
+conference - konferenssi, kokous
+environment - ympäristö, luonto
+present - antaa, esittää
+either - jompikumpi, kumpikaan, myöskään
+document - asiakirja, dokumentti
+material - materiaali,kangas,aine
+talk - keskustelu,puhe
+final - loppukoe,finaali,päätepiste
+adult - aikuinen,täysi-ikäinen
+mark - merkitä,merkki,jälki
+third - kolmas,kolmasosa
+individual - yksilö,henkilö,yksittäinen
+cover - peittää,suojata
+unit - yksikkö
+amount - määrä
+included - sisältyvä,mukana
+weight - paino
+heart - sydän
+advertising - mainonta,mainosala
+knowledge - tieto,tietämys
+error - virhe, erehdys
+clear - selkeä, kirkas
+golf - golf
+receive - saada, vastaanottaa
+wide - leveä, laaja
+manager - esimies, johtaja, manageri
+position - sijainti, asema, paikka
+sort - laji, tyyppi, laatu
+half - puoli, puoliksi
+step - askel
+simple - yksinkertainen, helppo
+none - ei yhtään, ei kukaan
+lake - järvi
+whole - koko, kokonainen
+later - myöhemmin
+church - kirkko
+method - menetelmä,tapa,keino
+active - aktiivinen,toimelias
+response - vastaus,reaktio
+figure - hahmo,muoto,henkilö
+chat - juttelu,jutella,chattailla
+along - pitkin,mukaan
+among - keskellä,seassa
+death - kuolema
+speed - nopeus,vauhti
+oil - öljy,rasva
+bit - pala,hiukan,hieman
+increase - lisätä,kasvaa,lisäys
+advertise - mainostaa,ilmoittaa
+thought - ajatus,mielipide
+stay - oleskelu,jääminen,viipyminen
+nature - luonto
+king - kuningas
+copy - kopio,kopioida
+although - vaikka
+drug - lääke,huume
+cash - käteinen
+engine - moottori
+bar - baari
+double - kaksinkertainen,tuplata
+screen - näyttö,ruutu
+electronic - elektroninen
+continue - jatkaa,jatkua
+season - vuodenaika,kausi
+apply - hakea,käyttää
+printer - tulostin
+condition - tila,kunto
+organization - järjestö,organisaatio,yhdistys
+effect - vaikutus,seuraus
+mind - mieli,ajatella,välittää
+lost - eksynyt,kadonnut
+tour - kierros,kiertoajelu
+cross - ylittää,risti,rasti
+hope - toivo
+silver - hopea,hopeanvärinen
+wish - toivoa,toive
+inside - sisällä,sisäpuolella,sisäinen
+solution - ratkaisu
+role - rooli,tehtävä
+rather - melko,mieluummin,pikemminkin
+certain - varma, tietty
+running - juoksu, juokseminen
+necessary - tarpeellinen, välttämätön
+clothing - vaatteet, vaatekappaleet
+particular - erityinen, tietty
+gas - kaasu
+decision - päätös, ratkaisu
+huge - valtava, jättimäinen
+middle - keskikohta, keskiosa, keskellä
+actually - itse asiassa, todellisuudessa
+score - tulos, pisteet, tehdä maali
+choice - valinta, vaihtoehto
+foreign - ulkomainen, vieras
+outside - ulkopuolella, ulkona, ulkoinen
+furniture - huonekalut, kalusteet
+structure - rakenne
+allow - sallia, antaa
+degree - aste, tutkinto
+button - painike, nappi
+male - mies, uros
+matter - asia, aine
+almost - melkein, lähes
+cause - aiheuttaa, syy
+focus - keskittyä, fokus, painopiste
+fall - syksy
+female - nainen, naaras
+tool - työkalu, väline
+voice - ääni
+schedule - aikataulu, lukujärjestys
+purpose - tarkoitus, syy
+feature - ominaisuus, piirre
+independent - itsenäinen, riippumaton
+physical - fyysinen, ruumiillinen
+hill - kukkula, mäki
+medicine - lääke, lääkeaine
+deal - käsitellä, tehdä kauppaa
+hold - pitää, pitää kädessä
+safe - turvallinen, suojattu
+survey - kysely, kartoitus
+feed - ruokkia, syöttää
+population - väestö, asukasluku
+regular - säännöllinen, tavallinen
+evidence - todiste, todisteet
+round - pyöreä, ympäri
+option - vaihtoehto, valinta
+valley - laakso
+recently - äskettäin, hiljattain
+blood - veri
+hall - aula, sali
+earth - maa, maapallo
+introduction - esittely, johdanto
+wedding - häät
+ground - maa, maanpinta
+ship - laiva, alus
+disease - sairaus
+excellent - erinomainen, loistava
+opportunity - mahdollisuus, tilaisuus
+express - ilmaista, esittää
+award - palkinto, tunnustus
+distance - etäisyys, välimatka
+especially - erityisesti
+forward - eteenpäin, eteen
+owner - omistaja, haltija
+strategy - strategia, toimintasuunnitelma
+bin - roskakori, säiliö
+teaching - opetus, opettaminen
+instead - sen sijaan, sijasta
+normal - normaali, tavallinen
+metal - metalli
+likely - todennäköinen, luultava
+develop - kehittää, kehittyä
+alternative - vaihtoehto
+guest - vieras
+pass - ohittaa, antaa
+van - pakettiauto, tila-auto
+skin - iho, nahka
+pop - pamaus, pop-musiikki
+vehicle - ajoneuvo, kulkuneuvo
+consider - harkita, ottaa huomioon
+deep - syvä
+plant - istuttaa
+hit - lyödä, osua
+fish - kalastaa
+sense - aisti, ymmärrys, tuntemus
+pack - pakata
+stage - vaihe, lava
+background - tausta, taustatieto
+target - maali, tavoite, kohde
+except - paitsi
+character - hahmo, luonne
+ability - kyky,taito
+wood - puu,puumateriaali
+itself - itse,itsekseen
+device - laite,väline
+dark - pimeys
+remove - poistaa,ottaa pois
+variety - vaihtelu,moninaisuus,valikoima
+repair - korjata,korjaus
+fair - reilu,oikeudenmukainen
+understanding - ymmärrys,käsitys
+finally - lopulta,vihdoin,viimein
+fat - rasva,läski
+electric - sähköinen
+officer - viranomainen,poliisi,upseeri
+dead - kuollut
+relationship - suhde
+farm - viljellä, harjoittaa maatilataloutta
+peace - rauha
+traditional - perinteinen
+creative - luova
+coast - rannikko, ranta
+benefit - hyöty, etu
+progress - edistyminen, kehitys
+fiction - fiktio, fiktiota, kaunokirjallisuus
+themselves - itseään, itselleen
+fan - fani, tuuletin
+transport - kuljetus, liikenne
+flat - tasainen, litteä
+helpful - avulias, hyödyllinen
+musical - musiikillinen, musikaalinen, musikaali
+secretary - sihteeri
+employee - työntekijä
+bottom - pohja, alaosa, alin
+pet - lemmikki
+guy - tyyppi, kaveri, mies
+connect - yhdistää, liittää
+square - neliö, neliömäinen
+attention - huomio, tarkkaavaisuus
+army - armeija
+sheet - lakana, arkki
+jump - hypätä, hyppy
+fashion - muoti
+forest - metsä
+whose - kenen
+couple - pari, muutama
+chance - mahdollisuus, tilaisuus
+ending - loppu, päätös
+accept - hyväksyä, ottaa vastaan
+goal - tavoite, päämäärä
+successful - onnistunut, menestynyt
+appear - ilmestyä, näyttää
+temperature - lämpötila
+patient - potilas
+stone - kivi
+perhaps - ehkä, mahdollisesti
+fit - mahtua, sopia, kunnossa
+pain - kipu
+easily - helposti
+poster - juliste
+closed - suljettu, kiinni
+architecture - arkkitehtuuri, rakennustaide
+thinking - ajattelu
+recommend - suositella
+fishing - kalastus
+professor - professori
+context - konteksti, tausta
+crime - rikos
+count - laskea
+driving - ajaminen, ajo
+permission - lupa
+heat - lämpö, kuumuus, lämmittää
+wild - villi
+task - tehtävä, työ
+reduce - vähentää, pienentää
+himself - itse, hän itse
+leader - johtaja
+soft - pehmeä
+alone - yksin, yksinäinen
+wait - odotus, odottaminen
+pocket - tasku
+argument - riita, väittely, perustelu
+competition - kilpailu, kisa
+fresh - tuore, raikas
+factor - tekijä
+pick - valita, poimia
+serious - vakava
+quantity - määrä
+myself - itse
+platform - laituri, alusta
+immediately - välittömästi, heti
+heavy - painava,raskas
+expert - asiantuntija,ekspertti
+protect - suojella,suojata
+drop - pudottaa,laskea
+prevent - estää,ehkäistä
+seem - vaikuttaa, näyttää
+touch - koskettaa,hipaista
+towards - kohti
+suggest - ehdottaa,suositella
+serve - tarjota,palvella
+avoid - välttää,kiertää
+manage - johtaa,hoitaa
+corner - kulma,nurkka
+birth - syntymä,synnytys
+virus - virus
+separate - erillinen, eri
+column - pylväs, sarake
+identify - tunnistaa, määrittää
+missing - kadonnut, puuttuva, poissa
+reach - saavuttaa, ulottua, ylettää
+attack - hyökätä, hyökkäys, isku
+lab - laboratorio, labra
+plastic - muovi, muovinen
+produce - tuottaa, valmistaa, kasvattaa
+camp - leiri, leiriytyä
+bridge - silta
+movement - liike, liikkuminen
+baseball - baseball, pesäpallo
+adventure - seikkailu
+assistant - avustaja, assistentti, apulainen
+advertisement - mainos, ilmoitus
+expect - odottaa, olettaa
+parking - pysäköinti, parkkipaikka
+completely - täysin, kokonaan
+electrical - sähköinen, sähkö-
+pattern - kuvio, malli, kaava
+classical - klassinen
+direction - suunta
+basketball - koripallo
+criminal - rikollinen
+brain - aivot
+dream - uni, unelma
+advantage - etu, hyöty
+tourism - matkailu, turismi
+straight - suoraan, suora
+queen - kuningatar
+clearly - selvästi,selkeästi
+fix - korjata,kunnostaa
+sweet - makea,ystävällinen,suloinen,karkki
+truck - kuorma-auto,rekka
+ocean - valtameri,meri
+laptop - kannettava tietokone,kannettava
+train - kouluttaa,harjoitella
+exactly - täsmälleen,tarkalleen
+dry - kuiva,kuivata,kuivua
+nearly - lähes,melkein
+billion - miljardi
+route - reitti,linja
+broken - rikki,hajonnut,viallinen
+blow - puhaltaa
+expression - ilme, ilmaisu
+speech - puhe, puhuminen
+fight - tapella, riidellä, tappelu
+height - pituus, korkeus
+zero - nolla
+speaker - puhuja, kaiutin
+designer - suunnittelija, muotoilija
+secret - salainen, salaisuus
+perform - esittää, suorittaa
+injury - vamma, vahinko
+lawyer - asianajaja, lakimies
+fail - epäonnistua, epäonnistuminen
+jazz - jazz
+finish - maali, loppu
+physics - fysiikka
+extreme - äärimmäinen, äärimmäisen suuri, radikaali
+cycle - kierto, sykli
+contain - sisältää, pitää sisällään
+rise - nousta, kohota, kasvaa
+sleep - uni, nukkuminen
+scene - kohtaus, näkymä, tapahtumapaikka
+lady - rouva, nainen
+seat - istuin, paikka
+recording - tallenne, nauhoitus
+tip - vinkki, juomaraha
+ski - hiihtää, hiihto, suksi
+soccer - jalkapallo
+connected - yhdistetty, liitetty, yhteydessä
+moon - kuu
+fly - kärpänen
+manner - tapa, käytös
+fear - pelko
+beat - lyödä, voittaa
+smoking - tupakointi
+achieve - saavuttaa, onnistua
+sky - taivas
+hide - piilottaa, piileskellä
+refer - viitata, ohjata
+certainly - tietenkin, varmasti
+toy - lelu, leikkilelu
+mostly - enimmäkseen, pääasiassa
+factory - tehdas
+onto - päälle
+planet - planeetta
+recipe - resepti
+empty - tyhjä
+hole - reikä, aukko
+ride - kyyti, matka
+ideal - ihanteellinen, täydellinen
+stress - stressi, paine, korostaa, painottaa
+discover - löytää, havaita
+shape - muoto
+exist - olla, olla olemassa
+wheel - pyörä, rengas
+noise - ääni, melu
+climate - ilmasto
+instruction - ohje, opastus
+kill - tappaa
+mathematics - matematiikka
+employer - työnantaja
+trouble - vaikeus, ongelma
+coach - valmentaja, ohjaaja
+audience - yleisö
+cook - kokki
+affect - vaikuttaa, koskea
+plate - lautanen
+extremely - erittäin, äärimmäisen
+chemistry - kemia
+anyway - joka tapauksessa, kuitenkin
+circle - ympyrä, kiertää
+anywhere - missä tahansa, mihinkään
+wet - märkä
+respond - vastata, reagoida
+wave - aalto
+symbol - symboli, merkki
+celebrity - julkkis, tunnettu henkilö
+pub - kapakka, pubi, baari
+biology - biologia
+ancient - muinainen, hyvin vanha
+crazy - hullu, järjetön
+comedy - komedia
+gun - ase, kivääri, pistooli
+discovery - löytö, keksintö
+neither - kumpikaan, ei kumpikaan
+engineer - insinööri
+lifestyle - elämäntapa, tapa elää
+replace - korvata, vaihtaa
+exact - täsmällinen, tarkka
+formal - virallinen, muodollinen
+lock - lukita, lukko
+hockey - jääkiekko
+storm - myrsky
+bowl - kulho, malja
+kid - lapsi, tenava
+pilot - lentäjä
+novel - romaani
+winner - voittaja
+mirror - peili
+salary - palkka, kuukausipalkka
+raise - nostaa, kohottaa
+drama - draama, näytelmä
+push - työntää
+typical - tyypillinen, tavallinen
+tower - torni
+yours - sinun, sinun omasi
+attend - käydä, osallistua
+dear - voi ei, oi voi
+catch - ottaa kiinni, napata
+sir - herra
+earn - ansaita
+twin - kaksonen, kaksoisveli
+drawing - piirros, piirustus
+instrument - soitin, laite, väline
+normally - yleensä, normaalisti
+suit - puku
+chip - lastu, siru, perunalastu
+wow - vau, wau
+cartoon - sarjakuva, piirretty
+comfortable - mukava, miellyttävä
+bright - kirkas, valoisa
+pull - vetää, nykäistä
+accident - onnettomuus
+airline - lentoyhtiö
+narrow - kapea, ahdas
+castle - linna
+strange - outo, kummallinen
+mention - mainita, sanoa lyhyesti
+blank - tyhjä, täyttämätön
+flying - lentäminen, lentävä
+camping - leiriytyminen, telttailu
+jewellery - korut
+bone - luu
+gate - portti
+neck - kaula
+taste - maku, maistaa
+gap - rako, aukko
+belt - vyö
+disaster - katastrofi, tuho
+instructor - ohjaaja, kouluttaja
+usual - tavallinen, tavanomainen
+worst - pahin, huonoin
+possibility - mahdollisuus
+unfortunately - valitettavasti
+pants - housut
+luck - onni, tuuri
+carefully - varovaisesti, huolellisesti
+underground - maanalainen, metro
+appearance - ulkonäkö
+smoke - savu, tupakoida
+prize - palkinto, voitto
+lecture - luento, luennoida
+ill - sairas
+alive - elossa
+promise - lupata, lupaus
+thin - ohut
+collect - kerätä, koota
+definitely - ehdottomasti, varmasti
+prison - vankila
+everyday - arkinen, jokapäiväinen
+throw - heittää
+desert - aavikko, autiomaa
+worse - huonompi, pahempi
+impossible - mahdoton
+explanation - selitys
+electricity - sähkö
+lift - nostaa, kohottaa, kyyti
+motorcycle - moottoripyörä
+diary - päiväkirja
+pollution - saaste, saastuminen
+abroad - ulkomailla, ulkomaille
+tie - solmia, sitoa, solmio
+roof - katto
+experiment - koe, kokeilu
+surprise - yllätys, yllättää
+lamp - lamppu
+palace - palatsi
+ordinary - tavallinen
+boss - pomo
+reporter - toimittaja
+uniform - univormu, uniformu
+somewhere - jossain, jonnekin
+recognize - tunnistaa
+publish - julkaista
+behaviour - käytös, käyttäytyminen
+charity - hyväntekeväisyys
+intelligent - älykäs
+stupid - tyhmä, typerä
+realize - tajuta, huomata
+lucky - onnekas
+thick - paksu
+lovely - ihana, viehättävä
+smile - hymyillä, hymy
+tradition - perinne
+finger - sormi
+burn - palaa, polttaa
+ourselves - itseämme, itse
+wooden - puinen
+herself - itseään, itselleen
+solve - ratkaista
+ah - ahaa, ai
+weak - heikko, laimea
+reception - vastaanotto, respa
+correctly - oikein
+worry - huolestua, murehtia, olla huolissaan
+pleased - tyytyväinen, iloinen
+danger - vaara
+slowly - hitaasti
+communicate - kommunikoida, viestiä
+hurt - sattua, särkyä, kipeä, loukkaantunut
+grass - ruoho
+passenger - matkustaja
+wash - pesu
+illness - sairaus
+teenage - teini-ikäinen, teini-
+soap - saippua
+jam - hillo
+unusual - epätavallinen
+hero - sankari
+carpet - matto
+app - sovellus
+shoulder - olkapää
+invite - kutsua
+suppose - olettaa
+involve - sisältää, koskea
+attractive - viehättävä, houkutteleva
+careful - varovainen, huolellinen
+essay - essee, kirjoitelma
+shut - sulkea, suljettu, kiinni
+cry - itkeä
+suddenly - yhtäkkiä, äkkiä
+arrangement - järjestely, järjestys, asetelma
+beef - naudanliha
+crowd - väkijoukko, ihmisjoukko
+personality - persoonallisuus, luonne
+skiing - hiihto, laskettelu
+cloud - pilvi
+knife - veitsi
+incredible - uskomaton, käsittämätön
+everywhere - kaikkialla, jokapuolella
+photograph - valokuvata, kuvata
+sauce - kastike
+railway - rautatie
+flu - flunssa, influenssa
+tablet - tabletti, pilleri
+anybody - kukaan, kuka tahansa
+singing - laulaminen, laulu
+brilliant - loistava, nerokas
+depend - riippua, luottaa
+surprised - yllättynyt
+suggestion - ehdotus, vinkki
+soldier - sotilas
+brush - harjata, harja, sivellin
+monkey - apina
+oven - uuni
+destroy - tuhota, hävittää
+stamp - postimerkki
+chef - kokki
+spider - hämähäkki
+sailing - purjehdus
+compete - kilpailla
+belong - kuulua
+possession - omaisuus
+trainer - valmentaja,kouluttaja
+lemon - sitruuna
+joke - vitsi,vitsailla
+celebrate - juhlia
+architect - arkkitehti
+bean - papu
+loud - kova,kovaa
+knee - polvi
+argue - riidellä, väitellä
+invention - keksintö
+washing - pesu, pyykinpesu
+informal - epämuodollinen, rento
+invitation - kutsu
+frog - sammakko
+disagree - olla eri mieltä, erimieltä olla
+nervous - hermostunut, jännittynyt
+farming - maatalous, viljely
+fork - haarukka
+organize - järjestää, organisoida
+arrange - järjestää, sopia, järjestellä
+succeed - onnistua, menestyä
+runner - juoksija
+stomach - vatsa, maha
+penny - penni
+cigarette - savuke
+enormous - valtava,jättimäinen
+shake - ravistaa,kätellä
+smell - haistaa,tuoksu,haju
+worried - huolestunut
+nut - pähkinä
+steal - varastaa
+predict - ennustaa,arvata
+differently - erilaisesti,toisin
+musician - muusikko
+researcher - tutkija
+traveller - matkustaja,matkailija
+journalist - toimittaja
+employ - palkata,työllistää
+lazy - laiska, laiskotteleva
+nowhere - ei missään, minnekään
+scary - pelottava, kauhistuttava
+surprising - yllättävä, hämmästyttävä
+fridge - jääkaappi
+detective - etsivä, salapoliisi
+colleague - työkaveri, kollega
+badly - huonosti, pahasti
+sail - purjehtia
+awful - kamala, hirveä
+knock - koputtaa, kolkuttaa
+continent - maanosa, manner
+scared - pelokas, peloissaan
+athlete - urheilija
+towel - pyyhe
+habit - tapa, tottumus
+clever - älykäs, nokkela, fiksu
+dentist - hammaslääkäri
+complain - valittaa, valitella
+insect - hyönteinen
+marry - mennä naimisiin, avioitua
+headache - päänsärky
+smartphone - älypuhelin
+painter - maalari, taidemaalari
+cooker - liesi, keitin
+ankle - nilkka
+borrow - lainata, ottaa lainaksi
+react - reagoida, vastata
+spoon - lusikka
+fortunately - onneksi
+asleep - nukahtanut, nukkuva
+shout - huutaa, huuto
+sadly - surullisesti, valitettavasti
+quietly - hiljaa, ääneti
+laughter - nauru
+sock - sukka
+noisy - meluisa, äänekäs
+petrol - bensiini
+rude - epäkohtelias, töykeä
+disappear - kadota, hävitä
+listener - kuuntelija
+secondly - toiseksi
+happily - onnellisesti, iloisesti
+crowded - ruuhkainen, täynnä ihmisiä
+maths - matematiikka
+behave - käyttäytyä, olla kohtelias
+thief - varas
+lend - lainata, antaa lainaksi
+unhappy - onneton, surullinen, tyytymätön
+recycle - kierrättää
+rubbish - roska, jäte
+upstairs - yläkerrassa, yläkerta
+firstly - ensiksi, ensimmäiseksi, aluksi
+divorced - eronnut
+boil - keittää, kiehauttaa
+curly - kihara, kiharainen
+polite - kohtelias, ystävällinen
+hers - hänen, hänen omansa
+stair - askelma, porras
+greet - tervehtiä, toivottaa tervetulleeksi
+tidy - siisti, siivota
+businessman - liikemies, yrittäjä
+biscuit - keksi, pikkuleipä
+downstairs - alakerrassa, alempi
+loudly - äänekkäästi, kovaa
+invent - keksiä, luoda
+cupboard - kaappi, komero
+pronounce - lausua, ääntää
+lorry - kuorma-auto
+according to - jonkin mukaan, mukaan
+all right - okei, kunnossa, hyvin
+any more - enää
+bear - karhu
+can - tölkki
+close - lähellä, lähellä oleva
+last - viimeinen, viimeksi
+last - kestää, jatkua
+lead - johtaa, ohjata
+light - sytyttää, valaista
+light - kevyt, kevytmielinen
+mine - minun
+per cent - prosentti, prosenttia
+race - kilpailu, kisa
+refuse - kieltäytyä, hylätä
+rest - loput, muu osa
+rest - lepo, levätä
+ring - sormus
+ring - soittaa
+rock - kivi
+rock - rock, rockmusiikki
+second - toiseksi
+used to - aiemmin, oli tapana
+wind - tuuli
+that - niin
+by - vieressä, toimesta
+this - niin
+IT - IT, tieto- ja viestintätekniikka
+will - tahto
+contact - kontakti, yhteyshenkilö, yhteystiedot, ottaa yhteyttä
+now - nyt
+view - katsoa, tarkastella
+click - klikkaa, klikkaus
+state - todeta, kiinteä
+next - seuraava
+go - yritys, vuoro
+policy - politiikka, käytäntö
+software - ohjelmisto, sovellus
+need - tarvita, täytyä
+program - ohjelmoida, koodata
+management - johtaminen, johto
+store - säilyttää, varastoida
+development - kehitys, kehittäminen
+type - kirjoittaa, näppäillä
+local - paikallinen, asukas
+within - sisällä, kuluessa
+file - tiedosto, arkisto
+version - versio, laitos
+related - liittyvä, yhteydessä oleva
+security - turvallisuus, suojaus
+while - hetki, ajanjakso
+total - kokonais-, summa, yhteensä
+place - laittaa, sijoittaa, asettaa
+following - seuraajat, kannattajat, kannattajakunta
+access - pääsy, käyttöoikeus
+current - nykyinen, tämänhetkinen
+water - kastella, kastaa, juottaa
+since - siitä lähtien, siitä asti, vuodesta
+board - nousta, astua (kulkuneuvoon)
+location - sijainti, paikka
+account - tili, kertomus
+level - tasainen, vakaa, taso
+previous - edellinen, aiempi
+property - omaisuus, kiinteistö
+still - liikkumaton, tyyni, hiljainen
+private - yksityinen, henkilökohtainen
+value - arvo, hinta
+press - lehdistö, painaa, silittää
+point - osoittaa, näyttää
+advanced - edistynyt, kehittynyt
+category - kategoria, luokka
+note - merkitä, kirjoittaa muistiin
+market - markkinoida, myydä
+better - parempi
+application - hakemus, sovellus
+staff - henkilökunta, työntekijät, henkilöstö
+comment - kommentoida, huomauttaa, sanoa mielipide
+financial - standardi, tavallinen, vakiomuotoinen
+standard - standardi, vakio, taso
+tax - vero, verotus
+payment - maksu, maksusuoritus
+legal - laillinen, oikeudellinen
+act - teko, toiminta
+performance - suoritus, esitys
+quote - siteerata, lainata, sitaatti, lainaus
+experience - kokea
+key - näppäillä, syöttää
+young - nuori, nuoret
+age - vanheta, ikääntyä, kypsyä
+latest - uusin, viimeisin
+issue - ongelma, asia, kysymys
+range - valikoima, vaihteluväli
+court - tuomioistuin, oikeus
+result - johtaa, seurata
+release - vapauttaa, julkaista, vapautus, julkaisu
+analysis - analyysi,tutkinta,arviointi
+request - pyytää,anella
+hand - antaa,ojentaa
+share - osa,osuus
+reference - viite,lähde,viittaus
+net - verkko,kalaverkko
+journal - päiväkirja,lehti,julkaisu
+central - keskeinen,keskellä oleva
+original - alkuperäinen,originaali
+head - johtaa,olla johtajana
+once - kun,kun kerran
+entertainment - viihde,huvi
+agreement - sopimus,yhteisymmärrys
+safety - turvallisuus,turva
+trade - kauppa,kaupankäynti,käydä kauppaa
+marketing - markkinointi
+further - pidemmälle, enemmän
+living - elossa, elävä, elanto
+collection - kokoelma
+daily - päivittäin, jokapäiväisesti
+whether - onko, vai
+due - erääntyvä, määräaikainen
+upon - pöydällä, jälkeen, saavuttaessa
+planning - suunnittelu
+official - virallinen
+average - keskimäärin, olla keskimäärin
+technical - tekninen
+direct - ohjata, suoraan
+update - päivittää, päivitys
+resource - resurssi, lähde
+written - kirjallinen, kirjoitettu
+centre - keskittää, asettaa keskelle, keskelle
+cheap - halvalla, edullisesti
+cover - kansi, päällys, suojus
+function - toiminto, tehtävä, funktio
+global - maailmanlaajuinen, globaali
+far - kaukana, etäinen
+economic - taloudellinen, talous-
+though - vaikka, kuitenkin
+risk - riski, ottaa riski, vaarantaa
+various - erilainen, monenlainen
+production - tuotanto, valmistus
+commercial - kaupallinen, mainos
+treatment - hoito, käsittely
+currently - tällä hetkellä, juuri nyt
+clear - selkeä, kirkas, puhdas, tyhjentää
+chapter - luku, osa
+beauty - kauneus, kaunotar
+sort - lajitella, järjestää, laji
+engineering - insinööritiede, tekniikka
+whole - kokonaisuus, koko
+basic - perus-, perustava, yksinkertainen
+fire - sytyttää, ampua
+loss - tappio, menetys
+face - kohdata, käsitellä
+brand - brändi, merkki, brändätä, leimata
+discount - alennus, vähennys
+political - poliittinen
+base - perusta, pohja, tukikohta, perustaa
+environmental - ympäristö-, ympäristöllinen
+stuff - tavara, tavarat, kama
+entry - merkintä, kirjaus
+summary - yhteenveto, tiivistelmä
+growth - kasvu, kehitys
+western - läntinen, länsi-
+force - voima, pakko
+employment - työ, työllisyys, palkkatyö
+ad - mainos, ilmoitus
+package - paketti, lähetys
+port - satama
+album - albumi, levy
+double - kahdesti, kaksinkertainen, kaksinkertaisesti
+exchange - vaihto, vaihtaa
+effective - tehokas, vaikuttava
+tour - kiertää, tehdä kierros, vierailla
+addition - lisä, lisäys
+supply - toimittaa, tarjota, tarjonta, varanto
+union - liitto, yhdistys
+move - siirto, liike, muutto
+length - pituus
+client - asiakas
+sample - näyte, otos
+consumer - kuluttaja, asiakas
+channel - kanava, reitti
+custom - tapa, käytäntö
+located - sijaitsee, sijaitseva, sijoittunut
+editor - toimittaja
+responsible - vastuullinen, vastuussa
+win - voitto, voittaa
+primary - ensisijainen, tärkein
+spring - hypätä, ponnahdella, singahtaa
+communication - viestintä, kommunikaatio, yhteydenpito
+feature - sisältää, esittää, olla esillä
+deal - sopimus, diili, kauppa
+therefore - siispä, siksi, tästä syystä
+simply - yksinkertaisesti, vain, selvästi
+cut - haava, viilto, leikkaus
+worldwide - maailmanlaajuinen, ympäri maailmaa, maailmanlaajuisesti
+connection - yhteys, suhde, kytkös
+impact - vaikutus, vaikuttaa
+accommodation - majoitus, asuminen, majoittuminen
+basis - perusta, peruste, pohja
+award - myöntää, palkita, antaa palkinto
+involved - mukana, osallinen, osallistuva
+extra - ylimääräinen, ylimäärä, lisä, ekstra
+operation - toiminta, operaatio, leikkaus
+warning - varoitus, hälytys
+vote - ääni, äänestys, äänestää
+directly - suoraan, välittömästi
+rule - hallita, johtaa
+authority - valta, auktoriteetti, toimivalta
+agent - edustaja, agentti, välittäjä
+charge - maksu, veloitus, veloittaa
+cool - jäähdyttää, jäähtyä, viilentää
+normal - normaali, tavallinen
+educational - opetuksellinen, kasvatuksellinen
+leading - johtava, eturivin
+fitness - kunto, kuntoilu
+alternative - vaihtoehtoinen, vaihtoehto
+responsibility - vastuu, tehtävä
+pass - pääsylippu,kulkulupa
+photography - valokuvaus
+academic - akateeminen
+expected - odotettu
+grade - arvosana,luokka
+northern - pohjoinen,pohjois-
+require - vaatia,edellyttää,tarvita
+outdoor - ulko-,ulkona
+deep - syvälle,syvällisesti
+politics - politiikka
+string - naru,lanka,siima
+pack - pakkaus,pussi,lauma
+goods - tavarat,tuotteet
+unless - ellei,paitsi jos
+except - paitsi,lukuun ottamatta
+southern - eteläinen, etelä-
+battery - akku, paristo
+youth - nuoruus, nuoret
+pressure - paine, painostus
+medium - keskikokoinen, keskitasoinen
+throughout - koko, läpi, kautta
+studio - studio, työtila
+rent - vuokra, vuokrata
+remote - kaukaisin, syrjäinen, kaukainen
+theory - teoria, oppi
+surface - pinta, ulkopinta
+host - isäntä, juontaja
+block - palikka, lohko, estää, tukkia
+repair - korjaus, korjata
+fixed - kiinteä, määrätty, pysyvä
+wrong - väärin, väärä
+respect - kunnioitus, kunnioittaa
+worth - sen arvoinen, arvokas
+campus - kampus, yliopistoalue
+benefit - hyötyä
+transport - kuljettaa
+complex - monimutkainen, vaikea
+flow - virrata, virtaus
+literature - kirjallisuus
+setting - talous
+economy - kehys, kehystää
+frame - kehys, kehikko, kehystää
+musical - määritelmä
+definition - polku, reitti
+path - polku, reitti, kävelytie
+royal - kuninkaallinen, kuninkaallisiin liittyvä
+switch - vaihtaa, siirtyä, kytkeä
+nation - kansa, valtio
+highly - erittäin, hyvin
+emergency - hätä, hätätilanne
+currency - valuutta, raha
+leather - nahka
+determine - selvittää, päättää, määrätä
+historical - historiallinen
+scientific - tieteellinen
+particularly - erityisesti, varsinkin
+cultural - kulttuurinen, kulttuuriin liittyvä
+edge - reuna, laita
+balance - tasapaino, tasapainottaa
+graduate - valmistua, valmistunut, alumnus
+label - etiketti, tunniste, merkintä
+waste - jäte, hävikki, tuhlata
+effort - ponnistus, yritys
+generally - yleensä, yleensä ottaen
+count - laskea, laskenta, lukumäärä
+religion - uskonto
+claim - väittää, väite, vaatimus
+generation - sukupolvi
+chemical - kemiallinen, kemikaali
+nor - eikä, eikä myöskään
+diamond - timantti
+fuel - polttoaine
+eastern - itäinen, itä-
+limit - raja, rajoittaa, rajoitus
+essential - välttämätön, olennainen, tärkeä
+covered - peitetty, katettu
+drop - pisara
+solid - kiinteä, kova, tukeva
+presentation - esitys, presentaatio
+theme - teema, aihe
+campaign - kampanja, kampanjoida
+improvement - parannus, kehitys
+spirit - henki, mieliala
+challenge - haaste
+touch - kosketus
+hire - palkata
+election - vaalit
+branch - oksa, konttori, sivukonttori
+magic - taika, taikuus
+smart - älykäs, fiksu
+element - osa,alkuaine,elementti
+separate - erottaa,erillään pitää,eriyttää
+define - määritellä,selittää
+racing - kilpa-ajo,kilpailu
+religious - uskonnollinen,henkinen
+chain - ketju,sarja
+approximately - noin,arviolta
+comparison - vertailu,vertaus
+mental - henkinen,psyykkinen
+damage - vahinko,vaurio,vaurioittaa
+truth - totuus,tosiasia
+native - syntyperäinen,alkuperäinen,äidinkielinen
+printing - painaminen,painatus
+equal - yhtäläinen,tasavertainen,vastata
+profit - voitto,tuotto
+determined - päättäväinen
+nuclear - ydin-,ydin
+signal - signaali,merkki,viestiä
+criminal - rikollinen
+powerful - voimakas,vaikuttava,vaikutusvaltainen
+promote - edistää,mainostaa,tukea
+flag - lippu
+iron - rauta,silittää
+script - käsikirjoitus
+prepared - valmis,valmistautunut
+mix - sekoittaa,seos,yhdistelmä
+frequently - usein
+measure - mitata,mitta
+duty - velvollisuus,tehtävä
+laboratory - laboratorio
+lack - puute, puuttua
+whatever - mikä tahansa, mitä tahansa
+explore - tutkia, tutustua
+reality - todellisuus
+destination - määränpää, kohde
+intelligence - älykkyys, äly
+battle - taistelu
+tape - teippi, nauha
+judge - tuomari, tuomita
+remain - jäädä, pysyä
+marriage - avioliitto
+roll - pyöriä, rullata, sämpylä
+translation - käännös
+slightly - hieman, vähän
+assist - avustaa, auttaa
+rare - harvinainen, harva
+rise - nousu, kasvu
+practical - käytännöllinen, toimiva
+originally - alun perin, alkujaan
+aim - tavoitella, tähdätä, tavoite
+tip - antaa tippiä, antaa juomarahaa
+secondary - toissijainen, sekundaarinen
+import - tuoda maahan, tuonti
+ahead - edessä, eteenpäin
+despite - huolimatta, siitä huolimatta
+strength - voima, vahvuus
+proper - asianmukainen, sopiva, oikea
+fear - pelätä
+previously - aiemmin, ennen
+outdoors - ulkona, ulkoilmassa
+luxury - ylellisyys,luksus
+indeed - todellakin,todella
+layer - kerros,taso
+slow - hidastaa,hidastua
+spot - täplä,paikka
+relative - sukulainen,suhteellinen
+identity - henkilöllisyys,identiteetti
+influence - vaikutus,vaikuttaa
+importance - tärkeys,merkitys
+empty - tyhjentää,tyhjeneä
+specifically - erityisesti,nimenomaan
+represent - edustaa,esittää
+cream - kermanvärinen,kerma
+aware - tietoinen
+cap - lakki,korkki
+competitive - kilpailuhenkinen,kilpailullinen
+poetry - runo,runous
+bell - kello
+pin - neula,nuppineula,hakaneula
+alcohol - alkoholi
+sharp - terävä
+export - vienti,viedä
+occur - tapahtua
+percentage - prosenttiosuus,prosentti
+immediate - välitön,hetki
+spread - levittää,levitä
+coach - valmentaa,ohjata
+expand - laajentaa,laajeta,kasvaa
+participate - osallistua,ottaa osaa
+experienced - kokenut
+totally - täysin, aivan
+indicate - osoittaa, näyttää, viitata
+prince - prinssi
+soil - maa, multa, maaperä
+wave - vilkuttaa, heiluttaa kättä
+cotton - puuvilla, puuvillakangas
+border - raja
+leisure - vapaa-aika, vapaa
+historic - historiallinen, merkittävä
+reflect - heijastaa, miettiä, peilata
+deliver - toimittaa, jakaa
+wonder - ihmetellä, ihmetys
+qualified - pätevä, pätevöitynyt, osaava
+confirm - vahvistaa, varmistaa
+warm - lämmittää
+neither - ei myöskään,enkään,ei kumpikaan
+relation - suhde,yhteys
+volunteer - vapaaehtoinen,vapaaehtoistyöntekijä,tehdä vapaaehtoistyötä,tarjoutua
+encourage - rohkaista,kannustaa
+continuous - jatkuva,pysähtymätön
+pan - pannu,paistinpannu
+episode - jakso,osa
+candidate - ehdokas,kandidaatti
+hate - viha,inhostus
+liquid - neste,liuos
+reservation - varaus,paikkavaraus
+guard - vartija,vahti
+properly - asianmukaisesti,oikein
+illegal - laiton,ilegal
+keyboard - näppäimistö
+suitable - sopiva, soveltuva
+absolutely - täysin, ehdottomasti
+push - työntö, työnnähdys
+muscle - lihas
+shell - kuori, kotelo
+reliable - luotettava, varma
+doubt - epäilys, epäillä
+unable - kykenemätön, ei pysty
+fighting - tappelua, taistelu
+suit - sopia, sopia jollekulle
+shift - muutos, vuoro
+spending - kulutus, meno
+effectively - tehokkaasti, vaikuttavasti
+treat - kohtella, tarjota
+poverty - köyhyys
+mystery - arvoitus,mysteeri
+pull - veto,nykäisy
+technique - tekniikka,menetelmä
+plot - juoni
+possibly - mahdollisesti,ehkä
+typically - tyypillisesti,yleensä
+smooth - sileä,sujuva
+mention - maininta,mainitseminen
+scan - silmäillä,skannata
+reaction - reaktio,vastaus
+aged - iäkäs,vanha,kypsytetty
+successfully - onnistuneesti,menestyksekkäästi
+tight - tiukka,kireä
+contrast - kontrasti,verrata
+recommendation - suositus,neuvo
+organized - järjestäytynyt, järjestetty, organisoitu
+seed - siemen
+eventually - lopulta, viimein
+conclusion - johtopäätös, päätelmä
+valuable - arvokas, kallisarvoinen, hyödyllinen
+forever - aina, ikuisesti, loputtomasti
+captain - kapteeni, komentaja
+heating - lämmitys, lämmitysjärjestelmä
+wing - siipi
+commit - sitoutua, syyllistyä, tehdä
+tiny - pieni, miniatyyrinen, hyvin pieni
+tube - putki, tuubi
+proud - ylpeä, tyytyväinen
+giant - jättiläinen, jättimäinen, valtava
+alarm - hälytys, hälytin, varoitus
+worst - pahin, pahimmin
+garage - autotalli, korjaamo
+pleasure - ilo, nautinto
+prayer - rukous
+appointment - tapaaminen, vastaanottoaika
+hurricane - hurrikaani, myrsky
+producer - tuottaja, tuotantoyhtiö
+apart - erillään, erossa
+mad - vihainen, suuttunut
+strongly - vahvasti, voimakkaasti
+horror - kauhu
+familiar - tuttu
+till - kunnes, asti
+sand - hiekka
+mainly - pääasiassa, lähinnä
+substance - aine, substanssi
+pipe - putki, torvi
+lay - asettaa, laskea
+donate - lahjoittaa
+prove - todistaa, osoittaa
+exhibition - näyttely
+necessarily - välttämättä
+trend - suuntaus, trendi
+obviously - ilmeisesti, selvästi
+worse - huonommin, pahemmin
+escape - paeta, karata, pako, pakotie
+obvious - ilmeinen, ilmiselvä
+folk - kansa, ihmiset, kansanperinteinen, kansanmusiikki
+arrival - saapuminen
+princess - prinsessa
+mall - ostoskeskus,kauppakeskus
+yard - piha
+murder - murha,murhata
+pour - kaataa
+dust - pöly
+seriously - vakavasti,tosissaan
+atmosphere - ilma,ilmapiiri,tunnelma
+kiss - suudella,suudelma
+experiment - kokeilla,kokeilu
+assignment - tehtävä,työtehtävä
+glad - iloinen,tyytyväinen
+receipt - kuitti
+ghost - aave
+champion - mestari,kannattaja
+personally - henkilökohtaisesti,omakohtaisesti
+plenty - paljon, runsaasti
+throat - kurkku
+ignore - jättää huomiotta, olla välittämättä
+toe - varvas
+whenever - aina kun, milloin tahansa
+fairly - melko, aika
+enemy - vihollinen, vastustaja
+repeat - toisto, kertaus
+drum - rumpu
+flood - tulva, tulvia
+announcement - ilmoitus, kuulutus
+appreciate - arvostaa, olla kiitollinen
+clause - lause, ehto
+indoor - sisätiloissa, sisä-
+regularly - säännöllisesti, tasaisesti
+tend - olla taipuvainen, olla tapana
+hunt - metsästää, etsiä
+complaint - valitus, reklamaatio
+locate - löytää, paikantaa
+chest - rinta, arkku
+passion - intohimo, into
+sight - näkö, näky
+worry - huoli, murhe
+leaf - lehti
+combine - yhdistää, yhdistyä
+romantic - romanttinen
+examine - tutkia, tarkastaa
+rugby - rugby, rugby-peli
+kick - potkaista, potku
+unlike - erilainen kuin, toisin kuin
+pot - kattila, astia
+achievement - saavutus
+convenient - kätevä, sopiva
+silent - hiljainen, äänetön
+childhood - lapsuus
+talent - lahjakkuus, kyky
+shoot - ampua, laukoa
+robot - robotti
+powder - jauhe, pöly
+entrance - sisäänkäynti, sisäänmeno
+attitude - asenne, suhtautuminen
+engaged - kiinnostunut, mukana
+difficulty - vaikeus, hankaluus
+container - astia, säiliö
+departure - lähtö
+belief - uskomus, usko
+killing - tappaminen, murha
+attraction - vetovoima, viehätys, nähtävyys
+ban - kieltää, kielto
+odd - outo, kummallinen, erikoinen
+mood - mieliala, tunnelma
+occasion - tilaisuus, tapahtuma, hetki
+victim - uhri
+photographer - valokuvaaja, kuvaaja
+coal - kivihiili
+pleasant - miellyttävä, mukava
+announce - ilmoittaa, julistaa, julkistaa
+rough - karkea, epätasainen, vaikea
+shelf - vuosikymmen, kymmenen vuotta
+decade - vuosikymmen, kymmenvuotiskausi
+honest - rehellinen, vilpitön
+hang - ripustaa, roikkua
+retired - eläkkeellä, eläköitynyt
+stadium - stadion, areena
+translate - kääntää
+costume - puku, asu
+perfectly - täydellisesti, erinomaisesti
+tin - tina, peltipurkki
+portrait - muotokuva, potretti
+equally - tasaisesti, yhtä paljon, tasapuolisesti
+guilty - syyllinen
+naturally - luonnollisesti, luonnostaan
+tail - häntä, pyrstö
+violent - väkivaltainen, raju
+underwear - alusvaatteet, alushousut
+cottage - mökki, maalaistalo
+drunk - humalassa, juopunut
+documentary - dokumentti, dokumenttielokuva
+ceiling - katto, sisäkatto
+afford - olla varaa, pystyä
+quit - lopettaa, erota
+highlight - korostaa, alleviivata, kohokohta
+spoken - puhuttu, suullinen
+grain - jyvä, vilja
+breath - hengenveto, hengitys, henkäys
+similarly - samoin, vastaavasti
+coin - kolikko, rahakolikko
+bomb - pommi, pommittaa
+investigate - tutkia, selvittää
+repeated - toistuva, toistettu
+tongue - kieli
+invest - sijoittaa, panostaa
+cheat - huijata, pettää, huijari
+celebration - juhla
+viewer - katsoja
+cloth - kangas, liina
+weapon - ase
+fold - taittaa, taitos
+qualify - oikeutua, kelvata
+diagram - kaavio, diagrammi
+attach - liittää, kiinnittää
+bend - taivuttaa, mutka
+unemployment - työttömyys
+profession - ammatti
+friendship - ystävyys
+frozen - jäätynyt,jäässä,jäinen,jähmettynyt
+ceremony - seremonia,juhla,tilaisuus
+nail - naula,kynsi
+mixture - seos,yhdistelmä
+impressive - vaikuttava,upea,mahtava
+poem - runo,runoteos
+hardly - tuskin,lähes ei
+bubble - kupla,saippuakupla
+admit - myöntää,tunnustaa
+fancy - haluta,pitää,hieno,hienostunut
+relate - samaistua,ymmärtää
+swim - uinti,uiminen
+suffer - kärsiä,potaa
+confused - hämmentynyt,sekaisin
+bee - mehiläinen
+bride - morsian
+surely - varmasti, varmasti
+pray - rukoilla
+injured - loukkaantunut, haavoittunut
+unlikely - epätodennäköinen
+rarely - harvoin
+advise - neuvoa, suositella
+survive - selviytyä, jäädä henkiin
+protest - mielenosoitus, protestoida
+trick - temppu, huijaus, niksi
+dirt - multa, lika, pöly
+heavily - raskasti, voimakkaasti, paljon
+sink - upota, vajota
+meanwhile - sillä välin, sillä aikaa
+innocent - viaton, syytön
+intention - aikomus, tarkoitus
+happiness - onnellisuus, ilo
+impression - vaikutelma, mielikuva
+calm - rauhallinen, rauhoittaa, tyyneys
+lip - huuli
+gather - kerätä, kokoontua
+indirect - epäsuora
+wool - villa
+arrest - pidättää, pidätys
+attract - houkutella, vetää puoleensa
+lonely - yksinäinen
+confident - varma, itsevarma
+ought - pitäisi, kuuluisi
+ugly - ruma
+priest - pappi
+queue - jono, jonottaa
+sculpture - veistos
+punishment - rangaistus
+prediction - ennuste, ennustus
+mess - sotku, sekasorto
+sudden - äkillinen
+rope - köysi
+gentle - lempeä, hellä
+headline - otsikko
+narrative - kertomus, kerronnallinen
+consist - koostua
+shake - ravistus, tärähdys
+silly - hölmö, hassu
+mild - mieto, lievä
+fur - turkki
+fence - aita, aitaus
+breathing - hengitys
+divide - jakaa, erottaa
+tent - teltta
+qualification - pätevyys, tutkinto
+consequence - seuraus, seuraamus
+earthquake - maanjäristys
+poet - runoilija
+organizer - järjestäjä, organisaattori
+reject - hylätä, torjua
+peaceful - rauhallinen, rauhanomainen
+conclude - päättää, päätellä
+talented - lahjakas, taitava
+horrible - kauhea, kamala
+dressed - pukeutunut
+intend - aikoa,suunnitella
+bite - purra,purema
+mud - muta,lieju
+grateful - kiitollinen
+shine - loistaa,kiiltää
+explosion - räjähdys
+concentrate - keskittyä
+keen - innokas,innostunut
+needle - neula
+generous - antelias,avokätinen
+climb - kiipeäminen,nousu
+fascinating - kiehtova,lumoava
+educated - koulutettu,sivistynyt
+pale - vaalea,kalpea
+stranger - tuntematon,vieras
+painful - kivulias, tuskallinen
+remind - muistuttaa
+annoying - ärsyttävä, rasittava
+upset - pahoillaan, huolestunut, järkyttää, loukata
+helicopter - helikopteri
+freeze - jäätyä, pakastaa
+unnecessary - tarpeeton, turha
+disappointed - pettynyt
+excitement - innostus, jännitys
+sail - purjehdus, veneretki
+brave - rohkea, urhea
+favour - palvelus, apu
+knock - koputus, kolahdus
+ours - meidän, omamme
+flour - jauho, vehnäjauho
+gentleman - herra, herrasmies
+prisoner - vanki
+bother - häiritä, vaivata
+poison - myrkky, myrkyttää
+countryside - maaseutu, maalaisalue
+incredibly - uskomattoman, erittäin
+similarity - samanlaisuus, yhtäläisyys
+ingredient - ainesosa, aines
+curtain - verho
+expedition - retkikunta, tutkimusmatka
+sailor - merimies
+statue - patsas
+quotation - sitaatti, lainaus
+relaxing - rentouttava, rauhoittava
+emotion - tunne
+educate - kouluttaa, opettaa
+glove - hanska, käsine
+slice - viipale, viipaloida, siivu
+relaxed - rentoutunut, rauhallinen
+unfair - epäreilu, epäoikeudenmukainen
+fry - paistaa, friteerata
+servant - palvelija, kotiapulainen
+clue - vihje, johtolanka, todiste
+shy - ujo, arka
+cruel - julma
+warn - varoittaa
+convince - suostutella, vakuuttaa
+alcoholic - alkoholipitoinen, alkoholiriippuvainen
+breathe - hengittää
+coloured - värillinen, värikäs
+bake - paistaa, leipoa
+symptom - oire
+unemployed - työtön
+definite - selkeä, varma
+immigrant - maahanmuuttaja
+neighbourhood - naapurusto, lähiympäristö
+weigh - punnita, painaa
+hurry - kiire, kiirehtiä, kiiruhtaa
+retire - jäädä eläkkeelle
+sensible - järkevä
+revise - tarkistaa, korjata
+backwards - taaksepäin, vastakkaiseen suuntaan
+competitor - kilpailija
+analyse - analysoida, tutkia
+ambitious - kunnianhimoinen
+pretend - teeskennellä, tekeytyä
+shiny - kiiltävä, hohtava
+spicy - mausteinen, tulinen
+consume - kuluttaa, nauttia (syödä/juoda)
+amazed - hämmästynyt, ällistynyt
+uncomfortable - epämukava, vaivautunut
+bury - haudata, kätkeä maahan
+entertain - viihdyttää, huvittaa
+supporter - kannattaja, tukija
+ambition - kunnianhimo, pyrkimys
+apologize - pyytää anteeksi, anteeksipyytää
+politician - poliitikko
+disadvantage - haitta, haittapuoli
+indoors - sisällä, sisätiloissa
+disappointing - epätyydyttävä, pettymyksen aiheuttava
+statistic - tilasto
+imaginary - kuvitteellinen,epätodellinen
+fashionable - muodikas,trendikäs
+admire - ihailla,kunnioittaa
+summarize - tiivistää,yhteenottaa
+theirs - heidän
+decorate - koristaa,sisustaa
+dislike - inhota,olla pitämättä
+punish - rangaista
+persuade - suostutella,vakuuttaa
+tyre - rengas
+explode - räjähtää
+unpleasant - epämiellyttävä,ikävä
+cheerful - iloinen,pirteä
+embarrassing - nolostuttava,kiusallinen
+annoyed - ärsyyntynyt, harmistunut, kiukkuinen
+confuse - hämmentää, sekoittaa
+frightened - pelästynyt, peloissaan
+embarrassed - nolo, häpeissään, nolostunut
+frightening - pelottava, kauhistuttava
+annoy - ärsyttää, harmittaa, kiusata
+poisonous - myrkyllinen, myrkkyä sisältävä
+careless - huolimaton, huoleton
+injure - vammauttaa, loukata, satuttaa
+fasten - kiinnittää, sulkea
+frighten - pelottaa, säikäyttää
+bank - ranta, joenranta, penkka
+close - lähellä, lähelle, likellä
+content - sisältö, aineisto
+kind - kiltti, ystävällinen, lempeä
+lead - lyijy
+lie - valhe, valehdella
+like - mieltymys, tykkääminen
+live - suora, livenä
+mine - kaivos
+old-fashioned - vanhanaikainen
+plus - plus, lisäksi
+race - rotu
+ring - sormus
+row - rivi
+set - asettaa, laittaa
+set - sarja, setti
+stick - työntää, kiinnittää
+stick - keppi, tikku
+used - tottunut
+used - tottunut
+free - vapauttaa, päästää vapaaksi
+but - paitsi
+time - ajoittaa
+price - hinnoitella, hinnoittaa
+date - deittailla, seurustella, käydä treffeillä
+back - tukea, kannattaa
+make - merkki, valmistaja
+high - huippu
+very - itse, juuri
+privacy - yksityisyys
+map - kartoittaa
+way - paljon, huomattavasti
+line - rivittää, jonottaa, reunustaa
+national - kansalainen
+address - puhua, käsitellä, osoittaa
+subject - alttiina, riippuvainen, alainen
+even - tasainen, tasavertainen
+being - olemassaolo, olento
+file - arkistoida, tallentaa, lajitella
+project - ennustaa, arvioida
+found - perustaa, luoda
+house - majoittaa, säilyttää
+county - piirikunta, maakunta
+power - syöttää virtaa, toimittaa virtaa
+following - jälkeen, seuraavana
+current - virta, virtauksen
+rate - arvioida, luokitella, pisteyttää
+account - selittää, aiheuttaa
+level - tasoittaa, tehdä tasaiseksi
+title - otsikoida,nimetä
+insurance - vakuutus
+low - pohja,matala kohta
+value - arvostaa,pitää tärkeänä
+print - vedos,jäljennös
+process - käsitellä,prosessoida
+stock - varasto,varastotavara
+credit - uskoa,antaa tunnustusta
+estate - kartano,tila,omaisuus
+select - valita
+register - rekisteröidä,rekisteri
+model - mallintaa,näyttää mallia
+feedback - palaute
+additional - lisä,ylimääräinen
+latest - uusi,viimeisin
+status - asema, tila, status
+issue - antaa, julkaista, myöntää
+range - vaihdella, ulottua, kattaa
+picture - kuvata, kuvailla, kuvitella
+professional - ammattilainen, asiantuntija
+yet - kuitenkin, silti
+committee - toimikunta, komitea
+delivery - toimitus, kuljetus
+term - nimittää, kutsua, määritellä
+try - yritys
+cell - selli, solu
+self - itse, minuus
+council - neuvosto, valtuusto
+track - seurata, jäljittää
+edition - painos, versio
+association - yhdistys,yhteys,liitto
+display - näyttö,näyttää,esillepano
+limited - rajoitettu,rajallinen,vähäinen
+means - keino,tapa,varat
+official - virkamies,viranomainen,virallinen henkilö
+district - alue,piiri,kaupunginosa
+document - dokumentoida,kirjata
+material - aineellinen,materiaalinen,aineistoihin liittyvä
+bill - laskuttaa
+via - kautta,välityksellä
+finance - rahoitus,talous,rahoittaa
+edit - muokata,editoida
+function - toimia,olla käytössä
+submit - toimittaa,jättää,lähettää
+amount - olla yhteensä, muodostaa
+feel - tunne, tuntuma, vaikutelma
+construction - rakentaminen, rakennustyöt, rakennus
+protection - suoja, suojaus, turva
+loan - laina
+position - sijoittaa, asettaa
+step - astua, perääntyä
+annual - vuotuinen, vuosittainen
+corporate - yritys-, yhtiö-
+purchase - osto, hankinta, ostaa
+figure - selvittää, laskea
+speed - ajaa ylinopeutta, kiihdyttää
+discount - alentaa hintaa, myöntää alennus
+stuff - tunkea, ahdata
+agency - toimisto, virasto, agentuuri, toimivalta
+income - tulo, ansiotulo, tulot
+overall - kokonaisuudessaan, yleisesti, kokonais-
+commission - provisio, palkkio, toimikunta
+package - pakata, paketoida, laittaa pakettiin
+regional - alueellinen, seudullinen, maakunnallinen
+administration - hallinto, johtaminen, hallinnointi
+bar - estää, sulkea pois, kieltää
+institute - instituutti, laitos, tutkimuslaitos
+screen - tarkistaa, seulata, tutkia
+selection - valinta, valikoima
+volume - tilavuus, äänenvoimakkuus, määrä
+executive - johtaja, johto-, toimeenpaneva
+lower - alentaa, laskea, vähentää
+bush - pensas, pensaikko
+military - sotilaallinen, sotavoimat, armeija
+leave - loma, vapaa, virkavapaa
+cable - kaapeli, johto
+division - jako, osasto
+object - vastustaa, olla eri mieltä
+appropriate - sopiva, asianmukainen
+sample - maistaa, testata
+investment - sijoitus, panostus
+flash - välähdys, salama, välähtää, vilauttaa
+structure - järjestää, jäsentää
+fund - rahasto, varat, rahoittaa
+contract - sopimus, solmia
+multiple - useita, monta
+distribution - jakelu, levitys, jakautuminen
+industrial - teollinen, teollisuus-
+potential - mahdollinen, potentiaalinen
+associated - liittyvä, yhdistetty
+cancer - syöpä
+schedule - aikatauluttaa,sovittaa
+approach - lähestyä,lähestymistapa
+hold - ote,pito
+unique - ainutlaatuinen
+survey - kartoittaa,kysellä
+feed - rehu,eläinruoka
+secure - turvata,varmistaa,turvallinen
+round - kierros
+master - mestari,isäntä,oppia,hallita
+transfer - siirtää,siirto
+ship - lähettää,toimittaa
+classic - klassinen,klassikko
+command - käsky,komentaa
+assessment - arviointi,arvio
+ensure - varmistaa,taata
+thus - näin,näin ollen
+budget - budjetti,talousarvio
+maximum - enimmäis-,maksimi,enimmäismäärä
+forward - eteenpäin,eteen
+significant - merkittävä,oleellinen
+housing - asuminen,asuinrakennukset,asuntojen tarjonta
+senior - vanhempi,ylempi,kokenut
+grand - suuri,mahtava,vaikuttava
+trial - koe,koetus,oikeudenkäynti
+entire - koko,kokonainen
+positive - etu,hyvä puoli,positiivinen puoli
+publication - julkaisu,julkaiseminen
+trust - luottamus,luottaa
+session - istunto,tilaisuus,harjoituskerta
+academic - akateemikko, yliopisto-opettaja, tutkija
+grade - arvioida, pisteyttää, luokitella
+panel - paneeli, lauta, komitea
+otherwise - muuten, muuten kuin
+mission - tehtävä, missio
+sense - aavistaa, tuntea, havaita
+stage - järjestää, lavastaa, esittää
+internal - sisäinen, sisä-
+detailed - yksityiskohtainen, tarkka
+target - kohdistaa, tähdätä, tavoittaa
+debt - velka
+medium - keskikoko, väline, materiaali
+core - ydin, keskeinen, perus
+fee - maksu, palkkio
+virtual - virtuaalinen, keinotekoinen
+external - ulkoinen, ulkopuolinen
+aid - apu, tuki
+minimum - minimi, vähimmäis
+visual - visuaalinen, kuvallinen
+host - järjestää, isännöidä, juontaa
+civil - kohtelias, siviili-
+steel - teräs
+wrong - vääryys, virhe
+sector - sektori, ala, osa-alue
+capacity - kapasiteetti, tilavuus, kyky
+fully - täysin, kokonaan, täydellisesti
+unknown - tuntematon
+trip - kompastua
+worth - arvo
+progress - edetä, kehittyä
+funding - rahoitus,varat
+lord - herra,lordi,Herra
+grant - myöntää,apuraha
+beyond - yli,tuolla puolen,jälkeen
+former - entinen
+zone - vyöhyke,alue
+complex - kompleksi,rakennuskompleksi
+scale - asteikko,mittakaava
+stand - koju,myyntikoju,kioski
+critical - kriittinen,ratkaiseva
+chief - tärkein,päällikkö
+detail - kuvailla,yksityiskohta
+switch - kytkin,kytkeä
+relevant - asiaankuuluva,relevantti
+justice - oikeudenmukaisuus,oikeus
+demand - vaatia, kysyntä, vaatimus
+advance - edistys, ennakko, edetä, ennakko-
+firm - yritys, firma
+species - laji
+resort - lomakohde, viimeinen keino
+facility - tila, laitos, palvelu
+minister - ministeri
+monitor - näyttö, seurata, monitori
+vision - näkö, visio
+patient - kärsivällinen
+actual - todellinen, varsinainen, oikea
+satellite - satelliitti
+root - juuri
+shot - laukaus, annos
+initial - alku-, ensimmäinen, alkuperäinen
+league - liiga, liittouma, liitto
+chair - puheenjohtaa, johtaa
+phase - vaihe, jakso
+motor - moottori, moottorinen
+install - asentaa, ottaa käyttöön
+mass - massa, joukko, massiivinen
+breast - rinta, rintafile
+surgery - leikkaus, leikkaushoito
+component - osa, komponentti
+enable - mahdollistaa, sallia
+guarantee - taata, takuu
+fuel - polttoaine, ruokkia, tankata
+freedom - vapaus
+stream - puro, virta
+pick - valinta, poiminta
+hearing - kuulo, kuuleminen, kuulemistilaisuus
+therapy - terapia, hoito
+upper - ylempi, ylä-, korkeampi
+prime - erinomainen, tärkein, pää-
+urban - kaupunkimainen, kaupunki-
+load - kuorma, lasti, kuormata, lastata
+finding - löydös, havainto, tulos
+challenge - haastaa, kyseenalaistaa
+intended - tarkoitettu, suunniteltu, määrätty
+hire - vuokraus, palkkaus, vuokrata, palkata
+mount - nousta, kiivetä, asentaa, kasvaa
+rank - arvo, asema, järjestää, sijoittaa
+procedure - menettely, toimenpide, proseduuri
+leadership - johtajuus, johtaminen
+faith - usko, luottamus, uskonnollisuus
+chain - ketjuttaa,yhdistää,sidota
+domestic - kotimainen,kotitalouteen liittyvä,kotoinen
+reach - ulottuvuus,käden ulottuvuus
+sequence - sarja,järjestys
+inch - tuuma
+opening - alku,tilaisuus,avoin paikka
+reserve - varata,varanto,vara
+produce - tuoretuotteet,maataloustuotteet
+failure - epäonnistuminen,toimintahäiriö
+approval - hyväksyntä,suostumus
+draft - luonnos,luonnostella,laatia
+chart - kaavioida,kuvioida
+equal - tasavertainen,vertais
+matching - yhteensopiva,sopiva,samanlainen
+disc - levy,kiekko,CD
+sponsor - sponsoroida, sponsori
+cast - heittää, näyttelijäkaarti, valita
+soul - sielu
+maintain - ylläpitää, huoltaa, pitää kunnossa
+priority - prioriteetti, ensisijaisuus
+brief - lyhyt, tiivis
+fix - korjaus, ratkaisu
+handle - käsitellä, kahva
+associate - yhdistää, liittää, tehdä yhteistyötä
+gain - saada, hankkia, kasvaa
+depth - syvyys, syvällisyys
+concept - käsite, idea, ajatus
+origin - alku, alkuperä, lähtökohta
+battle - taistella, taistelu
+wire - johto, lanka
+rural - maaseudullinen, maalais-
+obtain - saada, hankkia
+negative - kielteinen vastaus, negatiivinen
+proposal - ehdotus, suunnitelma, tarjous
+conduct - johtaa, toteuttaa, käytös
+representative - edustaja, edustava
+frequency - useus, tiheys
+minor - vähäinen, pieni, lievä
+extreme - ääripää, äärimmäisyys
+creation - luominen, luomus, teos
+chairman - puheenjohtaja
+violence - väkivalta, väkivaltaisuus
+permanent - pysyvä
+seat - istuttaa, sijoittaa, antaa paikka
+philosophy - filosofia, ajattelutapa
+regulation - sääntö, asetus, määräys
+reduction - vähennys, aleneminen, pienentyminen
+junior - nuorempi, aloitteleva
+whom - ketä, jota, johon
+presence - läsnäolo
+majority - enemmistö, suurin osa
+scheme - suunnitelma, järjestelmä
+combination - yhdistelmä, sekoitus
+comfort - mukavuus, lohdutus, lohduttaa
+appeal - vetoomus, valitus, vedota, miellyttää
+beat - rytmi, isku
+household - kotitalous, talous, perhe
+arms - aseet, aseisto
+contemporary - nykyaikainen, samanaikainen
+spot - havaita, huomata, nähdä
+reasonable - kohtuullinen, järkevä
+relief - helpotus
+permit - sallia, lupa
+proof - todiste, todistus
+instance - esimerkki, tapaus
+ideal - ihanne, ihanteellinen
+evil - paha, pahuus
+shape - muovata, muokata
+concerned - huolestunut, huolissaan
+mixed - sekoitettu, erilainen
+preparation - valmistelu, valmistautuminen
+attempt - yritys, yrittää
+accurate - tarkka, oikea
+raw - raaka, käsittelemätön
+establish - perustaa, luoda, vakiinnuttaa
+extent - laajuus, aste, määrä
+aircraft - ilma-alus, lentokone
+conflict - konflikti, ristiriita, kiista
+concern - huoli, huolenaihe, asia
+trouble - vaivata, aiheuttaa ongelmia
+spread - leviäminen, levittäytyminen
+specialist - asiantuntija, erikoistunut
+investigation - tutkinta, tutkimus
+institution - laitos, instituutio, organisaatio
+seek - etsiä, hakea
+agenda - asialista, esityslista
+psychology - psykologia
+wildlife - villieläimet, luonnonvaraiset eläimet
+plain - yksinkertainen, pelkistetty
+launch - lanseerata, käynnistää, lanseeraus
+holy - pyhä, pyhitetty
+bond - sidos, yhteys
+requirement - vaatimus, edellytys
+border - rajoittua, rajata
+debate - väittely, debatti, keskustelu
+efficient - tehokas, tuloksellinen
+commitment - sitoutuminen, sitoumus
+constant - jatkuva, pysyvä
+pure - puhdas, koskematon
+hell - helvetti, kauhea paikka
+assume - olettaa, arvella
+confidence - itseluottamus, luottamus
+consistent - johdonmukainen, tasainen
+objective - tavoite, objektiivinen
+crew - miehistö, työryhmä
+genre - laji, tyyli
+slide - liukua, liuku
+enhance - parantaa, tehostaa, vahvistaa
+contribute - antaa, myötävaikuttaa, osallistua
+tank - säiliö, tankki, panssarivaunu
+estimate - arvio, arvioida, arvella
+cancel - peruuttaa, perua
+delay - viivästyttää, viive, viivästyä
+initiative - aloite, aloitteellisuus
+examination - koe, tutkimus, tarkastus
+modify - muokata, muuttaa, säätää
+truly - todella, vilpittömästi
+universe - maailmankaikkeus, universumi
+perspective - näkökulma, perspektiivi
+consideration - harkinta, huomio
+broad - leveä, laaja
+labour - työ, työvoima
+saving - säästö, säästöt
+vary - vaihdella, erota
+contest - kilpailu, kilpailla
+sum - summa, laskea
+significantly - merkittävästi, huomattavasti
+temporary - tilapäinen, väliaikainen
+contribution - panos, kontribuutio
+measurement - mittaus, mitta
+solar - aurinkoenergia, aurinkolaturi
+catch - koppi, kiinniotto
+transition - siirtymä, muutos
+split - jakaa, jako, haarautuma
+heaven - taivas, paratiisi
+pregnant - raskaana, odottava
+spiritual - henkinen, hengellinen
+hunting - metsästys, saalistus
+shift - siirtää, vaihtaa
+flexible - joustava, taipuisa
+numerous - lukuisia, monia
+relatively - suhteellisen, melko
+crisis - kriisi
+massive - valtava, massiivinen
+revolution - vallankumous
+landscape - maisema
+rapid - nopea, ripeä
+sensitive - herkkä
+calculate - laskea, arvioida
+broadcast - lähettää, lähetys
+anniversary - vuosipäivä, vuosijuhla
+resident - asukas, asuva
+plot - suunnitella, juonitella
+regard - pitää, kunnioitus, huomio
+strike - lyödä, lakko, iskeä
+narrow - kaventaa, rajoittaa
+threat - uhka
+willing - halukas, valmis
+operate - toimia, käyttää
+stable - vakaa, pysyvä
+severe - vakava, ankara, voimakas
+generate - tuottaa, synnyttää
+capture - ottaa kiinni, vangita, tallentaa
+desire - halu, toivo
+rubber - kumi, kuminen
+inner - sisäinen, sisä-
+tone - sävy, äänensävy, tunnelma
+alarm - hälyttää, huolestuttaa, pelästyttää
+angle - kulma, näkökulma
+worst - pahin, huonoin
+convert - muuntaa, muuttaa
+principle - periaate, oppi, sääntö
+gang - jengi, rikollisryhmä, porukka
+fellow - toveri, kollega, työkaveri
+blind - sokea
+capable - kykenevä, pystyy, taitava
+victory - voitto
+joy - ilo, riemu
+parliament - parlamentti, eduskunta
+citizen - kansalainen, asukas
+absolute - ehdoton, täydellinen
+concentration - keskitys, keskittyminen
+evaluate - arvioida, punnita
+tropical - trooppinen
+bet - lyödä vetoa, veikata
+existence - olemassaolo
+apparently - ilmeisesti, näköjään
+surrounding - ympäröivä, lähistöllä oleva
+popularity - suosio
+desert - hylätä, jättää
+worse - pahempi, huonompi
+fundamental - perustavanlaatuinen, perustava
+somewhat - jonkin verran, hieman
+emphasis - painotus, korostus
+aspect - näkökulma, puoli, osa
+crash - törmäys, kolari, romahdus
+shadow - varjo
+infection - infektio, tulehdus
+expense - kustannus, meno
+extend - pidentää, laajentaa
+entirely - täysin, kokonaan
+rescue - pelastaa, pelastus
+closely - tarkasti, läheisesti
+shooting - ampuminen, kuvaus
+elsewhere - muualle, muualla
+conservative - konservatiivinen, perinteinen, varovainen
+shock - järkytys, shokki
+demonstrate - näyttää, osoittaa, demonstroida
+rush - kiirehtiä, kiire, ruuhka, adrenaliinipiikki
+whereas - kun taas, sitä vastoin
+acceptable - hyväksyttävä,sopiva
+satisfied - tyytyväinen
+sentence - tuomita
+wealth - varallisuus,rikkaus
+venue - paikka,tapahtumapaikka
+vital - elintärkeä,tärkeä
+obligation - velvollisuus,velvoite
+insight - oivallus,näkemys
+outcome - tulos,lopputulos
+armed - aseistautunut,aseellinen
+partly - osittain,puolittain
+hunt - metsästys,jahti
+moral - moraalinen,moraali,opetus
+burn - palovamma,palauma
+tough - kova,kestävä,vaikea
+incident - tapahtuma,tapaus
+decrease - vähentyä,laskea,vähennys
+minority - vähemmistö
+defence - puolustus,suoja
+wise - viisas,järkevä
+vitamin - vitamiini
+widely - laajalti,yleisesti
+emotional - tunteellinen
+fault - vika,syy
+silk - silkki
+hurt - kipu,särky
+slip - liukastua,sujauttaa
+witness - todistaja,todistaa
+assess - arvioida
+loose - löysä,irtonainen
+increasingly - yhä enemmän, enenevästi, yhä useammin
+routine - tavanomainen, rutiininomainen, rutiini
+basically - periaatteessa, käytännössä, pohjimmiltaan
+pace - vauhti, tahti, tempo
+wage - palkka, tuntipalkka, palkkaus
+observation - havainto, tarkkailu, huomio
+opposition - vastustus, vastarinta, vasta-
+recall - muistaa, palauttaa mieleen
+rapidly - nopeasti, vauhdikkaasti, nopeasti
+vast - valtava, laaja, erittäin suuri
+outline - luonnos, hahmotelma, yleiskatsaus
+wrap - kääriä, kietoa, kääriytyä
+licence - lupa, ajokortti, virallinen lupa
+discipline - kurinalaisuus, kuri, itsehillintä
+commonly - yleisesti, yleensä, tavallisesti
+inform - ilmoittaa,kertoa,tiedottaa
+cry - huuto,itku
+largely - suureksi osaksi,pääasiassa,enimmäkseen
+stretch - venyttää,venyä,ojentaa
+furthermore - lisäksi,sitä paitsi
+decline - kieltäytyä,laskea,heikentyä
+adopt - adoptoida,ottaa omakseen,omaksua
+outer - ulkoinen,ulompi
+crop - sato,viljasato
+reputation - maine
+curve - kaari,käyrä,kaartaa
+passage - katkelma,käytävä
+logical - looginen,järkevä
+criticism - kritiikki,arvostelu
+initially - aluksi,alun perin,ensin
+pointed - terävä, kärkinen
+mistake - erehtyä, sekoittaa
+mineral - mineraali, kivennäisaine
+fortune - onni, varallisuus
+exploration - tutkimus, tutkimusmatka
+tune - melodia, sävel, laulu
+slave - orja
+ethical - eettinen, moraalinen
+struggle - kamppailla, ponnistella, kamppailu
+ultimately - lopulta, viime kädessä
+artificial - keinotekoinen, teko-
+constantly - jatkuvasti, koko ajan
+resolve - ratkaista, päättää
+bunch - nippu, joukko
+lung - keuhko
+tale - tarina, kertomus, satu
+opposed - vastustava, eri mieltä
+cure - parantaa, parannuskeino, hoito, lääke
+harm - vahinko, haitta, vahingoittaa
+engage - osallistua, olla vuorovaikutuksessa, sitoutua
+suspect - epäillä, epäilty
+crucial - ratkaiseva, kriittinen, erittäin tärkeä
+pitch - sävelkorkeus, äänenkorkeus
+offensive - loukkaava, sopimaton
+dozen - tusina, kaksitoista
+occasionally - satunnaisesti, joskus, silloin tällöin
+apparent - ilmeinen, selvä, nähtävästi
+recover - toipua, palautua, parantua
+fold - taitos, laskos
+approve - hyväksyä, kelpuuttaa
+desperate - epätoivoinen, toivoton
+participant - osallistuja, osanottaja
+drag - vetää, raahata
+rely - luottaa, tukeutua
+silence - hiljaisuus, vaikeneminen
+organ - elin
+satisfy - tyydyttää, täyttää
+shelter - suoja, turvapaikka, suojata
+preserve - säilyttää, suojella
+praise - kehu, ylistys
+realistic - realistinen
+float - leijua, kellua
+acquire - hankkia, saada, oppia
+retain - säilyttää, pitää
+tunnel - tunneli, käytävä
+distribute - jakaa, jakeluttaa, levittää
+dramatic - dramaattinen, voimakas
+nevertheless - siitä huolimatta, kuitenkin
+flame - liekki, lieska
+elderly - iäkäs, vanhus, ikääntynyt
+extraordinary - poikkeuksellinen, erinomainen, hämmästyttävä
+illustration - kuvitus, kuva, esimerkki
+construct - rakentaa, luoda, koota
+detect - havaita, tunnistaa, löytää
+complicated - monimutkainen, mutkikas, vaikea
+collapse - romahtaa, sortua, romahdus
+barrier - este, aita
+arise - ilmetä, syntyä, nousta esiin
+reveal - paljastaa, näyttää
+strict - tiukka, ankara, tarkka
+enquiry - kysely,tiedustelu
+intense - intensiivinen,voimakas
+steady - tasainen,vakaa
+blame - syyttää,syy
+decent - kunnollinen,kelvollinen
+anger - viha
+rid - poistaa,päästä eroon
+alter - muuttaa,muokata
+reward - palkinto,palkita
+artistic - taiteellinen
+slight - vähäinen,pieni
+deeply - syvästi,kovin
+pursue - tavoitella,jahtaa
+grab - napata,tarttua
+observe - havainnoida,tarkkailla
+bacteria - bakteerit
+transform - muuttaa, muuntaa
+bullet - luoti
+encounter - kohdata, törmätä
+notion - ajatus, käsitys
+defend - puolustaa
+aggressive - aggressiivinen, hyökkäävä
+dig - kaivaa
+deny - kieltää, evätä
+folding - taitettava, kokoon taitettava
+prospect - näkymä, mahdollisuus
+cite - siteerata, mainita
+imagination - mielikuvitus
+shade - varjo
+rhythm - rytmi
+unexpected - odottamaton
+characteristic - ominaisuus, piirre
+defeat - voittaa, tappio
+shame - häpeä
+wherever - missä tahansa, minne tahansa
+surround - ympäröidä, piirittää
+divide - ero, jakautuma
+deserve - ansaita
+nerve - rohkeus, hermo
+acknowledge - myöntää, tunnustaa, huomioida
+impressed - vaikuttunut
+slope - rinne, kaltevuus
+lean - nojata, kallistua
+excuse - tekosyy, pyytää anteeksi, antaa anteeksi
+courage - rohkeus
+settle - sopia, ratkaista, asettua
+propose - ehdottaa, esittää
+criterion - kriteeri, arviointiperuste
+phenomenon - ilmiö
+conscious - tietoinen, hereillä, tajussa
+remark - huomautus, kommentti, sanoa, huomata
+convinced - vakuuttunut, varma
+gradually - vähitellen, pikkuhiljaa, vähittäin
+afterwards - sen jälkeen, myöhemmin, jälkeenpäin
+opponent - vastustaja, vastustajajoukkue
+wound - haava, haavoittaa
+elect - valita, äänestää
+sticky - tahmea, tahmainen
+delight - ilahduttaa, ilo, riemu
+declare - ilmoittaa, julistaa, todeta
+affair - asia,suhde,tapahtuma
+heel - kantapää,korko
+justify - oikeuttaa,perustella
+possess - omistaa,omata
+hollow - ontto,tyhjä
+harmful - haitallinen,vahingollinen
+mysterious - salaperäinen,arvoituksellinen
+pose - asettaa,esittää,aiheuttaa
+nightmare - painajainen,hirvittävä kokemus
+impose - asettaa,määrätä
+favour - suosia,kannattaa
+urge - kehottaa,rohkaista
+creature - olento,eläin
+sympathy - myötätunto,sympatia
+resist - vastustaa,torjua
+bent - taipunut, käyrä
+interpret - tulkita, selittää
+bitter - kitkerä, katkera
+honour - kunnia, kunnioittaa
+illustrate - havainnollistaa, kuvittaa
+shallow - matala, pintapuolinen
+pile - kasa, pino, kasata
+humour - huumori, huumorintaju
+offence - rikkomus, loukkaus, rikos
+decoration - koriste
+adapt - mukauttaa, sopeutua
+neat - siisti, nerokas
+imply - vihjata, tarkoittaa epäsuorasti
+critic - kriitikko, arvostelija
+enthusiasm - innostus, into
+confusing - hämmentävä, sekava
+weakness - heikkous, heikko kohta
+scream - huutaa, kiljua, huuto, kiljahdus
+emerge - ilmestyä, tulla esiin, paljastua
+pupil - oppilas, pupilli
+expectation - odotus, ennakko-odotus
+interrupt - keskeyttää
+shocked - järkyttynyt, shokissa
+delighted - iloinen, ilahtunut, innoissaan
+judgement - katua, katumus
+regret - katua, katumus, pahoitella
+oppose - vastustaa, olla vastaan, torjua
+lively - eloisa, vilkas, elävä
+sweep - paljastaa, altistaa
+expose - paljastaa, altistaa, näyttää
+inspire - innostaa, inspiroida, kannustaa
+stiff - jäykkä, kankea
+accompany - saattaa, seurata, kulkea mukana
+hesitate - epäröidä, viivytellä
+rub - hieroa, hangata, hankaista
+emphasize - korostaa, painottaa, tähdentää
+steep - jyrkkä, äkkijyrkkä
+forgive - antaa anteeksi, armahtaa
+depressed - masentunut, alakuloinen
+wealthy - varakas, rikas
+govern - hallita, johtaa, hallinnoida
+feather - höyhen, sulka
+owe - olla velkaa, velkaantua
+melt - sulaa, sulattaa
+curved - kaareva, kaartuva
+swear - vannoa, kiroilla
+threaten - uhata, uhkailla
+enthusiastic - innostunut, innokas
+anxious - huolissaan, ahdistunut
+insist - vaatia, pysyä kannassaan
+deliberately - tahallaan, tarkoituksellisesti
+obey - totella, noudattaa
+multiply - kertoa, moninkertaistaa
+humorous - hauska, humoristinen
+dominate - hallita, dominoida
+abandon - hylätä, jättää
+psychologist - psykologi
+beg - anella, anoa
+sincere - vilpitön, aito
+dismiss - sivuuttaa, erottaa, päästää
+deliberate - tahallinen, harkittu
+impress - tehdä vaikutus, vaikuttaa
+circumstance - olosuhde, tilanne, seikka
+whisper - kuiskata, kuiskaus
+unconscious - tajuton, tiedoton
+ashamed - häpeissään, nolostunut
+stare - tuijottaa
+upwards - ylöspäin
+depressing - masentava
+offend - loukata
+criticize - kritisoida, arvostella
+accuse - syyttää
+dishonest - epärehellinen
+impatient - kärsimätön, malttamaton
+downwards - alaspäin, alas
+bear - sietää, kestää
+close - loppu, päättyminen
+long-term - pitkäaikainen, pitkäaikaisesti
+pension - eläke
+plus - plus, lisäksi, plussa
+tear - repäistä, repeämä
+tear - kyynel, kyynele
+wind - kiertää, kietoa
+can - voi, pystyä, purkki
+one - yksi, eräs
+do - tehdä
+like - tykätä, kuten, mieltymys
+last - viimeinen, viimeksi, kestää
+long - pitkä, pitkään
+live - suora, suorana, asua, elää
+second - toinen, sekunti
+light - kevyt, valo
+close - lähellä, sulkea
+bank - pankki
+kind - ystävällinen, tyyppi, laji
+match - ottelu, sopia, tulitikku
+minute - pieni, minuutti
+lie - valhe, valehdella
+o'clock - tasan, tasan, kello
+info - tieto
+terms - ehdot, termit
+forum - foorumi, keskustelufoorumi
+index - hakemisto, indeksi
+rating - luokitus, arvio
+password - salasana
+audio - ääni, äänitys, audio
+making - tekeminen, valmistus
+id - id, viettipuoli
+format - muoto, formaatti, asettelu
+electronics - elektroniikka
+database - tietokanta
+federal - liittovaltiollinen, liitto-
+mortgage - asuntolaina
+corporation - yritys, yhtiö, korporaatio
+teens - teini-ikä, nuoruus, teinit
+bid - tarjous
+logo - logo, tunnus, merkki
+registration - rekisteröinti, ilmoittautuminen
+mode - tila, moodi, asetus
+super - erinomainen, super, mahtava
+foundation - perusta, pohja
+prior - aiempi, edeltävä
+navigation - navigointi, suunnistus
+kit - setti, varustesetti, paketti
+retail - vähittäiskauppa, vähittäismyynti
+input - syöte, panos, palaute
+valid - pätevä, voimassa oleva
+testing - testaus, kokeilu
+abstract - abstrakti, käsitteellinen
+output - tuotos, tuotanto, tulos
+resolution - päätös, ratkaisu
+assistance - apu, avustus
+graphics - grafiikka, kuvitus
+protein - proteiini, valkuaisaine
+transportation - kuljetus, liikenne
+membership - jäsenyys, jäsenmaksu
+moving - liikuttava, koskettava, tunteikas
+programming - ohjelmointi, koodaus
+evaluation - arviointi
+monthly - kuukausittainen, kuukausi-
+basket - kori
+weekly - viikoittainen, viikoittain
+installation - asennus
+auction - huutokauppa
+random - satunnainen
+certificate - todistus, sertifikaatti
+motion - liike, ehdotus
+trading - kaupankäynti
+coverage - kattavuus
+naked - alaston, paljas
+publishing - kustantaminen, kustannustoiminta
+palm - kämmen
+manufacturing - valmistus, teollinen tuotanto
+fantasy - fantasia, mielikuvitus
+bug - hyönteinen, vika, bugi
+rose - ruusu
+joint - yhteinen, liitos, nivel
+reporting - raportointi, uutisointi
+nursing - sairaanhoito, hoitotyö
+recovery - toipuminen, palautuminen
+comprehensive - laaja-alainen, kattava, perusteellinen
+universal - yleismaailmallinen, universaali, yleinen
+counter - tiski, laskuri, vastata, vastustaa
+automatically - automaattisesti
+workshop - työpaja, kurssi
+extension - lisäosa, pidennys, jatkoaika
+golden - kultainen, arvokas
+lighting - valaistus
+gene - geeni
+icon - ikoni, symboli
+delete - poistaa, pyyhkiä
+aids - apu, apuvälineet
+graphic - graafinen, kuvaava
+tag - tunniste, lappu, merkitä
+framework - kehys, viitekehys, raamisto
+disk - levy, tallennuslevy
+revenue - tulot, tuotot
+gaming - pelaaminen, videopelaaminen
+clip - klipsi, klemmari, pidike
+partnership - kumppanuus, yhteistyö
+editorial - pääkirjoitus, toimituksellinen
+economics - taloustiede, talousoppi
+acid - happo, hapan
+failed - epäonnistunut
+ultimate - lopullinen, viimeinen, tärkein
+forecast - ennuste, ennustaa
+accuracy - tarkkuus, täsmällisyys
+dynamic - dynaaminen, dynamiikka
+gender - sukupuoli
+agriculture - maatalous
+infrastructure - infrastruktuuri, perusrakenteet
+nutrition - ravitsemus
+instant - välitön, hetkellinen
+automatic - automaattinen
+healthcare - terveydenhuolto, terveydenhoito
+participation - osallistuminen, osallistua
+convention - kokous, tapahtuma, kongressi
+principal - tärkein, pääasiallinen, rehtori
+cruise - risteily, purjehtia
+dealer - kauppias, myyjä, jälleenmyyjä
+nearby - lähellä, lähellä oleva, lähistöllä
+exposure - altistuminen, altistus
+signature - allekirjoitus
+circuit - piiri, sähköpiiri, kierros
+hip - lantio, lonkka
+promotion - ylennys, kampanja, tarjous
+dot - piste, täplä
+hidden - piilotettu, salainen, kätketty
+revision - tarkistus, uudistus, muokkaus
+conservation - suojelu, säilyttäminen, luonnonsuojelu
+evolution - evoluutio, kehitys
+operator - operaattori, toimija
+usage - käyttö, käyttötapa
+ink - muste
+lane - kaista, ajokaista
+sporting - urheiluhenkinen, reilu
+organic - luomu, orgaaninen, luonnollinen
+equivalent - vastaava, ekvivalentti, samanarvoinen
+curriculum - opetussuunnitelma, koulutusohjelma
+investor - sijoittaja, rahoittaja
+elementary - aloitustason, perustason
+exit - uloskäynti, poistua
+highway - moottoritie, valtatie
+booking - varaus
+portion - osa, annos
+notebook - muistikirja, vihko
+disabled - vammainen, toimintarajoitteinen, pois käytöstä
+retirement - eläke, eläköityminen
+visa - viisumi
+lens - objektiivi, linssi
+democratic - demokraattinen
+bound - sidottu, kiinnitetty, rajattu
+recognition - tunnistus, tunnustus, tunnustaminen
+territory - alue, aluevalta
+disability - vamma, toimintarajoite
+extensive - laaja, laajamittainen, kattava
+affordable - edullinen, kohtuuhintainen
+outstanding - erinomainen, poikkeuksellinen, huomattava
+tournament - turnaus, kilpailu
+terminal - lopullinen, terminaalinen, terminaali
+empire - valtakunta, imperiumi
+newly - juuri, äskettäin
+expansion - laajentuminen, laajennus
+downtown - keskusta, kaupunkikeskus
+implement - toteuttaa, panna täytäntöön
+sufficient - riittävä
+awareness - tietoisuus, tuntemus
+governor - kuvernööri, alueen johtaja
+democracy - demokratia
+insert - työntää, laittaa, asettaa
+biological - biologinen
+romance - romanssi, rakkaustarina
+bargain - tarjous, löytö
+satisfaction - tyytyväisyys
+intellectual - älyllinen, intellektuelli
+carbon - hiili
+interaction - vuorovaikutus, kanssakäyminen
+dependent - riippuvainen
+mechanical - mekaaninen, konemainen
+applicant - hakija
+diversity - monimuotoisuus, erilaisuus
+deposit - talletus, käsiraha, vakuus
+seminar - seminaari, työpaja
+specify - täsmentää, määrittää, ilmoittaa
+concrete - konkreettinen, betoninen
+completion - valmistuminen, loppuunsaattaminen
+voting - äänestäminen, äänestys
+consumption - kulutus, käyttö
+consultant - konsultti, neuvonantaja
+ownership - omistus, omistajuus, vastuu
+sustainable - kestävä, ympäristöystävällinen
+innovation - innovaatio, uudistus
+parallel - paralleeli, rinnakkainen
+bold - rohkea, uskalias
+opera - ooppera
+asset - omaisuus, etu
+exception - poikkeus
+duration - kesto
+fabric - kangas, rakenne
+primarily - ensisijaisesti, pääasiassa
+recruitment - rekrytointi, henkilöstöhankinta
+cute - söpö, suloinen
+expertise - asiantuntemus, osaaminen
+mechanism - mekanismi, toimintamekanismi
+welfare - hyvinvointi, sosiaaliturva
+peer - vertaistoveri, ikätoveri, vertainen
+innovative - innovatiivinen, uudistava, kekseliäs
+legend - legenda, myytti, tarina
+monster - hirviö, mörkö, jättiläinen
+formation - muodostuma, muodostuminen, muodostelma
+rail - kisko, kaide
+determination - päättäväisyys, määrätietoisuus, sinnikkyys
+animation - animaatio, piirroselokuva, animaatioelokuva
+rob - ryöstää, varastaa
+ongoing - jatkuva, käynnissä oleva, meneillään oleva
+era - aikakausi, ajanjakso, kausi
+analyst - analyytikko, tutkija, asiantuntija
+attachment - liite, kiintymys
+comic - sarjakuva, koominen, hauska
+jet - suihkukone, suihkulentokone, suihkulentokone
+crack - halkeama, halkeuttaa, haljeta
+craft - käsityö, laatia, valmistaa
+terrorism - terrorismi
+ethnic - etninen
+vertical - pystysuora
+interpretation - tulkinta
+deck - kansi, terassi
+temple - temppeli, ohimo
+genetic - geneettinen
+immigration - maahanmuutto
+inquiry - kysely, tiedustelu
+exhibit - näyttely, esine, esitellä, näyttää
+visible - näkyvä
+receiver - vastaanottaja, vastaanotin
+progressive - edistyksellinen, progressiivinen
+championship - mestaruus, mestaruuskilpailu
+depression - masennus, lama
+tissue - nenäliina, talouspaperi
+fraud - petos, huijaus
+workplace - työpaikka, työympäristö
+clinic - klinikka, vastaanotto
+packet - paketti, pussi
+placement - sijoittaminen, sijoitus, sijoittelu
+subsequent - seuraava, myöhempi
+mayor - pormestari
+adequate - riittävä, asianmukainen
+hence - siis, siksi
+occupation - ammatti, työ
+radiation - säteily
+overseas - ulkomainen, ulkomailla
+globe - maapallo,karttapallo
+medication - lääke,lääkitys
+pride - ylpeys,tyytyväisyys
+independence - itsenäisyys,riippumattomuus
+survival - selviäminen,säilyminen
+screening - seulonta,tarkastus
+lifetime - elinaika,elinikä
+puzzle - pulma,palapeli
+penalty - rangaistus,sakko
+casual - rento,epämuodollinen
+divorce - avioero,erota
+boost - lisäys,vahvistus
+scholarship - stipendi,apuraha
+pension - eläke
+diverse - monipuolinen,monimuotoinen
+genuine - aito,vilpitön,oikea
+overnight - yön yli,yön aikana,seuraavana päivänä
+exceed - ylittää,mennä yli,olla yli
+probability - todennäköisyys,mahdollisuus
+literary - kirjallinen,kirjallisuuteen liittyvä
+pill - tabletti,pilleri
+theft - varkaus,varastaminen
+seeker - etsijä,työnhakija,hakija
+wisdom - viisaus,elämänviisaus
+deadline - määräaika,takaraja
+shore - ranta,rannikko
+destruction - tuho,tuhoaminen
+disorder - häiriö,sairaus
+conventional - tavanomainen,perinteinen
+habitat - elinympäristö,habitaatti
+punk - punk, punkkari
+besides - sen lisäksi, paitsi
+collector - keräilijä
+convenience - mukavuus, kätevyys
+terror - kauhu, pelko
+clerk - virkailija, myyjä
+orchestra - orkesteri
+moreover - lisäksi, sen lisäksi
+lottery - arpajaiset, lotto
+aside - sivuun, syrjään
+trace - jälki, jäljittää
+voluntary - vapaaehtoinen
+consult - kysyä neuvoa, konsultoida
+greatly - suuresti, erittäin
+arrow - nuoli
+weird - outo,kummallinen
+oxygen - happi
+stroke - isku,aivohalvaus
+headquarters - päämaja,pääkonttori
+hook - koukku,kiinnittää
+proceed - jatkaa,edetä
+timing - ajoitus,ajankohta
+donation - lahjoitus
+workforce - työvoima,henkilöstö
+founder - perustaja
+steam - höyry
+restore - palauttaa,kunnostaa
+variation - vaihtelu,muunnelma
+chase - takaa-ajo,jahtaa
+fame - kuuluisuus
+extract - ote, katkelma, uute, uuttaa
+eliminate - poistaa, hävittää, eliminoida
+preference - mieltymys, preferenssi
+shaped - muotoinen, muotoiltu
+instantly - välittömästi, heti
+artwork - taideteos, teos
+terrorist - terroristi
+suffering - kärsimys, tuska
+neutral - neutraali, puolueeton
+rat - rotta
+spectacular - upea, näyttävä, vaikuttava
+jury - valamiehistö, tuomaristo
+potentially - mahdollisesti, potentiaalisesti
+considerable - huomattava, merkittävä
+alien - muukalainen, avaruusolento, vieras
+thesis - opinnäytetyö, väitöskirja
+frequent - usea, usein
+distinct - erilainen, selkeä
+hopefully - toivottavasti
+differ - erota, poiketa
+candle - kynttilä
+formerly - aiemmin, entinen
+comparative - vertaileva, komparatiivinen
+strictly - tiukasti, tarkasti
+psychological - psykologinen
+elegant - elegantti, tyylikäs
+margin - marginaali, reuna, erotus
+fake - väärennetty, feikki, tekaistu
+commander - komentaja
+interval - väli, tauko, intervalli
+spare - ylimääräinen, varata, säästää
+proportion - osuus, suhde
+significance - merkitys, tärkeys
+scenario - skenaario, tilanne
+exotic - eksoottinen, vieras
+mate - kaveri, kumppani, pariutua
+grocery - ruokakauppa, ruokaostokset
+emission - päästö, emissio
+balanced - tasapainoinen
+exclude - sulkea pois, poissulkea
+anxiety - ahdistus, huoli
+prompt - kehottaa, aiheuttaa
+precious - arvokas, kallisarvoinen
+annually - vuosittain, joka vuosi
+essentially - perimmältään, käytännössä, olennaisesti
+isolated - eristetty,eristyksissä,yksinäinen
+compound - yhdiste,seos,yhdistelmä
+technological - teknologinen,tekninen
+demonstration - mielenosoitus,demonstraatio
+addiction - riippuvuus,addiktio,himo
+identical - identtinen,täysin samanlainen,sama
+observer - havainnoija,tarkkailija,katsoja
+somehow - jotenkin,jollain tavalla
+adjust - säätää,mukauttaa,korjata
+sophisticated - kehittynyt,hienostunut,monimutkainen
+darkness - pimeys,hämäryys
+manufacture - valmistaa,tuottaa,valmistus
+challenging - haastava,vaativa
+landing - laskeutuminen,laskeutumispaikka,porrasväli
+composer - säveltäjä,komponisti
+bias - puolueellisuus, ennakkoluulo
+dairy - maito-, maitotuote, meijeri
+tap - hana, napauttaa, koputtaa
+additionally - lisäksi, sen lisäksi
+martial - sotilaallinen, sotaan liittyvä
+wheat - vehnä, vilja
+unity - yhtenäisyys, yhteenkuuluvuus
+parade - paraati, kulkue
+trigger - laukaisin, laukaista, aiheuttaa
+fever - kuume
+inflation - inflaatio, hintojen nousu
+reasonably - kohtuullisesti, melko
+treasure - aarre, aarteet
+limitation - rajoitus, raja
+curious - utelias, kiinnostunut
+stunning - upea,häikäisevä
+ton - tonni
+immune - immuuni,vastustuskykyinen
+incorrect - virheellinen,väärä
+perception - havainto,käsitys,näkemys
+canal - kanava,vesiväylä
+dive - sukellus,sukeltaa
+assumption - olettamus,oletus
+incentive - kannustin,kannuste
+assure - vakuuttaa,taata
+brick - tiili
+shortly - pian,kohta
+cabin - mökki,hytti
+journalism - journalismi
+interact - vuorovaikuttaa,olla vuorovaikutuksessa
+gorgeous - upea, kaunis, loistelias
+tribe - heimo, klaani, sukukunta
+skilled - taitava, osaava, kokenut
+confusion - sekaannus, hämmennys, epäselvyys
+medal - mitali
+harbour - satama
+bat - lepakko, maila
+precise - tarkka, täsmällinen
+cave - luola
+creativity - luovuus
+overcome - selviytyä, voittaa
+inspector - tarkastaja, inspehtori
+trap - ansa, loukku
+fool - hölmö, narr, typerä
+racial - rodullinen, rotuun liittyvä
+integrate - integroida,yhdistää
+jail - vankila,vangita
+scratch - naarmu,raapia
+rocket - raketti
+nasty - inhottava,ilkeä
+invasion - invaasio,hyökkäys
+strengthen - vahvistaa,voimistaa
+motivation - motivaatio,syy
+consistently - johdonmukaisesti,säännöllisesti
+subsequently - myöhemmin,sen jälkeen
+thumb - peukalo
+restriction - rajoitus,kielto
+incorporate - sisällyttää,ottaa mukaan,yhdistää
+dominant - hallitseva,vallitseva
+sponsorship - sponsorointi,sponsorituki
+fraction - murto-osa, murtoluku, osa
+uncertainty - epävarmuus
+marker - tussi, merkkauskynä
+beneficial - hyödyllinen, suotuisa
+fabulous - upea, mahtava, loistava
+literally - kirjaimellisesti, sananmukaisesti
+spice - mauste, mausteaine
+tension - jännitys, kireys
+envelope - kirjekuori, kuori
+remarkable - merkittävä, huomattava
+assign - määrätä, antaa (tehtäväksi), osoittaa
+accommodate - majoittaa, mahtua, ottaa huomioon
+lyric - sanoitus, laulunsanat
+dump - heittää pois, hylätä, jättää
+warming - lämpeneminen, lämmitys
+entrepreneur - yrittäjä, yrityksen perustaja
+excessive - liiallinen, kohtuuton
+consequently - sen seurauksena, sen vuoksi
+freely - vapaasti
+briefly - lyhyesti, hetkellisesti
+genius - nero, lahjakkuus
+barely - hädin tuskin, tuskin
+balloon - ilmapallo
+urgent - kiireellinen, välitön
+indication - merkki, osoitus
+roughly - noin, suunnilleen
+accurately - täsmällisesti, tarkasti
+thoroughly - perusteellisesti, huolellisesti
+questionnaire - kyselylomake, kysely
+dare - uskaltaa, rohjeta
+conspiracy - salaliitto, salajuoni
+evident - ilmiselvä, ilmeinen, selvä
+tackle - ratkoa, käsitellä, taklata, taklaus
+panic - paniikki, kauhu
+basement - kellari, maanalaistila
+efficiently - tehokkaasti
+textbook - oppikirja
+entertaining - viihdyttävä, hauska
+hypothesis - hypoteesi, oletus
+precisely - täsmälleen, tarkasti
+widespread - laajalle levinnyt, yleinen
+homeless - koditon
+publicity - julkisuus, näkyvyys
+marathon - maraton
+badge - tunnus, rintamerkki, nimilappu
+wrist - ranne, rannenivel
+civilization - sivilisaatio, korkeakulttuuri
+helmet - kypärä, suojakypärä
+tsunami - tsunami, hyökyaalto
+scholar - tutkija, oppinut, akateemikko
+accomplish - saavuttaa, suorittaa, saada aikaan
+myth - myytti, taru, uskomus
+gig - keikka, esiintyminen
+accent - aksentti, murre, ääntötapa
+fare - matkamaksu, lippuhinta
+herb - yrtti, mausteyrtti
+cliff - kallio, jyrkänne, rotko
+ballet - baletti, klassinen baletti
+distant - etäinen, kaukainen, etäällä oleva
+worm - mato, juotikas
+deadly - tappava,vaarallinen
+necessity - välttämättömyys,tarve
+obesity - lihavuus,liikalihavuus
+survivor - selviytyjä,eloonjäänyt
+undertake - ryhtyä,ottaa vastuulleen
+tear - kyynele, repiä,repeä
+tragedy - tragedia,katastrofi
+lately - viime aikoina,äskettäin
+likewise - samoin,myös
+charming - viehättävä,hurmaava
+restrict - rajoittaa,säännellä
+beside - vieressä,viereen
+ladder - tikkaat
+dramatically - huomattavasti,dramattisesti
+negotiation - neuvottelu,neuvottelut
+controversial - kiistanalainen
+blanket - peitto, viltti
+pursuit - pyrkimys, takaa-ajo
+greenhouse - kasvihuone
+colony - siirtokunta, kolonia
+temporarily - väliaikaisesti, tilapäisesti
+transmit - lähettää, välittää
+hunger - nälkä
+surgeon - kirurgi
+magnificent - upea, loistava, mahtava
+norm - normi, vakiotapa
+fossil - fossiili
+therapist - terapeutti, psykoterapeutti
+promising - lupaava
+thorough - perusteellinen, huolellinen
+cope - selviytyä, pärjätä
+controversy - kiista, polemiikki
+choir - kuoro
+spokesman - tiedottaja, edustaja
+sufficiently - riittävästi
+racism - rasismi
+modest - vaatimaton, maltillinen
+clarify - selventää, täsmentää
+activate - aktivoida, käynnistää
+depart - lähteä, poistua
+considerably - huomattavasti
+useless - hyödytön, käyttökelvoton
+enjoyable - miellyttävä, hauska
+negotiate - neuvotella, sopia
+exploit - hyödyntää, käyttää hyväksi
+permanently - pysyvästi, lopullisesti
+distinguish - erottaa, tunnistaa
+patience - kärsivällisyys, maltti
+sometime - jossain vaiheessa, joskus
+alongside - vieressä, rinnalla
+probable - todennäköinen, luultava
+appropriately - asianmukaisesti, sopivasti
+withdraw - nostaa, vetäytyä, peruuttaa
+pause - tauko, pysähtyä, keskeyttää
+globalization - globalisaatio, maailmanlaajuistuminen
+corridor - käytävä
+rebuild - rakentaa uudelleen, kunnostaa
+memorable - mieleenpainuva, muistettava
+monument - muistomerkki, monumentti
+loyal - uskollinen, lojaali
+spite - ilkeys, pahansuopuus, kostomielisyys
+guideline - ohje, suositus, ohjeistus
+tendency - taipumus, suuntaus
+embrace - hyväksyä, halata
+purely - pelkästään, puhtaasti, yksinomaan
+skull - kallo
+adequately - riittävästi, asianmukaisesti
+fragment - sirpale, pala
+recruit - rekrytoida, värvätä, uusi työntekijä
+ambulance - ambulanssi
+scandal - skandaali
+rival - kilpailija, vastustaja
+accountant - kirjanpitäjä, tilintarkastaja
+offender - rikoksentekijä, rikollinen
+refugee - pakolainen
+mechanic - mekaanikko, automekaanikko
+firmly - tiukasti, lujasti
+outfit - asu, vaatekerta
+altogether - täysin, yhteensä
+equip - varustaa, varustella
+compulsory - pakollinen, velvoittava
+severely - vakavasti, ankarasti
+whoever - kuka tahansa, ketä tahansa
+regulate - säädellä, ohjata
+shortage - puute, pula
+spill - läikyttää, kaataa
+goodness - hyvyys, hyväntahtoisuus
+bombing - pommitus
+inevitable - väistämätön
+swallow - niellä, nielaista
+cue - merkki,vihje
+drought - kuivuus,kuiva kausi
+heal - parantaa,parantua
+passionate - intohimoinen,innostunut
+economist - taloustieteilijä,ekonomisti
+litter - roska,jätteet
+viewpoint - näkökulma,näkökanta
+cheer - hurraus,kannustus,kannustaa
+extensively - laajasti,perusteellisesti
+ridiculous - naurettava,järjetön
+elbow - kyynärpää,kyynärnivel
+specialize - erikoistua,keskittyä
+stimulate - herättää,aktivoida
+hilarious - erittäin hauska,hullunkurinen
+unfortunate - valitettava,epäonninen
+defender - puolustaja, suojelija
+racist - rasisti, rasistinen
+convey - välittää, ilmaista, kuljettaa
+fond - kiintynyt, pitää (jostakin)
+prohibit - kieltää, estää
+suspend - keskeyttää, ripustaa, erottaa väliaikaisesti
+illusion - illuusio, harha, näennäisyys
+tragic - traaginen, surullinen
+stance - kanta, asento, asenne
+derive - olla peräisin, johtua, saada
+dull - tylsä, tylppä
+critically - kriittisesti
+fortunate - onnekas, suotuisa
+unacceptable - hyväksymätön, sietämätön
+honesty - rehellisyys
+suburb - lähiö, esikaupunki
+relieve - lievittää, helpottaa
+evolve - kehittyä, muuntua
+scare - säikäytys, pelästys, pelästyttää
+historian - historioitsija, historiantutkija
+comprise - käsittää, sisältää, koostua
+referee - tuomari
+broadly - yleisesti, pääosin
+speculation - spekulaatio, arvaus
+shocking - järkyttävä, shokeeraava
+anticipate - odottaa, ennakoida, varautua
+unite - yhdistää, yhtenäistää
+ruin - pilata, tuho
+openly - avoimesti, julkisesti
+convincing - vakuuttava, uskottava
+optimistic - optimistinen
+certainty - varmuus
+cheek - poski, pakaranpuoli
+predictable - ennustettava
+pity - sääli
+accidentally - vahingossa, sattumalta
+steadily - tasaisesti, vakaasti
+undergo - käydä läpi, kokea
+troop - joukko
+inevitably - väistämättä
+nowadays - nykyään
+perceive - havaita, kokea
+disappointment - pettymys
+robbery - ryöstö
+amusing - hauska, huvittava
+risky - riskialtis, vaarallinen
+desperately - epätoivoisesti, kipeästi
+reinforce - vahvistaa, tukea
+emotionally - emotionaalisesti, tunnepohjaisesti
+absorb - imeä, omaksua
+occupy - miehittää, käyttää, viedä
+chop - pilkkoa, hakata
+compose - säveltää, koostaa, laatia
+miner - kaivosmies, kaivostyöläinen
+spectator - katsoja, yleisön jäsen
+obstacle - este, haitta
+gesture - ele, elehdintä
+litre - litra
+fundamentally - perustavanlaatuisesti, pohjimmiltaan
+metaphor - metafora, vertauskuva
+furious - raivoissaan, raivostunut, vihainen
+sympathetic - myötätuntoinen, ymmärtävä
+isolate - eristää, erottaa, sulkea erilleen
+remarkably - hämmästyttävän, poikkeuksellisen, huomattavasti
+stall - koju, myyntikoju, pysähdys
+miserable - onneton, kurja, surkea
+trillion - biljoona
+apology - anteeksipyyntö, pahoittelu
+awkward - kiusallinen, kömpelö, hankala
+wander - vaeltaa, kuljeskella, harhailla
+relieved - helpottunut, huojentunut
+ancestor - esivanhempi, esi-isä, esiäiti
+mosque - moskeija
+terribly - kauheasti, erittäin, todella
+implication - implikaatio, vihje, seuraus
+sibling - sisarus, veli tai sisar
+genuinely - aidosti, todella
+flavour - maku, aromi
+motivate - kannustaa, motivoida, innostaa
+coincidence - sattuma, yhteensattuma
+confess - tunnustaa, myöntää
+fulfil - täyttää, toteuttaa
+disagreement - erimielisyys, riita
+firefighter - palomies
+slogan - iskulause, slogan
+classify - luokitella, lajitella
+leaflet - esite, lehtinen
+trait - piirre, ominaisuus
+spokesperson - tiedottaja, edustaja
+resign - erota, irtisanoutua
+recession - taantuma,lama
+astonishing - hämmästyttävä,upea
+devote - omistaa,omistautua,käyttää
+discourage - estää,lannistaa
+colourful - värikäs,kirjava,eloisa
+novelist - romaanikirjailija,kirjailija
+inherit - periä,saada perintönä
+spoil - pilata,hemmotella
+invade - hyökätä,tunkeutua,vallata
+ethic - etiikka,eettinen periaate
+spokeswoman - tiedottaja,naispuhuja
+broadcaster - lähetysorganisaatio,lähettäjä
+disturb - häiritä,keskeyttää
+forbid - kieltää,estää
+reckon - luulla,arvella,arvioida
+infer - päätellä, tehdä johtopäätös
+unfold - avata, aueta
+speculate - arvailla, spekuloida
+tonne - tonni
+distract - häiritä, viedä huomio
+disappoint - petyttää, tuottaa pettymystä
+precede - edeltää, olla ennen
+settler - siirtolainen, uudisasukas
+starve - nääntyä, kuolla nälkään
+firework - ilotulite, raketti
+erupt - purkautua, puhjeta
+inhabitant - asukas
+protester - mielenosoittaja
+terrify - pelottaa, kauhistuttaa
+full-time - kokopäiväinen, kokoaikainen
+make-up - meikki, kosmetiikka
+part-time - osa-aikainen, osapäiväinen
+short-term - lyhytaikainen, väliaikainen
+so-called - niin kutsuttu, niin sanottu
+rock - kivi, keinuttaa, keinua
+lead - johto, johtaa
+ring - sormus, soida
+rest - lepo, levätä
+race - kilpailu, kilpailla
+wind - tuuli, kiertää, kietoa
+bear - karhu, kantaa, sietää
+mine - kaivos, minun, omani
+refuse - kieltäytyä, evätä
+copyright - tekijänoikeus
+shipping - toimitus, lähetys
+directory - osoitekirja,kansio
+listing - ilmoitus,luettelo
+thread - lanka,viestiketju,lanka (ompelu)
+archive - arkisto,kokoelma
+log - loki,lokikirja,merkintä
+auto - auto,automaattitila
+newsletter - uutiskirje,tiedote
+domain - alue,toimiala,verkkotunnus
+license - myöntää luvan,lisensoida
+hardware - laitteisto,rauta
+kingdom - kuningaskunta,valtakunta
+storage - säilytys,tallennustila
+availability - saatavuus,käytettävyys
+bay - lahti,lahtialue
+casino - kasino
+mature - kypsä, kehittynyt
+rental - vuokra, vuokraus
+browser - selain, verkkoselain
+interface - käyttöliittymä, rajapinta
+enterprise - yritys, hanke
+processing - käsittely, prosessointi
+republic - tasavalta
+filter - suodatin, suodattaa
+default - oletus, oletusarvo
+faculty - opettajakunta, tiedekunta
+maintenance - huolto, ylläpito
+desktop - työpöytä, työpöytänäyttö
+implementation - toteutus, toimeenpano
+respective - kukin, vastaava, omansa
+suite - sviitti, ohjelmistopaketti, paketti
+skip - jättää väliin, hypätä yli, ohittaa
+gear - vaihde, varusteet, välineet
+documentation - dokumentaatio, ohjeet, asiakirjat
+clinical - kliininen
+commerce - kauppa, kaupankäynti
+amateur - amatööri, harrastaja, ei-ammattimainen
+oral - suullinen, suullisesti
+functional - toimiva, toiminnallinen, käyttökelpoinen
+patch - tilkku, paikka, korjaus
+saint - pyhimys, pyhä henkilö
+premium - lisämaksu, premium
+attorney - asianajaja, lakimies
+upgrade - päivitys, parannus, päivittää
+administrative - hallinnollinen
+integrated - integroitu, yhdistetty, liitetty
+configuration - kokoonpano, asetukset
+merchant - kauppias, kauppayritys
+compliance - noudattaminen, vaatimustenmukaisuus
+marine - merellinen, meren
+acceptance - hyväksyminen, hyväksyntä
+abuse - kaltoinkohtelu, väärinkäyttö
+interactive - vuorovaikutteinen, interaktiivinen
+offering - tarjonta, lahja, tarjous
+variable - muuttuva, muuttuja
+applicable - sovellettavissa, pätevä
+laser - laseri
+dedicated - omistautunut, sitoutunut
+assembly - kokous, kokoaminen
+personnel - henkilöstö, henkilökunta
+anonymous - nimetön, anonyymi
+alert - varoitus, hälytys, valpas, varoittaa
+integration - integraatio, yhdistäminen
+vice - pahe, huono tapa
+ray - säde, säteily
+eligible - oikeutettu, kelpoinen
+handling - käsittely, käsittelytapa
+residential - asuin-, asumiseen liittyvä
+protocol - protokolla, menettelytapa
+query - kysely, kysymys
+replacement - korvaaja, korvike
+strategic - strateginen
+spam - roskaposti, roskapostiviesti
+ministry - ministeriö
+legislation - lainsäädäntö
+administrator - ylläpitäjä, järjestelmänvalvoja
+dual - kaksiosainen,kaksinkertainen
+crystal - kristalli
+academy - akatemia,koulu
+portfolio - portfolio,kansio,työnäyte
+exclusive - eksklusiivinen,yksinoikeudellinen
+toll - tienmaksu,maksu
+prevention - ennaltaehkäisy,ehkäisy
+utility - hyödyllisyys,palvelu
+amendment - muutos,täydennys
+standing - seisomassa,pystyssä
+bonus - bonus,palkkio
+subscription - tilaus,jäsenyys
+gambling - uhkapelaaminen,pelaaminen
+provision - järjestely,tarvike
+removal - poisto,poistaminen
+trademark - tavaramerkki, tuotemerkki
+interior - sisäosa, sisustus, sisäinen
+optical - optinen
+conversion - muunnos, muutos
+serial - sarjallinen, sarja
+broadband - laajakaista
+ratio - suhde, osuus
+bass - basso, ahven
+prescription - lääkärin resepti, lääkemääräys
+marketplace - markkinapaikka, kauppapaikka
+remains - jäännökset, rippeet
+generic - yleinen, geneerinen
+peak - huippu, huippukohta
+transit - läpikulkumatka, joukkoliikenne, kuljetus
+angel - enkeli, avulias ihminen
+accordance - noudattaminen,mukaisuus
+width - leveys
+array - taulukko,jono
+compensation - korvaus,palkkio
+backup - varmuuskopio,varakopio
+heritage - perintö,kulttuuriperintö
+agricultural - maatalous-,maatalouteen liittyvä
+plug - pistoke,tulppa
+transmission - lähetys,siirto,tartunta
+logic - logiikka,järkeily
+identification - tunnistus,henkilöllisyystodistus
+guidance - ohjaus,opastus,neuvonta
+trail - polku,jälki
+enforcement - täytäntöönpano,valvonta
+buddy - kaveri,ystävä
+poll - kysely,mielipidetutkimus
+notify - ilmoittaa,tiedottaa
+scope - laajuus,kattavuus
+pregnancy - raskaanaolo,raskaus
+biography - elämäkerta
+upcoming - lähestyvä,tuleva
+efficiency - tehokkuus
+linear - lineaarinen,suora
+reform - uudistus,uudistaa
+alliance - liittouma,liitto
+suck - imeä,olla huono
+rear - taka-,takapää,takaosa
+parameter - parametri,raja,asetus
+processor - prosessori,suoritin
+supreme - ylin,korkein
+submission - palautus, jättö, lähetys
+regulatory - sääntelyyn liittyvä, sääntöihin liittyvä, valvova
+inspection - tarkastus, tarkastaminen, katsastus
+transaction - liiketoimi, kauppa, tapahtuma
+outlet - myyntipiste, kanava, purkautumiskanava
+execution - toteutus, täytäntöönpano, teloitus
+contractor - urakoitsija, toimeksisaaja, alihankkija
+patent - patentti, patenttisuoja, keksintösuoja
+slot - aukko, kolo, aika, paikka
+catalogue - luettelo, katalogi, esite
+behalf - puolesta, edustuksena, hyväksi
+loop - silmukka, lenkki, sykli
+resume - jatkaa, aloittaa uudelleen, palata
+premier - tärkein, ensiluokkainen, ensimmäinen
+consent - suostumus, lupa, suostua
+audit - tilintarkastus,auditointi
+chamber - huone,sali,kamari
+province - maakunta,alue
+formula - kaava, kaavoitus
+constitution - perustuslaki
+consultation - konsultaatio,neuvonta
+resistance - vastarinta,vastus
+memorial - muistomerkki,muisto
+forth - eteenpäin,siitä lähtien
+spy - vakooja,vakoilla
+classification - luokittelu,luokitus
+physician - lääkäri
+cutting - leikkaaminen,leike
+superior - parempi,ylempi
+magnetic - magneettinen
+outlook - näkymä,elämänasenne,asenne
+echo - kaiku,heijastus,toistaa
+grid - ruudukko,verkko
+experimental - kokeellinen
+earnings - tulot,ansiot
+banner - banderolli,kangasjuliste
+charter - peruskirja,perustamisasiakirja
+acquisition - hankinta,omaksuminen
+reverse - päinvastainen,kääntää,peruutus
+pulse - syke,pulssi
+strip - kaistale,riisua,poistaa
+specification - määrittely,eritelmä
+accessible - saavutettavissa,esteetön,käytettävissä
+representation - edustus,kuvaus,ilmaisu
+pump - pumppu,pumputa
+legislative - lainsäädännöllinen, lainsäädäntöön liittyvä
+trailer - perävaunu, traileri, elokuvatraileri
+residence - asuinpaikka, asunto
+density - tiheys
+statistical - tilastollinen, tilastoihin perustuva
+bulk - suurin osa, määrä, tukkumäärä
+sin - synti
+adoption - adoptio, lapsen adoptoiminen
+grace - armo, sulavuus, arvokkuus
+collaboration - yhteistyö, yhteistyössä toimiminen
+detection - havaitseminen, tunnistaminen
+entity - yksikkö, oikeushenkilö, erillinen toimija
+settlement - sopimus, asutus, siirtokunta
+operational - toiminnassa, käyttövalmis, toimintakykyinen
+liberal - liberaali, vapaamielinen, avarakatseinen
+corresponding - vastaava, vastaavasti
+excess - ylimääräinen, ylijäämä, liika
+mining - kaivostoiminta, kaivosala
+liberty - vapaus
+commissioner - komissaari, osastonjohtaja
+reliability - luotettavuus, varmuus
+respectively - vastaavasti, järjestyksessä
+productivity - tuottavuus, tehokkuus
+crown - kruunu, latva
+diagnosis - diagnoosi, toteamus
+gross - ällöttävä, inhottava, brutto
+admission - sisäänpääsy, pääsy, tunnustus
+seal - hylje, sulkea tiiviisti, tiivistää
+structural - rakenteellinen, rakenteita koskeva
+municipal - kunnallinen, kaupungin
+simulation - simulaatio, mallinnus
+layout - asettelu, sivun asettelu
+cabinet - kaappi, lipasto
+dose - annos
+composition - koostumus, sävellys, kirjoitelma
+nationwide - kansallinen, koko maan laajuinen
+buffer - puskuri, suoja
+commentary - selostus, kommentaari
+mutual - keskinäinen, molemminpuolinen
+pipeline - putkisto, putkilinja
+attribute - ominaisuus, piirre, pitää johtuvana
+coordinator - koordinaattori, järjestäjä
+summit - huippu, huippukokous
+substantial - merkittävä, huomattava, suuri
+glance - vilkaisu, vilkaista
+foster - edistää, vaalia, ottaa sijaiskotiin
+passing - ohitus, kulku
+spectrum - spektri, kirjo
+venture - yritys, hanke, uskaltautua
+involvement - osallistuminen, mukanaolo
+disclosure - paljastus, tiedonanto
+establishment - laitos, toimipaikka, instituutio
+senator - senaattori
+yield - tuotto, sato, tuottaa, antaa
+radar - tutka
+undergraduate - kandidaattiopiskelija, perustutkinto-opiskelija
+combat - taistelu, taistella, torjua
+effectiveness - tehokkuus, vaikuttavuus
+ward - osasto, vaalipiiri
+beast - peto, hirviö
+absence - poissaolo, puuttuminen
+cluster - ryhmä, kimppu, klusteri
+partial - osittainen, puolittainen
+ranking - sijoitus, sijoittelu, ranking
+verify - varmistaa, todentaa, tarkistaa
+copper - kupari
+warehouse - varasto, varastorakennus
+violation - rikkomus, loukkaus, rikkominen
+stability - vakaus, pysyvyys
+institutional - institutionaalinen, instituutioon liittyvä
+solo - yksin, soolo, sooloesitys
+excellence - erinomaisuus, huippuosaaminen
+vacuum - imuri, pölynimuri
+quest - etsintä, tehtävä, matka
+pioneer - edelläkävijä, pioneeri, uranuurtaja
+coastal - rannikkoinen, rannikko-
+segment - osa, segmentti
+regardless - siitä huolimatta, riippumatta
+latter - jälkimmäinen, toinen, viimeksi mainittu
+syndrome - oireyhtymä
+attendance - läsnäolo, osallistuminen
+ease - helpottaa, lieventää, helppous, vaivattomuus
+arena - areena, stadion
+deputy - varapäällikkö, sijainen
+governance - hallinto, johtaminen
+mill - mylly, tehdas
+chronic - krooninen, pitkäaikainen
+tobacco - tupakka
+worship - palvonta, palvoa
+capability - kyky, osaaminen
+precision - tarkkuus, täsmällisyys
+reproduction - lisääntyminen, jäljennös
+sole - ainoa
+franchise - franchising, franchise, lisenssi
+rehabilitation - kuntoutus
+odds - todennäköisyys, mahdollisuus
+insider - sisäpiiriläinen
+integrity - rehellisyys, eheys
+discrimination - syrjintä
+legacy - perintö, perintövaikutus
+intermediate - keskitasoinen, välitason
+pad - pehmuste, alusta, liina
+glory - kunnia, loisto
+versus - vastaan
+rod - sauva, tanko
+preliminary - alustava, esiallinen, ennakkoinen
+suspension - keskeytys, keskeyttäminen, määräaikainen keskeytys
+correction - korjaus, oikaisu, korjaaminen
+supplement - lisä, täydennys, lisäravinne, täydentää
+infant - vauva, imeväinen
+fluid - neste, fluidi
+machinery - koneet, koneisto
+equation - yhtälö, tasapaino
+dimension - paholainen, piru
+devil - paholainen, saatana
+comply - noudattaa, totella
+funeral - perehdytys, orientaatio
+orientation - keinu, keinua, heilua
+swing - keinu, heilunta
+flexibility - joustavuus, mukautuvuus, sopeutumiskyky
+boundary - raja, rajaviiva
+elite - eliitti, huippu, parhaat
+spin - pyöriä, pyörähdys, pyöriminen
+jurisdiction - toimivalta, lainkäyttövalta
+declaration - julistus, ilmoitus, vakuutus
+noble - jalo, aatelinen
+recipient - vastaanottaja, saaja
+migration - muutto, muuttoliike
+judicial - oikeudellinen, tuomioistuin-
+adjustment - säätö, muutos, korjaus
+collective - yhteinen, kollektiivinen, yhteisöllinen
+coalition - aamunkoitto, sarastus
+dawn - kidutus, piina, kiduttaa
+torture - kidutus,kiduttaminen,kiduttaa
+restoration - entisöinti,restaurointi,palauttaminen,ennallistaminen
+confirmation - vahvistus,varmistus
+supervisor - esimies,valvoja,työnjohtaja
+liver - maksa
+liable - vastuussa,altis
+petition - vetoomus,adressi
+literacy - lukutaito,luku- ja kirjoitustaito
+intervention - puuttuminen,interventio,toimenpide
+modification - muutos,muokkaus
+moderate - kohtalainen,maltillinen
+assurance - vakuutus,varmuus
+beam - palkki,säde,valonsäde
+minimal - minimaalinen,hyvin pieni
+allocation - jakaminen,kohdentaminen,määräraha
+disposal - hävittäminen,poisto
+mask - naamio,kasvomaski,suoja
+intent - tarkoitus,aikomus
+engagement - sitoumus,tapaaminen,osallistuminen
+blade - terä,lapa
+merely - vain,pelkästään
+cooperative - yhteistyöhaluinen,yhteistyökykyinen
+transformation - muutos,muodonmuutos
+facilitate - helpottaa,mahdollistaa,edistää
+subscriber - tilaaja,abonentti
+organizational - organisatorinen,organisaatioon liittyvä
+dispute - riita,kiista,väittely
+adverse - haitallinen,epäsuotuisa
+discharge - päästää,antaa lähteä,päästää ulos
+acute - akuutti,terävä
+methodology - metodologia,työtapa
+sue - kantaa oikeuteen,haastaa oikeuteen
+creator - luoja, tekijä, luoja
+underlying - taustalla oleva, piilevä, perimmäinen
+suicide - itsemurha
+gathering - kokoontuminen, tilaisuus, tapaaminen
+projection - ennuste, arvio, projektiolaskelma
+mathematical - matemaattinen
+specialized - erikoistunut, erityinen, erikois-
+courtesy - kohteliaisuus, käytöstapa, ystävällisyys
+injection - injektio, pistos, piikki
+protective - suojaava, suoja-, suojallinen
+indicator - merkki, indikaattori, osoitin
+canvas - kangas, maalauskangas, vahva kangas
+threshold - kynnys, raja, alaraja
+parish - seurakunta, kirkkoalue
+cemetery - hautausmaa, hautausalue
+stem - varsi,kanta,juuriosa
+opt - valita,päättää
+bishop - piispa
+constitutional - perustuslaillinen
+mobility - liikkuvuus,liikkumiskyky
+prospective - tuleva,mahdollinen
+coordination - koordinaatio,yhteensovittaminen
+activation - aktivointi,aktivoiminen
+charm - viehätys,viehättävyys
+lawn - nurmikko,nurmi
+complexity - monimutkaisuus,vaikeus
+presidential - presidentillinen
+legislature - lainsäädäntöelin,lainsäätäjä
+fleet - laivasto,kalusto
+theoretical - teoreettinen
+surveillance - valvonta, seuranta
+substitute - sijainen, korvike, korvata
+inclusion - osallisuus, mukaanotto
+civic - kunnallinen, kansalais-
+authentic - aito, alkuperäinen, todellinen
+regime - hallinto, hallitus, järjestelmä
+architectural - arkkitehtoninen, rakennustaiteellinen
+situated - sijaita, sijaitseva, sijoittunut
+expenditure - menot, kulutus, kulu
+solely - vain, ainoastaan, yksinomaan
+spotlight - valokeila, huomion keskipiste
+assault - hyökkäys, pahoinpitely, hyökätä, pahoinpidellä
+junction - risteys, liittymä, yhtymäkohta
+intensive - intensiivinen, tiivis, voimakas
+noon - keskipäivä, klo 12
+correspondence - kirjeenvaihto, kirjeet, yhteydenpito
+supervision - valvonta, ohjaus
+separation - erottaminen, erillisyys
+testimony - todistus, lausunto, todistajanlausunto
+mandatory - pakollinen, velvoittava
+adjacent - viereinen, vierekkäinen
+tuition - opintomaksu, koulumaksu
+spouse - puoliso, aviopuoliso
+surgical - kirurginen, leikkaus-
+deployment - käyttöönotto, sijoittaminen, lähettäminen
+cargo - rahti, lasti
+burden - taakka, rasite
+blend - sekoitus, yhdistelmä, sekoittaa, yhdistää
+bow - kaari, rusetti, kumartaa
+probe - tutkimus, tutkinta, tutkia, tutkia
+timely - oikea-aikainen, ajoissa
+explicit - selkeä, yksiselitteinen, suora
+calculation - laskelma, laskenta
+exceptional - poikkeuksellinen, erinomainen, erityinen
+whilst - sillä aikaa kun, kun
+sensitivity - herkkyys, tunteellisuus
+preservation - säilyttäminen, suojelu, säilytys
+interim - väliaikainen, tilapäinen
+divine - jumalallinen, taivaallinen, pyhä
+intensity - voimakkuus, intensiteetti
+abortion - abortti, raskaudenkeskeytys
+blast - räjähdys, puuska, räjäyttää, pauhata
+pole - tanko, pylväs, sauva
+harvest - sato, korjata satoa, sadonkorjuu
+constitute - muodostaa, olla, käsittää
+sacred - pyhä, kunnioitettu
+synthesis - synteesi, yhdistelmä
+pond - lampi
+dam - pato
+warrant - määräys, oikeutus, oikeuttaa
+rally - kokoontuminen, mielenosoitus, elpyä
+strain - rasitus, paine
+provincial - maakunnallinen, provinsiaalinen, kapea-ajattelinen
+treaty - sopimus, rauhansopimus
+vocal - äänekäs, suorasukainen
+toxic - myrkyllinen, haitallinen
+span - väli, kesto, ulottua, kattaa
+vulnerability - haavoittuvuus
+accountability - vastuu, tilivelvollisuus
+bench - penkki, työpöytä
+accordingly - sen mukaisesti,sen mukaan,siksi
+nursery - päiväkoti,lastentarha
+ash - tuhka
+tender - hellä,herkkä,murea
+discretion - harkinta,varovaisuus
+veteran - veteraani,kokenut
+integral - olennainen,keskeinen
+congressional - kongressin,kongressiin liittyvä
+sword - miekka
+absent - poissa,poissaoleva
+contrary - vastakkainen,päinvastainen,vastakohta
+vessel - alus,astia
+equality - tasa-arvo,yhdenvertaisuus
+companion - seuralainen,kumppani
+squad - joukkue,partio
+execute - toteuttaa, suorittaa
+chaos - kaaos, sekasorto
+accused - syytetty
+indigenous - alkuperäinen, paikallinen
+anchor - ankkuri, tuki
+corruption - korruptio
+transcript - transkriptio, kirjoitettu teksti
+bare - paljas, pelkistetty
+cattle - karja, naudat
+radical - radikaali, perusteellinen
+pit - kuoppa, kuilu
+coordinate - koordinoida, järjestää
+exclusively - ainoastaan, yksinomaan
+compile - koota, koostaa
+inspiration - inspiraatio, innostus
+tribal - heimollinen, heimo-
+tribute - kunnianosoitus, kunnioituksen osoitus
+thereby - siten, näin, siitä
+circulation - kierto, levikki
+cognitive - kognitiivinen, tiedonkäsittelyyn liittyvä
+closure - sulkeminen, päätös, selvyys
+raid - ratsia, hyökkäys
+timber - puutavara, tukkipuu
+ruling - päätös, ratkaisu, tuomio
+withdrawal - nosto, vetäytyminen
+screw - ruuvi, ruuvata
+intake - saanti, nauttiminen
+relevance - asiaankuuluvuus, merkityksellisyys
+reflection - pohdinta, heijastus
+grip - ote, pito, tarttuminen
+naval - merellinen, laivastoon liittyvä
+medieval - keskiaikainen, keskiajan
+warrior - soturi, taistelija, sotamies
+consensus - yhteisymmärrys, konsensus
+horn - sarvi, torvi, äänitorvi
+hazard - vaara, vaaratekijä, riski
+mainland - mantere, manner, mantereen osa
+snap - napsahtaa, katkaista, napsauttaa
+substantially - merkittävästi, huomattavasti, olennaisesti
+bizarre - outo, kummallinen, omituinen
+handy - kätevä, hyödyllinen, näppärä
+correlation - korrelaatio, yhteys, yhteisriippuvuus
+superb - erinomainen, loistava, upea
+transparent - läpinäkyvä, avoin, selkeä
+boom - pamaus, buumi, iso ääni
+inappropriate - sopimaton, epäsopiva, epäasianmukainen
+harmony - harmonia, yhtenäisyys, sopu
+rip - repäistä, repiä
+amend - muuttaa, korjata, oikaista
+hydrogen - vety
+comparable - verrattavissa, samankaltainen, verrannollinen
+advocate - puolestapuhuja, kannattaja, kannattaa
+vulnerable - haavoittuvainen, altis, suojaton
+breed - rotu, kasvattaa, lisääntyä
+mainstream - valtavirta, yleinen
+colonial - siirtomaallinen, siirtomaahallintoon liittyvä
+embassy - suurlähetystö, lähetystö, edustusto
+proceeds - tuotot, tulot
+horizon - horisontti, näköala
+tolerance - suvaitsevaisuus, sietokyky, toleranssi
+reminder - muistutus, muistilappu
+simultaneously - samanaikaisesti, samaan aikaan
+kidney - munuainen, munuaiset
+verse - säkeistö, säe, jae
+custody - huoltajuus
+alignment - kohdistus, linjaus
+consciousness - tietoisuus, tajunta
+beneath - alla, alapuolella
+mere - pelkkä, vain
+surplus - ylijäämä, ylimääräinen
+appreciation - kiitollisuus, arvostus
+gravity - painovoima
+essence - olemus, ydin
+humanity - ihmiskunta, inhimillisyys
+twist - käänne, kierto, vääntää, kiertää
+partially - osittain,osin
+minimize - pienentää,minimoida,vähentää
+debut - debyytti,ensiesiintyminen
+trio - kolmikko,trio
+proceeding - menettely,istunto
+breakdown - vika,hajoaminen,erittely
+reconstruction - uudelleenrakentaminen,restaurointi
+clarity - selkeys,ymmärrettävyys
+encouraging - rohkaiseva,kannustava
+fate - kohtalo
+robust - kestävä,vankka,vahva
+battlefield - taistelukenttä,taistelupaikka
+ecological - ekologinen,ympäristö-
+donor - lahjoittaja,luovuttaja
+homeland - kotimaa,isänmaa
+eternal - ikuinen,iankaikkinen
+rotation - pyöriminen,kierto,kierros
+productive - tuottava,tehokas,tuottelias
+varied - vaihteleva,monipuolinen,erilainen
+isolation - eristäytyminen,eristys,yksinäisyys
+rational - rationaalinen,järkevä,looginen
+grave - vakava,hauta
+legitimate - laillinen,oikeutettu,pätevä
+investigator - tutkija,rikostutkija
+footage - videomateriaali,tallenne
+worthy - arvollinen,ansaitseva
+duo - duo,kaksikko,parivaljakko
+lobby - aula,lobata,vaikuttaa
+punch - isku,nyrkinisku,lyödä
+distinction - ero,erotus,erottelu
+tenant - vuokralainen, vuokraaja
+mercy - armollisuus, armo, sääli
+readily - helposti, mielellään, nopeasti
+revolutionary - vallankumouksellinen, mullistava
+civilian - siviili, siviili-
+fatal - kohtalokas, kuolettava
+remedy - parannuskeino, hoito, ratkaisu
+meaningful - merkityksellinen, mielekäs, merkittävä
+flesh - liha, pehmeä kudos, lihaskudos
+retreat - vetäytyä, perääntyä, retriitti
+meditation - meditaatio, mietiskely
+instrumental - avainasemassa, merkittävä, oleellinen
+shed - karistaa, pudottaa, irrottaa
+memo - muistio, muistiinpano, sisäinen viesti
+tide - vuorovesi
+invisible - näkymätön
+sheer - jyrkkä, täydellinen, puhdas
+commodity - hyödyke, tavara, tuote
+bind - sitää, sitoa, sitouttaa
+buck - uros (peura), dollari
+acre - eekkeri
+revenge - kosto
+patrol - partio, partioida
+consecutive - peräkkäinen
+parliamentary - parlamentaarinen
+barrel - tynnyri
+deficit - vajaus, alijäämä
+renew - uusia, uudistaa, jatkaa
+texture - rakenne, tekstuuri
+caution - varovaisuus, varoitus
+namely - nimittäin, toisin sanoen
+rebel - kapinallinen, toisinajattelija
+systematic - järjestelmällinen, systemaattinen, suunnitelmallinen
+magnitude - suuruus, määrä, merkittävyys
+fundraising - varainhankinta, rahankeruu
+theology - teologia, uskonnontutkimus
+sake - vuoksi, tähden, hyväksi
+merit - ansiot, ansio, arvo
+arbitrary - mielivaltainen, satunnainen
+prominent - merkittävä, huomattava, näkyvä
+retrieve - noutaa, hakea, palauttaa
+occasional - satunnainen, ajoittainen
+drain - valuttaa, tyhjentää
+explicitly - selkeästi, nimenomaisesti, suoraan
+citizenship - kansalaisuus
+strand - säie, suortuva, juoste
+lawsuit - kanne, oikeusjuttu
+hierarchy - hierarkia, arvojärjestys
+complement - täydentää, täydentää toisiaan
+cult - lahko, kultti, sekti
+passive - passiivinen
+lap - syli
+doctrine - oppi, doktriini
+consistency - johdonmukaisuus, yhdenmukaisuus
+rage - raivo, suuttumus, viha
+incidence - esiintyvyys, tapausmäärä
+alike - samanlainen, samoin
+interference - häiriö, häirintä
+parental - vanhempiin liittyvä, vanhempien
+lesser - pienempi, vähäisempi, vähemmän tärkeä
+proposition - ehdotus, esitys
+allowance - taskuraha, etuus, korvaus
+denial - kiistäminen, kieltäminen
+tremendous - valtava, mahtava, upea
+ballot - äänestyslippu, vaalilippu
+validity - pätevyys, voimassaolo, kelpoisuus
+trustee - edunvalvoja, luottamushenkilö
+realm - valtakunta, alue, piiri
+ambassador - suurlähettiläs, lähettiläs
+striking - silmiinpistävä, vaikuttava
+weed - rikkaruoho, rikkakasvi
+utilize - käyttää, hyödyntää
+pledge - lupaus, sitoumus, vala
+merger - fuusio, yhdistyminen
+hint - vinkki, vihje
+reasoning - päättely, järkeily
+merge - yhdistää, sulauttaa
+privilege - etuoikeus, etu
+breach - rikkomus, rikkoa, tietomurto
+benchmark - vertailuarvo, vertailukohta
+competent - pätevä, osaava
+momentum - vauhti, liikevoima
+pastor - pastori, pappi
+contributor - lahjoittaja, avustaja, myötävaikuttaja
+desirable - toivottava, haluttava
+dip - kastaa, dipata
+magical - taianomainen, maaginen
+miracle - ihme, ihmeteko
+conviction - vakaumus, tuomio
+apparatus - laite, laitteisto, välineet
+terrain - maasto
+nomination - nimitys, ehdokkuus
+empirical - empiirinen
+dependence - riippuvuus
+remainder - jäännös, loppuosa
+intimate - läheinen, intiimi
+exclusion - poissulkeminen, eristäminen
+brutal - brutaali, julma
+selective - valikoiva
+sacrifice - uhraus, uhrata
+suburban - esikaupunki, lähiö
+humanitarian - humanitaarinen
+nest - pesä
+tribunal - tuomioistuin, lautakunta
+cop - poliisi
+adolescent - nuori, teini
+occurrence - tapahtuma, esiintyminen
+disclose - paljastaa, ilmoittaa, kertoa
+mentor - mentori, ohjaaja
+sphere - pallo, sfääri
+maximize - maksimoida, suurentaa, optimoida
+workout - treeni, harjoitus
+likelihood - todennäköisyys, mahdollisuus
+compromise - kompromissi, sopimus, myöntymys
+align - kohdistaa, yhdenmukaistaa, suuntaa
+bless - siunata, siunata
+engaging - mukaansatempaava, kiinnostava, viehättävä
+triumph - voitto, menestys, triumfi
+electoral - vaali-, vaaleihin liittyvä
+surge - piikki, äkillinen nousu, vyöryä, ryöpsähtää
+trauma - trauma, psyykkinen vamma
+defensive - puolustava, puolustuksellinen
+practitioner - ammattilainen, ammatinharjoittaja
+dumb - mykkä, tyhmä
+revelation - paljastus, oivallus
+delegation - valtuuskunta, delegointi
+backing - tuki, kannatus
+transparency - läpinäkyvyys, avoimuus
+endless - loputon, päättymätön
+spine - selkäranka, selkä
+feat - saavutus, urotyö
+endorsement - suositus, tuki
+missile - ohjus
+persistent - sitkeä, jatkuva
+adaptation - mukautus, sovitus
+continually - jatkuvasti, yhä uudelleen
+communist - kommunistinen
+verbal - suullinen, sanallinen
+presently - pian, tällä hetkellä
+render - aiheuttaa, tehdä, tarjota
+thereafter - sen jälkeen, siitä lähtien
+forge - luoda, väärentää
+dense - tiheä, paksu, tihkeä
+harassment - häirintä, ahdistelu
+aluminium - alumiini
+subtle - hienovarainen, hieno
+legendary - legendaarinen, kuuluisa
+wit - nokkeluus, huumorintaju
+virtue - hyve, hyvä ominaisuus
+burst - puhjeta, räjähtää, haljeta
+mandate - määräys,toimeksianto,mandaatti
+fibre - kuitu,säie
+reproduce - monistaa,lisääntyä
+crude - karkea,raaka
+compute - laskea
+insertion - lisäys,asettaminen
+constraint - rajoitus,rajoite
+asylum - turvapaikka,suojapaikka
+stake - panos,osuus
+cocktail - cocktail,drinkki,sekajuoma
+costly - kallis,kalliiksi tuleva
+rifle - kivääri,tarkkuuskivääri
+notable - huomattava,merkittävä
+warfare - sodankäynti,taistelu
+forthcoming - tulossa,tuleva,saatavilla,avoin
+detention - pidätys,jälki-istunto
+gallon - gallona
+psychiatric - psykiatrinen
+distinctive - erottuva,tunnusomainen
+supportive - kannustava,tukena
+enforce - panna täytäntöön,valvoa
+landlord - vuokranantaja
+leak - vuoto,vuotaa
+compelling - vakuuttava,kiehtova
+turnover - liikevaihto,henkilöstön vaihtuvuus
+imagery - kuvakieli,kuvastus,mielikuvat
+competence - pätevyys,osaaminen
+inadequate - riittämätön,epätyydyttävä
+scattered - hajallaan,sirpaleina
+abundance - runsaus,yltäkylläisyys
+insufficient - riittämätön
+spark - laukaista, herättää, aiheuttaa
+pathway - polku, väylä, reitti
+stir - sekoittaa, hämmentää, sekoitella
+tactical - taktinen, taktisesti suunniteltu
+prosecution - syyte, syyttäminen, syyttäjä
+viable - elinkelpoinen, toteuttamiskelpoinen
+defect - vika, puute, virhe
+loyalty - uskollisuus, lojaalisuus
+beloved - rakastettu, rakas
+whatsoever - mitään, ollenkaan, lainkaan
+leap - loikka, hyppy, hypätä
+manipulation - manipulointi, vaikuttaminen, käsittely
+trophy - pokaali, palkinto, voitto
+profitable - kannattava, tuottava, voitollinen
+prejudice - ennakkoluulo, ennakkoasenne
+evolutionary - evolutiivinen, evolutionaarinen
+tenure - vakinaistaminen, toimikausi
+regulator - sääntelijä, valvoja
+carriage - vaunu, kärry
+terminate - lopettaa, päättää
+landmark - maamerkki, tunnusmerkki
+idiot - idiootti, typerys
+symbolic - symbolinen, merkitsevä
+demon - demoni, paholainen
+renowned - kuuluisa, arvostettu
+philosophical - filosofinen, pohdiskeleva
+justification - perustelu, oikeutus
+manuscript - käsikirjoitus, luonnos
+inherent - luontainen, sisäsyntyinen
+grief - suru, murhe
+taxpayer - veronmaksaja
+deficiency - puute, puutos
+wholly - täysin, kokonaan
+initiate - aloittaa, käynnistää
+critique - kritiikki, arvostelu
+prevalence - yleisyys, esiintyvyys
+authorize - valtuuttaa, hyväksyä
+bounce - pomppia, ponnahtaa
+dedication - omistautuminen, sitoutuminen
+marginal - vähäinen, marginaalinen
+collision - törmäys, kolari
+pirate - merirosvo
+propaganda - propaganda
+melody - melodia, sävelmä
+burial - hautaus, hautajaiset
+neglect - laiminlyönti, laiminlyödä
+discourse - keskustelu, diskurssi
+socialist - sosialistinen, sosialisti
+slavery - orjuus
+credibility - uskottavuus, luotettavuus
+deed - teko
+sustain - ylläpitää, elättää
+rejection - hylkäys, hylkääminen
+shareholder - osakkeenomistaja, osakas
+eager - innokas, halukas
+counselling - neuvonta, terapia
+profound - syvä, vaikuttava
+strive - pyrkiä, ponnistella, tavoitella
+sketch - luonnos, hahmotelma, piirros
+harsh - ankara, kova
+substitution - korvaaminen, kertyminen
+cease - lakata, loppua
+overwhelming - valtava, ylivoimainen
+dignity - arvokkuus, kunnia
+accumulation - kertymä, kertyminen
+activist - aktivisti, toimija
+exploitation - hyödyntäminen, hyväksikäyttö
+surrender - luovuttaa, antautua
+dub - nimittää, kutsua
+niche - markkinarako, erikoisalue
+nonetheless - siitä huolimatta, kuitenkin
+liberation - vapauttaminen, vapautuminen
+blessing - siunaus, onnenmerkki
+presidency - presidentin virka, presidenttikausi
+delicate - herkkä, hauras, hienovarainen
+intact - ehjä, koskematon
+delegate - edustaja, delegaatti
+refuge - turvapaikka, suoja, turva
+prestigious - arvostettu, maineikas
+deploy - ottaa käyttöön, sijoittaa, lähettää
+drift - ajautua, lipua, vaeltaa
+inability - kyvyttömyys, osaamattomuus
+theatrical - teatterimainen, dramaattinen
+ritual - rituaali, seremonia
+slam - paiskata, läimäyttää, paiskoa
+correspond - vastata, olla yhtäpitävä, kirjeenvaihdella
+straightforward - selkeä, yksinkertainen, suoraviivainen
+monopoly - monopoli, yksinoikeus
+debris - romu, jäänteet, roskat
+widow - leski
+troubled - huolestunut,levoton,vaikeuksissa
+vibrant - eloisa,värikäs,elinvoimainen
+corrupt - korruptoitunut,lahjottu,turmeltunut
+correspondent - kirjeenvaihtaja,toimittaja
+ignorance - tietämättömyys,tietoisuuden puute
+explosive - räjähtävä,räjähdysherkkä,räjähde
+prosperity - vauraus,hyvinvointi,menestys
+seemingly - näennäisesti,näköjään,ilmeisesti
+breakthrough - läpimurto,edistysaskel
+administer - antaa,hoitaa,hallinnoida
+glorious - upea,loistava,kunniakas
+bail - takuusumma,vakuus
+endorse - tukea,kannattaa,hyväksyä
+objection - vastalause,huomautus,moite
+appoint - nimittää, määrätä
+humble - vaatimaton, nöyrä
+hostile - vihamielinen, epäystävällinen
+diplomatic - diplomaattinen, taktinen
+ego - ego, minäkuva
+conception - käsitys, alku, ajatus
+willingness - halukkuus, valmius
+terrific - mahtava, erinomainen, voimakas
+congregation - seurakunta, kokoontuminen
+misleading - harhaanjohtava, eksyttävä
+predator - saalistaja, peto
+whereby - jonka avulla, siten että
+capitalism - kapitalismi, markkinatalous
+inequality - epätasa-arvo, eriarvoisuus
+educator - opettaja, kouluttaja
+interfere - sekaantua, häiritä
+guilt - syyllisyys
+fade - haalistua, vaimentua
+scrutiny - tarkastus, tarkka tutkinta
+nonsense - höpö, joutavuus, järjettömyys
+mob - väkijoukko, mellakka
+monk - munkki
+conscience - omatunto
+crush - murskata, nujertaa
+enthusiast - harrastaja, intohimoinen harrastaja
+meantime - sillä välin, väliaikana
+revival - elpyminen, paluu suosioon
+specimen - näyte, näytekappale
+councillor - valtuutettu, neuvoston jäsen
+influential - vaikuttava, vaikutusvaltainen
+beneficiary - edunsaaja, saaja, hyötyjä
+offspring - jälkeläinen, poikanen
+clash - ristiriita, yhteenotto, konflikti
+emergence - ilmestyminen, esilletulo, syntyminen
+feminist - feministi, feministinen
+compassion - myötätunto
+pronounced - selvä, selkeä, voimakas
+reign - hallita, hallituskausi, valta
+accountable - vastuullinen, tilivelvollinen
+appealing - viehättävä, houkutteleva, miellyttävä
+stark - karu, selvä, jyrkkä
+consolidate - yhdistää, vahvistaa
+refusal - kieltäytyminen, evääminen
+secular - maallinen, sekulaari
+distress - ahdistus, ahdinko, hätä
+notably - erityisesti, huomattavasti
+presumably - luultavasti, oletettavasti
+plea - vetoomus, pyyntö
+prey - saalis
+violate - rikkoa, loukata
+whip - piiskata, huitaista
+lifelong - elinikäinen
+handful - kourallinen, pieni määrä
+expire - vanhentua, umpeutua
+midst - keskellä
+appetite - ruokahalu, halu
+sensation - tunne, aistimus
+morality - moraali, etiikka
+successor - seuraaja, jälkeensä tuleva
+prosecutor - syyttäjä
+aide - avustaja, assistentti
+columnist - kolumnisti, palstakirjoittaja
+elaborate - yksityiskohtainen, perusteellinen
+descent - laskeutuminen, syntyperä
+disturbing - häiritsevä, järkyttävä
+notorious - pahamaineinen, tunnettu huonosta
+residue - jäännös, jäämä
+assert - väittää, korostaa
+inspect - tarkastaa, tutkia
+casualty - uhri, loukkaantunut
+designate - nimittää, määrätä, osoittaa
+grasp - ote, ymmärrys, tarttua
+irrelevant - asiaankuulumaton, merkityksetön
+shrink - kutistua, pienentyä, supistua
+fairness - oikeudenmukaisuus, tasapuolisuus
+quota - kiintiö, osuus, tavoite
+unprecedented - ennennäkemätön, ennenkuulumaton
+frustration - turhautuminen, harmistus
+ally - liittolainen, liittolaismaa
+solidarity - solidaarisuus, yhtenäisyys
+frustrated - turhautunut, harmistunut
+verdict - tuomio, päätös
+nominee - ehdokas, nimiehdokas
+allegedly - väitetysti, kuulemma
+rhetoric - retoriikka, puhetaito
+accelerate - kiihtyä, nopeuttaa
+hatred - viha, vihan tunne
+manifest - osoittaa, ilmetä
+smash - särkeä, murskata
+destructive - tuhoisa, tuhoava
+countless - lukematon, lukuisa, loputon
+sigh - huokaus, huokaista
+frankly - rehellisesti, suoraan, avoimesti
+encouragement - kannustus, rohkaisu, tuki
+cooperate - tehdä yhteistyötä, toimia yhdessä
+premise - olettamus, lähtökohta, perusoletus
+epidemic - epidemia
+realization - oivallus, ymmärrys, toteutuminen
+reportedly - raporttien mukaan, ilmeisesti, tiettävästi
+dilemma - dilemma, pulma, vaikea valinta
+aesthetic - esteettinen, kauneuteen liittyvä
+outbreak - puhkeama, puhkeaminen, epidemian puhkeaminen
+vein - laskimo, suoni, juova
+lethal - tappava, kuolettava
+succession - sarja, peräkkäisyys, jatkumo
+allocate - osoittaa, jakaa, allokoida
+aftermath - jälkiseuraukset, seuraukset
+squeeze - puristaa, survota, tunkeutua
+amid - keskellä, keskellä jonkin
+worthwhile - vaivan arvoinen, kannattava
+ideology - ideologia, aate
+gut - vatsa, suolisto, vaisto
+suspicious - epäilyttävä, epäluuloinen
+imprisonment - vankeus, vankeusrangaistus
+halt - pysähdys, pysäyttää, keskeyttää
+autonomy - autonomia, itsemääräämisoikeus, itsenäisyys
+slash - viiltää, leikata, alentaa rajusti
+assertion - väite, väittämä
+dismissal - erottaminen, hylkääminen, irtisanominen
+supposedly - oletettavasti, kuulemma, muka
+patron - suojelija, tukija, asiakas
+induce - aiheuttaa, saada aikaan
+sovereignty - itsenäisyys, suvereniteetti
+credible - uskottava, luotettava
+crawl - kontata, ryömiä, matea
+rotate - kiertää, pyöriä, vuorotella
+fragile - hauras, särkyvä, herkkä
+wipe - pyyhkiä, pyyhkiä pois, kuivata
+referendum - kansanäänestys
+subsidy - tuki, subventio, avustus
+exile - maanpako, karkotus, maanpaossa oleva
+reside - asua, oleskella, asustaa
+hail - ylistää, kehua
+genocide - kansanmurha, joukkomurha
+seldom - harvoin
+vague - epämääräinen, epäselvä
+diagnose - diagnoida, todeta
+curiosity - uteliaisuus
+thoughtful - huomaavainen, harkitseva
+damaging - vahingollinen, haitallinen
+successive - peräkkäinen, peräkkäin tapahtuva
+philosopher - filosofi
+lengthy - pitkä, pitkäkestoinen
+undoubtedly - epäilemättä, kiistatta
+reluctant - vastahakoinen, haluton
+inclined - taipuvainen, kalteva
+utterly - täysin, totaalisen
+solicitor - asianajaja, lakimies
+glimpse - vilahdus, vilkaisu
+attain - saavuttaa, saada
+riot - mellakka, kapina
+adhere - kiinnittyä, noudattaa
+enquire - kysyä, tiedustella
+toss - heittää, viskata
+aspire - pyrkiä, tähdätä
+fixture - kiinteä varuste, vakiotapahtuma
+massacre - joukkosurma, verilöyly
+problematic - ongelmallinen, haastava
+assemble - koota, kokoontua
+predominantly - pääosin, enimmäkseen
+restraint - pidättyvyys, rajoitus
+disruption - häiriö, keskeytys
+manipulate - manipuloida, vaikuttaa
+collaborate - tehdä yhteistyötä, yhteistoiminta
+fierce - raivokas, ankara
+resignation - irtisanoutuminen, eroaminen
+sack - laittaa säkkiin, erottaa, irtisanoa
+aggression - aggressio, aggressiivisuus, hyökkäävyys
+halfway - puolivälissä, puolessa välissä, puoliksi
+compensate - korvata, hyvittää
+suspicion - epäilys, epäily, epäluulo
+privatization - yksityistäminen, privatisaatio
+peculiar - outo, erikoinen
+commence - alkaa, aloittaa
+obsession - pakkomielle, pakonomainen ajatus
+grind - jauhaa, hioa, puurtaa
+albeit - vaikka
+rebellion - kapina, kapinointi
+misery - kurjuus, kärsimys, ahdinko
+sentiment - tunne, mielipide, mieliala
+frustrating - turhauttava
+coup - vallankaappaus
+dominance - ylivalta, hallitsevuus
+overly - liian, liiaksi
+chunk - pala, kokkare
+limb - raaja
+immense - valtava, suunnaton
+capitalist - kapitalistinen
+affection - kiintymys, hellyys
+vicious - julma, ilkeä
+stimulus - ärsyke, kannustin
+constituency - vaalipiiri
+invoke - vedota, turvautua
+memoir - muistelma, muistelukirja
+dispose - hävittää, poistaa
+intriguing - kiehtova, mielenkiintoinen
+flaw - vika, virhe, puute
+conquer - valloittaa, voittaa, päihittää
+testify - todistaa, antaa todistajanlausunto
+analogy - vertaus, analogia
+irony - ironia, ironinen tilanne
+concession - myönnytys, suostumus
+nod - nyökätä, nyökkäys
+suppress - tukahduttaa, estää, pidättää
+precedent - ennakkotapaus, ennakkopäätös
+steer - ohjata, suunnata
+confession - tunnustus, tunnustaminen
+absurd - absurdi, järjetön, naurettava
+motive - motiivi, syy
+infamous - pahamaineinen, huonomaineinen
+gaze - katse, tuijotus, tuijottaa
+assassination - salamurha, murha
+lad - poika, nuorukainen
+characterize - luonnehtia, kuvata
+hostage - panttivanki, vanki
+contention - kiista, riita
+cater - tarjota tarjoilua, hoitaa tarjoilu
+simulate - simuloida, jäljitellä
+grin - virnistys, leveä hymy, virnistää
+contempt - halveksunta, väheksyntä
+erect - rakentaa, pystyttää
+confront - kohdata, kohdata kasvotusten
+inmate - vanki, laitoksen asukas
+thrilled - innoissaan, riemuissaan
+indictment - syyte, syyte haastaminen
+flawed - virheellinen, viallinen
+imminent - lähestyvä, välitön
+injustice - epäoikeudenmukaisuus, vääryys
+slap - läimäyttää, läiskäistä
+prescribe - määrätä, kirjoittaa resepti
+nominate - ehdottaa, asettaa ehdolle
+firearm - ampuma-ase, tuliase
+ideological - ideologinen, aatepohjainen
+bleed - vuotaa verta, verenvuotaa
+incur - aiheuttaa itselle, saada (kuluja)
+hopeful - toiveikas, toiveellinen
+predecessor - edeltäjä, edellinen viranhaltija
+discard - heittää pois, hylätä
+weave - punoa, kutoa, pujotella
+insult - loukkaus, solvanta, loukata, solvata
+differentiate - erottaa, erotella, tehdä eroa
+instinct - vaisto, vaistonvarainen taipumus
+empower - valtuuttaa, voimaannuttaa, mahdollistaa
+prevail - voittaa, vallita
+undermine - heikentää, horjuttaa
+endure - kestää, sietää
+inhibit - estää, hidastaa
+oversee - valvoa, johtaa, ohjata
+contradiction - ristiriita
+tolerate - sietää, kestää, hyväksyä
+neighbouring - viereinen, naapurialueen, naapurissa oleva
+seize - takavarikoida, tarttua, siepata
+decisive - päättäväinen, ratkaiseva
+accomplishment - saavutus, suoritus
+cautious - varovainen, harkitseva, huolellinen
+counterpart - vastine,vastaava,kollega
+militia - vapaaehtoinen joukko,kansalaisarmeija,asejoukko
+formulate - muotoilla,laatia,muodostaa
+arguably - voi väittää,todennäköisesti,mahdollisesti
+endeavour - ponnistus,pyrkimys,yritys
+thrive - menestyä,kasvaa,viihtyä
+turnout - osallistujamäärä,äänestysaktiivisuus
+persist - jatkua,pysyä,olla jatkuva
+creep - hiipiä,ryömiä,kasvaa vähitellen
+supervise - valvoa,ohjata,johtaa
+confrontation - konfrontaatio,selkkaus,ristiriita
+backdrop - tausta,taustakuva,taustamaisema
+articulate - ilmaista selkeästi,selittää,puhua selkeästi
+ironic - ironinen,paradoksaalinen,ivallinen
+await - odottaa,odotella,olla odottamassa
+soar - nousta, kohota, leijailla
+flee - paeta, karata
+favourable - suotuisa, myönteinen, edullinen
+optimism - optimismi, toiveikkuus
+accumulate - kerätä, kertyä, kerääntyä
+ironically - ironisesti
+regain - saada takaisin, palauttaa
+soak - liottaa, kastaa
+infect - tartuttaa
+outing - retki, ulkoiluretki
+instruct - ohjeistaa, opastaa
+plunge - syöksyä, sukeltaa
+resemble - muistuttaa, näyttää
+yell - huutaa, karjua
+intervene - puuttua, väliintyä
+tactic - taktiikka, keino
+stab - puukottaa, tökätä, pistää
+sanction - sanktio, hyväksyntä, seuraamus
+magistrate - tuomari, magistraatti
+faction - faktio, ryhmittymä
+bureaucracy - byrokratia, virkamiesjärjestelmä
+conserve - säästää, suojella
+overlook - jättää huomiotta, antaa anteeksi, sivuuttaa
+militant - militantti, taisteluhenkinen
+outrage - järkytys, närkästys, raivo
+encompass - kattaa, sisältää
+contend - väittää, kiistellä
+indulge - hemmotella, nauttia
+coincide - tapahtua samaan aikaan, täsmätä
+enrich - rikastaa, parantaa
+preach - saarnata, julistaa
+thankfully - onneksi, kiitollisena
+depict - kuvata, esittää
+confer - neuvotella, keskustella
+dictate - diktoida, määrätä
+condemn - tuomita, paheksua
+cynical - kyyninen, epäluuloinen
+diminish - vähentyä, pienentyä, heikentyä
+originate - olla peräisin, syntyä, saada alkunsa
+peasant - talonpoika, maalaisviljelijä
+spectacle - näytös, näky, spektaakkeli
+hostility - vihamielisyys, viha
+tighten - kiristää, tiukentaa
+dictator - diktaattori, yksinvaltias
+disrupt - häiritä, keskeyttää, katkaista
+deem - pitää, katsoa
+guerrilla - sissi, sissisotilas
+diplomat - diplomaatti
+loom - häämöttää, uhkaavasti ilmestyä
+devise - kehittää, keksiä, suunnitella
+uphold - tukea, pitää voimassa
+dissolve - liuottaa, lakkauttaa, hajottaa
+allegation - väite, syytös
+conceive - käsittää, tulla raskaaksi, kuvitella
+disastrous - tuhoisa, katastrofaalinen
+presume - olettaa
+enact - säätää, panna voimaan
+revive - elvyttää, herättää eloon, virkistää
+embarrassment - häpeä, nolostuminen
+boast - kehuskella, kerskua
+embed - upottaa, sijoittaa
+flourish - kukoistaa, menestyä
+stabilize - vakauttaa, tasapainottaa
+inject - ruiskuttaa, pistää
+widen - leventää, leveneä
+outsider - ulkopuolinen, vieras
+drown - hukkua, hukuttaa
+aspiration - pyrkimys, toive, tavoite
+cultivate - viljellä, kehittää, harjoittaa
+plead - anoa, vedota, pyytää
+vow - vannoa, luvata
+commentator - kommentaattori, selostaja
+conceal - piilottaa, salata
+congratulate - onnitella
+stumble - kompastua, haparoida
+exert - käyttää, ponnistaa, käyttää vaikutusvaltaa
+portray - kuvata, esittää, maalata
+prosecute - syyttää, viedä oikeuteen
+embark - aloittaa, lähteä, ryhtyä
+descend - laskeutua, laskea, mennä alas
+contender - haastaja, ehdokas, kilpailija
+correlate - korreloida, liittyä, olla yhteydessä
+weaken - heikentää, heikentyä
+complication - komplikaatio, vaikeus, ongelma
+stun - järkyttää, hämmästyttää, ällistyttää
+compel - pakottaa, velvoittaa
+divert - ohjata, kääntää, siirtää
+proclaim - julistaa, ilmoittaa
+haunt - vaivata, kummitella, piinata
+circulate - kiertää, levitä, kierrättää
+provoke - provosoida, aiheuttaa, ärsyttää
+carve - kaivertaa, veistää, muotoilla
+cling - tarrautua, kiinnittyä, pysyä lähellä
+rumour - huhu, juoru
+foreigner - ulkomaalainen, muukalainen
+extremist - ekstremisti, ääriajattelija
+contemplate - pohtia, harkita, miettiä
+applaud - taputtaa, osoittaa hyväksyntää
+abolish - kumota, lakkauttaa, poistaa
+counsellor - neuvoja, ohjaaja, kuraattori
+vanish - kadota, haihtua, hävitä
+postpone - siirtää, lykätä
+enrol - ilmoittautua, rekisteröityä
+mobilize - mobilisoida, aktivoida, saada liikkeelle
+stereotype - stereotyyppi, yleistys, ennakkokäsitys
+accusation - syytös, syyte
+convict - tuomita, todeta syylliseksi
+recount - kertoa, kuvailla
+evoke - herättää, aiheuttaa
+elevate - nostaa, kohottaa, parantaa
+defy - uhmata, kieltäytyä tottelemasta
+unveil - paljastaa, julkaista, esitellä
+concede - myöntää, tunnustaa
+intensify - voimistua, vahvistaa
+shrug - kohauttaa (olkapäitään), kohauttaa
+deprive - riistää, evätä
+evacuate - evakuoida, tyhjentää
+linger - viipyä, jäädä
+distort - vääristää
+inflict - aiheuttaa, tuottaa
+allege - väittää, esittää
+unify - yhdistää, yhdistyä
+motorist - autoilija, kuljettaja
+overturn - kaataa, kumota
+reassure - rauhoittaa, lohduttaa
+embody - ilmentää, ruumiillistaa
+confine - pitää suljettuna, rajoittaa
+betray - pettää, paljastaa
+villager - kyläläinen
+deteriorate - huonontua, rappeutua
+youngster - nuori, nuorukainen
+kidnap - siepata, kaapata
+escalate - kärjistyä, pahentua
+shatter - särkyä, murskata
+overwhelm - ylikuormittaa, musertaa
+preside - johtaa, puheenjohtaa
+tempt - houkutella, kiusata
+displace - siirtää, syrjäyttää, korvata
+detain - pidättää, pitää kiinni
+denounce - tuomita, arvostella
+entitle - oikeuttaa, antaa oikeus
+sceptical - epäilevä, skeptinen
+oblige - velvoittaa, pakottaa, auttaa
+heighten - lisätä, voimistaa, korottaa
+ensue - seurata, aiheutua
+atrocity - julmuus, hirvittävyys
+exaggerate - liioitella
+imprison - vangita, laittaa vankilaan
+devastate - tuhota, hävittää, järkyttää
+obsess - vatvoa, olla pakkomielteinen
+decision-making - päätöksenteko, päätöksentekoprosessi
+film-maker - elokuvantekijä, ohjaaja, tuottaja
+high-profile - paljon huomiota saava, näkyvä
+large-scale - laajamittainen, suurimittainen
+line-up - kokoonpano, esiintyjälista
+long-standing - pitkäaikainen, kauan kestävä
+long-time - pitkäaikainen, pitkään kestänyt
+non-profit - voittoa tavoittelematon
+post-war - sodan jälkeinen
+set-up - järjestely, asettelu
+thought-provoking - ajatuksia herättävä, pohdittava
+well-being - hyvinvointi
+used - käytetty
+set - sarja, kokoelma, asettaa
+content - tyytyväinen, sisältö
+plus - plus, plussa, lisää, mukaan lukien
+row - rivi, rivistö
+stick - keppi, tikku, kiinnittää, tarttua

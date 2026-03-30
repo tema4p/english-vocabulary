@@ -1,0 +1,5312 @@
+the - itu,tersebut
+of - dari,milik
+and - dan
+to - ke,untuk
+a - sebuah,seorang,satu
+in - di,dalam
+for - untuk,bagi
+on - di atas,pada
+that - itu,bahwa,tersebut
+by - oleh,di samping
+this - ini,yang ini
+with - dengan,bersama
+I - saya,aku
+you - kamu,Anda,kalian
+it - itu
+not - tidak, bukan
+or - atau
+be - adalah, menjadi, berada
+from - dari
+at - di, pada
+as - sebagai, seperti
+your - milikmu, milik Anda
+all - semua, seluruh
+have - punya, mempunyai
+new - baru
+more - lebih, lagi
+an - sebuah, seorang
+we - kita, kami
+will - akan
+home - rumah, ke rumah, pulang
+us - kami,kita
+about - tentang,sekitar
+if - jika,kalau
+page - halaman,lembar
+my - saya,ku
+free - gratis,bebas,luang
+but - tetapi,namun
+our - kami,kita
+other - lain,lainnya
+no - tidak
+information - informasi,keterangan
+time - waktu,saat
+they - mereka
+he - dia,ia
+up - ke atas, naik
+May - Mei
+what - apa
+which - yang mana, mana
+their - mereka
+news - berita
+out - di luar, keluar
+use - menggunakan, pakai
+any - apa saja, sembarang
+there - di sana
+see - melihat
+only - satu-satunya, hanya
+so - sangat, jadi
+his - miliknya
+when - kapan, ketika
+here - di sini, sini
+business - bisnis, usaha, perusahaan
+who - siapa
+also - juga, pula
+now - sekarang, kini
+help - membantu, bantuan
+get - mendapat, memperoleh, dapat
+online - daring, online
+first - pertama, awal
+would - akan, ingin
+how - bagaimana
+me - saya, aku
+some - beberapa, sedikit
+its - miliknya
+than - daripada
+find - menemukan, ketemu
+price - harga
+date - tanggal, kencan
+back - punggung, belakang, kembali
+people - orang, orang-orang, penduduk
+list - daftar, mencantumkan
+name - nama, menamai
+just - baru saja, tepat
+over - di atas, selesai, ke sini
+year - tahun
+day - hari
+into - ke dalam
+email - email, surel
+two - dua
+health - kesehatan
+world - dunia
+next - berikut, berikutnya, selanjutnya
+go - pergi, berangkat
+work - bekerja, kerja, pekerjaan
+most - kebanyakan, sebagian besar, paling
+music - musik
+buy - membeli, beli
+make - membuat, buat
+them - mereka
+should - seharusnya, harus
+product - produk, barang
+post - pos, unggahan, mengirim, memposting
+her - dia (perempuan), miliknya
+city - kota
+add - menambah, tambah
+number - angka, nomor
+please - tolong, silakan
+message - pesan
+after - setelah, sesudah
+best - terbaik, paling baik
+then - lalu, kemudian, dulu
+good - bagus, enak, baik
+video - video, rekaman
+well - baik, sehat, baiklah
+where - di mana
+high - tinggi
+school - sekolah
+through - melalui, sampai selesai, sepanjang
+each - masing-masing, tiap, setiap
+she - dia, ia
+order - pesanan, memesan, urutan
+very - sangat, amat
+book - buku
+company - perusahaan, firma
+read - membaca
+group - kelompok, grup
+need - perlu, butuh
+many - banyak
+under - di bawah, bawah
+university - universitas, perguruan tinggi
+January - Januari
+full - penuh
+map - peta
+life - kehidupan, hidup
+know - tahu, mengenal
+way - cara, jalan
+part - bagian, segmen
+could - bisa, dapat, mampu
+great - hebat, luar biasa, besar
+hotel - hotel
+real - nyata, asli, sungguhan
+must - harus, mesti
+travel - bepergian, melakukan perjalanan, pergi
+report - laporan
+off - mati, dari, lepas
+member - anggota
+line - garis, antrean, baris
+before - sebelum
+send - mengirim, kirim
+right - benar, kanan
+type - jenis, tipe
+because - karena
+local - lokal, setempat
+office - kantor
+car - mobil
+design - desain, merancang, mendesain
+take - mengambil, membawa, naik
+internet - internet
+address - alamat
+area - daerah, area, wilayah
+want - ingin, mau
+phone - telepon, ponsel, menelepon
+DVD - DVD
+subject - subjek, mata pelajaran, topik
+between - antara, di antara
+family - keluarga
+show - menunjukkan,memperlihatkan,memamerkan
+even - bahkan,sama,rata
+black - hitam,gelap
+check - memeriksa,cek,periksa
+special - istimewa,khusus
+website - situs web,laman web
+much - banyak,sangat
+open - terbuka,buka,membuka
+today - hari ini,sekarang
+south - selatan,ke selatan
+project - proyek,tugas
+same - sama,serupa
+section - bagian,seksi
+own - milik,sendiri
+house - rumah,tempat tinggal
+both - keduanya, kedua
+photo - foto
+game - permainan
+down - turun, ke bawah, menyusuri
+computer - komputer
+three - tiga
+place - tempat, lokasi
+end - akhir, ujung, mengakhiri
+him - dia (laki-laki)
+without - tanpa
+think - berpikir, pikir
+north - utara, ke utara
+big - besar
+water - air
+history - sejarah
+art - seni,kesenian
+personal - pribadi,personal
+shop - toko,berbelanja
+change - mengubah,berubah,perubahan
+white - putih
+text - teks,tulisan
+small - kecil
+during - selama
+return - kembali,pengembalian,kepulangan
+shopping - berbelanja,belanja
+form - formulir,bentuk,membentuk
+love - cinta,menyukai
+old - tua,lama
+main - utama,pokok
+call - menelepon,memanggil,panggilan
+title - judul,jabatan
+description - deskripsi,keterangan
+another - lain,satu lagi
+why - mengapa,kenapa
+class - kelas,pelajaran
+CD - CD,piringan CD
+still - masih,tetap
+money - uang,duit
+every - setiap,tiap
+country - negara
+little - kecil,sedikit
+visit - mengunjungi,kunjungan
+customer - pelanggan,pembeli
+December - Desember
+compare - membandingkan,bandingkan
+include - termasuk, mencakup
+college - perguruan tinggi, kampus
+article - artikel
+man - pria, laki-laki
+card - kartu, kartu plastik
+food - makanan
+different - berbeda, lain
+learn - belajar, mempelajari
+around - di sekitar, mengelilingi
+course - kursus, mata kuliah
+job - pekerjaan, kerja
+room - ruangan, kamar
+too - terlalu, juga
+point - titik, maksud
+join - bergabung, ikut
+science - sains,ilmu pengetahuan
+west - barat
+look - lihat,melihat,memperhatikan
+left - kiri
+team - tim,kelompok,regu
+box - kotak,boks
+week - minggu,pekan
+note - catatan,nota
+large - besar,luas
+table - meja
+however - namun,akan tetapi
+June - Juni
+October - Oktober
+November - November
+market - pasar
+library - perpustakaan
+really - benar-benar,sungguh
+action - tindakan,aksi
+start - mulai,memulai
+model - model,contoh
+air - udara
+plan - rencana,merencanakan
+TV - televisi,TV
+yes - ya
+hot - panas
+cost - biaya,harga
+movie - film
+March - Maret
+September - September
+better - lebih baik,lebih bagus
+say - mengatakan,bilang
+July - Juli
+test - tes,menguji
+friend - teman,sahabat
+come - datang
+study - belajar,mempelajari
+again - lagi
+play - bermain,pertunjukan
+April - April
+never - tidak pernah
+complete - lengkap,menyelesaikan
+street - jalan
+topic - topik,tema
+person - orang
+below - di bawah, lebih rendah
+blog - blog, weblog
+party - pesta, perayaan
+student - siswa, pelajar, mahasiswa
+let - membiarkan, mengizinkan, memperbolehkan
+above - di atas, lebih tinggi
+park - taman, parkir, memarkir
+problem - masalah, persoalan
+red - merah
+give - memberi, memberikan
+August - Agustus
+language - bahasa
+story - cerita, kisah
+sell - menjual
+create - menciptakan, membuat
+key - kunci, penting, utama
+body - badan, tubuh
+young - muda
+important - penting
+few - sedikit, beberapa
+east - timur
+paper - kertas
+age - usia, umur
+club - klub, diskotik
+example - contoh
+something - sesuatu
+road - jalan
+question - pertanyaan
+night - malam
+hard - sulit, keras
+pay - membayar, bayar
+four - empat
+building - bangunan,gedung
+February - Februari
+always - selalu
+result - hasil
+write - menulis,tulis
+blue - biru
+easy - mudah
+event - acara,peristiwa
+picture - gambar,foto
+possible - mungkin,bisa
+month - bulan
+star - bintang
+future - masa depan
+space - ruang,tempat kosong
+hand - tangan
+sun - matahari
+meeting - pertemuan, rapat
+become - menjadi
+interest - minat, menarik, tertarik
+child - anak
+keep - menyimpan, jaga, mempertahankan
+share - berbagi, membagi
+similar - mirip, serupa
+garden - kebun, taman
+million - juta
+baby - bayi, anak kecil
+run - lari, berlari
+popular - populer, terkenal
+film - film, sinema
+put - meletakkan, menaruh, taruh
+try - mencoba, berusaha
+welcome - selamat datang, menyambut, dipersilakan
+head - kepala
+radio - radio
+until - sampai, hingga
+away - jauh, pergi
+once - pernah, sekali
+sure - yakin, pasti
+tell - memberitahu, memberi tahu, menceritakan
+fun - menyenangkan, seru, bersenang-senang
+green - hijau
+common - umum, biasa
+drive - mengemudi, menyetir
+short - pendek, singkat
+lot - banyak,sejumlah besar
+ask - bertanya,meminta
+beach - pantai
+past - masa lalu,lalu
+natural - alami
+five - lima
+period - periode,masa,jangka waktu
+weather - cuaca
+land - tanah,daratan
+window - jendela
+island - pulau
+style - gaya,model
+front - depan,muka
+statement - pernyataan
+ever - pernah
+early - awal, dini
+sound - suara, bunyi
+present - hadiah, hadir, sekarang
+ago - lalu
+word - kata
+bill - tagihan, rekening, nota
+talk - berbicara, bicara
+final - terakhir, final
+adult - orang dewasa, dewasa
+thing - benda, hal
+centre - pusat, tengah
+cheap - murah, terjangkau
+true - benar, nyata
+else - lain, lainnya
+third - ketiga
+reading - membaca,bacaan
+bad - buruk,tidak baik
+usually - biasanya
+together - bersama,bersama-sama
+fast - cepat
+fact - fakta
+meet - bertemu,jumpa
+far - jauh
+player - pemain
+often - sering
+watch - menonton,jam tangan
+feel - merasakan,merasa
+thanks - terima kasih,ucapan terima kasih
+everything - segala sesuatu,semuanya
+town - kota kecil,kota
+choose - memilih, pilih
+magazine - majalah
+camera - kamera
+girl - anak perempuan, gadis
+half - setengah
+quick - cepat
+Friday - Jumat
+later - nanti, kemudian
+practice - latihan, berlatih
+fire - api
+holiday - liburan, libur
+enough - cukup
+writing - tulisan
+face - wajah
+remember - ingat, mengingat
+yellow - kuning
+near - dekat
+oh - oh
+stay - tinggal, tetap
+turn - berbelok, berputar, giliran
+mean - berarti, bermaksud
+Monday - Senin
+activity - kegiatan, aktivitas
+river - sungai
+stop - berhenti, pemberhentian
+dog - anjing
+build - membangun, membuat
+soon - segera, tidak lama lagi
+across - melintasi, di seberang
+someone - seseorang
+anything - apa pun, apa saja
+believe - percaya, menganggap
+Sunday - Minggu
+menu - menu, daftar makanan
+anyone - siapa pun, siapa saja
+hope - berharap, berharap akan
+nothing - apa-apa, tidak ada
+fine - baik, oke
+hour - jam
+six - enam
+advice - nasihat, saran
+career - karier, pekerjaan jangka panjang
+leave - pergi, meninggalkan
+woman - perempuan, wanita
+move - bergerak, pindah
+Tuesday - Selasa
+object - benda
+machine - mesin
+nice - baik, menyenangkan, ramah
+OK - oke, baik
+capital - ibu kota, modal, utama, kapital
+follow - mengikuti, menuruti
+Saturday - Sabtu
+culture - budaya
+band - grup musik, band
+Thursday - Kamis
+hi - hai, halo
+airport - bandara, lapangan terbang
+artist - seniman, artis
+outside - di luar, luar
+letter - surat
+Wednesday - Rabu
+summer - musim panas
+song - lagu
+late - terlambat,telat
+fall - jatuh
+idea - ide,gagasan
+win - menang
+reason - alasan
+spring - musim semi
+answer - jawaban,menjawab
+friendly - ramah,bersahabat
+bed - tempat tidur,ranjang
+police - polisi
+everyone - semua orang
+brown - cokelat,kecokelatan
+glass - kaca,gelas
+happy - bahagia,senang
+thank - berterima kasih
+telephone - telepon,menelepon
+sport - olahraga
+ready - siap
+animal - hewan,binatang
+station - stasiun
+understand - mengerti,memahami
+probably - mungkin,kemungkinan besar
+sea - laut
+cut - memotong
+improve - memperbaiki,meningkatkan
+kitchen - dapur
+strong - kuat, bertenaga
+hospital - rumah sakit
+perfect - sempurna, ideal
+hair - rambut
+tree - pohon
+wall - dinding
+extra - tambahan, ekstra
+success - keberhasilan, sukses
+quite - cukup, agak
+boy - anak laki-laki, bocah
+beautiful - cantik, indah
+wine - anggur
+horse - kuda
+useful - berguna, bermanfaat
+son - putra, anak laki-laki
+rule - aturan, peraturan
+bring - membawa, bawa
+mother - ibu, mama
+traffic - lalu lintas, kemacetan
+programme - program, acara
+modern - modern, masa kini
+door - pintu
+cool - keren, sejuk
+positive - positif, optimis
+opinion - pendapat, opini
+football - sepak bola
+vacation - liburan, cuti
+century - abad
+mountain - gunung
+behind - di belakang, belakang
+floor - lantai
+morning - pagi
+plant - tanaman
+pool - kolam renang,kolam
+partner - rekan,pasangan
+fish - ikan
+eye - mata
+born - lahir
+maybe - mungkin
+pretty - cantik,cukup
+yourself - dirimu
+winter - musim dingin
+television - televisi
+interested - tertarik
+break - memecahkan,istirahat
+dance - menari, tari
+reader - pembaca
+dark - gelap
+apple - apel
+enjoy - menikmati
+wrong - salah
+beginning - awal, permulaan
+fat - gemuk, berlemak
+father - ayah, bapak
+driver - pengemudi, sopir
+restaurant - restoran
+trip - perjalanan
+poor - miskin, buruk
+teacher - guru, pengajar
+farm - pertanian, peternakan
+agree - setuju,sepakat
+hear - mendengar
+sometimes - kadang-kadang,terkadang
+museum - museum
+interesting - menarik
+wife - istri
+ten - sepuluh
+cat - kucing
+die - mati,meninggal
+flat - apartemen,flat
+parent - orang tua
+stand - berdiri
+detail - rincian,detail
+begin - mulai,mengawali
+clean - bersih,membersihkan
+cup - cangkir, gelas
+diet - diet, pola makan
+difference - perbedaan
+correct - benar, tepat, memperbaiki
+piece - potongan, bagian
+seven - tujuh
+ball - bola
+listen - mendengar, mendengarkan
+discuss - mendiskusikan, membahas
+situation - situasi, keadaan
+difficult - sulit, susah, sukar
+village - desa, kampung
+coffee - kopi
+ice - es
+pink - merah muda, pink
+bus - bis,bus
+dictionary - kamus
+cold - dingin,pilek
+chair - kursi
+bag - tas
+shirt - kemeja,baju
+foot - kaki
+quickly - cepat,dengan cepat
+miss - merindukan,ketinggalan
+doctor - dokter
+exercise - olahraga,latihan
+flight - penerbangan
+walk - berjalan,jalan kaki
+wait - menunggu
+orange - jeruk,oranye
+rich - kaya, berharta
+guitar - gitar
+quarter - seperempat, koin 25 sen
+breakfast - sarapan
+moment - sejenak, saat, momen, waktu
+sorry - maaf, menyesal
+snow - salju
+weekend - akhir pekan, weekend
+dollar - dolar
+fill - mengisi, isi
+chart - grafik, bagan
+yesterday - kemarin
+funny - lucu, jenaka
+brother - saudara laki-laki
+boat - perahu
+theatre - teater, bioskop
+evening - sore, malam
+mouse - tikus, mouse
+false - salah, tidak benar
+flower - bunga
+carry - membawa, mengangkut
+hello - halo, hai, salam
+eight - delapan
+interview - wawancara, mewawancarai
+desk - meja, meja kerja
+festival - festival, perayaan
+train - kereta, kereta api
+speak - berbicara, berkata
+cent - sen
+apartment - apartemen
+bath - mandi,bak mandi
+negative - negatif,buruk
+healthy - sehat,bugar
+married - menikah,sudah menikah
+birthday - ulang tahun,hari kelahiran
+wear - memakai,mengenakan
+finish - menyelesaikan,selesai
+sleep - tidur,beristirahat
+bird - burung
+famous - terkenal,masyhur
+writer - penulis,pengarang
+drink - minum,minuman
+eat - makan
+colour - warna
+meaning - arti,makna
+wonderful - luar biasa, hebat, indah
+ticket - tiket
+guess - menebak, tebak
+fly - terbang
+daughter - putri, anak perempuan
+hey - hei
+tea - teh
+dress - gaun, berpakaian, mengenakan
+happen - terjadi
+clothes - pakaian
+newspaper - surat kabar, koran
+slow - lambat
+nine - sembilan
+spend - menghabiskan, memakai
+grow - tumbuh, membesar
+amazing - menakjubkan, luar biasa
+clock - jam
+feeling - perasaan, rasa
+rain - hujan
+tennis - tenis
+bedroom - kamar tidur
+ride - naik, mengendarai
+pair - sepasang, pasangan
+dinner - makan malam
+cream - krim
+yeah - ya
+fourth - keempat
+euro - euro
+salt - garam
+forget - lupa
+sister - saudara perempuan, kakak, adik
+explain - menjelaskan, menerangkan
+paragraph - paragraf, alinea
+describe - menggambarkan, menjelaskan
+cook - memasak, masak
+hat - topi
+bike - sepeda
+blonde - pirang, berambut pirang
+favourite - favorit, kesukaan
+lose - kehilangan, kalah
+cooking - memasak, kegiatan memasak
+arm - lengan
+chocolate - cokelat
+husband - suami
+concert - konser, pertunjukan musik
+mouth - mulut
+fruit - buah
+draw - menggambar
+warm - hangat, agak panas
+sugar - gula
+mile - mil
+paint - cat, mengecat
+dish - piring
+painting - lukisan
+hate - membenci
+rice - nasi, beras
+twenty - dua puluh
+prepare - mempersiapkan, menyiapkan
+tomorrow - besok
+milk - susu
+decide - memutuskan, menentukan
+boot - sepatu bot
+lunch - makan siang, santap siang
+chicken - ayam, daging ayam
+shower - mandi, pancuran
+tonight - malam ini
+dear - sayang, tercinta, berharga
+beer - bir
+swimming - berenang, renang
+classroom - ruang kelas, kelas
+visitor - pengunjung, tamu
+twice - dua kali
+sit - duduk
+piano - piano
+journey - perjalanan
+teach - mengajar,mengajarkan
+afternoon - sore,siang
+exam - ujian,tes
+hundred - seratus
+grey - abu-abu,kelabu
+bathroom - kamar mandi,toilet
+lesson - pelajaran,kelas
+cinema - bioskop
+expensive - mahal
+plane - pesawat
+bottle - botol
+thousand - seribu
+meat - daging
+busy - sibuk
+fantastic - fantastis,hebat
+imagine - membayangkan,bayangkan,imajinasikan
+leg - kaki
+jacket - jaket
+dangerous - berbahaya,bahaya
+exciting - mengasyikkan,menyenangkan
+nurse - perawat,suster
+quiet - tenang,hening,diam
+cheese - keju
+cake - kue
+cafe - kafe,kedai kopi
+pen - pena,pulpen
+shoe - sepatu
+actor - aktor,pemain
+fifth - kelima
+dirty - kotor
+worker - pekerja, buruh
+prefer - lebih suka, mengutamakan
+sick - sakit, tidak enak badan
+purple - ungu
+skill - keterampilan, keahlian
+dad - ayah, bapak
+tourist - turis, wisatawan
+ear - telinga
+everybody - semua orang
+nobody - tak seorang pun, tidak ada orang
+sentence - kalimat
+tall - tinggi
+dancing - menari, tari
+wake - bangun, membangunkan
+repeat - mengulang, mengulangi
+pound - pon, pound (mata uang), pukulan
+bread - roti
+conversation - percakapan, obrolan
+geography - geografi
+phrase - frasa, ungkapan
+introduce - memperkenalkan, mempersembahkan
+sad - sedih, murung
+meal - makanan, hidangan
+egg - telur
+wash - mencuci, cuci
+routine - rutinitas, kebiasaan
+coat - mantel, jaket
+singer - penyanyi
+thirty - tiga puluh
+opposite - berlawanan, kebalikan, seberang
+jeans - celana jeans,jins
+arrive - tiba,sampai
+dialogue - percakapan,dialog
+midnight - tengah malam
+lion - singa
+twelve - dua belas
+tired - lelah
+sing - menyanyi
+somebody - seseorang
+photograph - foto,fotografi
+juice - jus
+afraid - takut
+mistake - kesalahan,salah
+farmer - petani
+soup - sup
+nose - hidung
+skirt - rok
+gym - gym, pusat kebugaran
+laugh - tertawa, tawa
+butter - mentega
+pepper - lada, paprika
+autumn - musim gugur
+toilet - toilet, kloset
+excited - bersemangat, gembira
+angry - marah, kesal
+passport - paspor
+homework - pekerjaan rumah, PR
+sheep - domba
+salad - salad
+relax - bersantai, rileks
+swim - berenang
+terrible - mengerikan, sangat buruk
+scientist - ilmuwan, saintis
+spell - mengeja
+bicycle - sepeda
+cow - sapi
+hobby - hobi
+fifty - lima puluh
+uncle - paman
+snake - ular
+delicious - lezat, enak
+vegetable - sayuran, sayur
+forty - empat puluh
+spelling - ejaan, pengejaan
+taxi - taksi
+pig - babi
+actress - aktris
+boring - membosankan
+bye - dadah,selamat tinggal
+potato - kentang
+onion - bawang
+sandwich - sandwich,roti lapis
+girlfriend - pacar
+fifteen - lima belas
+hungry - lapar
+elephant - gajah
+eleven - sebelas
+climb - memanjat,mendaki,naik
+tomato - tomat
+banana - pisang
+tooth - gigi
+pencil - pensil
+bored - bosan
+sixty - enam puluh
+boyfriend - pacar
+goodbye - selamat tinggal, sampai jumpa
+aunt - bibi, tante
+cousin - sepupu
+umbrella - payung
+dancer - penari
+grandfather - kakek
+trousers - celana panjang, celana
+sweater - sweter, sweater
+mum - ibu, mama
+grandmother - nenek
+sixteen - enam belas
+thirteen - tiga belas
+eighteen - delapan belas
+fourteen - empat belas
+teenager - remaja,anak remaja
+supermarket - supermarket,pasar swalayan
+seventy - tujuh puluh
+ninety - sembilan puluh
+upstairs - di atas,ke atas
+eighty - delapan puluh
+metre - meter
+seventeen - tujuh belas
+carrot - wortel
+neighbour - tetangga
+downstairs - di bawah,ke bawah
+practise - berlatih
+nineteen - sembilan belas
+waiter - pelayan, pramusaji
+policeman - polisi
+thirsty - haus
+grandparent - kakek atau nenek
+kilometre - kilometer, km
+cannot - tidak bisa, tidak boleh
+bank - bank
+can - bisa, dapat
+close - menutup, tutup
+do - melakukan, mengerjakan
+have to - harus
+ice cream - es krim
+kind - jenis, macam
+last - terakhir, paling akhir
+lie - berbaring, tergeletak
+light - cahaya, lampu, ringan
+like - seperti
+like - suka, menyukai
+live - tinggal, hidup
+long - panjang, lama, jauh
+match - pertandingan, cocok
+minute - menit
+next to - di samping, di sebelah, dekat
+no one - tidak seorang pun, tidak ada orang, siapa pun
+o’clock - pukul, jam
+one - satu, sebuah
+second - kedua
+second - detik
+T-shirt - kaos, kaus
+as - sebagai, seperti, saat
+all - sepenuhnya, benar-benar, seluruh
+have - punya, memiliki, sudah
+home - rumah, di rumah, tempat tinggal
+search - mencari, pencarian
+free - gratis, bebas
+site - lokasi, situs, tempat
+may - mungkin, boleh
+use - menggunakan, penggunaan, guna
+any - apa saja, sembarang
+his - miliknya, punya dia
+web - jaring, web, dunia maya
+view - pemandangan, pandangan
+first - pertama, yang pertama
+service - layanan,pelayanan,servis
+back - belakang
+top - puncak,atas,teratas
+state - keadaan,negara bagian
+data - data,informasi
+system - sistem
+number - memberi nomor,menomori
+such - seperti itu,demikian,begitu
+please - membuat senang,membahagiakan,menyenangkan
+available - tersedia,ada
+support - mendukung,dukungan
+after - setelah,nanti
+best - terbaik,paling baik
+good - kebaikan,manfaat
+public - umum,publik
+high - tinggi
+review - meninjau, ulasan
+book - memesan
+need - kebutuhan, keperluan
+user - pengguna
+general - umum
+research - penelitian, meneliti
+mail - surat, pos
+program - program
+united - bersatu
+item - barang, item
+international - internasional, antarnegara
+store - toko
+report - melaporkan
+before - sebelum, sebelumnya
+education - pendidikan, pengajaran
+national - nasional, kebangsaan
+community - komunitas, masyarakat
+between - di antara, antara
+based - berdasarkan, berbasis
+code - kode
+check - pemeriksaan, cek
+sign - tanda, menandatangani
+link - tautan, kaitan, menghubungkan
+technology - teknologi
+case - kasus, kotak, sarung
+own - memiliki, punya
+power - kekuatan, daya, wewenang
+while - sementara, ketika
+care - perhatian, perawatan, kepedulian
+network - jaringan
+following - berikut, berikutnya
+download - mengunduh, unduhan
+per - setiap, per
+media - media
+law - hukum
+control - kendali, kontrol, mengontrol
+size - ukuran
+since - sejak, karena
+including - termasuk
+guide - pemandu, panduan, membimbing
+board - papan
+text - mengirim pesan, mengirim SMS
+rate - tingkat, laju
+government - pemerintah
+level - tingkat,rata
+digital - digital,elektronik
+profile - profil
+image - gambar,foto,imej
+department - departemen,bagian
+shall - akan,harus
+quality - kualitas,mutu
+little - sedikit,kecil
+save - menyimpan,menabung
+low - rendah,kurang
+reply - membalas,balasan
+provide - memberi,menyediakan
+source - sumber,asal
+author - penulis
+sale - obral,penjualan,diskon
+print - mencetak
+process - proses
+training - pelatihan, latihan
+credit - kredit, penghargaan
+look - melihat, pandangan
+gallery - galeri
+start - awal, permulaan
+series - seri, rangkaian
+industry - industri
+human - manusia, manusiawi
+better - lebih baik
+medical - medis
+comment - komentar, catatan
+working - bekerja
+against - melawan, terhadap, bersandar pada
+mobile - bergerak, ponsel
+less - lebih sedikit, kurang
+equipment - peralatan, perlengkapan
+recent - terkini, baru-baru ini
+side - sisi, sebelah
+act - bertindak, beraksi
+memory - memori, ingatan, kenangan
+social - sosial, bersosialisasi
+experience - pengalaman
+field - lapangan, ladang, bidang
+single - tunggal, lajang, singel
+gift - hadiah, pemberian
+question - bertanya, menanyai, mempertanyakan
+pay - gaji, upah, bayaran
+war - perang, peperangan
+offer - menawarkan,tawaran
+request - permintaan,permohonan
+might - mungkin
+professional - profesional
+yet - belum,masih
+major - besar,utama
+star - membintangi
+future - masa depan,yang akan datang
+enter - masuk,memasuki
+learning - pembelajaran,belajar
+energy - energi,tenaga
+run - lari
+term - istilah,masa
+film - merekam,memfilmkan
+welcome - sambutan,selamat datang
+president - presiden, ketua
+notice - menyadari, memperhatikan, pemberitahuan, pengumuman
+god - Tuhan, dewa
+original - asli, orisinal
+track - jejak, jalur, rel
+discussion - diskusi, pembicaraan
+least - paling sedikit, paling murah
+society - masyarakat, komunitas
+sure - yakin, pasti
+further - lebih lanjut, lebih jauh
+able - mampu, sanggup
+fun - menyenangkan, seru
+already - sudah, telah
+drive - perjalanan, berkendara
+specific - spesifik, tertentu
+several - beberapa
+gold - emas, keemasan
+director - direktur, sutradara
+daily - harian, setiap hari
+past - lalu, melewati
+land - mendarat, turun
+average - rata-rata, biasa
+region - wilayah, daerah
+record - catatan, rekaman
+direct - langsung, tegas
+conference - konferensi, pertemuan
+environment - lingkungan, alam
+present - memberikan, mempersembahkan
+either - salah satu (dari dua), juga tidak
+document - dokumen, berkas
+material - bahan,kain
+talk - pembicaraan,percakapan,pidato
+final - ujian akhir,final
+adult - dewasa
+mark - menandai,tanda,bekas
+third - ketiga,sepertiga
+individual - individu,pribadi,satuan
+cover - menutupi,menutup
+unit - unit,satuan,bagian
+amount - jumlah,banyaknya
+included - termasuk,disertakan
+weight - berat,bobot
+heart - jantung,hati
+advertising - iklan,periklanan
+knowledge - pengetahuan,ilmu
+error - kesalahan,galat
+clear - jelas,bening
+golf - golf
+receive - menerima,terima
+wide - lebar,luas
+manager - manajer,pengelola
+position - posisi,letak
+sort - jenis,macam
+half - setengah,separuh
+step - langkah
+simple - sederhana,mudah
+none - tidak satu pun,tidak ada
+lake - danau
+whole - seluruh,utuh
+later - nanti,kemudian
+church - gereja
+method - metode, cara
+active - aktif, giat
+response - respon, jawaban
+figure - gambar, sosok, tokoh
+chat - ngobrol, obrolan
+along - sepanjang, bersama, ikut, maju
+among - di antara, di tengah-tengah
+death - kematian, mati
+speed - kecepatan, laju
+oil - minyak
+bit - sedikit, potongan kecil
+increase - meningkat, meningkatkan, peningkatan
+advertise - mengiklankan, mempromosikan
+thought - pikiran, gagasan
+stay - tinggal, masa tinggal
+nature - alam
+king - raja
+copy - salinan, menyalin
+although - meskipun, walaupun
+drug - obat, narkoba
+cash - tunai, uang tunai
+engine - mesin
+bar - bar
+double - ganda, dua kali
+screen - layar
+electronic - elektronik
+continue - melanjutkan, terus
+season - musim
+apply - melamar, menerapkan, mengajukan
+printer - printer, pencetak
+condition - kondisi, keadaan
+organization - organisasi, lembaga
+effect - efek, pengaruh
+mind - pikiran, ingatan, keberatan, peduli
+lost - hilang, tersesat
+tour - tur, wisata
+cross - menyebrang, salib, tanda silang
+hope - harapan, asa
+silver - perak, berwarna perak
+wish - berharap, menginginkan, keinginan
+inside - di dalam, bagian dalam, interior, dalam
+solution - solusi, jawaban
+role - peran, tugas
+rather - agak, lebih suka, daripada
+certain - pasti, tertentu, yakin
+running - lari, berlari
+necessary - perlu, diperlukan, wajib
+clothing - pakaian, busana
+particular - tertentu, khusus, spesifik
+gas - gas, gas alam
+decision - keputusan, putusan
+huge - raksasa, sangat besar, besar sekali
+middle - tengah, bagian tengah, di tengah
+actually - sebenarnya, faktanya
+score - mencetak, mendapatkan, skor
+choice - pilihan, opsi
+foreign - asing, luar negeri
+outside - di luar, luar, bagian luar
+furniture - perabot, furnitur
+structure - struktur, susunan
+allow - mengizinkan, membolehkan
+degree - derajat, gelar
+button - tombol, kancing
+male - laki-laki, jantan
+matter - masalah, urusan, hal
+almost - hampir
+cause - sebab, penyebab, menyebabkan
+focus - fokus, memusatkan
+fall - musim gugur
+female - perempuan, betina
+tool - alat, perkakas
+voice - suara
+schedule - jadwal, skedul
+purpose - tujuan, maksud
+feature - fitur, ciri, karakteristik
+independent - mandiri, independen, berdikari
+physical - fisik, jasmani
+hill - bukit
+medicine - obat, obat-obatan
+deal - menangani, berurusan dengan, mengurus
+hold - memegang, menggenggam, menahan
+safe - aman, selamat
+survey - survei, jajak pendapat, kuesioner
+feed - memberi makan, menyuapi
+population - populasi, jumlah penduduk, penduduk
+regular - teratur, rutin, biasa
+evidence - bukti, petunjuk
+round - bulat, mengelilingi, beredar, di sekitar
+option - pilihan, opsi, alternatif
+valley - lembah
+recently - baru-baru ini, belakangan ini
+blood - darah
+hall - aula, lobi
+earth - bumi, tanah
+introduction - pengantar, perkenalan
+wedding - pernikahan, resepsi
+ground - tanah, permukaan tanah
+ship - kapal
+disease - penyakit
+excellent - luar biasa, sangat baik
+opportunity - kesempatan, peluang
+express - mengungkapkan, menyatakan, menyampaikan
+award - penghargaan, hadiah
+distance - jarak, kejauhan
+especially - terutama, khususnya
+forward - maju, ke depan
+owner - pemilik, tuan rumah
+strategy - strategi, rencana
+bin - tempat sampah, wadah
+teaching - pengajaran, mengajar
+instead - sebagai pengganti, daripada
+normal - normal, biasa
+metal - logam
+likely - mungkin, kemungkinan
+develop - mengembangkan, berkembang
+alternative - alternatif, pilihan lain
+guest - tamu, pengunjung
+pass - melewati, memberikan
+van - van, mobil niaga
+skin - kulit
+pop - bunyi letupan,musik pop
+vehicle - kendaraan
+consider - mempertimbangkan,menganggap
+deep - dalam
+plant - menanam
+hit - memukul,mengenai
+fish - memancing,menangkap ikan
+sense - indra,masuk akal
+pack - mengemas,mengepak
+stage - tahap,panggung
+background - latar belakang
+target - sasaran,target
+except - kecuali
+character - tokoh,watak
+ability - kemampuan, kapasitas
+wood - kayu
+itself - itu sendiri, sendiri
+device - perangkat, alat
+dark - gelap, kegelapan
+remove - menghapus, melepas
+variety - variasi, berbagai, macam
+repair - memperbaiki, membetulkan
+fair - adil, wajar
+understanding - pemahaman, pengertian
+finally - akhirnya, pada akhirnya
+fat - lemak
+electric - listrik, elektrik
+officer - petugas, perwira
+dead - mati, tidak hidup
+relationship - hubungan, relasi
+farm - bertani, beternak
+peace - damai, ketenangan
+traditional - tradisional
+creative - kreatif, imajinatif
+coast - pesisir, pantai
+benefit - manfaat, keuntungan
+progress - kemajuan, perkembangan
+fiction - fiksi, cerita fiksi
+themselves - mereka sendiri, diri mereka
+fan - penggemar, kipas angin
+transport - transportasi, angkutan
+flat - datar, rata
+helpful - berguna, membantu
+musical - musikal, berhubungan dengan musik
+secretary - sekretaris, asisten
+employee - karyawan, pegawai
+bottom - bagian bawah, dasar, bawah
+pet - hewan peliharaan, binatang piaraan
+guy - pria, orang, laki-laki
+connect - menghubungkan, menyambungkan, mengaitkan
+square - persegi, bujur sangkar, kotak
+attention - perhatian
+army - tentara, angkatan darat, militer
+sheet - lembar, seprei, helai
+jump - melompat, loncat
+fashion - mode, tren, gaya
+forest - hutan, belantara
+whose - milik siapa, punya siapa
+couple - sepasang, beberapa, pasangan
+chance - kesempatan,peluang,kemungkinan
+ending - akhir,penutup
+accept - menerima,menyetujui
+goal - tujuan,target
+successful - berhasil,sukses
+appear - muncul,terlihat,kelihatan
+temperature - suhu
+patient - pasien
+stone - batu
+perhaps - mungkin,barangkali
+fit - muat,cocok,sehat
+pain - sakit,nyeri
+easily - dengan mudah,mudah
+poster - poster
+closed - tertutup,tutup
+architecture - arsitektur, tata bangunan
+thinking - pemikiran, berpikir
+recommend - merekomendasikan, menganjurkan
+fishing - memancing, penangkapan ikan
+professor - profesor, dosen
+context - konteks, latar
+crime - kejahatan, kriminalitas
+count - menghitung, hitung
+driving - mengemudi, menyetir
+permission - izin, persetujuan
+heat - panas, memanaskan
+wild - liar, alami
+task - tugas, pekerjaan
+reduce - mengurangi, menurunkan
+himself - dirinya sendiri, dia sendiri
+leader - pemimpin,ketua
+soft - lunak,lembut
+alone - sendiri,seorang diri
+wait - menunggu,penantian
+pocket - saku,kantong
+argument - argumen,pertengkaran,perdebatan
+competition - kompetisi,pertandingan,lomba
+fresh - segar,baru
+factor - faktor,penyebab
+pick - memilih,mengambil,memetik
+serious - serius,berat
+quantity - jumlah,kuantitas
+myself - sendiri,diri sendiri
+platform - peron,platform
+immediately - segera,langsung
+heavy - berat
+expert - ahli,pakar
+protect - melindungi,menjaga
+drop - menjatuhkan,jatuh
+prevent - mencegah,menghalangi
+seem - terlihat,tampak
+touch - menyentuh
+towards - menuju,ke arah
+suggest - menyarankan,mengusulkan
+serve - menyajikan,melayani
+avoid - menghindari,menjauhi
+manage - mengatur,mengelola
+corner - sudut,pojok
+birth - kelahiran
+virus - virus
+separate - terpisah, berbeda
+column - kolom, tiang
+identify - mengidentifikasi, mengenali
+missing - hilang, tidak ada
+reach - mencapai, tiba
+attack - menyerang, serangan
+lab - lab, laboratorium
+plastic - plastik
+produce - menghasilkan, memproduksi
+camp - perkemahan, berkemah
+bridge - jembatan
+movement - gerakan, pergerakan
+baseball - bisbol
+adventure - petualangan
+assistant - asisten, pembantu
+advertisement - iklan, pengumuman
+expect - mengharapkan, mengira
+parking - parkir, tempat parkir
+completely - sepenuhnya, benar-benar
+electrical - listrik, kelistrikan
+pattern - pola, motif
+classical - klasik, tradisional
+direction - arah, petunjuk arah
+basketball - bola basket, basket
+criminal - penjahat, pelaku kejahatan
+brain - otak
+dream - mimpi, bermimpi
+advantage - keuntungan, kelebihan
+tourism - pariwisata, wisata
+straight - lurus, langsung
+queen - ratu
+clearly - jelas, dengan jelas
+fix - memperbaiki, membetulkan
+sweet - manis, permen, baik
+truck - truk
+ocean - lautan, samudra
+laptop - laptop, komputer jinjing
+train - melatih, berlatih
+exactly - tepat, persis, tepatnya
+dry - kering, mengeringkan
+nearly - hampir
+billion - miliar, satu miliar
+route - rute, jalur, jalan
+broken - rusak, pecah
+blow - meniup, menghembus, menerbangkan
+expression - ekspresi, ungkapan
+speech - pidato, ucapan
+fight - berkelahi, bertarung, perkelahian, pertengkaran
+height - tinggi, ketinggian
+zero - nol, kosong
+speaker - pembicara, pengeras suara
+designer - desainer, perancang
+secret - rahasia, tersembunyi
+perform - melakukan, tampil
+injury - cedera, luka
+lawyer - pengacara, advokat
+fail - gagal, tidak berhasil
+jazz - jazz, musik jazz
+finish - selesai, akhir
+physics - fisika
+extreme - ekstrem,sangat besar
+cycle - siklus,putaran
+contain - mengandung,berisi,memuat
+rise - naik,terbit,meningkat
+sleep - tidur,istirahat
+scene - adegan,pemandangan,tempat kejadian
+lady - wanita,nyonya
+seat - kursi,tempat duduk
+recording - rekaman,perekaman
+tip - tip,saran,uang tip
+ski - berski,ski
+soccer - sepak bola
+connected - terhubung,tersambung
+moon - bulan
+fly - lalat
+manner - cara, sikap
+fear - ketakutan, rasa takut
+beat - memukul, mengalahkan, mengocok
+smoking - merokok, kebiasaan merokok
+achieve - mencapai, meraih
+sky - langit, angkasa
+hide - menyembunyikan, bersembunyi
+refer - merujuk, mengacu
+certainly - tentu, pasti
+toy - mainan
+mostly - kebanyakan, terutama
+factory - pabrik
+onto - di atas, ke atas
+planet - planet
+recipe - resep
+empty - kosong
+hole - lubang
+ride - perjalanan,tumpangan
+ideal - ideal,sempurna
+stress - stres,tekanan,menekankan
+discover - menemukan,mengetahui
+shape - bentuk
+exist - ada,eksis
+wheel - roda
+noise - suara,berisik
+climate - iklim
+instruction - petunjuk,instruksi
+kill - membunuh,mematikan
+mathematics - matematika
+employer - pemberi kerja,majikan,perusahaan
+trouble - masalah, kesulitan
+coach - pelatih, pembimbing
+audience - penonton, hadirin
+cook - koki, juru masak
+affect - mempengaruhi, berdampak
+plate - piring
+extremely - sangat, amat
+chemistry - kimia
+anyway - bagaimanapun, tetap
+circle - lingkaran, melingkar
+anywhere - di mana saja, mana pun
+wet - basah
+respond - menjawab, merespons
+wave - gelombang
+symbol - simbol, tanda
+celebrity - selebriti, orang terkenal
+pub - pub, kedai minum
+biology - biologi
+ancient - kuno, purba
+crazy - gila, aneh
+comedy - komedi, lawak
+gun - senjata, pistol
+discovery - penemuan
+neither - tidak satu pun, bukan keduanya
+engineer - insinyur, teknisi
+lifestyle - gaya hidup, pola hidup
+replace - mengganti, menggantikan
+exact - tepat, persis
+formal - resmi, formal
+lock - mengunci, kunci
+hockey - hoki
+storm - badai
+bowl - mangkuk
+kid - anak, bocah
+pilot - pilot, penerbang
+novel - novel, roman
+winner - pemenang
+mirror - cermin
+salary - gaji
+raise - mengangkat, menaikkan
+drama - drama, sandiwara
+push - mendorong
+typical - biasa, khas
+tower - menara
+yours - milikmu, punyamu
+attend - hadir,menghadiri,ikut
+dear - ya ampun,aduh
+catch - menangkap,naik
+sir - tuan,Pak
+earn - mendapatkan,meraih
+twin - kembar,kembaran
+drawing - gambar,sketsa
+instrument - alat,instrumen
+normally - biasanya
+suit - jas,setelan
+chip - pecahan,keripik
+wow - wow,wah
+cartoon - kartun,film animasi
+comfortable - nyaman
+bright - terang,cerah
+pull - tarik, menarik
+accident - kecelakaan, insiden
+airline - maskapai, maskapai penerbangan
+narrow - sempit
+castle - kastil, istana
+strange - aneh, ganjil
+mention - sebutkan, menyebutkan
+blank - kosong, tidak terisi
+flying - terbang, penerbangan
+camping - berkemah, kemping
+jewellery - perhiasan
+bone - tulang
+gate - gerbang, pintu gerbang
+neck - leher
+taste - rasa, mencicipi
+gap - celah, kekosongan
+belt - sabuk, ikat pinggang
+disaster - bencana, malapetaka
+instructor - instruktur, pengajar, pelatih
+usual - biasa, lazim
+worst - terburuk, paling buruk
+possibility - kemungkinan, peluang
+unfortunately - sayangnya, malangnya
+pants - celana, celana panjang
+luck - keberuntungan, nasib
+carefully - hati-hati, dengan hati-hati
+underground - bawah tanah, kereta bawah tanah
+appearance - penampilan, tampilan
+smoke - asap, merokok
+prize - hadiah, penghargaan
+lecture - kuliah,ceramah,memberi kuliah,mengajar
+ill - sakit,tidak enak badan
+alive - hidup,masih hidup
+promise - berjanji,janji,menjanjikan
+thin - tipis,kurus
+collect - mengumpulkan,mengoleksi
+definitely - pasti,tentu
+prison - penjara
+everyday - sehari-hari,biasa
+throw - melempar,membuang
+desert - gurun
+worse - lebih buruk
+impossible - mustahil,tidak mungkin
+explanation - penjelasan
+electricity - listrik,tenaga listrik
+lift - mengangkat, angkat, tumpangan
+motorcycle - sepeda motor, motor
+diary - buku harian, diari
+pollution - polusi, pencemaran
+abroad - di luar negeri, ke luar negeri
+tie - mengikat, dasi
+roof - atap
+experiment - eksperimen, percobaan
+surprise - kejutan, mengejutkan
+lamp - lampu, lampu meja
+palace - istana
+ordinary - biasa, umum
+boss - bos, atasan
+reporter - reporter, wartawan
+uniform - seragam
+somewhere - di suatu tempat, ke suatu tempat, entah di mana
+recognize - mengenali, mengakui
+publish - menerbitkan, mempublikasikan
+behaviour - perilaku, tingkah laku
+charity - amal, badan amal, sedekah
+intelligent - cerdas, pintar, pandai
+stupid - bodoh, tolol, bebal
+realize - menyadari, sadar
+lucky - beruntung, mujur
+thick - tebal, kental
+lovely - indah, menyenangkan, cantik
+smile - tersenyum, senyum
+tradition - tradisi, kebiasaan
+finger - jari
+burn - membakar, terbakar
+ourselves - diri kami sendiri, kami sendiri
+wooden - terbuat dari kayu, kayu
+herself - dirinya sendiri, dia sendiri
+solve - memecahkan, menyelesaikan
+ah - ah, oh
+weak - lemah, tidak kuat
+reception - meja penerima tamu, resepsi, penerimaan
+correctly - dengan benar, secara benar
+worry - khawatir, cemas
+pleased - senang, puas
+danger - bahaya, risiko
+slowly - perlahan, pelan-pelan
+communicate - berkomunikasi, menyampaikan
+hurt - sakit, menyakiti
+grass - rumput
+passenger - penumpang
+wash - cuci, pencucian, cucian
+illness - penyakit, sakit
+teenage - remaja, masa remaja
+soap - sabun
+jam - selai
+unusual - tidak biasa, aneh
+hero - pahlawan
+carpet - karpet, permadani
+app - aplikasi, app
+shoulder - bahu
+invite - mengundang, mengajak
+suppose - mengira, mengandaikan, berasumsi
+involve - melibatkan, mencakup
+attractive - menarik, atraktif
+careful - hati-hati,cermat,berhati-hati
+essay - esai,karangan
+shut - menutup,tutup,menyegel
+cry - menangis,tersedu
+suddenly - tiba-tiba,secara tiba-tiba
+arrangement - pengaturan,susunan,kesepakatan
+beef - daging sapi
+crowd - kerumunan,keramaian,orang banyak
+personality - kepribadian,watak,personalitas
+skiing - bermain ski,olahraga ski,ski
+cloud - awan
+knife - pisau,belati
+incredible - luar biasa,menakjubkan
+everywhere - di mana-mana,semua tempat
+photograph - memotret,mengambil foto
+sauce - saus, kuah
+railway - kereta api, rel
+flu - flu, influenza
+tablet - tablet, pil
+anybody - siapa pun, siapa saja
+singing - nyanyian, menyanyi
+brilliant - brilian, cemerlang, hebat
+depend - bergantung, tergantung
+surprised - terkejut, kaget
+suggestion - saran, usulan
+soldier - tentara, prajurit
+brush - sikat, menyikat, kuas
+monkey - monyet
+oven - oven, pemanggang
+destroy - menghancurkan, merusak
+stamp - perangko
+chef - koki
+spider - laba-laba
+sailing - berlayar, pelayaran
+compete - bersaing
+belong - milik, termasuk
+possession - kepemilikan, barang milik
+trainer - pelatih
+lemon - lemon, jeruk lemon
+joke - lelucon, gurauan, bergurau
+celebrate - merayakan
+architect - arsitek
+bean - kacang
+loud - keras
+knee - lutut
+argue - berdebat
+invention - penemuan
+washing - pencucian,cucian
+informal - tidak resmi,santai
+invitation - undangan
+frog - katak
+disagree - tidak setuju,berselisih pendapat
+nervous - gugup
+farming - pertanian
+fork - garpu
+organize - mengatur,menyusun
+arrange - mengatur,menyusun
+succeed - berhasil
+runner - pelari
+stomach - perut
+penny - sen,koin
+cigarette - rokok
+enormous - sangat besar,raksasa
+shake - menggoyang,mengocok,mengguncang
+smell - mencium,bau
+worried - khawatir,cemas
+nut - kacang,biji keras
+steal - mencuri
+predict - meramalkan,memprediksi
+differently - secara berbeda,berbeda
+musician - musisi,pemusik
+researcher - peneliti
+traveller - pelancong,pengembara
+journalist - jurnalis,wartawan
+employ - mempekerjakan,merekrut
+lazy - malas
+nowhere - tidak di mana pun, tak ada
+scary - menakutkan
+surprising - mengejutkan
+fridge - kulkas, lemari es
+detective - detektif
+colleague - rekan kerja, kolega
+badly - dengan buruk, sangat
+sail - berlayar
+awful - sangat buruk, mengerikan
+knock - mengetuk, ketuk
+continent - benua
+scared - takut
+athlete - atlet
+towel - handuk
+habit - kebiasaan
+clever - cerdas,pintar
+dentist - dokter gigi
+complain - mengeluh
+insect - serangga
+marry - menikah
+headache - sakit kepala
+smartphone - smartphone,telepon pintar
+painter - pelukis,tukang cat
+cooker - kompor,alat masak
+ankle - pergelangan kaki
+borrow - meminjam
+react - bereaksi,merespons
+spoon - sendok
+fortunately - untungnya,beruntungnya
+asleep - tertidur, tidur
+shout - berteriak, menjerit
+sadly - dengan sedih, sayangnya
+quietly - pelan, dengan tenang
+laughter - tawa
+sock - kaus kaki
+noisy - ribut, berisik, bising
+petrol - bensin
+rude - tidak sopan, kasar
+disappear - menghilang
+listener - pendengar
+secondly - kedua
+happily - dengan bahagia, bahagia
+crowded - penuh, ramai, sesak
+maths - matematika
+behave - berkelakuan, bertingkah laku, berperilaku
+thief - pencuri
+lend - meminjamkan
+unhappy - tidak bahagia, sedih
+recycle - mendaur ulang
+rubbish - sampah
+upstairs - lantai atas, di lantai atas
+firstly - pertama, pertama-tama
+divorced - bercerai
+boil - mendidihkan, merebus
+curly - keriting, ikal
+polite - sopan
+hers - miliknya
+stair - anak tangga, tangga
+greet - menyapa, menyambut
+tidy - rapi, bersih
+businessman - pebisnis, pengusaha
+biscuit - biskuit, kue kering
+downstairs - di lantai bawah, di bawah
+loudly - keras, nyaring
+invent - menciptakan, menemukan
+cupboard - lemari, almari
+pronounce - mengucapkan, menyebut
+lorry - truk
+according to - menurut, berdasarkan
+all right - baik, oke, cukup baik
+any more - lagi
+bear - beruang
+can - kaleng
+close - dekat, berdekatan
+last - terakhir, yang terakhir
+last - berlangsung, bertahan
+lead - memimpin, memandu, mengetuai
+light - menyalakan, menerangi
+light - ringan, enteng
+mine - milikku, punyaku
+per cent - persen, per seratus
+race - perlombaan, balapan
+refuse - menolak, tidak menerima
+rest - sisa, bagian yang tersisa
+rest - istirahat, rehat, beristirahat
+ring - cincin
+ring - menelpon, menghubungi
+rock - batu, batuan
+rock - musik rock, rock
+second - kedua
+used to - pernah, biasa
+wind - angin
+that - begitu, sampai begitu
+by - di sebelah, oleh
+this - begitu
+IT - TI, teknologi informasi
+will - kehendak, kemauan
+contact - kontak, menghubungi
+now - sekarang
+view - melihat, menonton
+click - klik, mengklik
+state - tetap, menyatakan
+next - berikutnya
+go - coba, giliran
+policy - kebijakan, aturan
+software - perangkat lunak, piranti lunak
+need - perlu, harus
+program - mengprogram, memprogram
+management - manajemen, pengelolaan
+store - menyimpan
+development - perkembangan, pengembangan
+type - mengetik
+local - penduduk setempat, orang lokal
+within - di dalam, dalam
+file - berkas, file
+version - versi, edisi
+related - terkait, berhubungan
+security - keamanan, pengamanan
+while - sejenak,beberapa saat
+total - total,keseluruhan,jumlah
+place - meletakkan,menaruh
+following - pengikut,pendukung
+access - akses,mengakses
+current - saat ini,terkini
+water - menyiram,memberi air
+since - sejak
+board - naik
+location - lokasi,tempat
+account - akun,laporan,rekening
+level - rata,tenang
+previous - sebelumnya,terdahulu
+property - properti,harta
+still - diam,tenang
+private - pribadi, tertutup
+value - nilai, harga
+press - pers, menekan, menyetrika
+point - menunjuk
+advanced - tingkat lanjut, lanjutan
+category - kategori
+note - mencatat, catat
+market - memasarkan
+better - lebih baik
+application - permohonan, aplikasi
+staff - staf, karyawan
+comment - mengomentari, memberi komentar
+financial - keuangan, finansial
+standard - standar
+tax - pajak, memungut pajak, mengenakan pajak
+payment - pembayaran
+legal - legal,sah,hukum
+act - tindakan,perbuatan
+performance - penampilan,kinerja,pertunjukan
+quote - mengutip,kutipan
+experience - mengalami,pengalaman
+key - mengetik,memasukkan
+young - anak-anak,orang muda
+age - menua,matang
+latest - terbaru,terkini
+issue - masalah,isu
+range - rentang,jangkauan
+court - pengadilan
+result - mengakibatkan,berakibat
+release - melepaskan,merilis,pembebasan
+analysis - analisis
+request - meminta, mengajukan permintaan
+hand - menyerahkan, memberi
+share - bagian, porsi
+reference - referensi, acuan
+net - jaring, jala
+journal - jurnal, buku harian
+central - pusat, sentral
+original - asli, orisinal
+head - memimpin, mengetuai
+once - setelah, begitu
+entertainment - hiburan
+agreement - persetujuan, kesepakatan
+safety - keselamatan, keamanan
+trade - perdagangan, berdagang
+marketing - pemasaran
+further - lebih jauh, lebih lanjut
+living - hidup, kehidupan, penghidupan
+collection - koleksi
+daily - setiap hari, harian
+whether - apakah, entah
+due - jatuh tempo
+upon - di atas, setelah
+planning - perencanaan
+official - resmi
+average - rata-rata
+technical - teknis
+direct - mengarahkan, langsung
+update - memperbarui, pembaruan
+resource - sumber daya, sumber
+written - tertulis, ditulis
+centre - memusatkan, menempatkan di tengah
+cheap - murah
+cover - penutup, selimut, pelindung
+function - fungsi, kegunaan, tugas
+global - global, seluruh dunia
+far - jauh
+economic - ekonomi, ekonomis
+though - meskipun, walaupun, namun
+risk - risiko, mempertaruhkan, mengambil risiko
+various - bermacam-macam, berbagai
+production - produksi, pembuatan
+commercial - komersial, niaga, iklan
+treatment - perawatan, pengobatan, perlakuan
+currently - saat ini, kini, sekarang
+clear - membersihkan, menyingkirkan, mengosongkan
+chapter - bab, bagian
+beauty - keindahan, kecantikan
+sort - memilah, menyortir, mengelompokkan
+engineering - teknik, rekayasa
+whole - keseluruhan, seluruh, utuh
+basic - dasar, sederhana
+fire - menyala, menembak
+loss - kehilangan, kerugian
+face - menghadapi, berhadapan dengan
+brand - merek, memberi merek
+discount - diskon, potongan harga
+political - politik, bersifat politik
+base - dasar, basis, pangkalan
+environmental - lingkungan, lingkungan hidup
+stuff - barang, benda, isi
+entry - entri, catatan
+summary - ringkasan, ikhtisar
+growth - pertumbuhan, peningkatan
+western - barat, kebarat-baratan
+force - kekuatan, daya, memaksa, paksaan
+employment - pekerjaan, kerja
+ad - iklan, reklame
+package - paket, bungkus
+port - pelabuhan, dermaga
+album - album, album foto
+double - dua kali, berlipat ganda
+exchange - pertukaran, menukar, bertukar
+effective - efektif, ampuh
+tour - berkeliling, tur, mengunjungi
+addition - penambahan, tambahan
+supply - pasokan, persediaan, memasok, menyediakan
+union - persatuan, serikat
+move - bergerak, pindah, langkah
+length - panjang
+client - klien, pelanggan
+sample - sampel, contoh
+consumer - konsumen, pembeli
+channel - saluran, kanal
+custom - kebiasaan, adat, tradisi
+located - terletak, berlokasi
+editor - editor, penyunting
+responsible - bertanggung jawab
+win - menang, kemenangan
+primary - utama, primer
+spring - melompat,melesat
+communication - komunikasi,penyampaian
+feature - menampilkan,memuat
+deal - perjanjian,kesepakatan
+therefore - oleh karena itu,karena itu
+simply - sederhana,hanya,sama sekali
+cut - luka,sayatan
+worldwide - di seluruh dunia,internasional,global
+connection - koneksi,hubungan
+impact - dampak,pengaruh,mempengaruhi
+accommodation - akomodasi,tempat tinggal
+basis - dasar,basis
+award - menganugerahkan,memberi
+involved - terlibat,ikut serta
+extra - tambahan, ekstra, lebih
+operation - operasi,proses,tindakan
+warning - peringatan,tanda
+vote - suara,memilih
+directly - langsung,secara langsung
+rule - memerintah,menguasai
+authority - wewenang,otoritas,kekuasaan
+agent - agen,wakil,perantara
+charge - biaya,menagih
+cool - mendinginkan,mendingin
+normal - normal,biasa,lazim
+educational - edukatif,pendidikan
+leading - terkemuka,utama,terdepan
+fitness - kebugaran,kebugaran jasmani
+alternative - alternatif,pilihan lain
+responsibility - tanggung jawab,kewajiban
+pass - kartu masuk,tiket
+photography - fotografi
+academic - akademik,ilmiah
+expected - diharapkan,diperkirakan
+grade - nilai,tingkat
+northern - utara,bagian utara
+require - memerlukan,membutuhkan
+outdoor - luar ruangan,di luar
+deep - dalam,jauh
+politics - politik
+string - tali,benang
+pack - paket,bungkus,kawanan
+goods - barang
+unless - kecuali jika,kecuali
+except - kecuali, selain
+southern - selatan
+battery - baterai
+youth - masa muda, pemuda
+pressure - tekanan
+medium - sedang, menengah
+throughout - di seluruh, sepanjang
+studio - studio
+rent - sewa, menyewa, uang sewa
+remote - terpencil, jauh
+theory - teori
+surface - permukaan
+host - tuan rumah, pembawa acara
+block - balok, menghalangi
+repair - perbaikan
+fixed - tetap
+wrong - salah
+respect - hormat, menghormati
+worth - bernilai, sepadan
+campus - kampus
+benefit - manfaat, menguntungkan
+transport - mengangkut
+complex - rumit, kompleks
+flow - mengalir, aliran
+literature - sastra, literatur
+setting - latar
+economy - ekonomi
+frame - bingkai, membingkai
+musical - musikal, pertunjukan musikal
+definition - definisi, pengertian
+path - jalan setapak, jalur, lintasan
+royal - kerajaan,raja
+switch - beralih,pindah
+nation - bangsa,negara
+highly - sangat,amat
+emergency - darurat,kedaruratan
+currency - mata uang,uang
+leather - kulit
+determine - menentukan,menetapkan,mencari tahu
+historical - bersejarah,sejarah
+scientific - ilmiah,sains
+particularly - khususnya,terutama
+cultural - budaya,kultural
+edge - tepi,pinggiran
+balance - keseimbangan,menyeimbangkan
+graduate - lulusan,lulus
+label - label, etiket, tanda
+waste - membuang, pemborosan, limbah
+effort - usaha, upaya
+generally - umumnya, biasanya
+count - menghitung, jumlah, penghitungan
+religion - agama, kepercayaan
+claim - mengklaim, klaim, tuntutan
+generation - generasi, angkatan
+chemical - kimia, bahan kimia, kimiawi
+nor - maupun, juga tidak
+diamond - berlian, intan
+fuel - bahan bakar, sumber energi
+eastern - timur, bagian timur
+limit - batas, membatasi
+essential - penting, esensial
+covered - tertutup,dilapisi
+drop - tetes,tetesan
+solid - padat,kokoh,padatan
+presentation - presentasi,penyajian
+theme - tema,pokok
+campaign - kampanye,berkampanye
+improvement - perbaikan,peningkatan
+spirit - semangat,roh
+challenge - tantangan,rintangan
+touch - sentuhan,pegang
+hire - mempekerjakan,menyewa
+election - pemilu,pemilihan
+branch - ranting,cabang
+magic - sihir,ajaib
+smart - pintar,cerdas
+element - unsur,elemen
+separate - memisahkan,memisah
+define - mendefinisikan,menjelaskan
+racing - balapan,perlombaan
+religious - agama,religius
+chain - rantai,serangkaian
+approximately - sekitar,kurang lebih
+comparison - perbandingan,komparasi
+mental - mental,psikis
+damage - kerusakan,merusak
+truth - kebenaran,fakta sebenarnya
+native - asli,penduduk asli
+printing - percetakan,pencetakan
+equal - sama,setara,menyamai
+profit - laba,keuntungan
+determined - bertekad
+nuclear - nuklir
+signal - sinyal, isyarat
+criminal - kriminal, penjahat
+powerful - kuat, berpengaruh
+promote - mempromosikan, mendukung
+flag - bendera
+iron - besi, menyetrika
+script - naskah, skrip
+prepared - siap
+mix - mencampur, campuran
+frequently - sering
+measure - mengukur, ukuran, takaran
+duty - tugas, kewajiban
+laboratory - laboratorium, lab
+lack - kekurangan, kurang
+whatever - apa saja, apa pun
+explore - menjelajah, mengeksplorasi
+reality - kenyataan, realitas
+destination - tujuan, destinasi
+intelligence - kecerdasan, intelegensi
+battle - pertempuran, pertarungan
+tape - pita perekat, kaset, pita
+judge - hakim, menilai, menghakimi
+remain - tetap, tinggal, tersisa
+marriage - pernikahan, perkawinan
+roll - berguling, menggulingkan, roti gulung, putaran
+translation - terjemahan, penerjemahan
+slightly - sedikit, agak
+assist - membantu, asist
+rare - jarang, langka
+rise - kenaikan, peningkatan
+practical - praktis, berguna
+originally - awalnya, pada awalnya
+aim - berusaha, menargetkan, tujuan
+tip - memberi tip, memberi uang tambahan
+secondary - sekunder, tidak utama
+import - impor, mengimpor
+ahead - di depan, lebih awal
+despite - meskipun, walaupun
+strength - kekuatan, tenaga
+proper - tepat, cocok
+fear - takut, merasa takut
+previously - sebelumnya, tadinya
+outdoors - di luar, di udara bebas
+luxury - kemewahan,barang mewah,mewah
+indeed - memang,sesungguhnya,sungguh
+layer - lapisan,tingkat
+slow - memperlambat,melambatkan
+spot - noda,tempat,titik
+relative - relatif,kerabat
+identity - identitas
+influence - pengaruh,mempengaruhi
+importance - kepentingan,pentingnya
+empty - mengosongkan
+specifically - secara khusus,khususnya
+represent - mewakili
+cream - krem,warna krem
+aware - sadar,menyadari
+cap - topi,tutup
+competitive - kompetitif, bersaing
+poetry - puisi, syair
+bell - lonceng, bel
+pin - peniti, jarum pentul
+alcohol - alkohol, minuman beralkohol
+sharp - tajam, runcing
+export - ekspor, mengekspor
+occur - terjadi, muncul
+percentage - persentase, persen
+immediate - segera, langsung
+spread - menyebar, mengoles
+coach - melatih, pelatih
+expand - memperluas, memuai
+participate - ikut serta, berpartisipasi
+experienced - berpengalaman, mahir
+totally - sepenuhnya, benar-benar, sama sekali
+indicate - menunjukkan, menandakan, mengisyaratkan
+prince - pangeran, putra raja
+soil - tanah, permukaan tanah
+wave - melambai, melambaikan tangan
+cotton - kapas, katun
+border - perbatasan, batas
+leisure - waktu luang, waktu senggang
+historic - bersejarah, historis
+reflect - memantulkan, mencerminkan, merenungkan
+deliver - mengantarkan, mengirim
+wonder - bertanya-tanya, heran, kekaguman
+qualified - berkualifikasi, memenuhi syarat, terampil
+confirm - mengonfirmasi, memastikan, menegaskan
+warm - menghangatkan, memanaskan
+neither - tidak...pun, tidak satu pun
+relation - hubungan, relasi, kaitan
+volunteer - relawan, sukarelawan
+encourage - mendorong, menyemangati
+continuous - terus-menerus, berkelanjutan, kontinu
+pan - wajan, panci, penggorengan
+episode - episode, tayangan
+candidate - kandidat, calon
+hate - kebencian, benci
+liquid - cairan, cair
+reservation - reservasi, pemesanan, booking
+guard - penjaga, pengawal
+properly - dengan benar, semestinya
+illegal - ilegal, melanggar hukum, tidak sah
+keyboard - papan ketik, keyboard, papan tombol
+suitable - cocok, sesuai, layak
+absolutely - benar-benar, sama sekali
+push - dorong, dorongan
+muscle - otot
+shell - cangkang, kulit keras
+reliable - dapat diandalkan, terpercaya, dapat dipercaya
+doubt - ragu, keraguan, meragukan
+unable - tidak bisa, tidak mampu
+fighting - perkelahian, pertarungan
+suit - cocok, sesuai
+shift - perubahan, pergantian, giliran
+spending - pengeluaran, pembelanjaan
+effectively - secara efektif, efektif
+treat - memperlakukan, mentraktir
+poverty - kemiskinan
+mystery - misteri, teka-teki, rahasia
+pull - tarikan, tarik, usaha menarik
+technique - teknik, cara, metode
+plot - alur, plot, cerita
+possibly - mungkin, barangkali
+typically - biasanya, umumnya, lazimnya
+smooth - halus, rata, lancar, licin
+mention - sebutan, penyebutan, singgungan
+scan - memindai, menyapu, melihat sekilas
+reaction - reaksi, tanggapan, respons
+aged - berumur, tua, matang
+successfully - berhasil, dengan sukses
+tight - ketat, sempit, rapat
+contrast - kontras, perbedaan, membandingkan
+recommendation - rekomendasi, saran, anjuran
+organized - terorganisir, teratur, rapi, tertata
+seed - biji, benih
+eventually - akhirnya, pada akhirnya
+conclusion - kesimpulan, akhir
+valuable - berharga, bernilai
+forever - selamanya, sepanjang masa
+captain - kapten, nakhoda
+heating - pemanas, pemanasan
+wing - sayap
+commit - berkomitmen, melakukan
+tiny - mungil, sangat kecil, kecil
+tube - tabung, selang
+proud - bangga
+giant - raksasa, sangat besar
+alarm - alarm, bunyi peringatan
+worst - paling buruk,paling parah
+garage - garasi,bengkel
+pleasure - kesenangan,kepuasan
+prayer - doa
+appointment - janji temu
+hurricane - topan,badai
+producer - produser
+apart - terpisah
+mad - marah
+strongly - sangat,dengan kuat
+horror - kengerian,horor
+familiar - tidak asing,sudah dikenal
+till - sampai
+sand - pasir
+mainly - terutama,khususnya
+substance - zat, bahan
+pipe - pipa, saluran
+lay - meletakkan, menaruh, membaringkan
+donate - menyumbang, mendonasikan
+prove - membuktikan, menunjukkan
+exhibition - pameran
+necessarily - belum tentu, pasti
+trend - tren, kecenderungan
+obviously - jelas, nyata
+worse - lebih buruk, lebih parah
+escape - melarikan diri, kabur, pelarian
+obvious - jelas, nyata
+folk - orang, rakyat, tradisional
+arrival - kedatangan, tiba
+princess - putri, anggota kerajaan perempuan
+mall - mal, pusat perbelanjaan
+yard - halaman, pekarangan
+murder - pembunuhan, membunuh
+pour - menuang
+dust - debu
+seriously - serius, sungguh-sungguh
+atmosphere - atmosfer, suasana
+kiss - cium, ciuman
+experiment - mencoba, bereksperimen
+assignment - tugas, penugasan
+glad - senang, gembira
+receipt - struk, tanda terima
+ghost - hantu, arwah
+champion - juara, pendukung
+personally - secara pribadi, pribadi
+plenty - banyak, cukup
+throat - tenggorokan, kerongkongan
+ignore - mengabaikan, tidak memperhatikan
+toe - jari kaki
+whenever - kapan pun, setiap kali
+fairly - cukup, agak
+enemy - musuh, lawan
+repeat - pengulangan, ulangan
+drum - gendang, drum
+flood - banjir
+announcement - pengumuman
+appreciate - menghargai, berterima kasih
+clause - klausa, pasal
+indoor - dalam ruangan, di dalam gedung
+regularly - secara teratur, rutin
+tend - cenderung, biasanya
+hunt - berburu, mencari
+complaint - keluhan, pengaduan
+locate - menemukan, menentukan lokasi
+chest - dada, peti
+passion - gairah, hasrat
+sight - penglihatan, pemandangan
+worry - kekhawatiran, kecemasan
+leaf - daun
+combine - menggabungkan, menyatukan
+romantic - romantis
+examine - memeriksa, meneliti
+rugby - rugbi
+kick - menendang, tendangan
+unlike - tidak seperti, berbeda dari
+pot - panci, periuk
+achievement - pencapaian, prestasi
+convenient - nyaman, mudah, praktis
+silent - diam, sunyi, senyap
+childhood - masa kecil, masa kanak-kanak
+talent - bakat, talenta
+shoot - menembak, menendang, melempar
+robot - robot, mesin otomatis
+powder - bubuk, serbuk
+entrance - pintu masuk, akses masuk
+attitude - sikap, perilaku
+engaged - sibuk, terlibat
+difficulty - kesulitan, kesusahan
+container - wadah, kontainer
+departure - keberangkatan, waktu berangkat
+belief - kepercayaan,keyakinan,anggapan
+killing - pembunuhan
+attraction - daya tarik,ketertarikan,atraksi
+ban - melarang,larangan
+odd - aneh,ganjil,tidak biasa
+mood - suasana hati,suasana
+occasion - acara,kesempatan
+victim - korban
+photographer - fotografer,juru foto
+coal - batubara
+pleasant - menyenangkan,nyaman
+announce - mengumumkan,memberitahukan
+rough - kasar,sulit,tidak rata
+shelf - rak
+decade - dekade,sepuluh tahun
+honest - jujur,tulus
+hang - menggantung,gantung
+retired - pensiun,sudah pensiun
+stadium - stadion,arena
+translate - menerjemahkan,menterjemah
+costume - kostum,busana
+perfectly - dengan sempurna,sempurna
+tin - timah,kaleng
+portrait - potret,lukisan potret
+equally - sama,sama rata
+guilty - bersalah
+naturally - secara alami,alamiah
+tail - ekor
+violent - kekerasan,keras,ganas
+underwear - pakaian dalam,celana dalam
+cottage - pondok, rumah kecil
+drunk - mabuk
+documentary - film dokumenter, dokumenter
+ceiling - plafon, langit-langit
+afford - mampu, sanggup
+quit - berhenti, mengundurkan diri
+highlight - menyoroti, menonjolkan, sorotan
+spoken - lisan, diucapkan
+grain - biji-bijian, butir
+breath - napas, hembusan
+similarly - demikian pula, serupa
+coin - koin, uang logam
+bomb - bom, membom
+investigate - menyelidiki, menyelidik
+repeated - berulang, berulang-ulang
+tongue - lidah
+invest - berinvestasi, menginvestasikan, menanam modal
+cheat - menipu, penipu, curang
+celebration - perayaan, pesta
+viewer - penonton, pemirsa
+cloth - kain, lap
+weapon - senjata, alat perang
+fold - melipat, lipat
+qualify - memenuhi syarat, memenuhi kualifikasi, layak
+diagram - diagram, skema, bagan
+attach - melampirkan, menempelkan, memasang
+bend - membengkokkan, berbelok, tikungan
+unemployment - pengangguran
+profession - profesi, pekerjaan, keahlian
+friendship - persahabatan, pertemanan
+frozen - beku, membeku
+ceremony - upacara, seremoni
+nail - paku, kuku
+mixture - campuran
+impressive - mengesankan, impresif
+poem - puisi, syair
+hardly - hampir tidak, nyaris tidak
+bubble - gelembung, buih
+admit - mengakui, mengaku
+fancy - mau, ingin, mewah
+relate - merasa terhubung, memahami
+swim - berenang, renang
+suffer - menderita, mengalami
+confused - bingung
+bee - lebah
+bride - pengantin perempuan,mempelai wanita
+surely - pasti,tentu
+pray - berdoa,memohon
+injured - terluka,cedera
+unlikely - tidak mungkin,kecil kemungkinannya
+rarely - jarang,hampir tidak pernah
+advise - menasihati,menyarankan
+survive - bertahan hidup,selamat
+protest - protes,unjuk rasa,memprotes
+trick - trik,tipuan
+dirt - kotoran,tanah
+heavily - deras,lebat,sangat
+sink - tenggelam,turun
+meanwhile - sementara itu,pada saat yang sama
+innocent - tidak bersalah,polos
+intention - niat, tujuan, maksud
+happiness - kebahagiaan, suka cita
+impression - kesan, impresi, pandangan
+calm - tenang, menenangkan, ketenangan
+lip - bibir
+gather - mengumpulkan, berkumpul, mengumpul
+indirect - tidak langsung, tak langsung
+wool - wol, bulu domba
+arrest - menangkap, menahan, penangkapan
+attract - menarik, memikat
+lonely - sepi, kesepian
+confident - percaya diri, yakin
+ought - sebaiknya, harus
+ugly - jelek, buruk rupa
+priest - imam, pastor
+queue - antrean, barisan
+sculpture - patung
+punishment - hukuman, sanksi
+prediction - prediksi, ramalan, perkiraan
+mess - kekacauan, berantakan
+sudden - tiba-tiba, mendadak
+rope - tali, tambang
+gentle - lembut, ramah, halus
+headline - judul utama, headline
+narrative - narasi, naratif, cerita
+consist - terdiri, tersusun (dari)
+shake - guncangan, goyangan, gemetar
+silly - konyol, bodoh
+mild - ringan, lembut, sedang
+fur - bulu, mantel bulu
+fence - pagar
+breathing - pernapasan, bernapas
+divide - membagi, membelah
+tent - tenda
+qualification - kualifikasi, kelayakan
+consequence - konsekuensi, akibat
+earthquake - gempa, gempa bumi
+poet - penyair, sastrawan
+organizer - penyelenggara, pengatur
+reject - menolak
+peaceful - damai, tenang
+conclude - menyimpulkan, mengakhiri
+talented - berbakat, bertalenta
+horrible - mengerikan, buruk
+dressed - berpakaian, berpakaian rapi
+intend - berniat, bermaksud
+bite - menggigit, gigitan
+mud - lumpur
+grateful - bersyukur, berterima kasih
+shine - bersinar, memancarkan cahaya
+explosion - ledakan
+concentrate - berkonsentrasi, fokus
+keen - berminat, antusias
+needle - jarum
+generous - murah hati, dermawan
+climb - pendakian, panjat
+fascinating - memikat, menarik
+educated - berpendidikan, terpelajar
+pale - pucat, pudar
+stranger - orang asing, orang yang tidak dikenal
+painful - menyakitkan,sakit
+remind - mengingatkan,ingatkan
+annoying - menyebalkan,mengganggu
+upset - sedih,terganggu,kecewa
+helicopter - helikopter
+freeze - membeku,beku,membekukan
+unnecessary - tidak perlu,berlebihan
+disappointed - kecewa
+excitement - kegembiraan,antusiasme
+sail - berlayar,perjalanan dengan perahu
+brave - berani
+favour - bantuan,kebaikan,pertolongan
+knock - ketukan,ketuk
+ours - milik kami,punya kami,milik kita
+flour - tepung
+gentleman - tuan, pria terhormat, pria sopan
+prisoner - tahanan, narapidana, terpidana
+bother - mengganggu, merepotkan, menyusahkan
+poison - racun, bahan beracun
+countryside - pedesaan, desa, wilayah pedesaan
+incredibly - sangat, amat, luar biasa
+similarity - persamaan, kesamaan, kemiripan
+ingredient - bahan, bahan-bahan, komponen
+curtain - tirai, gorden, kelambu
+expedition - ekspedisi, perjalanan penjelajahan
+sailor - pelaut, awak kapal, pelayar
+statue - patung, arca
+quotation - kutipan, petikan, kutip
+relaxing - menenangkan, rileks, relaks
+emotion - emosi, perasaan
+educate - mendidik, mengajar
+glove - sarung tangan
+slice - irisan, potongan
+relaxed - santai, rileks, tenang
+unfair - tidak adil, tak adil
+fry - menggoreng, goreng
+servant - pembantu, pelayan
+clue - petunjuk, petanda
+shy - pemalu, malu-malu
+cruel - kejam, bengis
+warn - memperingatkan, mengingatkan
+convince - meyakinkan, membujuk
+alcoholic - beralkohol, alkoholik
+breathe - bernapas, menghirup
+coloured - berwarna, berwarna-warni
+bake - memanggang, panggang
+symptom - gejala
+unemployed - menganggur, tidak bekerja
+definite - pasti, jelas
+immigrant - imigran, pendatang
+neighbourhood - lingkungan, daerah
+weigh - menimbang, mengukur berat
+hurry - bergegas, buru-buru
+retire - pensiun, berhenti bekerja
+sensible - bijaksana, masuk akal
+revise - merevisi, meninjau kembali
+backwards - mundur, ke belakang
+competitor - pesaing, kompetitor
+analyse - menganalisis, menganalisa
+ambitious - ambisius, bercita-cita tinggi
+pretend - berpura-pura
+shiny - mengkilap, berkilau
+spicy - pedas
+consume - mengonsumsi, menghabiskan
+amazed - terpesona, terkejut
+uncomfortable - tidak nyaman, risih
+bury - mengubur
+entertain - menghibur
+supporter - pendukung, penyokong
+ambition - ambisi, cita-cita
+apologize - meminta maaf
+politician - politikus, politisi
+disadvantage - kekurangan, kerugian
+indoors - di dalam ruangan, di dalam rumah
+disappointing - mengecewakan
+statistic - statistik, angka
+imaginary - khayalan, imajiner
+fashionable - modis, trendi, bergaya
+admire - mengagumi, menghargai
+summarize - merangkum, meringkas, menyimpulkan
+theirs - milik mereka, punya mereka
+decorate - menghias, mendekorasi
+dislike - tidak suka, membenci
+punish - menghukum, memberi hukuman
+persuade - membujuk, mempengaruhi
+tyre - ban
+explode - meledak
+unpleasant - tidak menyenangkan, tidak enak
+cheerful - ceria, riang
+embarrassing - memalukan, membuat malu
+annoyed - kesal, jengkel
+confuse - membingungkan, membuat bingung
+frightened - ketakutan, takut
+embarrassed - malu, merasa malu
+frightening - menakutkan
+annoy - mengganggu, membuat kesal
+poisonous - beracun, berbisa
+careless - ceroboh, lalai
+injure - melukai, mencederai
+fasten - mengikat, mengencangkan
+frighten - menakutkan, membuat takut
+bank - tepi sungai, bantaran
+close - dekat
+content - isi, kandungan
+kind - baik, ramah
+lead - timbal
+lie - berbohong,kebohongan
+like - kegemaran,kesukaan
+live - langsung
+mine - tambang
+old-fashioned - kuno,ketinggalan zaman
+plus - ditambah,plus
+race - ras
+ring - cincin
+row - baris,deret
+set - meletakkan,menaruh
+set - satu set,sekumpulan
+stick - menempelkan,menancapkan
+stick - tongkat,ranting
+used - terbiasa
+used - terbiasa, biasa
+free - membebaskan, melepaskan
+but - kecuali, selain
+time - menentukan waktu, mengatur waktu
+price - menetapkan harga, memberi harga
+date - berkencan, menjalin hubungan
+back - mendukung, memberi dukungan
+make - merek, tipe
+high - puncak, tingkat tinggi
+very - tepat, sangat
+privacy - privasi, kerahasiaan
+map - memetakan, membuat peta
+way - jauh, sangat
+line - mengantri, berjejer
+national - warga negara
+address - berbicara kepada, menyampaikan, membahas, menangani
+subject - tergantung pada, tunduk pada
+even - rata, sejajar, sama
+being - makhluk, keberadaan
+file - mengarsipkan, menyimpan
+project - merencanakan, memperkirakan
+found - mendirikan, membentuk
+house - menampung, menempatkan
+county - kabupaten, daerah administratif
+power - memberi daya, menyuplai energi
+following - setelah, berikut
+current - arus
+rate - menilai, memberi nilai
+account - menjelaskan, menyebabkan
+level - meratakan, menyelaraskan
+title - memberi judul, menamai
+insurance - asuransi, pertanggungan
+low - titik terendah, keadaan buruk
+value - menghargai, menilai
+print - cetakan, salinan
+process - memproses, mengolah
+stock - persediaan, stok
+credit - percaya, mengakui, memberi kredit
+estate - perkebunan, harta, properti
+select - memilih, menyeleksi
+register - mendaftar, mencatat, daftar
+model - mencontoh, memodelkan
+feedback - umpan balik, masukan
+additional - tambahan, ekstra
+latest - terkini, terbaru, kabar terbaru
+status - status,posisi,keadaan
+issue - menerbitkan,mengeluarkan,mengumumkan
+range - berkisar,bervariasi
+picture - menggambarkan,membayangkan
+professional - profesional,ahli
+yet - namun,tetapi
+committee - komite,panitia
+delivery - pengiriman,pengantaran
+term - menyebut,menamakan
+try - usaha,percobaan,coba
+cell - sel,sel penjara,unit sel
+self - diri,jati diri
+council - dewan,majelis,panitia
+track - melacak,mengikuti
+edition - edisi,terbitan
+association - asosiasi, perkumpulan, hubungan
+display - menampilkan, memajang, tampilan
+limited - terbatas, sedikit
+means - cara, sarana, alat, dana
+official - pejabat, petugas
+district - kecamatan, distrik, kawasan
+document - mendokumentasikan, mencatat
+material - materiil, berwujud
+bill - menagih, membebankan
+via - melalui, lewat, via
+finance - keuangan, membiayai, dana
+edit - mengedit, menyunting, mengoreksi
+function - berfungsi, beroperasi, berperan
+submit - mengajukan, menyerahkan, mengirimkan
+amount - berjumlah, mencapai
+feel - perasaan, nuansa, tekstur
+construction - konstruksi, pembangunan
+protection - perlindungan
+loan - pinjaman, kredit
+position - menempatkan, meletakkan, memposisikan
+step - melangkah
+annual - tahunan, tiap tahun
+corporate - perusahaan, korporat
+purchase - pembelian, membeli
+figure - mencari tahu, menyelesaikan
+speed - melaju kencang, ngebut
+discount - mendiskon, memberi diskon
+stuff - memasukkan, menjejalkan
+agency - agensi, lembaga, kebebasan bertindak
+income - pendapatan, penghasilan
+overall - keseluruhan, secara keseluruhan
+commission - komisi, menugaskan
+package - mengemas
+regional - regional, daerah
+administration - administrasi, pengelolaan
+bar - mencegah, melarang
+institute - institut, lembaga
+screen - menyaring, memeriksa
+selection - pilihan, seleksi
+volume - volume, isi
+executive - eksekutif, manajer
+lower - menurunkan, mengurangi
+bush - semak, perdu
+military - militer
+leave - cuti, izin
+cable - kabel
+division - divisi, pembagian
+object - menentang, keberatan
+appropriate - tepat, sesuai
+sample - mencoba, menguji
+investment - investasi, penanaman modal
+flash - kilatan, berkedip, menunjukkan
+structure - menyusun, mengatur
+fund - dana, mendanai
+contract - kontrak, mengontrak
+multiple - beberapa, banyak
+distribution - distribusi, penyebaran
+industrial - industri, industrial
+potential - potensial, kemungkinan, potensi
+associated - terkait, berhubungan
+cancer - kanker
+schedule - jadwal, menjadwalkan
+approach - pendekatan, mendekati
+hold - genggaman, pegangan
+unique - unik, khas, istimewa
+survey - mensurvei, survei, melakukan survei
+feed - pakan, makanan ternak
+secure - mengamankan, aman, terlindungi
+round - babak, putaran
+master - ahli, menguasai, majikan
+transfer - mentransfer, memindahkan, pemindahan
+ship - mengirim, mengapalkan
+classic - klasik, karya klasik
+command - perintah, memerintahkan
+assessment - penilaian, evaluasi, asesmen
+ensure - memastikan, menjamin
+thus - sehingga, demikian, dengan demikian
+budget - anggaran, bujet
+maximum - maksimum, maksimal, paling tinggi
+forward - maju, ke depan
+significant - signifikan, berarti, penting
+housing - perumahan, tempat tinggal
+senior - senior, lebih tua, lebih berpengalaman
+grand - megah, agung, besar
+trial - uji coba, persidangan, percobaan
+entire - seluruh, keseluruhan, utuh
+positive - positif, hal positif, sisi baik
+publication - publikasi, terbitan, penerbitan
+trust - kepercayaan, mempercayai, percaya
+session - sesi, pertemuan
+academic - akademik, dosen, akademisi
+grade - menilai, memberi nilai
+panel - panel, papan, panitia
+otherwise - sebaliknya, jika tidak
+mission - misi, tugas
+sense - merasakan, menyadari
+stage - menggelar, menyelenggarakan, menampilkan
+internal - internal, dalam
+detailed - rinci, terperinci, detail
+target - menargetkan, menyasar
+debt - utang, hutang
+medium - sedang, media
+core - inti, pusat
+fee - biaya, iuran
+virtual - virtual, maya
+external - eksternal, luar
+aid - bantuan, tolong, membantu
+minimum - minimum, paling sedikit
+visual - visual, penglihatan
+host - menyelenggarakan, menjadi tuan rumah, mengadakan
+civil - sopan, sipil
+steel - baja
+wrong - kesalahan, salah
+sector - sektor, bagian
+capacity - kapasitas, daya tampung
+fully - sepenuhnya, benar-benar
+unknown - tidak dikenal, tidak diketahui
+trip - tersandung
+worth - nilai, berharga
+progress - maju, berkembang
+funding - dana,pendanaan
+lord - tuan,Tuhan
+grant - memberi,hibah
+beyond - di luar,melampaui
+former - sebelumnya,mantan
+zone - zona
+complex - kompleks
+scale - skala
+stand - stan,lapak
+critical - kritis,kritis
+chief - utama,kepala
+detail - merinci,rincikan
+switch - saklar
+relevant - relevan,berkaitan
+justice - keadilan, peradilan
+demand - menuntut, permintaan, tuntutan, membutuhkan
+advance - maju, kemajuan, uang muka, di muka
+firm - perusahaan, firma
+species - spesies, jenis
+resort - resor, tempat liburan, pilihan terakhir
+facility - fasilitas, sarana
+minister - menteri
+monitor - monitor, memantau
+vision - penglihatan, visi
+patient - sabar
+actual - sebenarnya, nyata
+satellite - satelit
+root - akar
+shot - tembakan, tegukan
+initial - awal, pertama
+league - liga, aliansi
+chair - memimpin, menjadi ketua
+phase - fase, tahap, periode
+motor - mesin, bermotor, motor
+install - memasang, menginstal
+mass - massa, massal, kerumunan
+breast - dada
+surgery - operasi, pembedahan
+component - komponen, bagian, unsur
+enable - memungkinkan, mengaktifkan, memberi kemampuan
+guarantee - menjamin, jaminan, garansi
+fuel - memberi bahan bakar, memicu
+freedom - kebebasan, kemerdekaan
+stream - sungai kecil, aliran
+pick - pilihan
+hearing - pendengaran, sidang
+therapy - terapi, perawatan
+upper - atas, bagian atas
+prime - utama, terbaik
+urban - perkotaan, kota
+load - muatan, beban, memuat
+finding - temuan, hasil
+challenge - menantang, mempersoalkan
+intended - dimaksudkan, ditujukan
+hire - sewa, penyewaan
+mount - menaiki, meningkat
+rank - peringkat, pangkat, menempatkan
+procedure - prosedur, tata cara
+leadership - kepemimpinan
+faith - iman, kepercayaan
+chain - mengikat, merantai, menghubungkan
+domestic - domestik, dalam negeri, rumah tangga
+reach - jangkauan, jangkauan
+sequence - urutan, rangkaian, susunan
+inch - inci
+opening - pembukaan, lowongan, kesempatan
+reserve - cadangan, menyimpan, memesan
+produce - hasil pertanian, produk pertanian, hasil bumi
+failure - kegagalan
+approval - persetujuan, izin
+draft - draf, rancangan, menyusun
+chart - membuat grafik, menggrafikkan, memetakan
+equal - sama, setara
+matching - cocok, serasi, sepadan
+disc - piringan, cakram, CD
+sponsor - mendanai,sponsor,penyokong
+cast - melempar,pemeran,memilih
+soul - jiwa,roh
+maintain - mempertahankan,memelihara,merawat
+priority - prioritas,keutamaan
+brief - singkat,ringkas,sejenak
+fix - memperbaiki,perbaikan,membetulkan
+handle - menangani,gagang,pegangan
+associate - mengaitkan,berkaitan dengan,bergaul dengan
+gain - mendapatkan,memperoleh,bertambah
+depth - kedalaman,tingkat intensitas
+concept - konsep,gagasan,ide
+origin - asal,asal-usul,sumber
+battle - bertarung,berjuang,pertempuran
+wire - kawat,kabel
+rural - pedesaan, rural
+obtain - memperoleh, mendapatkan
+negative - negatif, jawaban 'tidak'
+proposal - usulan, proposal, rencana
+conduct - melakukan, menyelenggarakan, perilaku
+representative - perwakilan, wakil, representatif
+frequency - frekuensi, seringnya
+minor - kecil, ringan, sepele
+extreme - ekstrem, titik terjauh
+creation - penciptaan, ciptaan
+chairman - ketua, pimpinan
+violence - kekerasan, tindak kekerasan
+permanent - tetap, permanen
+seat - menempatkan, memberi tempat duduk
+philosophy - filsafat, filosofi
+regulation - peraturan, regulasi
+reduction - pengurangan, penurunan
+junior - junior
+whom - siapa, yang
+presence - kehadiran, keberadaan
+majority - mayoritas, sebagian besar
+scheme - skema, rencana
+combination - kombinasi, gabungan
+comfort - kenyamanan, menghibur
+appeal - permohonan, banding, menarik
+beat - ketukan, irama
+household - rumah tangga
+arms - senjata
+contemporary - kontemporer, masa kini
+spot - melihat, mendeteksi
+reasonable - wajar, masuk akal
+relief - kelegaan, lega
+permit - mengizinkan, izin
+proof - bukti
+instance - contoh, kasus
+ideal - ideal, cita-cita
+evil - jahat, kejahatan
+shape - membentuk, mempengaruhi
+concerned - khawatir, peduli
+mixed - campuran, bercampur, campur aduk, beragam
+preparation - persiapan, penyiapan
+attempt - mencoba, usaha, percobaan
+accurate - tepat, akurat
+raw - mentah, belum dimasak
+establish - mendirikan, membentuk, menetapkan
+extent - cakupan,sejauh,tingkat
+aircraft - pesawat,pesawat terbang,pesawat udara
+conflict - konflik,pertentangan,perselisihan
+concern - kekhawatiran,perhatian,kepentingan
+trouble - mengganggu,menyusahkan,menimbulkan masalah
+spread - penyebaran,sebaran,penyebarluasan
+specialist - spesialis,ahli,pakar
+investigation - penyelidikan,investigasi,pemeriksaan
+institution - lembaga,institusi,badan
+seek - mencari,berusaha mendapatkan,mencari-cari
+agenda - agenda,daftar topik,daftar acara
+psychology - psikologi,ilmu jiwa
+wildlife - satwa liar,kehidupan liar,fauna liar
+plain - sederhana,polos,biasa
+launch - meluncurkan,peluncuran,mempublikasikan
+holy - suci, keramat
+bond - ikatan, hubungan
+requirement - persyaratan, kebutuhan
+border - berbatasan dengan, berbatas
+debate - perdebatan, debat, berdebat
+efficient - efisien, hemat
+commitment - komitmen, janji
+constant - konstan, terus-menerus
+pure - murni, bersih
+hell - neraka
+assume - menganggap, berasumsi, mengira
+confidence - kepercayaan diri, keyakinan
+consistent - konsisten, tetap
+objective - tujuan, obyektif
+crew - kru, tim
+genre - genre, jenis, aliran
+slide - meluncur, menggeser, geser
+enhance - meningkatkan, memperbaiki, menguatkan
+contribute - menyumbang, berkontribusi, memberi
+tank - tangki, tank, wadah besar
+estimate - memperkirakan, estimasi, taksiran
+cancel - membatalkan, batalkan
+delay - menunda, penundaan, keterlambatan
+initiative - inisiatif, prakarsa
+examination - pemeriksaan, ujian
+modify - memodifikasi, mengubah, ubah sedikit
+truly - benar-benar, sungguh, nyata
+universe - alam semesta, jagat raya
+perspective - perspektif, sudut pandang, cara pandang
+consideration - pertimbangan, perhatian
+broad - lebar, luas
+labour - pekerjaan, tenaga kerja, buruh
+saving - tabungan
+vary - bervariasi, berbeda, berubah
+contest - lomba, kompetisi, memperebutkan
+sum - jumlah, menjumlahkan
+significantly - signifikan, secara signifikan
+temporary - sementara, temporer
+contribution - kontribusi, sumbangan
+measurement - pengukuran, ukuran
+solar - surya, tenaga surya
+catch - tangkapan
+transition - transisi, peralihan
+split - membagi, perpecahan, percabangan
+heaven - surga, kebahagiaan
+pregnant - hamil, mengandung
+spiritual - spiritual, rohani
+hunting - berburu, perburuan
+shift - menggeser, memindahkan
+flexible - fleksibel, lentur
+numerous - banyak, berjumlah banyak
+relatively - relatif, agak
+crisis - krisis
+massive - besar, masif
+revolution - revolusi
+landscape - pemandangan, lanskap
+rapid - cepat, pesat
+sensitive - sensitif, peka
+calculate - menghitung, memperhitungkan
+broadcast - menyiarkan, siaran
+anniversary - peringatan, ulang tahun
+resident - penduduk, penghuni, residen
+plot - merencanakan, menyusun
+regard - menganggap, menghormati, perhatian
+strike - memukul, menyambar, mogok, pemogokan
+narrow - menyempit, mempersempit
+threat - ancaman, bahaya
+willing - bersedia, rela
+operate - mengoperasikan, menjalankan, beroperasi
+stable - stabil, mantap, tetap
+severe - parah, serius, keras
+generate - menghasilkan, menciptakan, memproduksi
+capture - menangkap, merekam, penangkapan
+desire - keinginan, menginginkan, hasrat
+rubber - karet, getah karet
+inner - dalam, batin, bagian dalam
+tone - nada, intonasi, nuansa
+alarm - menakutkan, membuat khawatir, memperingatkan
+angle - sudut, sudut pandang
+worst - terburuk, yang terburuk
+convert - mengubah, mengonversi
+principle - prinsip, asas
+gang - geng, kelompok kriminal
+fellow - sesama, rekan
+blind - buta
+capable - mampu, cakap
+victory - kemenangan
+joy - kegembiraan, sukacita
+parliament - parlemen, dewan perwakilan
+citizen - warga negara, warga
+absolute - mutlak,absolut,total
+concentration - konsentrasi,perhatian
+evaluate - menilai,mengevaluasi
+tropical - tropis
+bet - bertaruh,taruhan
+existence - keberadaan,eksistensi
+apparently - sepertinya,kata-kata,katanya
+surrounding - sekitar,sekeliling
+popularity - popularitas,kepopuleran
+desert - meninggalkan,mengabaikan
+worse - lebih buruk,terburuk
+fundamental - fundamental,dasar,mendasar
+somewhat - agak,sedikit
+emphasis - penekanan,penegasan
+aspect - aspek, sisi
+crash - tabrakan, benturan, menabrak
+shadow - bayangan
+infection - infeksi, jangkitan
+expense - biaya, pengeluaran
+extend - memperpanjang, memperluas
+entirely - sepenuhnya, seluruhnya
+rescue - menyelamatkan, penyelamatan
+closely - dengan cermat, dengan seksama
+shooting - penembakan, pemotretan
+elsewhere - di tempat lain, di lain tempat
+conservative - konservatif, tradisional
+shock - mengejutkan, kejutan, syok
+demonstrate - menunjukkan, memperagakan
+rush - terburu-buru, tergesa-gesa, serbuan, dorongan
+whereas - sedangkan, padahal
+acceptable - dapat diterima,boleh
+satisfied - puas,senang
+sentence - menjatuhkan hukuman,menghukum
+wealth - kekayaan,harta
+venue - tempat,tempat acara,lokasi
+vital - sangat penting,penting,krusial
+obligation - kewajiban,tanggung jawab
+insight - wawasan,pemahaman
+outcome - hasil,akibat
+armed - bersenjata,dilengkapi senjata
+partly - sebagian
+hunt - perburuan
+moral - moral,etika,pelajaran
+burn - luka bakar
+tough - tangguh,kuat,sulit
+incident - insiden, kejadian
+decrease - menurun, berkurang, pengurangan
+minority - minoritas, kelompok kecil
+defence - pertahanan, pembelaan
+wise - bijaksana, arif
+vitamin - vitamin, zat gizi
+widely - secara luas, luas
+emotional - emosional, mudah tersentuh
+fault - kesalahan, kelalaian
+silk - sutra, kain sutra
+hurt - sakit, luka
+slip - tergelincir, menyisipkan
+witness - saksi, menyaksikan
+assess - menilai, menaksir, mengkaji
+loose - longgar, tidak ketat
+increasingly - semakin,kian
+routine - rutin,biasa
+basically - pada dasarnya,pada intinya,sebenarnya
+pace - tempo,kecepatan,langkah
+wage - upah,gaji
+observation - pengamatan,observasi,catatan
+opposition - penentangan,oposisi
+recall - mengingat,teringat
+rapidly - dengan cepat,pesat,cepat
+vast - luas,sangat luas,besar
+outline - garis besar,menguraikan,merangkum
+wrap - membungkus,membalut,melilit
+licence - izin,lisensi,surat izin
+discipline - disiplin,latihan
+commonly - umumnya,sering,biasa
+inform - memberi tahu, memberi informasi
+cry - menangis, teriakan
+largely - sebagian besar, terutama
+stretch - meregang, meregangkan, rentang, bagian
+furthermore - selain itu, lebih jauh lagi
+decline - menolak, menurun, penurunan
+adopt - mengadopsi, menganut
+outer - luar, terluar
+crop - tanaman, hasil panen
+reputation - reputasi, nama baik
+curve - lengkungan, tikungan
+passage - bagian, lorong
+logical - logis, masuk akal
+criticism - kritik, kritikan
+initially - awalnya, pada awalnya
+pointed - runcing, tajam
+mistake - salah, keliru
+mineral - mineral
+fortune - keberuntungan, nasib, kekayaan
+exploration - eksplorasi, penjelajahan
+tune - melodi, lagu, irama
+slave - budak, hamba
+ethical - etis, bermoral
+struggle - berjuang, perjuangan, kesulitan
+ultimately - akhirnya, pada akhirnya
+artificial - buatan, artifisial
+constantly - terus-menerus, selalu
+resolve - menyelesaikan, memutuskan, bertekad
+bunch - seikat, sekelompok, kumpulan
+lung - paru-paru
+tale - kisah,cerita
+opposed - menentang,berseberangan
+cure - menyembuhkan,obat,pengobatan
+harm - bahaya,kerusakan,merugikan
+engage - terlibat,ikut serta
+suspect - mencurigai,tersangka
+crucial - krusial,penting
+pitch - nada,tinggi nada
+offensive - menyinggung,menyakitkan
+dozen - lusin,selusin
+occasionally - kadang-kadang,sesekali
+apparent - jelas,nyata
+recover - pulih,sembuh
+fold - lipat,lipatan,lekukan
+approve - menyetujui,meluluskan
+desperate - putus asa, terdesak, sangat membutuhkan
+participant - peserta, partisipan
+drag - menarik, menggeser, menyeret
+rely - bergantung, mengandalkan, bersandar pada
+silence - hening, keheningan, sunyi
+organ - organ tubuh, organ
+satisfy - memuaskan, memenuhi
+shelter - tempat berlindung, melindungi, berteduh
+preserve - melestarikan, menjaga, mengawetkan
+praise - pujian, memuji
+realistic - realistis, masuk akal
+float - mengapung, melayang
+acquire - memperoleh, mendapatkan, mengakuisisi
+retain - mempertahankan, menyimpan, mengingat
+tunnel - terowongan, tunnel
+distribute - mendistribusikan, membagikan, menyalurkan
+dramatic - dramatis, mengesankan
+nevertheless - meskipun begitu, tetap, namun
+flame - nyala api, api
+elderly - lansia, orang tua, berusia lanjut
+extraordinary - luar biasa, istimewa
+illustration - ilustrasi, gambar, contoh
+construct - membangun, menyusun, membentuk
+detect - mendeteksi, menemukan, mengetahui
+complicated - rumit, kompleks, sulit
+collapse - runtuh, ambruk, jatuh
+barrier - penghalang, hambatan, pembatas
+arise - muncul, timbul, terjadi
+reveal - mengungkapkan, memperlihatkan, menyingkap
+strict - ketat, tegas, disiplin
+enquiry - pertanyaan, permintaan informasi
+intense - intens, sangat kuat
+steady - stabil, mantap, tetap
+blame - menyalahkan, salah, kesalahan
+decent - layak, pantas, baik
+anger - kemarahan, marah
+rid - menghilangkan, membersihkan, membebaskan
+alter - mengubah, memodifikasi, merubah
+reward - hadiah, imbalan, penghargaan
+artistic - artistik, kreatif
+slight - sedikit, ringan, kecil
+deeply - sangat, amat, dengan mendalam
+pursue - mengejar, mengikuti, mengejar tujuan
+grab - meraih, mengambil, ambil
+observe - mengamati, memperhatikan, melihat
+bacteria - bakteri
+transform - mengubah, mentransformasi
+bullet - peluru
+encounter - menghadapi, menemui, bertemu
+notion - gagasan, anggapan
+defend - melindungi, membela, mempertahankan
+aggressive - agresif
+dig - menggali
+deny - menyangkal, menolak
+folding - dapat dilipat, lipat
+prospect - prospek, kemungkinan
+cite - mengutip, menyebutkan
+imagination - imajinasi, daya khayal
+shade - naungan, teduh
+rhythm - ritme, irama
+unexpected - tak terduga, tidak terduga
+characteristic - ciri khas, karakteristik, ciri
+defeat - mengalahkan, kekalahan
+shame - malu, rasa malu, aib
+wherever - di mana pun, ke mana pun
+surround - mengelilingi, mengitari
+divide - pemisahan, pembagian, perbedaan
+deserve - layak, pantas
+nerve - syaraf, keberanian, nyali
+acknowledge - mengakui, menyatakan
+impressed - terkesan, kagum
+slope - lereng, kemiringan, menurun, miring
+lean - bersandar, condong, membungkuk
+excuse - alasan, memaafkan, izin
+courage - keberanian, nyali
+settle - menetap, menyelesaikan, menyesuaikan diri
+propose - mengusulkan, menganjurkan
+criterion - kriteria, ukuran
+phenomenon - fenomena, kejadian
+conscious - sadar, mengetahui
+remark - komentar, mengomentari, ucapan
+convinced - yakin, percaya
+gradually - secara bertahap, perlahan-lahan
+afterwards - setelahnya, kemudian
+opponent - lawan, lawan tanding
+wound - luka, melukai
+elect - memilih
+sticky - lengket, rekat
+delight - kegembiraan, membahagiakan, menggembirakan
+declare - mengumumkan, menyatakan
+affair - urusan, acara, perselingkuhan
+heel - tumit
+justify - membenarkan, memberi alasan
+possess - memiliki, menguasai
+hollow - berongga, kosong
+harmful - berbahaya, merugikan
+mysterious - misterius, aneh
+pose - menempatkan, menimbulkan
+nightmare - mimpi buruk, pengalaman buruk
+impose - menerapkan, memaksakan
+favour - mendukung, lebih menyukai
+urge - mendorong, mendesak
+creature - makhluk, binatang
+sympathy - simpati, belas kasihan
+resist - melawan, menahan diri
+bent - melengkung,bengkok,terlipat
+interpret - menafsirkan,menerjemahkan
+bitter - pahit,getir
+honour - kehormatan,menghormati
+illustrate - mengilustrasikan,menjelaskan
+shallow - dangkal,cetek
+pile - tumpukan,menumpuk
+humour - humor,selera humor
+offence - pelanggaran,penghinaan
+decoration - dekorasi,hiasan
+adapt - menyesuaikan,mengadaptasi
+neat - rapi,bersih,teratur
+imply - menunjukkan,menyiratkan
+critic - kritikus,pengulas
+enthusiasm - antusiasme,semangat
+confusing - membingungkan,tidak jelas
+weakness - kelemahan,kekurangan
+scream - menjerit,teriak,jeritan
+emerge - muncul,terlihat
+pupil - murid,siswa,pupil
+expectation - harapan,ekspektasi
+interrupt - mengganggu,memotong
+shocked - terkejut,kaget
+delighted - sangat senang,gembira
+judgement - penilaian,keputusan
+regret - menyesal,penyesalan
+oppose - menentang,berlawanan
+lively - meriah,bersemangat,enerjik
+sweep - menyapu,menyingkirkan
+expose - membuka,mengungkapkan,memaparkan
+inspire - mengilhami, memberi inspirasi
+stiff - kaku, keras
+accompany - mendampingi, menemani, mengiringi
+hesitate - ragu-ragu, bimbang
+rub - menggosok, mengusap
+emphasize - menekankan, mengutamakan
+steep - curam, terjal
+forgive - memaafkan, mengampuni
+depressed - tertekan, depresi
+wealthy - kaya, mewah
+govern - memerintah, mengatur
+feather - bulu
+owe - berhutang, harus membayar
+melt - mencair, meleleh
+curved - melengkung, berbentuk lengkung
+swear - bersumpah, mengumpat
+threaten - mengancam
+enthusiastic - antusias, bersemangat
+anxious - cemas, khawatir
+insist - bersikeras, menegaskan
+deliberately - dengan sengaja, sengaja
+obey - mematuhi, menaati
+multiply - mengalikan, bertambah
+humorous - lucu, jenaka
+dominate - menguasai, mendominasi
+abandon - meninggalkan, meninggalkan begitu saja
+psychologist - psikolog
+beg - memohon, meminta dengan sungguh-sungguh
+sincere - tulus, sungguh-sungguh
+dismiss - mengusir, menolak, membubarkan
+deliberate - sengaja, berhati-hati
+impress - mengesankan, membuat kagum
+circumstance - keadaan, situasi, kondisi
+whisper - berbisik, bisik
+unconscious - tidak sadar, tak sadarkan diri
+ashamed - malu, merasa bersalah
+stare - menatap, memandangi
+upwards - ke atas, naik
+depressing - menyedihkan, membuat sedih
+offend - menyinggung, membuat tersinggung
+criticize - mengkritik, kritik
+accuse - menuduh, tuduh
+dishonest - tidak jujur, curang
+impatient - tidak sabar, gelisah
+downwards - ke bawah, turun
+bear - menanggung, menahan, bertahan
+close - akhir, penutupan
+long-term - jangka panjang, berjangka panjang
+pension - pensiun, tunjangan pensiun
+plus - tambahan, ditambah, plus
+tear - merobek, mengoyak, robek
+tear - air mata
+wind - melilit, membelit, berkelok
+can - kaleng, dapat
+one - satu, seorang
+do - melakukan, mengerjakan
+like - suka, seperti, kegemaran
+last - terakhir, bertahan
+long - panjang, lama
+live - langsung, tinggal, hidup
+second - kedua, detik
+light - ringan, cahaya, terang
+close - dekat, menutup
+bank - bank, lembaga keuangan
+kind - baik, ramah, jenis
+match - pertandingan, cocok, mencocokkan
+minute - sangat kecil, menit
+lie - bohong, kebohongan
+o'clock - tepat, pukul
+info - info, informasi
+terms - syarat, istilah
+forum - forum, ruang diskusi
+index - indeks, daftar
+rating - peringkat, penilaian
+password - kata sandi, password
+audio - audio,suara
+making - pembuatan,proses pembuatan
+id - id,naluri
+format - format,tata letak
+electronics - elektronika,elektronik,perangkat elektronik
+database - basis data,database
+federal - federal,nasional
+mortgage - hipotek,KPR,kredit pemilikan rumah
+corporation - korporasi,perusahaan besar
+teens - remaja,masa remaja
+bid - tawaran,menawar
+logo - logo,simbol
+registration - pendaftaran,registrasi
+mode - mode,cara kerja
+super - super,hebat,luar biasa
+foundation - fondasi,dasar,landasan
+prior - sebelumnya,terdahulu
+navigation - navigasi,penunjuk arah
+kit - perlengkapan,set,paket
+retail - ritel,eceran
+input - masukan,input
+valid - sah,berlaku,valid
+testing - pengujian,tes
+abstract - abstrak,konseptual
+output - produksi,hasil,keluaran
+resolution - resolusi,keputusan,penyelesaian
+assistance - bantuan,pertolongan
+graphics - grafik,gambar
+protein - protein
+transportation - transportasi,angkutan
+membership - keanggotaan, keikutsertaan
+moving - menyentuh, mengharukan
+programming - pemrograman, pengkodean
+evaluation - evaluasi, penilaian
+monthly - bulanan, setiap bulan
+basket - keranjang
+weekly - mingguan, setiap minggu
+installation - instalasi, pemasangan
+auction - lelang, pelelangan
+random - acak, sembarang
+certificate - sertifikat, piagam
+motion - gerakan, mosi
+trading - perdagangan, jual-beli
+coverage - cakupan, liputan, perlindungan
+naked - telanjang, tanpa penutup
+publishing - penerbitan, industri penerbitan
+palm - telapak tangan
+manufacturing - manufaktur, produksi
+fantasy - fantasi, khayalan
+bug - serangga, bug, kesalahan (program)
+rose - mawar
+joint - bersama, gabungan, sendi
+reporting - pelaporan, peliputan, laporan
+nursing - keperawatan, perawatan pasien
+recovery - pemulihan, pulih
+comprehensive - komprehensif, menyeluruh, lengkap
+universal - universal, umum
+counter - konter, meja, menentang, membalas
+automatically - secara otomatis, otomatis
+workshop - lokakarya, bengkel, kursus singkat
+extension - perpanjangan, tambahan
+golden - emas, keemasan
+lighting - pencahayaan, penerangan
+gene - gen
+icon - ikon, simbol, tokoh ikonik
+delete - hapus, menghapus
+aids - bantuan, alat bantu
+graphic - grafis, bergambar
+tag - label, tanda, menandai
+framework - kerangka, kerangka kerja
+disk - disk, cakram
+revenue - pendapatan, hasil
+gaming - permainan video, bermain game
+clip - klip, penjepit
+partnership - kemitraan, kerja sama
+editorial - editorial, esai opini
+economics - ekonomi, ilmu ekonomi
+acid - asam, zat asam
+failed - gagal
+ultimate - akhir, utama, terbaik
+forecast - ramalan, prakiraan
+accuracy - akurasi, ketepatan
+dynamic - dinamis, dinamika, energik
+gender - jenis kelamin, gender, identitas gender
+agriculture - pertanian, agrikultur
+infrastructure - infrastruktur, prasarana
+nutrition - nutrisi, gizi
+instant - seketika, instan, segera
+automatic - otomatis
+healthcare - pelayanan kesehatan, layanan kesehatan, perawatan kesehatan
+participation - partisipasi, keikutsertaan
+convention - konvensi, pertemuan, kongres
+principal - utama, kepala sekolah
+cruise - pelayaran, kapal pesiar, berlayar, melaju
+dealer - penjual, pedagang
+nearby - dekat, di dekat sini, terdekat
+exposure - paparan, keterpaparan
+signature - tanda tangan
+circuit - sirkuit, rangkaian, lintasan
+hip - pinggul
+promotion - promosi, kenaikan jabatan
+dot - titik, noda
+hidden - tersembunyi, disembunyikan
+revision - revisi, perbaikan
+conservation - konservasi, pelestarian
+evolution - evolusi, perkembangan
+operator - operator, pengendali, penyelenggara
+usage - penggunaan, pemakaian
+ink - tinta
+lane - jalur, lajur, lorong
+sporting - sportif, adil
+organic - organik, alami
+equivalent - setara, ekuivalen
+curriculum - kurikulum, silabus
+investor - investor, penanam modal
+elementary - dasar, elementer
+exit - keluar, pintu keluar, jalan keluar
+highway - jalan raya, jalan tol, jalan utama
+booking - pemesanan, reservasi
+portion - bagian, porsi
+notebook - buku catatan,buku tulis
+disabled - difabel,cacat,dinonaktifkan
+retirement - pensiun
+visa - visa,izin masuk
+lens - lensa
+democratic - demokratis
+bound - terikat,dibatasi
+recognition - pengakuan,pengenalan
+territory - wilayah,daerah
+disability - disabilitas,cacat
+extensive - luas,ekstensif
+affordable - terjangkau
+outstanding - luar biasa,istimewa
+tournament - turnamen,kejuaraan
+terminal - terminal, akhir
+empire - kekaisaran, imperium
+newly - baru saja, baru
+expansion - perluasan, ekspansi
+downtown - pusat kota, di pusat kota, ke pusat kota
+implement - menerapkan, melaksanakan
+sufficient - cukup, memadai
+awareness - kesadaran, pemahaman
+governor - gubernur, penguasa
+democracy - demokrasi
+insert - memasukkan, menyisipkan
+biological - biologis
+romance - romansa, kisah cinta
+bargain - barang murah, kesepakatan
+satisfaction - kepuasan, rasa puas
+intellectual - intelektual, cendekia, intelektualis
+carbon - karbon
+interaction - interaksi, hubungan
+dependent - bergantung, tergantung
+mechanical - mekanis, mekanik
+applicant - pelamar, pemohon
+diversity - keberagaman
+deposit - setoran, deposit, uang muka
+seminar - seminar, lokakarya
+specify - menentukan, menyebutkan, menjelaskan
+concrete - konkret, nyata, beton
+completion - penyelesaian, selesainya
+voting - pemungutan suara, voting
+consumption - konsumsi, penggunaan
+consultant - konsultan, penasihat
+ownership - kepemilikan
+sustainable - berkelanjutan, lestari
+innovation - inovasi, pembaruan
+parallel - sejajar, paralel
+bold - berani, tegas
+opera - opera
+asset - aset, kekayaan
+exception - pengecualian, kecualian
+duration - durasi, lamanya
+fabric - kain, tekstil, struktur
+primarily - terutama, khususnya
+recruitment - rekrutmen, perekrutan
+cute - imut, lucu
+expertise - keahlian, kepakaran
+mechanism - mekanisme, cara kerja
+welfare - kesejahteraan, bantuan sosial
+peer - teman sebaya, sejawat
+innovative - inovatif, baru, kreatif
+legend - legenda, tokoh legendaris
+monster - monster, raksasa
+formation - formasi, pembentukan, susunan
+rail - rel, pegangan
+determination - tekad, keteguhan
+animation - animasi, kartun
+rob - merampok, merampas
+ongoing - sedang berlangsung, berkelanjutan
+era - era, zaman
+analyst - analis
+attachment - lampiran, keterikatan
+comic - komik, lucu
+jet - jet, pesawat jet
+crack - retak, celah
+craft - kerajinan, keterampilan, membuat
+terrorism - terorisme
+ethnic - etnis, suku
+vertical - vertikal, tegak
+interpretation - interpretasi, penafsiran, makna
+deck - dek, geladak, teras
+temple - kuil, pelipis
+genetic - genetik, turun-temurun
+immigration - imigrasi, perpindahan masuk
+inquiry - pertanyaan, penyelidikan, permintaan informasi
+exhibit - pameran, memamerkan, pajangan
+visible - terlihat, kelihatan
+receiver - penerima, alat penerima
+progressive - progresif, maju, berkembang
+championship - kejuaraan, pertandingan
+depression - depresi, kemerosotan
+tissue - tisu, tisu kertas
+fraud - penipuan, kecurangan
+workplace - tempat kerja, lingkungan kerja
+clinic - klinik, pusat kesehatan
+packet - paket, bungkus
+placement - penempatan, peletakan
+subsequent - berikutnya, selanjutnya
+mayor - wali kota, walikota
+adequate - cukup, memadai
+hence - oleh karena itu, jadi
+occupation - pekerjaan, profesi
+radiation - radiasi, pancaran
+overseas - luar negeri, di luar negeri, ke luar negeri
+globe - bola dunia, globe
+medication - obat, pengobatan
+pride - kebanggaan, rasa bangga
+independence - kemandirian, kebebasan, kemerdekaan
+survival - kelangsungan hidup, bertahan hidup
+screening - penyaringan, skrining, pemeriksaan
+lifetime - seumur hidup, masa hidup
+puzzle - teka-teki, puzzle
+penalty - hukuman, denda
+casual - santai, kasual, tidak formal
+divorce - perceraian, bercerai
+boost - meningkatkan, dorongan, peningkatan
+scholarship - beasiswa
+pension - pensiun, uang pensiun
+diverse - beragam, beranekaragam, berbeda-beda
+genuine - asli, tulus, jujur
+overnight - semalaman, dalam semalam
+exceed - melebihi, melampaui
+probability - kemungkinan, peluang, probabilitas
+literary - sastra, berkaitan dengan sastra
+pill - pil, tablet, obat
+theft - pencurian
+seeker - pencari
+wisdom - kebijaksanaan, hikmah
+deadline - batas waktu, tenggat waktu, deadline
+shore - pantai, tepi, tepian
+destruction - kehancuran, perusakan
+disorder - gangguan, kelainan
+conventional - konvensional, tradisional, biasa
+habitat - habitat, tempat hidup
+punk - punk, punker, musik punk
+besides - selain itu, selain, juga
+collector - kolektor, pengumpul
+convenience - kenyamanan, kemudahan
+terror - teror, ketakutan hebat, ketakutan
+clerk - pegawai, pramuniaga, petugas
+orchestra - orkestra, orkes
+moreover - selain itu, lebih lagi
+lottery - lotre, undian
+aside - di samping, terpisah, menjauh
+trace - jejak, bekas, menelusuri
+voluntary - sukarela
+consult - berkonsultasi, memeriksa
+greatly - sangat, amat
+arrow - panah, anak panah
+weird - aneh, ganjil
+oxygen - oksigen
+stroke - sapuan, pukulan, stroke
+headquarters - kantor pusat, markas besar
+hook - kait, mengait, pengait
+proceed - melanjutkan, lanjutkan
+timing - penentuan waktu, waktu
+donation - donasi, sumbangan
+workforce - tenaga kerja, angkatan kerja
+founder - pendiri, perintis
+steam - uap
+restore - memulihkan, mengembalikan
+variation - variasi, perubahan
+chase - mengejar, kejar-kejaran
+fame - ketenaran, popularitas
+extract - ekstrak, kutipan, mengekstrak
+eliminate - menghilangkan, menyingkirkan, membuang
+preference - preferensi, kesukaan, pilihan
+shaped - berbentuk, berbentuk seperti
+instantly - segera, langsung, seketika
+artwork - karya seni, karya
+terrorist - teroris, pelaku teror
+suffering - penderitaan, kesengsaraan
+neutral - netral, tidak memihak
+rat - tikus
+spectacular - spektakuler, mengagumkan, memukau
+jury - juri, dewan juri
+potentially - mungkin, berpotensi, secara potensial
+considerable - besar, signifikan, cukup besar
+alien - asing, makhluk asing, orang asing
+thesis - tesis, skripsi, disertasi
+frequent - sering, kerap
+distinct - khas, berbeda
+hopefully - semoga, mudah-mudahan
+differ - berbeda, tidak sama
+candle - lilin
+formerly - dulunya, sebelumnya
+comparative - komparatif, secara komparatif
+strictly - dengan ketat, secara ketat
+psychological - psikologis
+elegant - elegan, anggun
+margin - tepi, margin, selisih
+fake - palsu, tiruan
+commander - komandan, panglima
+interval - interval, jeda, selang
+spare - cadangan, ekstra, menyisakan, meluangkan
+proportion - proporsi, bagian, perbandingan
+significance - kepentingan, makna, arti
+scenario - skenario, kemungkinan, rencana
+exotic - eksotis, asing, menarik
+mate - teman, pasangan, berpasangan, kawin
+grocery - toko bahan makanan, bahan makanan, toko kelontong
+emission - emisi, pelepasan, keluaran
+balanced - seimbang, berimbang
+exclude - mengecualikan, mengeluarkan, tidak memasukkan
+anxiety - kecemasan, kegelisahan
+prompt - mendorong, mengingatkan, memicu
+precious - berharga, amat berharga
+annually - setiap tahun, tahunan
+essentially - pada dasarnya, pada intinya, pada hakikatnya
+isolated - terisolasi, terpencil
+compound - senyawa, campuran
+technological - teknologis, terkait teknologi
+demonstration - unjuk rasa, demonstrasi
+addiction - kecanduan, ketergantungan
+identical - identik, sama persis
+observer - pengamat
+somehow - entah bagaimana
+adjust - menyesuaikan, mengatur
+sophisticated - canggih, berkelas
+darkness - kegelapan
+manufacture - memproduksi, membuat
+challenging - menantang, sulit
+landing - pendaratan, pelataran
+composer - komponis, pencipta musik
+bias - bias, prasangka, kecenderungan
+dairy - susu, produk susu, olahan susu
+tap - keran, ketuk, mengetuk
+additionally - selain itu, tambahan, lebih lagi
+martial - militer, perang, bela diri
+wheat - gandum
+unity - persatuan, kesatuan
+parade - pawai, parade
+trigger - pemicu, memicu
+fever - demam
+inflation - inflasi
+reasonably - cukup, wajar, masuk akal
+treasure - harta karun, harta
+limitation - batasan, keterbatasan
+curious - penasaran, ingin tahu
+stunning - menakjubkan, memukau
+ton - ton
+immune - kebal
+incorrect - salah, tidak benar
+perception - persepsi, pandangan
+canal - kanal, terusan
+dive - menyelam, loncatan
+assumption - anggapan, asumsi
+incentive - insentif, dorongan
+assure - menjamin, meyakinkan
+brick - bata, batu bata
+shortly - segera, sebentar lagi
+cabin - kabin, pondok
+journalism - jurnalistik, kewartawanan
+interact - berinteraksi, berhubungan
+gorgeous - cantik, menawan, indah
+tribe - suku, klan, komunitas
+skilled - terampil, mahir, cekatan
+confusion - kebingungan, bingung
+medal - medali
+harbour - pelabuhan, dermaga
+bat - kelelawar, pemukul (tongkat)
+precise - tepat, akurat
+cave - gua, goa
+creativity - kreativitas, daya cipta
+overcome - mengatasi, mengalahkan
+inspector - inspektur, pemeriksa, pengawas
+trap - perangkap, jebakan
+fool - orang bodoh, tolol, bodoh
+racial - rasial, berkaitan dengan ras
+integrate - menggabungkan, mengintegrasikan
+jail - penjara, sel
+scratch - goresan, menggaruk, mencakar
+rocket - roket
+nasty - menjijikkan, kotor, kasar
+invasion - invasi, pencerobohan, serangan
+strengthen - memperkuat, menguatkan
+motivation - motivasi, dorongan
+consistently - konsisten, secara konsisten
+subsequently - kemudian, setelah itu, selanjutnya
+thumb - ibu jari
+restriction - pembatasan, larangan, pembatas
+incorporate - memasukkan, menggabungkan, menginkorporasikan
+dominant - dominan, unggul, utama
+sponsorship - sponsorship, sponsor, dukungan
+fraction - pecahan,fraksi
+uncertainty - ketidakpastian,keraguan
+marker - spidol,penanda
+beneficial - bermanfaat,berguna,menguntungkan
+fabulous - luar biasa,menakjubkan,hebat
+literally - secara harfiah,benar-benar
+spice - rempah,bumbu
+tension - ketegangan,tegangan
+envelope - amplop,sampul
+remarkable - luar biasa,menakjubkan,istimewa
+assign - menugaskan,memberi tugas,menetapkan
+accommodate - mengakomodasi,menampung,memenuhi kebutuhan
+lyric - lirik,bait lagu
+dump - membuang,meninggalkan,menumpahkan
+warming - pemanasan,penghangatan
+entrepreneur - wirausahawan, pengusaha
+excessive - berlebihan, terlalu banyak
+consequently - akibatnya, oleh karena itu
+freely - bebas, leluasa
+briefly - secara singkat, sebentar
+genius - jenius, brilian
+barely - hampir tidak, nyaris
+balloon - balon
+urgent - mendesak, penting
+indication - tanda, petunjuk
+roughly - kira-kira, sekitar
+accurately - dengan tepat, akurat
+thoroughly - sepenuhnya, secara menyeluruh, tuntas
+questionnaire - kuesioner, angket
+dare - berani, menantang
+conspiracy - konspirasi, persekongkolan
+evident - jelas, nyata
+tackle - menangani, tekel
+panic - panik
+basement - ruang bawah tanah, basement
+efficiently - efisien, dengan efisien
+textbook - buku teks, buku pelajaran
+entertaining - menghibur, menyenangkan
+hypothesis - hipotesis, dugaan
+precisely - tepat, dengan tepat
+widespread - meluas, luas
+homeless - tunawisma, tidak punya rumah
+publicity - perhatian publik, publisitas
+marathon - maraton, lomba lari jarak jauh
+badge - lencana, tanda pengenal
+wrist - pergelangan tangan
+civilization - peradaban
+helmet - helm
+tsunami - tsunami
+scholar - cendekiawan,sarjana
+accomplish - mencapai,menyelesaikan
+myth - mitos
+gig - pertunjukan,pekerjaan singkat
+accent - aksen,logat
+fare - tarif,ongkos
+herb - herba,tanaman obat
+cliff - tebing,jurang
+ballet - balet,tari balet
+distant - jauh,terpencil
+worm - cacing
+deadly - mematikan,berbahaya
+necessity - kebutuhan,keperluan
+obesity - obesitas,kegemukan
+survivor - penyintas,orang yang selamat
+undertake - mengambil alih,mengemban
+tear - air mata,merobek
+tragedy - tragedi,malapetaka
+lately - akhir-akhir ini,baru-baru ini
+likewise - demikian juga,sama-sama
+charming - menawan,menarik
+restrict - membatasi,mengekang
+beside - di samping,tepat di sebelah
+ladder - tangga
+dramatically - drastis,dengan drastis,secara mencolok
+negotiation - negosiasi,perundingan
+controversial - kontroversial,diperdebatkan
+blanket - selimut,penutup
+pursuit - pencarian,usaha,pengejaran
+greenhouse - rumah kaca
+colony - koloni,pemukiman
+temporarily - sementara
+transmit - mengirim,mentransmisikan,menyalurkan
+hunger - lapar,rasa lapar
+surgeon - dokter bedah,ahli bedah
+magnificent - megah,indah,luar biasa
+norm - norma,kebiasaan,standar umum
+fossil - fosil
+therapist - terapis,konselor
+promising - menjanjikan,penuh harapan
+thorough - teliti,menyeluruh,tuntas
+cope - mengatasi, menghadapi
+controversy - kontroversi, perdebatan
+choir - paduan suara, koor
+spokesman - juru bicara, wakil
+sufficiently - cukup, memadai
+racism - rasisme
+modest - sederhana, rendah hati
+clarify - menjelaskan, memperjelas
+activate - mengaktifkan, menghidupkan
+depart - berangkat, meninggalkan
+considerably - jauh lebih, secara signifikan
+useless - tidak berguna, sia-sia
+enjoyable - menyenangkan, enak
+negotiate - bernegosiasi, menegosiasikan
+exploit - memanfaatkan, mengeksploitasi
+permanently - secara permanen, selamanya
+distinguish - membedakan
+patience - kesabaran
+sometime - suatu saat, kapan-kapan
+alongside - di samping, bersama dengan
+probable - mungkin, kemungkinan besar
+appropriately - dengan tepat, sesuai
+withdraw - mengambil, mundur, menarik diri
+pause - jeda, berhenti sejenak
+globalization - globalisasi
+corridor - koridor, lorong
+rebuild - membangun kembali, merekonstruksi
+memorable - berkesan, mudah diingat
+monument - monumen, tugu, bangunan peringatan
+loyal - setia, loyal
+spite - dendam,keinginan menyakiti
+guideline - pedoman,garis panduan
+tendency - kecenderungan,tren
+embrace - menerima,memeluk
+purely - semata-mata,hanya
+skull - tengkorak,kerangka kepala
+adequately - secara memadai,cukup
+fragment - pecahan,fragmen
+recruit - merekrut,rekrutan,rekrut
+ambulance - ambulans
+scandal - skandal,kisruh
+rival - saingan,bersaing
+accountant - akuntan,penyusun laporan keuangan
+offender - pelanggar,penjahat
+refugee - pengungsi
+mechanic - montir, mekanik
+firmly - dengan kuat, tegas
+outfit - pakaian, setelan, busana
+altogether - sepenuhnya, total, sama sekali
+equip - membekali, melengkapi, menyiapkan
+compulsory - wajib, harus, diwajibkan
+severely - parah, sangat
+whoever - siapa pun, siapa saja
+regulate - mengatur, mengendalikan, menata
+shortage - kekurangan, kelangkaan
+spill - menumpahkan, tumpah
+goodness - kebaikan, ya ampun
+bombing - pengeboman, serangan bom
+inevitable - tak terelakkan, pasti
+swallow - menelan, telan
+cue - isyarat, petunjuk
+drought - kekeringan
+heal - sembuh, menyembuhkan
+passionate - bersemangat, bergairah
+economist - ekonom
+litter - sampah, sampah berserakan
+viewpoint - sudut pandang, perspektif
+cheer - sorakan, bersorak
+extensively - secara luas, secara mendalam
+ridiculous - konyol, tidak masuk akal
+elbow - siku
+specialize - mengkhususkan diri, berspesialisasi
+stimulate - merangsang, mendorong
+hilarious - sangat lucu, menggelikan
+unfortunate - naas, malang
+defender - pembela, pelindung
+racist - rasis, orang rasis
+convey - menyampaikan, mengkomunikasikan, menunjukkan
+fond - suka, sayang
+prohibit - melarang, mencegah
+suspend - menangguhkan, menggantung
+illusion - ilusi, khayalan, tipuan
+tragic - tragis, menyedihkan
+stance - posisi, sikap
+derive - berasal dari, mendapat, memperoleh
+dull - membosankan, tumpul, kusam
+critically - secara kritis, dengan kritis
+fortunate - beruntung, mujur
+unacceptable - tidak dapat diterima, tidak boleh
+honesty - kejujuran, keterusterangan
+suburb - pinggiran kota, daerah pinggiran
+relieve - meringankan, mengurangi
+evolve - berkembang, berevolusi
+scare - ketakutan, menakutkan
+historian - sejarawan, ahli sejarah
+comprise - terdiri dari, meliputi
+referee - wasit, pengadil
+broadly - secara luas, secara umum
+speculation - spekulasi, dugaan
+shocking - mengejutkan, mengerikan
+anticipate - mengharapkan, mengantisipasi
+unite - menyatukan, bersatu
+ruin - menghancurkan, merusak, kehancuran
+openly - terbuka, secara terbuka
+convincing - meyakinkan
+optimistic - optimis, bersangka baik
+certainty - kepastian, keyakinan
+cheek - pipi, sisi bokong
+predictable - dapat diprediksi, terduga, mudah ditebak
+pity - kasihan, belas kasihan
+accidentally - tidak sengaja, secara tidak sengaja
+steadily - stabil, secara konsisten, terus-menerus
+undergo - mengalami, menjalani
+troop - pasukan, rombongan
+inevitably - tak terelakkan, pasti
+nowadays - sekarang ini, dewasa ini, saat ini
+perceive - merasakan, menyadari, menganggap
+disappointment - kekecewaan
+robbery - perampokan, pencurian dengan kekerasan
+amusing - menghibur, lucu
+risky - berisiko, berbahaya
+desperately - sangat, dengan putus asa
+reinforce - memperkuat, menguatkan
+emotionally - secara emosional
+absorb - menyerap, menyedot
+occupy - mengisi, menempati, menduduki
+chop - mencincang, memotong, menebang
+compose - menyusun, mengarang, membuat
+miner - penambang
+spectator - penonton, pengamat
+obstacle - halangan, rintangan
+gesture - isyarat, gerakan
+litre - liter
+fundamentally - pada dasarnya, pada intinya
+metaphor - metafora, kiasan
+furious - sangat marah, murka
+sympathetic - penuh pengertian, bersimpati
+isolate - mengisolasi, memisahkan
+remarkably - luar biasa, sangat
+stall - kios, kemandekan
+miserable - sengsara, sangat sedih
+trillion - triliun
+apology - permintaan maaf, permohonan maaf
+awkward - canggung, janggal
+wander - mengembara, berjalan tanpa tujuan
+relieved - lega
+ancestor - leluhur, nenek moyang
+mosque - masjid
+terribly - sangat, amat
+implication - implikasi, akibat tersirat
+sibling - saudara kandung, saudara
+genuinely - benar-benar, dengan tulus
+flavour - rasa, cita rasa
+motivate - memotivasi, mendorong
+coincidence - kebetulan
+confess - mengaku, mengakui
+fulfil - memenuhi, menepati
+disagreement - perbedaan pendapat, perselisihan
+firefighter - pemadam kebakaran, petugas pemadam kebakaran
+slogan - slogan
+classify - mengelompokkan, mengklasifikasikan
+leaflet - selebaran, brosur
+trait - sifat, ciri
+spokesperson - juru bicara
+resign - mengundurkan diri, mundur
+recession - resesi, kemerosotan ekonomi
+astonishing - menakjubkan, mengagumkan
+devote - mendedikasikan, mencurahkan
+discourage - mencegah, membuat berkecil hati
+colourful - berwarna-warni, penuh warna
+novelist - novelis, pengarang novel
+inherit - mewarisi
+spoil - merusak, memanjakan
+invade - menyerbu, menginvasi
+ethic - etika, nilai moral
+spokeswoman - juru bicara wanita, juru bicara
+broadcaster - penyiar, perusahaan penyiaran
+disturb - mengganggu, mengusik
+forbid - melarang
+reckon - mengira, memperkirakan
+infer - menyimpulkan, menarik kesimpulan
+unfold - membuka, terungkap, berkembang
+speculate - berspekulasi, menebak, menduga
+tonne - ton (1.000 kg), metrik ton
+distract - mengalihkan, mengganggu
+disappoint - mengecewakan, membuat kecewa
+precede - mendahului, lebih dulu terjadi
+settler - pemukim, pendatang, perintis
+starve - kelaparan, mati kelaparan
+firework - kembang api, bunga api
+erupt - meletus, meledak
+inhabitant - penduduk, penghuni
+protester - pengunjuk rasa, demonstran
+terrify - menakutkan, membuat takut
+full-time - penuh waktu, penuh-waktu
+make-up - kosmetik, riasan, make-up
+part-time - paruh waktu, part-time
+short-term - jangka pendek, sementara, singkat
+so-called - yang disebut, disebut, so-called
+rock - batu, mengayun, menggoyang
+lead - memimpin, kepemimpinan, keunggulan
+ring - cincin, dering, berdering
+rest - istirahat, rehat
+race - perlombaan, balapan
+wind - angin, memutar, melilit
+bear - beruang, menanggung, memikul, tahan
+mine - tambang, milikku
+refuse - menolak, tolak
+copyright - hak cipta
+shipping - pengiriman, ongkos kirim
+directory - direktori, daftar
+listing - daftar, iklan
+thread - benang, utas
+archive - arsip, tempat penyimpanan
+log - catatan, log
+auto - mobil, otomatis
+newsletter - buletin, surat kabar internal
+domain - domain, bidang, wilayah
+license - memberi lisensi, memberi izin
+hardware - perangkat keras, hardware
+kingdom - kerajaan
+storage - penyimpanan, ruang penyimpanan
+availability - ketersediaan
+bay - teluk
+casino - kasino
+mature - dewasa, matang
+rental - sewa, penyewaan
+browser - peramban, browser
+interface - antarmuka, antar muka
+enterprise - usaha, perusahaan, proyek
+processing - pengolahan, proses
+republic - republik
+filter - filter, saringan
+default - bawaan, standar
+faculty - fakultas, staf pengajar
+maintenance - pemeliharaan, perawatan
+desktop - desktop, layar utama
+implementation - pelaksanaan, penerapan
+respective - masing-masing
+suite - suite, paket
+skip - melewatkan, melompati
+gear - gir, peralatan, perlengkapan
+documentation - dokumentasi, panduan
+clinical - klinis
+commerce - perdagangan, niaga, e-niaga
+amateur - amatir, bukan profesional
+oral - lisan, oral
+functional - fungsional, berfungsi
+patch - tambalan, bekas, area
+saint - santo, santa
+premium - premi, biaya tambahan
+attorney - pengacara, kuasa hukum
+upgrade - pembaruan, peningkatan
+administrative - administratif
+integrated - terintegrasi, terpadu
+configuration - konfigurasi,susunan
+merchant - pedagang,saudagar
+compliance - kepatuhan,pemenuhan
+marine - kelautan,laut,maritim
+acceptance - penerimaan,persetujuan
+abuse - penyalahgunaan,penganiayaan,menyalahgunakan
+interactive - interaktif,saling berinteraksi
+offering - penawaran,pemberian
+variable - variabel,berubah-ubah
+applicable - berlaku,dapat diterapkan
+laser - laser,sinar laser
+dedicated - berdedikasi,setia
+assembly - pertemuan,perakitan
+personnel - personel,staf,karyawan
+anonymous - anonim,tanpa nama
+alert - waspada, peringatan, memberi peringatan
+integration - integrasi, penggabungan
+vice - kebiasaan buruk, keburukan
+ray - sinar, pancaran
+eligible - memenuhi syarat, berhak
+handling - penanganan, pengendalian
+residential - perumahan, hunian
+protocol - protokol, aturan
+query - pertanyaan, kueri
+replacement - pengganti, penggantian
+strategic - strategis, taktis
+spam - spam, pesan sampah
+ministry - kementerian
+legislation - undang-undang, legislasi
+administrator - administrator, pengelola
+dual - ganda,dwi
+crystal - kristal
+academy - akademi,sekolah khusus
+portfolio - portofolio,kumpulan karya
+exclusive - eksklusif,khusus
+toll - tol,biaya tol
+prevention - pencegahan
+utility - utilitas,kegunaan,layanan
+amendment - amandemen,perubahan
+standing - berdiri,posisi berdiri
+bonus - bonus,tambahan
+subscription - langganan,abonemen
+gambling - perjudian,berjudi
+provision - pasokan,penyediaan,ketentuan
+removal - penghapusan,penghilangan,penarikan
+trademark - merek dagang,merek
+interior - interior,bagian dalam
+optical - optik
+conversion - konversi,perubahan
+serial - berseri,bersambung
+broadband - broadband,internet cepat
+ratio - perbandingan,rasio
+bass - bass,ikan bass
+prescription - resep,resep dokter
+marketplace - pasar,pasar daring
+remains - sisa,tinggalan
+generic - generik,umum
+peak - puncak
+transit - transit,angkutan
+angel - malaikat,orang baik
+accordance - sesuai, sesuai dengan
+width - lebar
+array - susunan, larik
+compensation - kompensasi, ganti rugi, upah
+backup - cadangan, salinan cadangan
+heritage - warisan, peninggalan budaya
+agricultural - pertanian, agrikultural
+plug - colokan, sumbat
+transmission - transmisi, pengiriman, penularan
+logic - logika, nalar, pemikiran
+identification - identifikasi, identitas, bukti identitas
+guidance - panduan, bimbingan, petunjuk
+trail - jejak, jalur
+enforcement - penegakan, pelaksanaan
+buddy - teman, sahabat, kawan
+poll - jajak pendapat,survei
+notify - memberitahu,memberi tahu
+scope - cakupan,ruang lingkup
+pregnancy - kehamilan
+biography - biografi,riwayat hidup
+upcoming - yang akan datang,segera
+efficiency - efisiensi
+linear - linier,lurus
+reform - reformasi,perbaikan
+alliance - aliansi,koalisi
+suck - mengisap,payah
+rear - belakang,bagian belakang
+parameter - parameter,batasan
+processor - prosesor,unit pemroses
+supreme - tertinggi,utama
+submission - pengajuan,penyerahan
+regulatory - regulatori,berkaitan dengan peraturan
+inspection - inspeksi,pemeriksaan
+transaction - transaksi,perdagangan
+outlet - gerai,saluran,pelampiasan
+execution - pelaksanaan,eksekusi
+contractor - kontraktor,penyedia jasa
+patent - paten,hak paten
+slot - celah,bukaan,waktu
+catalogue - katalog,daftar
+behalf - atas nama,di pihak
+loop - lingkaran,siklus,ulang
+resume - melanjutkan,memulai lagi
+premier - terkemuka,utama,terbaik
+consent - izin, persetujuan, restu
+audit - audit,pemeriksaan
+chamber - ruang sidang,kamar
+province - provinsi,wilayah
+formula - rumus,formula
+constitution - konstitusi,undang-undang dasar
+consultation - konsultasi,perundingan
+resistance - perlawanan,hambatan
+memorial - monumen,peringatan
+forth - maju,ke depan,seterusnya
+spy - mata-mata,pengintai,memata-matai
+classification - klasifikasi,pengelompokan
+physician - dokter,tabib
+cutting - pemotongan,potongan
+superior - lebih baik,unggul,lebih tinggi
+magnetic - magnetis,menarik
+outlook - pandangan, prospek
+echo - gema, pantulan, pengulangan
+grid - kisi, grid, jaring
+experimental - eksperimental, percobaan, uji coba
+earnings - pendapatan, penghasilan, laba
+banner - spanduk, banner
+charter - piagam, surat izin, charter
+acquisition - akuisisi, perolehan, pembelian
+reverse - membalik, terbalik, kebalikan
+pulse - denyut, nadi, pulsa
+strip - pita, jalur, mengupas, menanggalkan
+specification - spesifikasi, ketentuan
+accessible - dapat diakses, mudah dijangkau, mudah dipahami
+representation - representasi, perwakilan, gambaran
+pump - pompa, memompa
+legislative - legislatif, pembuatan undang-undang
+trailer - trailer, gandengan, cuplikan
+residence - tempat tinggal, domisili, kediaman
+density - kepadatan, densitas
+statistical - statistik, bersifat statistik
+bulk - sebagian besar, jumlah besar, volume besar
+sin - dosa
+adoption - adopsi, pengangkatan anak
+grace - keanggunan, kemurahan hati
+collaboration - kolaborasi, kerja sama
+detection - deteksi, penemuan, pengenalan
+entity - entitas, badan, kesatuan
+settlement - penyelesaian, pemukiman
+operational - operasional, berfungsi, siap pakai
+liberal - liberal, berpikiran terbuka
+corresponding - sesuai, yang sesuai, bersesuaian
+excess - kelebihan, surplus, berlebihan
+mining - pertambangan, penambangan
+liberty - kebebasan, kemerdekaan
+commissioner - komisioner, komisaris, pejabat
+reliability - keandalan, reliabilitas
+respectively - masing-masing, secara berurutan
+productivity - produktivitas, hasil kerja
+crown - mahkota, puncak
+diagnosis - diagnosis
+gross - menjijikkan, bruto
+admission - izin masuk, penerimaan, pengakuan
+seal - menyegel, anjing laut, segel
+structural - struktural, terkait struktur
+municipal - pemerintahan kota, kota
+simulation - simulasi
+layout - tata letak, susunan
+cabinet - lemari, kabinet
+dose - dosis
+composition - komposisi, susunan, karya
+nationwide - nasional, di seluruh negeri
+buffer - penyangga, peredam
+commentary - komentar, ulasan
+mutual - saling, bersama
+pipeline - jalur, pipa
+attribute - sifat, ciri, mengaitkan
+coordinator - koordinator, pengatur
+summit - puncak, pertemuan puncak
+substantial - besar, substansial, berarti
+glance - sekilas, pandangan singkat, melihat sekilas
+foster - memupuk, mendorong, mengasuh sementara
+passing - melewati, lewat, berlalu
+spectrum - spektrum, rentang
+venture - usaha berisiko, usaha, mencoba berisiko
+involvement - keterlibatan, partisipasi
+disclosure - pengungkapan, pendedahan
+establishment - lembaga, institusi, tempat usaha
+senator - senator, anggota senat
+yield - hasil, menghasilkan, memberi
+radar - radar
+undergraduate - mahasiswa sarjana, mahasiswa tingkat sarjana
+combat - pertempuran, memerangi, melawan
+effectiveness - efektivitas, keefektifan
+ward - bangsal, wilayah
+beast - binatang buas,makhluk buas,hewan buas
+absence - ketidakhadiran,ketiadaan
+cluster - gugus,kelompok,berkelompok
+partial - sebagian,parsial,tidak lengkap
+ranking - peringkat,urutan,peringkatan
+verify - memverifikasi,memastikan,memeriksa
+copper - tembaga
+warehouse - gudang,pergudangan
+violation - pelanggaran
+stability - stabilitas,kestabilan
+institutional - kelembagaan,institusional
+solo - sendiri,solo
+excellence - keunggulan,kecemerlangan
+vacuum - penyedot debu,vakum
+quest - pencarian,misi,petualangan
+pioneer - pelopor, perintis
+coastal - pesisir, pantai
+segment - segmen, bagian
+regardless - tanpa mempedulikan, terlepas dari
+latter - yang terakhir, yang kedua
+syndrome - sindrom
+attendance - kehadiran
+ease - kemudahan, kenyamanan, meringankan
+arena - arena, gelanggang
+deputy - wakil, deputi
+governance - tata kelola, pengelolaan
+mill - penggilingan, pabrik
+chronic - kronis, menahun
+tobacco - tembakau
+worship - ibadah, menyembah
+capability - kemampuan, kapabilitas
+precision - ketepatan,presisi
+reproduction - reproduksi,perkembangbiakan,penyalinan
+sole - satu-satunya,tunggal
+franchise - waralaba,franchise
+rehabilitation - rehabilitasi,pemulihan
+odds - peluang,kemungkinan
+insider - orang dalam,insider
+integrity - integritas,kejujuran
+discrimination - diskriminasi,perlakuan tidak adil
+legacy - warisan,peninggalan
+intermediate - menengah,tahap menengah
+pad - bantalan,alas,lap
+glory - kejayaan,kemuliaan
+versus - melawan,versus,berbanding dengan
+rod - batang,tongkat,tiang
+preliminary - pendahuluan, awal, sementara
+suspension - penangguhan, penghentian sementara
+correction - koreksi, perbaikan
+supplement - suplemen, tambahan, menambah
+infant - bayi
+fluid - cairan, fluida
+machinery - mesin-mesin, peralatan
+equation - persamaan, rumus
+dimension - dimensi, ukuran, aspek
+devil - iblis, setan
+comply - mematuhi, menaati
+funeral - pemakaman, upacara pemakaman
+orientation - orientasi, pengarahan
+swing - ayun, ayunan, mengayun
+flexibility - fleksibilitas, kelenturan
+boundary - batas, garis batas, perbatasan
+elite - elit, golongan atas
+spin - berputar, putaran
+jurisdiction - yurisdiksi, kewenangan, wewenang hukum
+declaration - deklarasi, pernyataan resmi
+noble - mulia, bangsawan, terhormat
+recipient - penerima, orang yang menerima
+migration - migrasi, perpindahan
+judicial - yudisial, kehakiman, peradilan
+adjustment - penyesuaian, pengaturan, perubahan kecil
+collective - kolektif, bersama
+coalition - koalisi, aliansi
+dawn - fajar, subuh
+torture - penyiksaan, siksaan
+restoration - restorasi, pemulihan, perbaikan
+confirmation - konfirmasi,pengesahan,penegasan
+supervisor - pengawas,atasan,pembimbing
+liver - hati
+liable - bertanggung jawab,terikat hukum,cenderung
+petition - petisi,permohonan tertulis
+literacy - literasi,melek huruf
+intervention - intervensi,campur tangan
+modification - modifikasi,perubahan,penyesuaian
+moderate - sedang,moderat,tidak ekstrem
+assurance - jaminan,kepastian,keyakinan
+beam - balok,sinar,gelagar
+minimal - minimal,terkecil,sangat sedikit
+allocation - alokasi,penyaluran,pembagian
+disposal - pembuangan,pembuangan limbah,penyingkiran
+mask - masker,topeng,penutup wajah
+intent - niat, maksud, tujuan
+engagement - keterlibatan, janji, perjanjian
+blade - bilah, mata pisau
+merely - hanya, sekadar, cuma
+cooperative - kooperatif, mau bekerja sama
+transformation - transformasi, perubahan besar
+facilitate - memudahkan, mempermudah
+subscriber - pelanggan, yang berlangganan
+organizational - organisasional, terkait organisasi
+dispute - sengketa, perselisihan, mempertikaikan
+adverse - merugikan, buruk, negatif
+discharge - mengeluarkan, memulangkan, membebaskan
+acute - akut, tajam, parah
+methodology - metodologi, metode, cara kerja
+sue - menggugat, menuntut, membawa ke pengadilan
+creator - pencipta, pembuat
+underlying - mendasar, tersembunyi
+suicide - bunuh diri
+gathering - pertemuan, kumpul-kumpul, acara
+projection - perkiraan, proyeksi
+mathematical - matematis, berkaitan dengan matematika
+specialized - khusus, terspesialisasi
+courtesy - kesopanan, sopan santun
+injection - suntikan, injeksi
+protective - pelindung, protektif
+indicator - indikator, penanda, tanda
+canvas - kanvas, kain kanvas
+threshold - ambang, batas
+parish - paroki
+cemetery - pemakaman, kuburan, pekuburan
+stem - batang,asal,menahan
+opt - memilih,memutuskan
+bishop - uskup
+constitutional - konstitusional,menurut konstitusi
+mobility - mobilitas,pergerakan
+prospective - calon,potensial
+coordination - koordinasi,keterpaduan
+activation - aktivasi,penyalaan
+charm - pesona,daya tarik
+lawn - rumput,halaman berumput
+complexity - kompleksitas,kerumitan
+presidential - presidensial,berkaitan dengan presiden
+legislature - parlemen,lembaga legislatif
+fleet - armada,flotila
+theoretical - teoretis,bersifat teori
+surveillance - pengawasan,pengintaian
+substitute - pengganti,menggantikan
+inclusion - inklusi,penyertaan
+civic - kewargaan,kota
+authentic - asli,otentik
+regime - rezim,pemerintahan
+architectural - arsitektur,arsitektural
+situated - terletak,berada
+expenditure - pengeluaran,belanja
+solely - semata-mata,hanya
+spotlight - sorotan,lampu sorot
+assault - serangan,menyerang
+junction - persimpangan,pertemuan
+intensive - intensif,padat
+noon - tengah hari,siang
+correspondence - korespondensi, surat-menyurat
+supervision - pengawasan, pemantauan
+separation - pemisahan, perpisahan
+testimony - kesaksian, pernyataan
+mandatory - wajib, diwajibkan
+adjacent - berdekatan, bersebelahan, di sebelah
+tuition - biaya kuliah, biaya pendidikan, uang sekolah
+spouse - pasangan, suami, istri
+surgical - bedah, operatif
+deployment - penempatan, penyebaran, penerapan
+cargo - kargo, muatan, barang muatan
+burden - beban, tanggungan
+blend - campuran, perpaduan, gabungan
+bow - pita, busur, lengkungan
+probe - penyelidikan, sonde, penyelidikan
+timely - tepat waktu, tepat pada waktunya
+explicit - jelas, tegas
+calculation - perhitungan, kalkulasi
+exceptional - luar biasa, istimewa
+whilst - sementara, sedangkan
+sensitivity - kepekaan, sensitivitas
+preservation - pelestarian, pemeliharaan
+interim - sementara, sementara waktu
+divine - ilahi, suci, luar biasa
+intensity - intensitas, kekuatan
+abortion - aborsi
+blast - ledakan, semburan, meledakkan, memutar (dengan keras)
+pole - tiang, tonggak
+harvest - panen, memanen
+constitute - membentuk, merupakan
+sacred - suci,keramat
+synthesis - sintesis,penggabungan
+pond - kolam,telaga
+dam - bendungan
+warrant - surat perintah,alasan resmi,membenarkan
+rally - rapat umum,berkumpul,pulih
+strain - tekanan,beban
+provincial - provinsi,daerah,sempit
+treaty - perjanjian,traktat
+vocal - vokal,bersuara,terbuka
+toxic - beracun,merusak
+span - rentang,jangkauan,meliputi
+vulnerability - kerentanan,kekurangan
+accountability - akuntabilitas,tanggung jawab
+bench - bangku,meja kerja
+accordingly - sesuai,oleh karena itu,sebagaimana
+nursery - penitipan anak,ruang perawatan bayi
+ash - abu
+tender - lembut,empuk,peka
+discretion - kehati-hatian,kebijaksanaan
+veteran - veteran,berpengalaman,mantan tentara
+integral - penting,esensial
+congressional - kongresional,berkaitan dengan kongres
+sword - pedang
+absent - absen,tidak hadir,tidak ada
+contrary - bertentangan,sebaliknya
+vessel - kapal,wadah
+equality - kesetaraan,egalitas
+companion - teman,pendamping
+squad - regu,tim,pasukan kecil
+execute - melaksanakan,menjalankan
+chaos - kekacauan,kacau
+accused - terdakwa,tersangka
+indigenous - asli,pribumi
+anchor - jangkar,penopang,tumpuan
+corruption - korupsi
+transcript - transkrip,salinan teks
+bare - telanjang,polos,terbuka
+cattle - sapi,ternak,kawanan sapi
+radical - radikal,ekstrem,mendasar
+pit - lubang,cekungan,tempa
+coordinate - mengkoordinasikan,menyelaraskan,mengatur
+exclusively - hanya,khusus,eksklusif
+compile - mengumpulkan,menyusun,merangkum
+inspiration - inspirasi,ilham,dorongan
+tribal - suku, berkaitan dengan suku
+tribute - penghormatan, penghargaan
+thereby - dengan demikian, sehingga, karenanya
+circulation - sirkulasi, peredaran
+cognitive - kognitif
+closure - penutupan, pengakhiran
+raid - serangan mendadak, razia
+timber - kayu, kayu bangunan
+ruling - putusan, keputusan
+withdrawal - penarikan, pencabutan
+screw - sekrup
+intake - asupan, konsumsi
+relevance - relevansi, keterkaitan
+reflection - renungan, pantulan
+grip - pegangan, genggaman, cengkeraman
+naval - angkatan laut, kelautan
+medieval - Zaman Pertengahan, zaman pertengahan
+warrior - pejuang, prajurit
+consensus - konsensus, kesepakatan umum
+horn - tanduk, klakson
+hazard - bahaya, risiko
+mainland - daratan utama, daratan
+snap - patah, retak, menutup dengan cepat
+substantially - secara substansial, secara signifikan
+bizarre - aneh, aneh sekali
+handy - berguna, praktis
+correlation - korelasi, hubungan
+superb - luar biasa, hebat
+transparent - tembus pandang, transparan, terbuka
+boom - ledakan, lonjakan
+inappropriate - tidak pantas, tidak sesuai
+harmony - harmoni, keselarasan
+rip - merobek, mengoyak
+amend - memperbaiki, mengubah
+hydrogen - hidrogen
+comparable - sebanding, dapat dibandingkan
+advocate - pendukung, pembela, mendukung, menganjurkan
+vulnerable - rentan, mudah terluka
+breed - ras, jenis, berkembang biak, mengembangbiakkan
+mainstream - arus utama, populer, diterima umum
+colonial - kolonial
+embassy - kedutaan
+proceeds - hasil penjualan, penerimaan
+horizon - cakrawala, horizon
+tolerance - toleransi, kesabaran
+reminder - pengingat,catatan pengingat
+simultaneously - secara bersamaan,pada saat yang sama
+kidney - ginjal
+verse - bait,stanza
+custody - hak asuh,penahanan
+alignment - penyelarasan,penjajaran
+consciousness - kesadaran
+beneath - di bawah
+mere - hanya,semata-mata
+surplus - kelebihan,surplus
+appreciation - apresiasi,penghargaan
+gravity - gravitasi,gaya gravitasi
+essence - inti,esensi
+humanity - kemanusiaan,umat manusia
+twist - putaran,perubahan mengejutkan,memutar
+partially - sebagian, tidak sepenuhnya
+minimize - meminimalkan, memperkecil
+debut - debut, penampilan pertama
+trio - trio, kelompok tiga
+proceeding - persidangan, proses resmi
+breakdown - kerusakan, kegagalan, rincian
+reconstruction - rekonstruksi, pembangunan kembali
+clarity - kejelasan
+encouraging - mendorong, memberi semangat, menggembirakan
+fate - takdir, nasib
+robust - kuat, tangguh, kokoh
+battlefield - medan perang, lapangan perang
+ecological - ekologis, terkait lingkungan
+donor - donor, penyumbang
+homeland - tanah air, kampung halaman, tanah kelahiran
+eternal - abadi,kekal
+rotation - rotasi,perputaran
+productive - produktif,efisien
+varied - beragam,variatif
+isolation - isolasi,kesendirian
+rational - rasional,berlogika
+grave - serius,makam
+legitimate - sah,legal
+investigator - penyelidik,detektif
+footage - rekaman,cuplikan
+worthy - layak,pantas
+duo - duo,pasangan
+lobby - lobi,ruang masuk
+punch - pukulan,meninju
+distinction - perbedaan,pembeda
+tenant - penyewa, penghuni
+mercy - belas kasihan, ampunan
+readily - dengan mudah, dengan cepat, bersedia
+revolutionary - revolusioner, inovatif
+civilian - sipil, warga sipil
+fatal - mematikan, fatal
+remedy - obat, solusi, penawar
+meaningful - bermakna, berarti, penuh arti
+flesh - daging, jaringan lunak
+retreat - mundur, retret, tempat peristirahatan
+meditation - meditasi, latihan meditasi
+instrumental - berperan penting, instrumental
+shed - menggugurkan, merontokkan, melepaskan
+memo - memo, nota, catatan singkat
+tide - pasang, surut
+invisible - tidak terlihat, tak terlihat
+sheer - curam, tipis, semata-mata
+commodity - komoditas, barang
+bind - mengikat, mewajibkan
+buck - rusa jantan, dolar
+acre - acre
+revenge - balas dendam, pembalasan
+patrol - patroli, berpatroli
+consecutive - berturut-turut, berurutan
+parliamentary - parlementer, terkait parlemen
+barrel - tong, barel
+deficit - defisit, kekurangan
+renew - memperbarui, memperpanjang
+texture - tekstur
+caution - kehati-hatian, peringatan
+namely - yaitu, yakni
+rebel - pemberontak, pembangkang
+systematic - sistematis, teratur
+magnitude - besaran, magnitudo
+fundraising - penggalangan dana, pengumpulan dana
+theology - teologi, studi agama
+sake - kepentingan, demi
+merit - jasa, nilai, kelebihan
+arbitrary - sewenang-wenang, sembarangan
+prominent - menonjol, terkemuka
+retrieve - mengambil kembali, memulihkan
+occasional - sesekali, kadang-kadang
+drain - menguras, mengalirkan
+explicitly - dengan tegas, secara eksplisit
+citizenship - kewarganegaraan, status warga negara
+strand - helai, untaian, benang, serat
+lawsuit - gugatan, tuntutan hukum
+hierarchy - hierarki, tata tingkatan
+complement - melengkapi, menyempurnakan
+cult - kultus
+passive - pasif
+lap - panggkuan, pangkuan
+doctrine - doktrin, ajaran
+consistency - konsistensi, ketekunan
+rage - amarah, kemarahan
+incidence - insidensi, kejadian, frekuensi
+alike - mirip, sama
+interference - gangguan, interferensi
+parental - orang tua
+lesser - lebih kecil, kurang penting, lebih rendah
+proposition - usulan, proposal, usul
+allowance - uang saku, tunjangan
+denial - penyangkalan, penolakan
+tremendous - luar biasa, sangat besar, hebat
+ballot - surat suara, kertas suara
+validity - keabsahan, validitas
+trustee - pengurus, pengelola
+realm - kerajaan, ranah, bidang
+ambassador - duta besar, duta
+striking - mencolok, menonjol, luar biasa
+weed - gulma, rumput liar
+utilize - memanfaatkan, menggunakan
+pledge - janji, ikrar, sumpah
+merger - penggabungan, merger
+hint - petunjuk, isyarat, tanda
+reasoning - penalaran, alasan
+merge - menggabungkan, bergabung
+privilege - hak istimewa, keistimewaan
+breach - pelanggaran, celah, melanggar, menembus
+benchmark - tolok ukur, acuan
+competent - kompeten, mampu
+momentum - momentum, dorongan
+pastor - pendeta, pastor
+contributor - kontributor, penyumbang
+desirable - diinginkan, menarik
+dip - mencelupkan, mencelup
+magical - ajaib, magis
+miracle - keajaiban, mukjizat
+conviction - keyakinan, vonis
+apparatus - peralatan, alat, perangkat
+terrain - medan, terain
+nomination - pencalonan, nominasi
+empirical - empiris, berdasarkan pengalaman
+dependence - ketergantungan, ketergantungan pada
+remainder - sisa, baki
+intimate - intim, akrab, dekat
+exclusion - pengucilan, pengecualian
+brutal - brutal, kejam, keras
+selective - selektif, pemilih
+sacrifice - pengorbanan, mengorbankan
+suburban - pinggiran kota, suburban
+humanitarian - kemanusiaan, humaniter
+nest - sarang
+tribunal - tribunal, pengadilan
+cop - polisi, petugas polisi
+adolescent - remaja, remaja muda
+occurrence - kejadian, peristiwa
+disclose - mengungkap, memberitahukan, membuka
+mentor - mentor, pembimbing, penasehat
+sphere - bola, bola tiga dimensi
+maximize - memaksimalkan, mengoptimalkan
+workout - latihan, sesi latihan, latihan kebugaran
+likelihood - kemungkinan, peluang
+compromise - kompromi, kesepakatan
+align - menyelaraskan, menyusun sejajar
+bless - memberkati, mendoakan
+engaging - menarik, mengasyikkan, memikat
+triumph - kemenangan, keberhasilan, sukses besar
+electoral - elektoral, berkaitan dengan pemilu
+surge - lonjakan, gelombang, kenaikan mendadak
+trauma - trauma, luka psikologis
+defensive - defensif, membela diri
+practitioner - praktisi, tenaga profesional
+dumb - bodoh, bisu
+revelation - pengungkapan, wahyu
+delegation - delegasi, penugasan
+backing - dukungan, sokongan
+transparency - transparansi, keterbukaan
+endless - tak berujung, tanpa akhir
+spine - tulang belakang, punggung
+feat - prestasi, pencapaian
+endorsement - dukungan, rekomendasi
+missile - rudal, misil
+persistent - gigih, terus-menerus
+adaptation - adaptasi, penyesuaian
+continually - berulang-ulang, terus-menerus, tanpa henti
+communist - komunis, berhaluan komunis
+verbal - verbal, lisan
+presently - segera, saat ini
+render - menyebabkan, membuat, memberikan
+thereafter - setelah itu, sesudahnya
+forge - membentuk, memalsukan
+dense - padat, rapat
+harassment - pelecehan, gangguan
+aluminium - aluminium, logam ringan
+subtle - halus, tidak kentara
+legendary - legendaris, terkenal
+wit - kecerdikan, kecerdasan
+virtue - kebajikan, kebaikan
+burst - pecah, meledak
+mandate - mandat, perintah resmi
+fibre - serat, serat makanan
+reproduce - mereproduksi, menyalin, berkembang biak
+crude - kasar, sederhana, mentah
+compute - menghitung, mengalkulasi, komputasi
+insertion - penyisipan, sisipan, pemasukan
+constraint - keterbatasan, batasan, kendala
+asylum - suaka, perlindungan, suaka politik
+stake - taruhan, andil, saham
+cocktail - koktail, minuman campuran
+costly - mahal, berbiaya tinggi
+rifle - senapan, laras panjang
+notable - terkenal, penting, patut diperhatikan
+warfare - perang, peperangan, taktik perang
+forthcoming - yang akan datang, segera, terbuka
+detention - penahanan, detensi
+gallon - galon
+psychiatric - psikiatrik, kejiwaan
+distinctive - khas, mencolok
+supportive - mendukung, suportif
+enforce - menegakkan, memaksakan
+landlord - pemilik, tuan tanah
+leak - bocor, kebocoran
+compelling - menarik, meyakinkan
+turnover - omzet, perputaran
+imagery - imaji, citra, gambaran
+competence - kompetensi, kemampuan, kecakapan
+inadequate - tidak memadai, kurang
+scattered - tersebar, berserakan
+abundance - kelimpahan, berlimpah
+insufficient - tidak cukup, tidak memadai
+spark - menyulut, memicu
+pathway - jalur, jalan setapak
+stir - mengaduk, mengocok
+tactical - taktis, strategis
+prosecution - penuntutan, proses hukum
+viable - layak, dapat dilakukan
+defect - cacat, kekurangan
+loyalty - kesetiaan, loyalitas
+beloved - tercinta, kesayangan
+whatsoever - sama sekali, sedikitpun
+leap - lompatan, melompat
+manipulation - manipulasi, pengendalian
+trophy - trofi, piala
+profitable - menguntungkan, profitabel
+prejudice - prasangka, bias
+evolutionary - evolusioner, berkaitan dengan evolusi
+tenure - masa jabatan, masa kerja
+regulator - lembaga pengawas, regulator
+carriage - gerbong, bagian penggerak
+terminate - mengakhiri, menghentikan, memutuskan
+landmark - tanda kota, tempat terkenal
+idiot - idiot, bodoh
+symbolic - simbolis, melambangkan
+demon - iblis, setan, roh jahat
+renowned - terkenal, ternama
+philosophical - filosofis, berfikir mendalam
+justification - pembenaran, alasan
+manuscript - naskah, manuskrip
+inherent - bawaan, melekat
+grief - dukacita, kesedihan
+taxpayer - wajib pajak, pembayar pajak
+deficiency - kekurangan, defisiensi
+wholly - sepenuhnya, seluruhnya
+initiate - memulai, memprakarsai
+critique - kritik, ulasan
+prevalence - prevalensi, kelaziman
+authorize - mengizinkan, memberi wewenang
+bounce - memantul, memantulkan
+dedication - pengabdian, dedikasi
+marginal - marginal, kecil
+collision - tabrakan, benturan
+pirate - bajak laut, perompak
+propaganda - propaganda
+melody - melodi, lagu
+burial - pemakaman, penguburan
+neglect - mengabaikan, kelalaian
+discourse - wacana, diskursus
+socialist - sosialis
+slavery - perbudakan
+credibility - kredibilitas, kepercayaan
+deed - tindakan, perbuatan
+sustain - menopang, mempertahankan, mendukung
+rejection - penolakan
+shareholder - pemegang saham, pemilik saham
+eager - bersemangat, sangat ingin
+counselling - konseling, bimbingan
+profound - mendalam, sangat kuat
+strive - berusaha keras, berjuang
+sketch - sketsa, gambar kasar
+harsh - keras,kejam,ketat,parah
+substitution - penggantian,substitusi
+cease - berhenti,berakhir
+overwhelming - sangat kuat,luar biasa,melumpuhkan
+dignity - martabat,keberhargaan
+accumulation - akumulasi,penumpukan,kumpulan
+activist - aktivis,pegiat
+exploitation - eksploitasi,penyalahgunaan
+surrender - menyerah,menyerahkan
+dub - menyebut,menamai
+niche - ceruk,pasar khusus
+nonetheless - meskipun demikian,namun,walaupun begitu
+liberation - pembebasan,liberasi
+blessing - berkat,anugerah
+presidency - kepresidenan,jabatan presiden
+delicate - rapuh, halus, sensitif
+intact - utuh, tetap utuh, tidak rusak
+delegate - delegasi, wakil, perwakilan
+refuge - tempat perlindungan, suaka, tempat aman
+prestigious - bergengsi, terpandang, terhormat
+deploy - mengerahkan, menempatkan, menerapkan
+drift - terhanyut, melayang, mengembara
+inability - ketidakmampuan, tidak mampu
+theatrical - teatrikal, berlebihan, seperti teater
+ritual - ritual, upacara, kebiasaan
+slam - membanting, menutup keras, memukul keras
+correspond - sesuai, cocok, berkorespondensi
+straightforward - sederhana, mudah, jelas
+monopoly - monopoli, penguasaan tunggal
+debris - puing-puing, serpihan, sisa-sisa
+widow - janda
+troubled - gelisah, bermasalah
+vibrant - cerah, hidup, penuh semangat
+corrupt - korup, tidak jujur, rusak
+correspondent - koresponden, wartawan
+ignorance - ketidaktahuan, kurang pengetahuan
+explosive - mudah meledak, peledak, bahan peledak
+prosperity - kemakmuran, kesejahteraan
+seemingly - seolah-olah, tampaknya
+breakthrough - terobosan, kemajuan besar
+administer - memberikan, mengelola, menyelenggarakan
+glorious - gemilang, indah, mulia
+bail - jaminan, uang jaminan
+endorse - mendukung, menyetujui, merekomendasikan
+objection - keberatan, sanggahan
+appoint - menunjuk,mengangkat
+humble - rendah hati,sederhana
+hostile - bermusuhan,tidak ramah
+diplomatic - diplomatis,bijaksana
+ego - ego,harga diri
+conception - konsepsi,gagasan,pemikiran
+willingness - kesediaan,kesiapan
+terrific - hebat,luar biasa,kuat
+congregation - jemaah,kumpulan jemaat
+misleading - menyesatkan,mengarahkan keliru
+predator - pemangsa,predator
+whereby - dengan cara,di mana,oleh mana
+capitalism - kapitalisme,sistem pasar bebas
+inequality - ketidaksetaraan,ketimpangan
+educator - pendidik,tenaga pengajar,guru
+interfere - mencampuri, mengganggu
+guilt - rasa bersalah, perasaan bersalah
+fade - memudar, pudar
+scrutiny - pengawasan, pemeriksaan cermat
+nonsense - omong kosong, tidak masuk akal
+mob - massa, kerumunan
+monk - biksu, rahib
+conscience - hati nurani, nurani
+crush - menghancurkan, memipihkan
+enthusiast - penggemar, pecinta
+meantime - sementara, untuk sementara
+revival - kebangkitan, hidup kembali
+specimen - spesimen, contoh
+councillor - anggota dewan, anggota dewan kota
+influential - berpengaruh
+beneficiary - penerima, penerima manfaat
+offspring - keturunan, anak
+clash - benturan, pertentangan, konflik
+emergence - munculnya, kemunculan
+feminist - feminis, pendukung kesetaraan gender
+compassion - belas kasih, rasa iba
+pronounced - jelas, nyata
+reign - masa pemerintahan, memerintah
+accountable - bertanggung jawab, dapat dimintai pertanggungjawaban
+appealing - menarik, menggoda
+stark - mencolok, nyata
+consolidate - menggabungkan, memperkuat
+refusal - penolakan, penyangkalan
+secular - sekuler, non-religius
+distress - kesusahan, penderitaan, mengganggu
+notably - terutama,khususnya,terlihat
+presumably - kemungkinan besar,mungkin,diasumsikan
+plea - permohonan,permintaan,rayuan
+prey - mangsa
+violate - melanggar,menyalahi,melanggar hak
+whip - mencambuk,mengayunkan,menghantam
+lifelong - seumur hidup,sepanjang hidup
+handful - segenggam,sejumput,segelintir
+expire - kedaluwarsa,habis masa berlaku,berakhir
+midst - tengah,di tengah,di antara
+appetite - nafsu makan,selera makan,keinginan
+sensation - sensasi,perasaan,rasa
+morality - moralitas,etika
+successor - pengganti,penerus
+prosecutor - jaksa,jaksa penuntut
+aide - asisten,pembantu
+columnist - kolumnis,penulis kolom
+elaborate - rinci,rumit,teliti
+descent - penurunan,keturunan,asal-usul
+disturbing - mengganggu,mengkhawatirkan
+notorious - terkenal buruk,tersohor
+residue - sisa,residu,endapan
+assert - menegaskan,menyatakan
+inspect - memeriksa,menginspeksi,mengamati
+casualty - korban,penderita
+designate - menunjuk,menetapkan
+grasp - pegangan,pemahaman,memahami
+irrelevant - tidak relevan,tidak penting
+shrink - menyusut,mengecil,mengecilkan
+fairness - keadilan,kesetaraan
+quota - kuota
+unprecedented - belum pernah terjadi, belum pernah ada
+frustration - frustrasi, kekesalan
+ally - sekutu, pendukung
+solidarity - solidaritas, kebersamaan
+frustrated - frustrasi, kesal
+verdict - putusan, vonis
+nominee - calon, kandidat
+allegedly - diduga, katanya
+rhetoric - retorika, gaya bicara
+accelerate - mempercepat, melaju lebih cepat
+hatred - kebencian, permusuhan
+manifest - menunjukkan, tampak
+smash - menghancurkan, memecahkan
+destructive - merusak, menghancurkan
+countless - tak terhitung, sangat banyak
+sigh - helaan napas, desahan
+frankly - jujur, terus terang
+encouragement - dorongan, penyemangat
+cooperate - bekerja sama, kooperasi
+premise - premis, dasar
+epidemic - wabah, epidemi
+realization - kesadaran, realisasi
+reportedly - dilaporkan, menurut kabar
+dilemma - dilema, pilihan sulit
+aesthetic - estetika, estetis
+outbreak - wabah, pecahnya
+vein - vena, urat
+lethal - mematikan, fatal
+succession - rangkaian, beruntun
+allocate - mengalokasikan, membagikan, menetapkan
+aftermath - akibat, dampak, konsekuensi
+squeeze - menekan, memeras, meremas
+amid - di tengah, di antara
+worthwhile - bermanfaat, layak
+ideology - ideologi, paham
+gut - perut, naluri, usus
+suspicious - mencurigakan, curiga
+imprisonment - hukuman penjara, pemenjaraan
+halt - henti, berhenti, hentian, menghentikan
+autonomy - otonomi, kemandirian, kebebasan
+slash - memotong, mengiris, menggores
+assertion - pernyataan, klaim, penegasan
+dismissal - pemecatan, pemberhentian, penghentian
+supposedly - konon, katanya, seharusnya
+patron - pelanggan, penyokong, donatur
+induce - menyebabkan, mendorong, memicu
+sovereignty - kedaulatan
+credible - dapat dipercaya, meyakinkan
+crawl - merangkak, merayap
+rotate - berputar, memutar, bergilir
+fragile - rapuh, mudah pecah
+wipe - mengelap, menyeka
+referendum - referendum, pemungutan suara
+subsidy - subsidi, bantuan keuangan
+exile - pengasingan, buangan
+reside - tinggal, bermukim, menetap
+hail - memuji, menyambut
+genocide - genosida, pembantaian massal
+seldom - jarang, hampir tidak pernah
+vague - samar, tidak jelas
+diagnose - mendiagnosis, mendiagnosa
+curiosity - rasa ingin tahu, keingintahuan
+thoughtful - penuh perhatian, penuh pertimbangan
+damaging - merugikan, merusak
+successive - berturut-turut, berurutan
+philosopher - filsuf, ahli filsafat
+lengthy - panjang, berlarut-larut
+undoubtedly - pasti, tanpa ragu
+reluctant - enggan, berat hati
+inclined - cenderung, condong, miring
+utterly - benar-benar, sepenuhnya
+solicitor - penasihat hukum, pengacara
+glimpse - sekilas, pandangan singkat
+attain - mencapai, meraih
+riot - kerusuhan,huru-hara
+adhere - menempel,mematuhi,berpegang pada
+enquire - menanyakan,bertanya,meminta informasi
+toss - melempar,melambungkan
+aspire - bercita-cita,beraspirasi
+fixture - perlengkapan,acara rutin
+massacre - pembantaian,pembunuhan massal
+problematic - bermasalah,problematis
+assemble - merakit,mengumpulkan
+predominantly - sebagian besar,terutama
+restraint - pengendalian,pengekangan
+disruption - gangguan,gangguan layanan
+manipulate - memanipulasi,mengendalikan
+collaborate - bekerja sama,kolaborasi
+fierce - keras,ganas,garang
+resignation - pengunduran diri, pengakhiran jabatan
+sack - memasukkan ke karung, memecat
+aggression - kekerasan, agresi
+halfway - setengah, separuh jalan
+compensate - mengganti rugi, memberi kompensasi
+suspicion - kecurigaan, rasa curiga
+privatization - privatisasi, penyerahan ke swasta
+peculiar - aneh, khas
+commence - mulai, memulai, dimulai
+obsession - obsesi, ketertarikan berlebihan
+grind - menggiling, menghaluskan, bekerja keras
+albeit - meskipun, walaupun
+rebellion - pemberontakan, perlawanan
+misery - kesengsaraan, penderitaan
+sentiment - perasaan, sentimen, pendapat
+frustrating - menyebalkan,membuat frustrasi
+coup - kudeta
+dominance - dominasi,keunggulan,penguasaan
+overly - terlalu,berlebihan
+chunk - potongan,bongkahan
+limb - anggota tubuh,lengan,kaki
+immense - sangat besar,amat besar
+capitalist - kapitalis
+affection - kasih sayang,sayang
+vicious - kejam,ganas,berbahaya
+stimulus - rangsangan,stimulus
+constituency - daerah pemilihan,konstituensi
+invoke - menggunakan,mengutip,memohon
+memoir - memoar,kenangan
+dispose - buang,membuang,menyingkirkan
+intriguing - menarik, memikat
+flaw - cacat, kelemahan, kekurangan
+conquer - menaklukkan, menguasai, mengatasi
+testify - bersaksi, memberi keterangan
+analogy - analogi, perumpamaan, perbandingan
+irony - ironi, paradoks
+concession - konsesi, kompromi
+nod - mengangguk, anggukan
+suppress - menekan, menahan
+precedent - preseden, contoh sebelumnya
+steer - mengarahkan, mengemudi, mengendalikan
+confession - pengakuan
+absurd - absurd, tidak masuk akal, konyol
+motive - motif, alasan, sebab
+infamous - terkenal buruk, ternoda
+gaze - tatapan, pandangan, menatap
+assassination - pembunuhan, pembunuhan politis
+lad - anak laki-laki, pemuda, anak lelaki
+characterize - menggambarkan, mencirikan
+hostage - sandera, tawanan
+contention - perselisihan, perdebatan, persaingan
+cater - menyediakan makanan, melayani katering
+simulate - mensimulasikan, meniru
+grin - senyum lebar, tersenyum lebar
+contempt - penghinaan, rasa tidak hormat
+erect - mendirikan, membangun, menegakkan
+confront - menghadapi, menantang
+inmate - narapidana, tahanan, penghuni penjara
+thrilled - sangat senang, gembira, antusias
+indictment - dakwaan, tuduhan resmi
+flawed - cacat, tidak sempurna
+imminent - mendekat, segera terjadi
+injustice - ketidakadilan, ketidakadilan sosial
+slap - menampar, tampar
+prescribe - meresepkan, menuliskan resep
+nominate - mencalonkan, menominasikan
+firearm - senjata api, pistol
+ideological - ideologis, berdasarkan ideologi
+bleed - berdarah, mengalami pendarahan
+incur - menanggung, mengalami (biaya)
+hopeful - penuh harap, optimis
+predecessor - pendahulu, yang sebelumnya
+discard - membuang, menyingkirkan
+weave - menenun, menyelinap (di antara)
+insult - menghina, penghinaan, ejekan
+differentiate - membedakan, membedakan antara
+instinct - naluri, insting
+empower - memberdayakan, memberi kekuatan, memberi wewenang
+prevail - menang, unggul, berhasil
+undermine - melemahkan, merongrong
+endure - bertahan, menanggung
+inhibit - menghambat, mencegah, menghalangi
+oversee - mengawasi, mengelola, memantau
+contradiction - kontradiksi, pertentangan
+tolerate - mentolerir, menerima, bertoleransi
+neighbouring - sebelahan, berdekatan
+seize - merebut, menyita, merampas
+decisive - tegas, menentukan, mantap
+accomplishment - pencapaian, keberhasilan, prestasi
+cautious - berhati-hati, waspada, hati-hati
+counterpart - rekan, padanan, mitra
+militia - milisi, pasukan sipil
+formulate - merumuskan, menyusun
+arguably - bisa dibilang, mungkin, dapat dikatakan
+endeavour - usaha, upaya
+thrive - berkembang, tumbuh subur
+turnout - kehadiran, partisipasi, jumlah pemilih
+persist - bertahan, terus
+creep - merayap, menyelinap, naik perlahan
+supervise - mengawasi, membimbing, memantau
+confrontation - konfrontasi, pertentangan
+backdrop - latar belakang, latar
+articulate - mengungkapkan, menjelaskan, merumuskan
+ironic - ironis, bertentangan
+await - menunggu, menantikan
+soar - melambung,melonjak,terbang tinggi
+flee - melarikan diri,lari,kabur
+favourable - menguntungkan,baik,kondusif
+optimism - optimisme,harapan
+accumulate - mengumpulkan,menumpuk,menyimpan
+ironically - ironisnya,secara ironis
+regain - mendapatkan kembali,memulihkan
+soak - merendam,membasahi
+infect - menginfeksi,menularkan
+outing - piknik,kegiatan luar,kunjungan singkat
+instruct - menginstruksikan,mengajar,memberi arahan
+plunge - terjun,menyelam,turun tajam
+resemble - mirip,menyerupai,sebanding
+yell - berteriak,menjerit,berseru
+intervene - campur tangan,menyela,turun tangan
+tactic - taktik, strategi, cara
+stab - menusuk, menikam
+sanction - sanksi, izin, persetujuan
+magistrate - magistrat, hakim, pejabat pengadilan
+faction - faksi, kelompok, golongan
+bureaucracy - birokrasi
+conserve - menghemat, melestarikan, menjaga
+overlook - mengabaikan, tidak memperhatikan, memaafkan
+militant - militan, keras
+outrage - kemarahan, kehebohan, kemarahan hebat
+encompass - mencakup, meliputi, mengandung
+contend - berpendapat, mengklaim, bersaing
+indulge - memanjakan diri, menuruti, menikmati
+coincide - bertepatan, bersamaan, cocok
+enrich - memperkaya, meningkatkan, menambah nilai
+preach - berkhotbah, menyampaikan khotbah
+thankfully - syukurlah, untungnya
+depict - menggambarkan, melukiskan
+confer - berkonsultasi, berdiskusi
+dictate - mendikte, memerintahkan
+condemn - mengecam, mengutuk
+cynical - sinis, skeptis
+diminish - berkurang, mengurangi
+originate - berasal, bermula
+peasant - petani, petani miskin
+spectacle - pertunjukan, tontonan
+hostility - permusuhan, kebencian
+tighten - mengencangkan, mengetatkan
+dictator - diktator, penguasa otoriter
+disrupt - mengganggu, mengacaukan
+deem - menganggap, menilai, mengira
+guerrilla - gerilyawan, pejuang gerilya
+diplomat - diplomat, duta, utusan
+loom - muncul, mengancam, mendekat
+devise - merancang, menciptakan, menyusun
+uphold - menegakkan, mempertahankan, mendukung
+dissolve - larut, membubarkan, mencair
+allegation - tuduhan, sangkaan, dakwaan
+conceive - membayangkan, mengandung, memikirkan
+disastrous - dahsyat, sangat merugikan, katastrofik
+presume - menganggap, menduga, berasumsi
+enact - mengesahkan, menetapkan, mengundangkan
+revive - menghidupkan kembali, membangkitkan, menyegarkan
+embarrassment - rasa malu, rasa canggung, malu
+boast - membanggakan diri, menyombongkan diri, membual
+embed - menyematkan, menanamkan, menanam
+flourish - berkembang, makmur, berjaya
+stabilize - menstabilkan, menenangkan
+inject - menyuntikkan, menyuntik
+widen - memperlebar, meluaskan, melebar
+outsider - orang luar, pihak luar, bukan anggota
+drown - tenggelam, membanjiri, mati karena tenggelam
+aspiration - aspirasi, cita-cita, harapan
+cultivate - mengolah, menanam, memupuk, mengembangkan
+plead - memohon, meminta dengan sungguh-sungguh, membela
+vow - bersumpah, berjanji, berikrar
+commentator - komentator, pengulas, penyiar komentar
+conceal - menyembunyikan, menyamarkan, menyimpan
+congratulate - mengucapkan selamat, memberi selamat
+stumble - tersandung, tergagap, terjatuh
+exert - mengerahkan, menggunakan, menerapkan
+portray - menggambarkan, melukiskan, memerankan
+prosecute - menuntut, mengadili
+embark - memulai, berangkat, memulai perjalanan
+descend - turun, menurun, turun ke bawah
+contender - penantang, pesaing, calon
+correlate - berkorelasi, berhubungan
+weaken - melemahkan, mengurangi kekuatan
+complication - komplikasi, kesulitan, masalah tambahan
+stun - mengagetkan, membuat terkejut, mengguncang
+compel - memaksa, mewajibkan
+divert - mengalihkan, mengarahkan
+proclaim - mengumumkan, menyatakan
+haunt - menghantui, terus muncul dalam pikiran
+circulate - bersirkulasi, beredar, menyebar
+provoke - memprovokasi, menimbulkan
+carve - memahat, mengukir, memotong
+cling - melekat, berpegangan, menempel
+rumour - gosip, desas-desus
+foreigner - orang asing, pendatang
+extremist - ekstremis
+contemplate - merenungkan, mempertimbangkan
+applaud - bertepuk tangan, memuji
+abolish - menghapuskan, menghilangkan, mencabut
+counsellor - penasihat, konselor, pembimbing
+vanish - menghilang, lenyap
+postpone - menunda, mengundurkan
+enrol - mendaftar, masuk (sekolah/kursus)
+mobilize - menggerakkan, memobilisasi, mengerahkan
+stereotype - stereotip, praduga
+accusation - tuduhan, dakwaan
+convict - memvonis, menyatakan bersalah, menghukum
+recount - menceritakan, mengisahkan, menceritakan kembali
+evoke - membangkitkan, mengingatkan, menimbulkan
+elevate - meningkatkan, mengangkat, memuliakan
+defy - menentang, membangkang, menantang
+unveil - mengungkapkan, menyingkapkan, memperkenalkan
+concede - mengakui, mengalah, menerima
+intensify - memperkuat, meningkatkan, memperparah
+shrug - mengangkat bahu, acuh tak acuh
+deprive - menghilangkan, mencabut, merampas
+evacuate - mengevakuasi, mengungsikan, mengosongkan
+linger - berlama-lama, tertinggal, tersisa
+distort - membelokkan, menyelewengkan, merusak
+inflict - menimbulkan, menyebabkan, menerapkan
+allege - menuduh, menyatakan
+unify - menyatukan, mempersatukan
+motorist - pengemudi
+overturn - membalik, membatalkan, menggulingkan
+reassure - menenangkan, meyakinkan
+embody - mewakili, mewujudkan, mencerminkan
+confine - membatasi, menahan
+betray - mengkhianati
+villager - penduduk desa, warga desa
+deteriorate - memburuk, merosot
+youngster - anak muda, remaja
+kidnap - menculik
+escalate - memburuk, memperburuk, meningkat
+shatter - pecah, menghancurkan
+overwhelm - membanjiri, membuat kewalahan
+preside - memimpin, mengetuai
+tempt - menggoda, membujuk
+displace - menggusur, memindahkan, menggantikan
+detain - menahan, menangkap
+denounce - mengecam, mengutuk
+entitle - memberi hak, memberi wewenang
+sceptical - skeptis, ragu-ragu
+oblige - mewajibkan, menolong
+heighten - meningkatkan, memperkuat
+ensue - menyusul, terjadi setelah
+atrocity - kekejaman, kebrutalan
+exaggerate - melebih-lebihkan, membesar-besarkan
+imprison - memenjarakan, mengurung
+devastate - meluluhlantakkan, menghancurkan
+obsess - terobsesi, mengobsesi
+decision-making - pengambilan keputusan,pembuatan keputusan
+film-maker - pembuat film,sutradara,produser
+high-profile - berprofil tinggi,terkenal
+large-scale - skala besar,besar-besaran
+line-up - susunan,daftar,barisan
+long-standing - lama,bertahan lama
+long-time - lama,sudah lama
+non-profit - nirlaba,organisasi nirlaba
+post-war - pasca-perang,setelah perang
+set-up - pengaturan,susunan
+thought-provoking - mengundang pemikiran,merangsang pikiran
+well-being - kesejahteraan,kesehatan dan kebahagiaan
+used - bekas,second-hand
+set - set,kumpulan
+content - isi,kandungan,puas
+plus - plus, ditambah, selain itu
+row - baris, deret
+stick - ranting, tongkat, menempel

@@ -1,0 +1,5312 @@
+the - a, az
+of - —nak/—nek, -é
+and - és
+to - hoz/hez/höz, -ni
+a - egy
+in - ban/ben, be
+for - részére, miatt, -ért
+on - rajta, -on/-en, bekapcsolva
+that - az, hogy
+by - által, mellett
+this - ez, ez a
+with - val/vel
+I - én
+you - te, ön, ti
+it - az, ez
+not - nem
+or - vagy
+be - lenni
+from - -tól/-től
+at - nál/-nél, -ban/-ben
+as - mint
+your - a te, az ön
+all - minden, az összes
+have - van, birtokol
+new - új
+more - több
+an - egy
+we - mi
+will - fog, lesz
+home - otthon, haza
+us - minket, nekünk
+about - ról/ről, körülbelül
+if - ha
+page - oldal, lap
+my - az én, enyém
+free - ingyenes, szabad
+but - de, azonban
+our - miénk, a mi
+other - más, másik
+no - nem, nincs
+information - információ, tájékoztatás
+time - idő, időpont
+they - ők
+he - ő (férfi)
+up - fel, felfelé, fent
+May - május
+what - mi, mit, milyen, mennyi
+which - melyik
+their - az ő
+news - hírek
+out - kint, ki
+use - használ, alkalmaz
+any - bármilyen, bármi, egyáltalán
+there - ott, oda
+see - lát, meglát
+only - csak, egyetlen
+so - annyira, ezért
+his - az ő, övé
+when - mikor, amikor
+here - itt, ide
+business - vállalkozás, üzlet, cég
+who - ki
+also - is, szintén
+now - most
+help - segít, segítség
+get - kap, szerez, válik
+online - online, internetes
+first - első
+would - lenne, volna
+how - hogyan, hogy
+me - engem, nekem
+some - néhány, egy kis, valamennyi
+its - az ő, -a/-e
+than - mint
+find - talál, megtalál
+price - ár
+date - dátum, randi
+back - hát, vissza
+people - emberek, nép
+list - lista, felsorolás
+name - név, elnevez
+just - épp most, pontosan
+over - fölött, túl, vége
+year - év
+day - nap
+into - be, belülre
+email - e-mail, levél
+two - kettő, 2
+health - egészség
+world - világ
+next - következő, ezután
+go - menni, elmenni
+work - dolgozni, munka
+most - legtöbb, leginkább, legjobban
+music - zene
+buy - venni, vásárolni
+make - készíteni, csinálni
+them - őket, nekik
+should - kellene, illene
+product - termék
+post - bejegyzés, poszt, feladni
+her - őt, az ő
+city - város
+add - hozzáadni, összeadni
+number - szám
+please - kérem,légyszíves
+message - üzenet
+after - után,miután
+best - legjobb
+then - akkor,azután,akkoriban
+good - jó
+video - videó
+well - jól,egészséges,nos
+where - hol,ahol
+high - magas
+school - iskola
+through - keresztül,át
+each - minden,mindegyik,fejenként
+she - ő
+order - rendelés,rendel
+very - nagyon
+book - könyv
+company - cég, vállalat, társaság
+read - olvas
+group - csoport, társaság, csapat
+need - kell, szüksége van
+many - sok
+under - alatt
+university - egyetem
+January - január
+full - tele, teli
+map - térkép
+life - élet
+know - tud, ismer
+way - út, mód
+part - rész, darab
+could - tudott, tudna
+great - nagyszerű, nagy
+hotel - hotel, szálloda
+real - valódi, igazi
+must - kell, muszáj
+travel - utazni, utazás
+report - jelentés, beszámoló
+off - ki, le, távol
+member - tag
+line - vonal, sor
+before - előtt, korábban
+send - küld, elküld
+right - helyes, jobb, jobbra
+type - típus, fajta
+because - mert, mivel
+local - helyi, helybeli
+office - iroda
+car - autó, kocsi
+design - terv, dizájn, tervez
+take - venni, vinni, fogni
+internet - internet, világháló
+address - cím
+area - terület, környék
+want - akar, szeretne
+phone - telefon, telefonál, felhív
+DVD - DVD
+subject - téma, tantárgy
+between - között
+family - család, családi
+show - mutat, bemutat, megmutat, műsor
+even - még, sőt, pontosan
+black - fekete
+check - ellenőriz, megnéz
+special - különleges, speciális
+website - weboldal, honlap
+much - sok
+open - nyitott, nyit, kinyit
+today - ma
+south - dél
+project - projekt
+same - ugyanaz, ugyanilyen
+section - szakasz, rész
+own - saját
+house - ház, otthon
+both - mindkettő, mindkét
+photo - fotó, fénykép
+game - játék
+down - le, lefelé
+computer - számítógép
+three - három
+place - hely, helyszín
+end - vég, befejezni
+him - őt, vele, neki
+without - nélkül
+think - gondol, gondolkodik
+north - észak, északi
+big - nagy
+water - víz
+history - történelem, múlt
+art - művészet, műalkotás
+personal - személyes
+shop - bolt, üzlet, vásárol
+change - változtat, változás, cserél
+white - fehér
+text - szöveg
+small - kicsi, apró
+during - közben
+return - visszatér, visszaad
+shopping - bevásárlás, vásárlás
+form - űrlap, forma, alakít
+love - szeretet, szeretni
+old - öreg, régi
+main - fő, legfőbb
+call - hív, felhív, kiált
+title - cím
+description - leírás
+another - még egy,egy másik
+why - miért
+class - óra,osztály
+CD - CD,lemez
+still - még,még mindig
+money - pénz
+every - minden
+country - ország
+little - kicsi,kevés
+visit - látogat,látogatás
+customer - vásárló,ügyfél
+December - december
+compare - összehasonlít,összevet
+include - tartalmaz, magában foglal
+college - főiskola, egyetem
+article - cikk, írás
+man - férfi
+card - kártya
+food - étel, élelem
+different - különböző, más
+learn - tanul, elsajátít
+around - körül, körülött
+course - tanfolyam, kurzus
+job - munka, állás
+room - szoba, helyiség
+too - túl, is
+point - pont, érv
+join - csatlakozik, csatlakoztat
+science - tudomány, természettudomány
+west - nyugat, nyugati, nyugatra
+look - néz, megnéz
+left - bal, balra, baloldali
+team - csapat, együttes
+box - doboz, láda
+week - hét
+note - jegyzet, feljegyzés, üzenet
+large - nagy
+table - asztal, asztalka
+however - azonban, mégis
+June - június
+October - október
+November - november
+market - piac, vásár
+library - könyvtár
+really - tényleg,valóban
+action - cselekedet,tett
+start - kezdeni,elkezdeni
+model - modell,példa
+air - levegő
+plan - terv,tervez
+TV - tévé,TV
+yes - igen
+hot - forró,meleg
+cost - költség,kerül
+movie - film
+March - március
+September - szeptember
+better - jobb
+say - mond, elmond
+July - július
+test - teszt, vizsga
+friend - barát, barátnő
+come - jön, érkezik
+study - tanulás, tanul, tanulmányoz
+again - ismét, újra
+play - játszik, játszani, játék
+April - április
+never - soha
+complete - befejezett, teljes, befejez
+street - utca
+topic - téma
+person - személy, ember
+below - alatt, lent, alul
+blog - blog, napló
+party - buli, ünnepség
+student - diák, tanuló
+let - enged, megenged
+above - felett, fölött, fent
+park - park, parkol
+problem - probléma, gond
+red - piros, vörös
+give - ad, odaad
+August - augusztus
+language - nyelv
+story - történet, mese
+sell - elad
+create - létrehoz, készít
+key - kulcs, kulcsfontosságú
+body - test,törzs
+young - fiatal
+important - fontos
+few - kevés,néhány
+east - kelet,keleti,keletre
+paper - papír,lap
+age - életkor,kor
+club - klub,egyesület
+example - példa
+something - valami
+road - út,országút
+question - kérdés
+night - éjszaka,éj
+hard - nehéz,kemény
+pay - fizet,kifizet
+four - négy
+building - épület
+February - február
+always - mindig
+result - eredmény
+write - ír, lejegyez
+blue - kék
+easy - könnyű
+event - esemény
+picture - kép
+possible - lehetséges
+month - hónap
+star - csillag
+future - jövő
+space - hely, tér
+hand - kéz
+sun - nap
+meeting - találkozó, megbeszélés
+become - válik, lesz
+interest - érdeklődés, kamat
+child - gyerek, gyermek
+keep - megtart, tart, őriz
+share - megoszt, osztozik
+similar - hasonló, hasonlatos
+garden - kert
+million - millió
+baby - baba, csecsemő
+run - fut, szalad
+popular - népszerű, közkedvelt
+film - film, mozi
+put - tenni,rakni,helyezni
+try - megpróbálni,kipróbálni,próbálkozni
+welcome - üdvözöl,szívesen,üdvözlet
+head - fej
+radio - rádió
+until - amíg,...-ig,míg
+away - távol,messze,el
+once - egyszer,valaha
+sure - biztos,persze
+tell - mondani,elmondani,tájékoztatni
+fun - szórakozás,móka
+green - zöld
+common - gyakori,közös
+drive - vezetni,hajtani
+short - rövid,alacsony
+lot - sok, rengeteg, sokaság
+ask - kérdez, kér
+beach - strand, tengerpart
+past - múlt, elmúlt, túl
+natural - természetes, természetes eredetű
+five - öt
+period - időszak, periódus
+weather - időjárás
+land - föld, szárazföld, partra
+window - ablak
+island - sziget
+style - stílus, mód
+front - elülső, elöl
+statement - állítás, nyilatkozat
+ever - valaha
+early - korai, korán
+sound - hang, hangzik
+present - ajándékoz, jelenlegi, ajándék
+ago - ezelőtt, korábban
+word - szó
+bill - számla
+talk - beszélni, beszélget
+final - végső, utolsó
+adult - felnőtt
+thing - dolog, tárgy
+centre - központ, középpont
+cheap - olcsó
+true - igaz
+else - más, egyéb
+third - harmadik
+reading - olvasás, olvasni
+bad - rossz, silány
+usually - általában, rendszerint
+together - együtt, közösen
+fast - gyors, gyorsan
+fact - tény
+meet - találkozni, megismerkedni
+far - messze, távol
+player - játékos, sportoló
+often - gyakran, sokszor
+watch - nézni, óra, karóra
+feel - érez, érezni
+thanks - köszönöm, kösz
+everything - minden
+town - város, kisváros
+choose - választ, kiválaszt
+magazine - magazin, folyóirat
+camera - fényképezőgép, kamera
+girl - lány
+half - fél, fele
+quick - gyors, sebes
+Friday - péntek
+later - később
+practice - gyakorlás, gyakorlat
+fire - tűz
+holiday - nyaralás, ünnep, szünnap
+enough - elég
+writing - írás
+face - arc, arca
+remember - emlékezik, megjegyez
+yellow - sárga
+near - közel,közelében,mellett,közelebb
+oh - ó,óh
+stay - marad,tartózkodik,megszáll
+turn - fordul,fordulat,sor
+mean - jelent,szándékozik
+Monday - hétfő
+activity - tevékenység,foglalkozás
+river - folyó
+stop - megáll,abbahagy,megálló
+dog - kutya, eb
+build - épít, felépít
+soon - át,keresztül,szemben
+across - át, keresztül, túloldalán
+someone - valaki
+anything - valami, bármi
+believe - hinni, vélni
+Sunday - vasárnap
+menu - étlap, menü
+anyone - valaki, bárki
+hope - remélni, reménykedni
+nothing - semmi
+fine - jó, rendben
+hour - óra
+six - hat
+advice - tanács, javaslat
+career - karrier, pálya
+leave - elmegy, elhagyni, távozni
+woman - nő, hölgy
+move - mozog, elmozdít, költözik
+Tuesday - kedd
+object - tárgy, dolog
+machine - gép
+nice - kedves, jó
+OK - rendben, oké
+capital - főváros, tőke, fő, nagybetűs
+follow - követ, követni
+Saturday - szombat
+culture - kultúra
+band - zenekar, banda
+Thursday - csütörtök
+hi - szia, helló
+airport - repülőtér
+artist - művész
+outside - kint, kívül
+letter - levél
+Wednesday - szerda
+summer - nyár
+song - dal
+late - késő, késve, késik
+fall - elesik, leesik, zuhan
+idea - ötlet
+win - nyerni, győzni, megnyerni
+reason - ok, indok, oka
+spring - tavasz
+answer - válasz, felelet
+friendly - barátságos, baráti
+bed - ágy
+police - rendőrség, rendőrök
+everyone - mindenki
+brown - barna
+glass - üveg
+happy - boldog
+thank - köszönni, megköszönni
+telephone - telefon, telefonálni
+sport - sport
+ready - kész
+animal - állat
+station - állomás
+understand - érteni
+probably - valószínűleg
+sea - tenger
+cut - vágni
+improve - fejleszteni, javítani
+kitchen - konyha
+strong - erős, erőteljes
+hospital - kórház
+perfect - tökéletes
+hair - haj, szőr
+tree - fa
+wall - fal
+extra - további, plusz
+success - siker
+quite - egészen, eléggé, meglehetősen
+boy - fiú
+beautiful - gyönyörű, szép
+wine - bor
+horse - ló
+useful - hasznos
+son - fia
+rule - szabály, előírás
+bring - hozni, magával vinni
+mother - anya, anyuka
+traffic - forgalom, közlekedés
+programme - műsor, program
+modern - modern, korszerű
+door - ajtó
+cool - menő, hűvös
+positive - pozitív, derűlátó
+opinion - vélemény, nézet
+football - foci, futball, labdarúgás
+vacation - nyaralás, szabadság
+century - évszázad
+mountain - hegy
+behind - mögött, hátul, után
+floor - padló
+morning - reggel
+plant - növény
+pool - medence, uszoda
+partner - partner, társ
+fish - hal
+eye - szem
+born - születik
+maybe - talán, lehet
+pretty - szép, csinos, meglehetősen, eléggé
+yourself - magad, önmagad
+winter - tél
+television - televízió, TV
+interested - érdeklődő, érdekel
+break - tör, eltör, szünet
+dance - tánc, táncol
+reader - olvasó
+dark - sötét
+apple - alma
+enjoy - élvez
+wrong - helytelen, rossz
+beginning - kezdete, eleje
+fat - kövér, zsíros
+father - apa, atya
+driver - sofőr, vezető
+restaurant - étterem
+trip - kirándulás, utazás
+poor - szegény, rossz minőségű
+teacher - tanár, oktató
+farm - gazdaság, tanya
+agree - egyetérteni,beleegyezni
+hear - hallani,meghallani
+sometimes - néha,időnként
+museum - múzeum
+interesting - érdekes
+wife - feleség
+ten - tíz
+cat - macska
+die - meghalni,elpusztulni
+flat - lakás
+parent - szülő
+stand - állni,áll
+detail - részlet
+begin - kezdeni,elkezdeni
+clean - tiszta,tisztítani
+cup - csésze,bögre
+diet - étrend,diéta
+difference - különbség
+correct - helyes,kijavít
+piece - darab,rész
+seven - hét
+ball - labda
+listen - hallgat,figyel
+discuss - megbeszél,megvitat
+situation - helyzet
+difficult - nehéz
+village - falu
+coffee - kávé
+ice - jég
+pink - rózsaszín, rózsaszínű
+bus - busz, autóbusz
+dictionary - szótár
+cold - hideg, nátha
+chair - szék
+bag - táska, zsák
+shirt - ing, póló
+foot - láb
+quickly - gyorsan
+miss - hiányol, lekés
+doctor - orvos
+exercise - testmozgás, gyakorlat
+flight - járat, repülőjárat
+walk - sétál, séta
+wait - vár, várakozik
+orange - narancs, narancssárga
+rich - gazdag, tehetős
+guitar - gitár
+quarter - negyed, negyeddollár
+breakfast - reggeli
+moment - pillanat, szempillantás
+sorry - sajnálom, bocsánat
+snow - hó, havazás
+weekend - hétvége
+dollar - dollár
+fill - tölt, megtölt
+chart - diagram, grafikon
+yesterday - tegnap
+funny - vicces, mulatságos
+brother - testvér (férfi), fiútestvér, báty
+boat - csónak, hajó
+theatre - színház, mozi
+evening - este, alkonyat
+mouse - egér, számítógépes egér
+false - hamis, téves
+flower - virág
+carry - vinni, cipelni, elvinni
+hello - szia, helló
+eight - nyolc
+interview - interjú, beszélgetés
+desk - íróasztal, asztal
+festival - fesztivál, ünnep
+train - vonat
+speak - beszél, szól
+cent - cent
+apartment - lakás, apartman
+bath - fürdő, fürdés
+negative - negatív, rossz
+healthy - egészséges
+married - házas
+birthday - születésnap
+wear - visel, hord
+finish - befejez, befejezni
+sleep - aludni, alszik
+bird - madár
+famous - híres
+writer - író
+drink - inni, ital
+eat - enni, eszik
+colour - szín
+meaning - jelentés, értelme
+wonderful - csodás, csodálatos
+ticket - jegy
+guess - tippel, találgat, saccol
+fly - repül
+daughter - lány
+hey - hé, halló
+tea - tea
+dress - ruha, felöltöz, öltöztet
+happen - történik, előfordul
+clothes - ruha, ruházat
+newspaper - újság
+slow - lassú
+nine - kilenc, 9
+spend - költ, tölt, elkölt
+grow - nő, növekedik
+amazing - lenyűgöző, csodálatos
+clock - óra, falióra
+feeling - érzés, érzelem
+rain - eső
+tennis - tenisz
+bedroom - hálószoba
+ride - biciklizni, lovagolni, utazni
+pair - pár, páros
+dinner - vacsora
+cream - tejszín
+yeah - igen, ja
+fourth - negyedik
+euro - euró
+salt - só
+forget - elfelejteni, megfeledkezni
+sister - lánytestvér,nővér
+explain - elmagyaráz,magyaráz
+paragraph - bekezdés
+describe - leír,jellemez
+cook - főz
+hat - kalap
+bike - bicikli,kerékpár
+blonde - szőke
+favourite - kedvenc
+lose - elveszít,veszít
+cooking - főzés
+arm - kar
+chocolate - csokoládé
+husband - férj
+concert - koncert
+mouth - száj
+fruit - gyümölcs
+draw - rajzol
+warm - meleg
+sugar - cukor
+mile - mérföld
+paint - fest
+dish - tányér, tál
+painting - festmény, kép
+hate - utál, gyűlöl
+rice - rizs
+twenty - húsz
+prepare - elkészít, felkészít
+tomorrow - holnap
+milk - tej
+decide - dönt, eldönt
+boot - bakancs, csizma
+lunch - ebéd
+chicken - csirke, csirkehús
+shower - zuhany, tusolás
+tonight - ma este, ma éjjel
+dear - kedves, szeretett, drága
+beer - sör
+swimming - úszás
+classroom - tanterem, osztályterem
+visitor - látogató
+twice - kétszer
+sit - ül, leül
+piano - zongora
+journey - utazás, út
+teach - tanít, oktat
+afternoon - délután
+exam - vizsga, dolgozat
+hundred - száz
+grey - szürke, hamuszürke
+bathroom - fürdőszoba, mosdó
+lesson - óra, lecke
+cinema - mozi, filmszínház
+expensive - drága
+plane - repülőgép, repülő
+bottle - palack, üveg
+thousand - ezer
+meat - hús
+busy - elfoglalt, foglalt
+fantastic - fantasztikus, nagyszerű, csodálatos
+imagine - elképzel,képzel
+leg - láb
+jacket - dzseki,kabát
+dangerous - veszélyes
+exciting - izgalmas
+nurse - ápoló,nővér
+quiet - csendes,halk
+cheese - sajt
+cake - sütemény,torta
+cafe - kávézó,kávéház
+pen - toll,golyóstoll
+shoe - cipő
+actor - színész,színésznő
+fifth - ötödik
+dirty - piszkos,mocskos
+worker - dolgozó,munkás
+prefer - előnyben részesít,jobban szeret
+sick - beteg,rosszul van
+purple - lila,bíbor
+skill - készség,képesség
+dad - apa,papa
+tourist - turista,utazó
+ear - fül
+everybody - mindenki
+nobody - senki
+sentence - mondat
+tall - magas
+dancing - táncolás
+wake - felébred,ébred
+repeat - ismétel,megismétel
+pound - font,ütés
+bread - kenyér
+conversation - beszélgetés,társalgás
+geography - földrajz
+phrase - kifejezés,szókapcsolat
+introduce - bemutat,bevezet
+sad - szomorú
+meal - étkezés
+egg - tojás
+wash - mos,megmos
+routine - rutin
+coat - kabát
+singer - énekes,énekesnő
+thirty - harminc
+opposite - ellenkező, ellentét, szembeni
+jeans - farmernadrág, farmer
+arrive - érkezik, megérkezik
+dialogue - párbeszéd, dialógus
+midnight - éjfél
+lion - oroszlán
+twelve - tizenkettő, tizenkét
+tired - fáradt, kimerült
+sing - énekel, dalol
+somebody - valaki
+photograph - fénykép, fotó
+juice - gyümölcslé, lé
+afraid - félek, ijedt, félő
+mistake - hiba, tévedés
+farmer - gazda, földműves, gazdálkodó
+soup - leves
+nose - orr
+skirt - szoknya
+gym - edzőterem
+laugh - nevet, nevetés
+butter - vaj
+pepper - paprika, bors
+autumn - ősz
+toilet - WC, vécé
+excited - izgatott
+angry - dühös
+passport - útlevél
+homework - házi feladat
+sheep - juh
+salad - saláta
+relax - pihen
+swim - úszik, úszni
+terrible - szörnyű, borzalmas
+scientist - tudós
+spell - betűzni, betűzés
+bicycle - bicikli, kerékpár
+cow - tehén
+hobby - hobbi, kedvtelés
+fifty - ötven
+uncle - nagybácsi
+snake - kígyó
+delicious - finom, ízletes
+vegetable - zöldség
+forty - negyven
+spelling - helyesírás, betűzés
+taxi - taxi
+pig - sertés, disznó
+actress - színésznő
+boring - unalmas
+bye - viszlát, szia
+potato - burgonya, krumpli
+onion - hagyma
+sandwich - szendvics
+girlfriend - barátnő
+fifteen - tizenöt
+hungry - éhes
+elephant - elefánt
+eleven - tizenegy
+climb - mászik, felmászik
+tomato - paradicsom
+banana - banán
+tooth - fog
+pencil - ceruza
+bored - unatkozó
+sixty - hatvan
+boyfriend - barát, fiúbarát
+goodbye - viszlát,búcsú
+aunt - nagynéni
+cousin - unokatestvér
+umbrella - esernyő
+dancer - táncos, táncosnő
+grandfather - nagyapa
+trousers - nadrág
+sweater - pulóver,pulcsi
+mum - anya, anyuka
+grandmother - nagymama
+sixteen - tizenhat
+thirteen - tizenhárom
+eighteen - tizennyolc
+fourteen - tizennégy
+teenager - tizenéves, tinédzser
+supermarket - szupermarket, hipermarket
+seventy - hetven
+ninety - kilencven
+upstairs - fent, fel
+eighty - nyolcvan
+metre - méter, m
+seventeen - tizenhét
+carrot - sárgarépa, répa
+neighbour - szomszéd, szomszédnő
+downstairs - lent, le
+practise - gyakorol, edz
+nineteen - tizenkilenc, 19
+waiter - pincér, felszolgáló
+policeman - rendőr
+thirsty - szomjas
+grandparent - nagyszülő
+kilometre - kilométer
+cannot - nem tud, nem lehet
+bank - bank, pénzintézet
+can - tud, képes, lehet
+close - bezár, csuk
+do - csinál, tesz
+have to - muszáj, kell
+ice cream - fagylalt, jégkrém
+kind - fajta, típus
+last - utolsó
+lie - feküdni, heverni
+light - fény, világosság, könnyű
+like - mint, olyan
+like - kedvel, szeret
+live - él, lakik
+long - hosszú, sokáig
+match - mérkőzés, meccs, illik, egyezik
+minute - perc
+next to - mellett, mellette
+no one - senki
+o’clock - óra, órakor
+one - egy
+second - második
+second - másodperc
+T-shirt - póló
+as - mint, miközben, amikor
+all - minden, teljesen
+have - van, birtokol
+home - otthon, haza
+search - keresés, kutatás
+free - ingyenes, szabad
+site - hely, helyszín, weboldal
+may - lehet, szabad
+use - használat, használ
+any - bármely, bármilyen, bármikor, bármennyi
+his - az ő, övé
+web - kilátás, nézet, látvány
+view - első
+first - első, legelső
+service - szolgáltatás, kiszolgálás
+back - hátsó, hátul
+top - csúcs, teteje, felső, legjobb
+state - állapot, állam
+data - adatok, információ
+system - rendszer
+number - számoz, felszámoz, megszámoz
+such - ilyen, olyan
+please - kedvére tesz, örömet okoz, kielégít
+available - elérhető, rendelkezésre álló
+support - támogat, támogatás
+after - miután, után
+best - legjobb, legjobban
+good - jó, javára, előny
+public - nyilvános, köz-, közönség
+high - magasan, fent
+review - áttekintés, értékelés, kritika
+book - lefoglal, foglal
+need - szükség, szükséglet, igény
+user - felhasználó, használó
+general - általános, nem specifikus
+research - kutatás, kutat
+mail - posta, levél, küld
+program - program, műsor
+united - egységes, összetartó
+item - tétel, darab, áru
+international - nemzetközi
+store - bolt, üzlet
+report - jelent, bejelent, beszámol
+before - előtt, mielőtt
+education - oktatás, képzés, nevelés
+national - nemzeti
+community - közösség, társadalom
+between - között
+based - alapuló, alapozott
+code - kód, jelszó
+check - ellenőrzés, vizsgálat
+sign - tábla, jel, aláír
+link - kapcsolat, hivatkozás, összekapcsol
+technology - technológia, technika
+case - eset, tok, doboz
+own - birtokol, tulajdonol
+power - hatalom, erő, energia
+while - miközben, amíg
+care - gondoskodás, törődés, aggódás, törődik
+network - hálózat, háló
+following - következő, alábbi
+download - letölt, letöltés
+per - per, -onként
+media - média, sajtó
+law - törvény, jogszabály
+control - irányítás, ellenőrzés, kontroll, irányít
+size - méret, nagyság
+since - mióta, mivel, óta
+including - beleértve, tartalmazva
+guide - útmutató, vezető, kalauz
+board - tábla, deszka
+text - üzenetet ír, SMS-t küld
+rate - arány, ráta, sebesség
+government - kormány, állam
+level - szint,fok
+digital - digitális,elektronikus
+profile - profil,adatlap
+image - kép,fotó
+department - osztály,részleg,tanszék
+shall - fog,kell
+quality - minőség,színvonal
+little - kevés,alig
+save - ment,megtakarít
+low - alacsony,alacsonyan,halkan
+reply - válaszol,válasz
+provide - biztosít,ad
+source - forrás
+author - szerző,író
+sale - eladás,leárazás,akció
+print - nyomtat, kinyomtat
+process - folyamat, eljárás
+training - képzés, kiképzés, edzés
+credit - hitel, elismerés
+look - pillantás, nézés
+gallery - galéria, kiállítóterem
+start - kezdés, kezdete, indulás
+series - sorozat
+industry - ipar, ágazat
+human - emberi, ember
+better - jobban
+medical - orvosi, egészségügyi
+comment - megjegyzés, hozzászólás
+working - dolgozó, működő
+against - ellen, (vminek) a
+mobile - mozgatható, mobiltelefon
+less - kevesebb
+equipment - felszerelés, berendezés
+recent - nemrég, friss
+side - oldal
+act - cselekedni, szerepelni
+memory - emlékezet, emlék
+social - társas, szociális
+experience - tapasztalat, élmény
+field - mező, pálya
+single - egyszeri, egyedülálló, kislemez
+gift - ajándék
+question - kérdezni
+pay - fizetés, bér
+war - háború
+offer - ajánl, felajánl, kínál
+request - kérés, felkérés
+might - lehet, talán, esetleg
+professional - hivatásos, profi, professzionális
+yet - még, eddig, még nem
+major - jelentős, nagy, fontos
+star - főszerepel, szerepel
+future - jövőbeli, jövő
+enter - belép, bemegy, bejut
+learning - tanulás, elsajátítás
+energy - energia, erő
+run - futás, szaladás
+term - kifejezés, időszak, terminus
+film - forgat, felvesz, filmet készít
+welcome - üdvözlet, fogadtatás
+president - elnök, államfő
+notice - észrevenni, értesítés, közlemény
+god - isten
+original - eredeti, új
+track - nyom, útvonal, sín
+discussion - vita, megbeszélés, beszélgetés
+least - legkevesebb, legalacsonyabb
+society - társadalom, közösség
+sure - biztos, persze
+further - további, messzebb
+able - képes, tud
+fun - szórakoztató, jó
+already - már, máris
+drive - vezetés, autókázás, utazás autóval
+specific - konkrét, meghatározott
+several - több, néhány
+gold - arany, aranyszínű
+director - igazgató, rendező
+daily - napi, mindennapi
+past - múlt, korábban
+land - leszáll, földre ér
+average - átlagos, átlag
+region - régió, terület
+record - feljegyzés, nyilvántartás, rögzíteni
+direct - közvetlen, egyenes
+conference - konferencia, tanácskozás
+environment - környezet
+present - átad, bemutat
+either - bármelyik, egyik, sem
+document - dokumentum, okirat
+material - anyag, szövet
+talk - beszélgetés, beszéd
+final - végső, záró, záróvizsga
+adult - felnőtt
+mark - jel, megjelöl, jelöl
+third - harmadik, egyharmad
+individual - egyén, egyéni, külön
+cover - befed, takar, borít
+unit - egység, modul
+amount - mennyiség, összeg
+included - tartalmazott, benne, beletartozó
+weight - súly, tömeg
+heart - szív
+advertising - reklám, hirdetés
+knowledge - tudás, ismeret
+error - hiba, tévedés
+clear - tiszta, világos, érthető
+golf - golf, golfjáték
+receive - kap, megkap
+wide - széles, tágas
+manager - vezető, menedzser, igazgató
+position - hely, pozíció
+sort - féle, fajta, típus
+half - fél, félig
+step - lépés, lép
+simple - egyszerű, könnyű
+none - semmi, egyik sem
+lake - tó
+whole - egész, teljes
+later - később, későbbi
+church - templom, egyház
+method - módszer, eljárás
+active - aktív, mozgékony, élénk
+response - válasz, reakció
+figure - alak, szereplő, személy
+chat - cseveg, beszélgetés
+along - mentén, együtt, végig
+among - között
+death - halál, elmúlás
+speed - sebesség, gyorsaság
+oil - olaj
+bit - darabka, kevés, kis rész
+increase - növel, növekedés, emelkedés
+advertise - hirdet, reklámoz
+thought - gondolat, vélemény
+stay - tartózkodás, maradás
+nature - természet
+king - király
+copy - másolat, másolni
+although - bár, noha
+drug - gyógyszer, drog
+cash - készpénz
+engine - motor
+bar - bár, rúd
+double - dupla, kétszeres, kettős
+screen - képernyő
+electronic - elektronikus
+continue - folytat, folytatódik
+season - évszak, szezon
+apply - jelentkezik, alkalmaz, felvisz
+printer - nyomtató
+condition - állapot, helyzet
+organization - szervezet, intézmény
+effect - hatás, eredmény
+mind - elme, ész, törődik
+lost - eltévedt, elveszett
+tour - túra, körút
+cross - átkel, kereszt
+hope - remény, remél
+silver - ezüst, ezüstszínű
+wish - kíván, kívánság
+inside - bent, belül, belseje, belső
+solution - megoldás, válasz
+role - szerep, feladat
+rather - inkább, meglehetősen
+certain - biztos,bizonyos
+running - futás
+necessary - szükséges,kellő
+clothing - ruha,ruházat
+particular - konkrét,bizonyos,különös
+gas - gáz
+decision - döntés,határozat
+huge - hatalmas,óriási
+middle - közép,középső
+actually - valójában,tulajdonképpen
+score - pont,eredmény,szerez
+choice - választás,opció
+foreign - külföldi
+outside - kint,kívül,külső
+furniture - bútor,berendezés
+structure - szerkezet, felépítés
+allow - enged, megenged, lehetővé tesz
+degree - fok, diploma, fokozat
+button - gomb, nyomógomb, kapcsoló
+male - férfi, hím
+matter - ügy, dolog, anyag, számít
+almost - majdnem, szinte
+cause - ok, okoz
+focus - összpontosít, koncentrál, fókusz
+fall - ősz
+female - női, nőstény, nő
+tool - eszköz, szerszám
+voice - hang
+schedule - menetrend, ütemterv, időbeosztás
+purpose - cél, szándék
+feature - jellemző,tulajdonság,vonás
+independent - önálló,független
+physical - fizikai,testi
+hill - domb
+medicine - gyógyszer,orvosság
+deal - kezel,foglalkozik,üzletel
+hold - fog, tart
+safe - biztonságos,biztonságban
+survey - felmérés,kérdőív
+feed - etet,táplál
+population - népesség,lakosság
+regular - rendszeres,szabályos
+evidence - bizonyíték
+round - kerek,körül,körbe
+option - választási lehetőség,opció
+valley - völgy
+recently - nemrég, mostanában
+blood - vér
+hall - csarnok, előcsarnok
+earth - Föld, talaj
+introduction - bevezetés, ismertetés
+wedding - esküvő
+ground - talaj, föld
+ship - hajó, óceánjáró
+disease - betegség
+excellent - kiváló, kitűnő
+opportunity - lehetőség, alkalom
+express - kifejezni, kinyilvánítani
+award - díj, elismerés
+distance - távolság
+especially - különösen,főleg
+forward - előre,előrefele
+owner - tulajdonos,tulaj
+strategy - stratégia,terv
+bin - kuka,szemetes
+teaching - tanítás,oktatás
+instead - helyette,ehelyett
+normal - normális,átlagos
+metal - fém,vas
+likely - valószínű,valószínűleg
+develop - fejlődik,fejleszt
+alternative - alternatíva,választás
+guest - vendég
+pass - elhalad,átad,passzol
+van - kisteherautó,furgon
+skin - bőr
+pop - pukkanás, popzene
+vehicle - jármű, gépjármű
+consider - megfontol, fontolóra vesz
+deep - mély
+plant - ültet, növényt ültet
+hit - üt, megüt, talál
+fish - horgászik, halászik
+sense - érzék, érzés
+pack - csomagol, becsomagol
+stage - szakasz, színpad
+background - háttér, háttértörténet
+target - cél, célpont
+except - kivéve, azon kívül
+character - szereplő, jellem
+ability - képesség, tehetség
+wood - faanyag, fa, fából
+itself - magát, magától, önmaga
+device - eszköz, készülék, berendezés
+dark - sötét, sötétség
+remove - eltávolít, levesz
+variety - változat, választék, sokféleség
+repair - javít, megjavít
+fair - méltányos, igazságos
+understanding - megértés, értelem
+finally - végül, végre
+fat - zsír, háj
+electric - elektromos
+officer - rendőr, tiszt
+dead - halott, lemerült, élettelen
+relationship - kapcsolat, viszony
+farm - gazdálkodik, termel, állatot tart
+peace - béke, békesség
+traditional - hagyományos, tradicionális
+creative - kreatív, ötletes
+coast - tengerpart, part
+benefit - előny, haszon
+progress - előrehaladás, fejlődés
+fiction - fikció, kitaláció
+themselves - maguk, magukat, maguknak
+fan - rajongó, szurkoló, ventilátor
+transport - közlekedés, szállítás
+flat - lapos, sík
+helpful - segítőkész, hasznos
+musical - zenei, zenés, muzikális
+secretary - titkár, titkárnő, asszisztens
+employee - alkalmazott, munkavállaló
+bottom - alj, fenék, legalsó rész
+pet - háziállat, kedvenc háziállat
+guy - srác, fickó, ember
+connect - összekapcsol, csatlakoztat, összeköt
+square - négyzet, négyszög, négyzetes
+attention - figyelem, odafigyelés
+army - hadsereg, katonaság
+sheet - lepedő, papírlap, lap
+jump - ugrani, ugrás
+fashion - divat, stílus, divatirányzat
+forest - erdő
+whose - kié, kinek
+couple - pár, kettő, néhány
+chance - esély, lehetőség
+ending - vég, befejezés
+accept - elfogad, beleegyezni
+goal - cél, célkitűzés
+successful - sikeres, eredményes
+appear - megjelenik, tűnik
+temperature - hőmérséklet
+patient - beteg, páciens
+stone - kő, kavics
+perhaps - talán, esetleg
+fit - illik, passzol, fitt
+pain - fájdalom, fájás
+easily - könnyen, egyszerűen
+poster - poszter, plakát
+closed - zárt, bezárt
+architecture - építészet, építészeti stílus
+thinking - gondolkodás, gondolat
+recommend - ajánl, javasol
+fishing - horgászat, halászat
+professor - professzor, egyetemi tanár
+context - kontextus, összefüggés
+crime - bűn, bűncselekmény
+count - számol, megszámol
+driving - vezetés, autóvezetés
+permission - engedély, hozzájárulás
+heat - hőség, meleg, melegíteni
+wild - vad, háziasítatlan, szabadon élő
+task - feladat, teendő
+reduce - csökkent, csökkenteni
+himself - maga, ő maga
+leader - vezető, irányító
+soft - puha, lágy
+alone - egyedül, magányosan
+wait - várakozás, vár
+pocket - zseb
+argument - vita, érv
+competition - verseny, megmérettetés
+fresh - friss
+factor - tényező, ok
+pick - választ, szed, kiválaszt
+serious - komoly, súlyos
+quantity - mennyiség, adag
+myself - magam, én magam
+platform - peron, emelvény
+immediately - azonnal, rögtön
+heavy - nehéz
+expert - szakértő, szakember
+protect - védeni, megvédeni
+drop - elejteni, leejteni
+prevent - megelőzni, megakadályozni
+seem - tűnik, látszik
+touch - érinteni, hozzáérni
+towards - felé, irányába
+suggest - javasol, ajánl
+serve - felszolgál, kiszolgál, szolgál
+avoid - elkerülni, kerülni
+manage - irányítani, kezelni, megbirkózni
+corner - sarok
+birth - születés, szülés
+virus - vírus
+separate - külön,különálló,elválaszt
+column - oszlop,hasáb
+identify - azonosít,felismer
+missing - hiányzó,eltűnt,elveszett
+reach - elér,eljut,hozzáér
+attack - támadás,támad,támadni
+lab - labor,laboratórium
+plastic - műanyag,plasztik
+produce - termel,előállít
+camp - tábor,táborozik
+bridge - híd
+movement - mozgás,elmozdulás
+baseball - baseball
+adventure - kaland
+assistant - asszisztens,segéd
+advertisement - hirdetés, reklám
+expect - vár, számít, elvár
+parking - parkoló, parkolóhely, parkolás
+completely - teljesen, egészen, teljes mértékben
+electrical - elektromos, villamos
+pattern - minta, mintázat, szabályszerűség
+classical - klasszikus, hagyományos
+direction - irány, tájolás
+basketball - kosárlabda, kosárjáték
+criminal - bűnöző, delikvens
+brain - agy, agyvelő
+dream - álom, ábránd, álmodik
+advantage - előny, haszon
+tourism - turizmus, idegenforgalom
+straight - egyenes, egyenesen, egyenes vonalú
+queen - királynő, királyné
+clearly - egyértelműen, tisztán
+fix - megjavít, javít, rendbehoz
+sweet - édes, kedves, édesség
+truck - teherautó, kamion
+ocean - óceán, világtenger
+laptop - laptop, hordozható számítógép
+train - kiképez, edz, betanít
+exactly - pontosan, éppen
+dry - száraz, szárít
+nearly - majdnem, szinte
+billion - milliárd
+route - útvonal, útirány
+broken - törött, meghibásodott
+blow - fúj, fújni
+expression - kifejezés, arckifejezés, megnyilvánulás
+speech - beszéd, szónoklat
+fight - verekedés, veszekedés, harc
+height - magasság
+zero - nulla, semmi
+speaker - előadó, hangszóró, beszélő
+designer - tervező, dizájner
+secret - titkos, rejtett, titok
+perform - előad, végrehajt, teljesít
+injury - sérülés, seb
+lawyer - ügyvéd, jogász
+fail - megbukik, kudarcot vall, nem sikerül
+jazz - dzsessz, jazz
+finish - befejezés, vége, célvonal
+physics - fizika
+extreme - extrém, rendkívüli
+cycle - ciklus, ismétlődés, kör
+contain - tartalmaz, magában foglal
+rise - emelkedik, nő, felkel
+sleep - alvás
+scene - jelenet, helyszín
+lady - hölgy, asszony, nő
+seat - ülés, ülőhely, hely
+recording - felvétel
+tip - tipp, tanács, borravaló
+ski - síel, sí-, síléc
+soccer - foci, labdarúgás
+connected - összekapcsolt, csatlakoztatott, kapcsolódó
+moon - hold
+fly - légy
+manner - mód, viselkedés
+fear - félelem, rettegés
+beat - üt, legyőz
+smoking - dohányzás
+achieve - elér, megvalósít
+sky - ég, égbolt
+hide - elrejt, elbújik
+refer - utal, hivatkozik, beutal
+certainly - bizonyára, természetesen
+toy - játék, játékszerű
+mostly - többnyire, leginkább
+factory - gyár, üzem
+onto - rá, a ...-ra/-re
+planet - bolygó
+recipe - recept
+empty - üres
+hole - lyuk
+ride - utazás, út
+ideal - ideális, tökéletes
+stress - stressz, hangsúlyoz
+discover - felfedez, megtud
+shape - alak, forma
+exist - létezik
+wheel - kerék
+noise - zaj, lárma
+climate - éghajlat, klíma
+instruction - utasítás, útmutatás
+kill - megöl, öl
+mathematics - matematika
+employer - munkáltató, munkaadó
+trouble - probléma,gond,baj
+coach - edző,oktató
+audience - közönség,nézők
+cook - szakács,főző
+affect - befolyásol,hat
+plate - tányér,lapos edény
+extremely - rendkívül,nagyon
+chemistry - kémia
+anyway - mindenesetre,úgyis
+circle - kör,köröz
+anywhere - valahol,bárhol
+wet - nedves,vizes
+respond - válaszol,reagál
+wave - hullám
+symbol - szimbólum,jel
+celebrity - híresség,sztár
+pub - kocsma,bár,pub
+biology - biológia
+ancient - ősi,ókori
+crazy - őrült,bolond
+comedy - vígjáték
+gun - fegyver,pisztoly
+discovery - felfedezés
+neither - egyik sem,semmelyik
+engineer - mérnök
+lifestyle - életmód
+replace - kicserél,pótol,helyettesít
+exact - pontos,exakt
+formal - hivatalos,formális
+lock - zár,bezár,lakat
+hockey - jégkorong
+storm - vihar
+bowl - tál
+kid - gyerek
+pilot - pilóta
+novel - regény
+winner - győztes
+mirror - tükör
+salary - fizetés
+raise - emel, felemel
+drama - dráma
+push - tol, lök
+typical - tipikus, jellemző
+tower - torony
+yours - tiéd, öné
+attend - elmegy, részt vesz, jár
+dear - jaj, ó
+catch - elkap, eléri, megfog
+sir - uram, úr
+earn - keres, megszerez
+twin - iker, ikertestvér, ikerpár
+drawing - rajz, vázlat
+instrument - eszköz, műszer, hangszer
+normally - általában, normálisan, rendszerint
+suit - öltöny, kosztüm
+chip - darabka, csipsz, forgács
+wow - hűha, wow
+cartoon - rajzfilm, karikatúra
+comfortable - kényelmes, komfortos
+bright - fényes, világos, élénk
+pull - húz, rángat
+accident - baleset
+airline - légitársaság, légicég
+narrow - keskeny, szűk
+castle - kastély, vár
+strange - furcsa, különös
+mention - említeni, megemlíteni
+blank - üres, üres mező, kitöltetlen
+flying - repülés, repülő
+camping - kempingezés, táborozás
+jewellery - ékszer, ékszerek
+bone - csont
+gate - kapu, kapuajtó
+neck - nyak
+taste - íz, ízlel
+gap - rés, hézag
+belt - öv, derékszíj
+disaster - katasztrófa, szerencsétlenség
+instructor - oktató, instruktor
+usual - szokásos, megszokott
+worst - legrosszabb
+possibility - lehetőség, esély
+unfortunately - sajnos
+pants - nadrág
+luck - szerencse, szerencsétlenség
+carefully - óvatosan, figyelmesen
+underground - földalatti
+appearance - kinézet, megjelenés
+smoke - füst, dohányzik
+prize - nyeremény, díj
+lecture - előadás, előad
+ill - beteg
+alive - élő, él
+promise - ígér, ígéret
+thin - vékony
+collect - gyűjt, összegyűjt
+definitely - biztosan, mindenképp, határozottan
+prison - börtön
+everyday - mindennapi, hétköznapi
+throw - dob, eldob
+desert - sivatag
+worse - rosszabb
+impossible - lehetetlen
+explanation - magyarázat
+electricity - áram, elektromosság, villamos energia
+lift - emel, felemel, fuvar
+motorcycle - motorkerékpár, motor
+diary - napló, naplófüzet
+pollution - szennyezés, környezetszennyezés
+abroad - külföldön, külföldre
+tie - megköt, köt, nyakkendő
+roof - tető
+experiment - kísérlet
+surprise - meglepetés
+lamp - lámpa, lámpatest
+palace - palota
+ordinary - hétköznapi, átlagos, általános
+boss - főnök, vezető
+reporter - riporter, tudósító
+uniform - egyenruha, uniformis
+somewhere - valahol,valahová
+recognize - felismer,ráismer
+publish - kiad,megjelentet
+behaviour - viselkedés,magatartás
+charity - jótékonyság,adomány
+intelligent - intelligens,okos,eszes
+stupid - ostoba,buta,hülye
+realize - rájön,észrevesz,ráébred
+lucky - szerencsés
+thick - vastag,sűrű
+lovely - szép,bájos,kellemes
+smile - mosolyog,mosoly
+tradition - hagyomány,tradíció
+finger - ujj
+burn - ég,éget
+ourselves - magunkat, mi magunk
+wooden - fából készült, fa
+herself - magát, ő maga, magának
+solve - megold, megfejt
+ah - ah, ó, aha
+weak - gyenge, erőtlen
+reception - recepció, fogadás
+correctly - helyesen, pontosan
+worry - aggódik, ideges
+pleased - elégedett, örvend
+danger - veszély, kockázat
+slowly - lassan
+communicate - kommunikál, közöl
+hurt - fáj, bánt, sérült
+grass - fű, gyep
+passenger - utas
+wash - mosás
+illness - betegség
+teenage - tizenéves,kamasz
+soap - szappan
+jam - dzsem,lekvár
+unusual - szokatlan,különös
+hero - hős,hősnő
+carpet - szőnyeg
+app - alkalmazás,app
+shoulder - váll
+invite - meghív
+suppose - feltételez,gondol
+involve - magában foglal,bevon
+attractive - vonzó,tetszetős
+careful - óvatos, figyelmes, gondos
+essay - esszé, dolgozat, fogalmazás
+shut - bezár, csuk, zár
+cry - sír, zokog
+suddenly - hirtelen, váratlanul
+arrangement - elrendezés, megbeszélés, egyeztetés
+beef - marhahús
+crowd - tömeg, sok ember
+personality - személyiség, jellem, egyéniség
+skiing - síelés
+cloud - felhő
+knife - kés
+incredible - hihetetlen, elképesztő, lenyűgöző
+everywhere - mindenhol, mindenütt
+photograph - fotózni, fényképezni
+sauce - mártás, szósz
+railway - vasút, vasútvonal
+flu - influenza
+tablet - tablet, tabletta
+anybody - bárki, valaki
+singing - éneklés
+brilliant - zseniális, briliáns, nagyszerű
+depend - függ, támaszkodik
+surprised - meglepett
+suggestion - javaslat, ötlet
+soldier - katona, honvéd
+brush - kefe, ecset, kefél
+monkey - majom
+oven - sütő
+destroy - elpusztít, tönkretesz, megsemmisít
+stamp - bélyeg
+chef - séf, szakács
+spider - pók
+sailing - vitorlázás
+compete - versenyezni, küzdeni
+belong - tartozik, valakié
+possession - tulajdon, birtok
+trainer - edző, tréner
+lemon - citrom
+joke - vicc, tréfa
+celebrate - ünnepelni, ünnepel
+architect - építész
+bean - bab
+loud - hangos, zajos
+knee - térd
+argue - vitázni, vitatkozni, veszekedni
+invention - találmány, feltalálás
+washing - mosás
+informal - nem formális, kötetlen
+invitation - meghívás, meghívó
+frog - béka
+disagree - nem ért egyet, ellenkezik
+nervous - ideges, izguló
+farming - mezőgazdaság, gazdálkodás
+fork - villa
+organize - szervezni, rendszerezni
+arrange - megszervezni, elrendezni, elintézni
+succeed - sikerülni, sikeres lenni
+runner - futó
+stomach - gyomor
+penny - egycentes érme, egy cent
+cigarette - cigaretta
+enormous - óriási, hatalmas
+shake - megráz, ráz, fog, mozgat
+smell - szagol, érez (szagot), szag, illat
+worried - aggódó, nyugtalan
+nut - dió, mogyoró, mag
+steal - ellop, lop
+predict - megjósol, előre megmond
+differently - másként, máshogy
+musician - zenész, muzsikus
+researcher - kutató, vizsgáló
+traveller - utazó, vándor
+journalist - újságíró, riporter
+employ - alkalmaz, foglalkoztat
+lazy - lusta
+nowhere - sehol,sehová
+scary - ijesztő,félelmetes
+surprising - meglepő,meglepetést okozó
+fridge - hűtő,hűtőszekrény
+detective - detektív,nyomozó
+colleague - munkatárs,kollega
+badly - rosszul,nagyon
+sail - hajózik,vitorlázik
+awful - szörnyű,borzasztó
+knock - kopog,üt
+continent - kontinens,földrész
+scared - megrémült,ijedt
+athlete - sportoló,atléta
+towel - törölköző
+habit - szokás, megszokás
+clever - okos, leleményes
+dentist - fogorvos
+complain - panaszkodik, reklamál
+insect - rovar
+marry - házasodik, összeházasodik
+headache - fejfájás
+smartphone - okostelefon
+painter - festő, festőművész
+cooker - tűzhely, főzőkészülék
+ankle - boka
+borrow - kölcsönkér, kölcsönöz
+react - reagál, válaszol
+spoon - kanál
+fortunately - szerencsére
+asleep - alvó, elaludt
+shout - kiabál, kiált, kiáltás, ordítás
+sadly - szomorúan, sajnos
+quietly - csendesen, halkan
+laughter - nevetés, kacagás
+sock - zokni
+noisy - zajos, hangos
+petrol - benzin, üzemanyag
+rude - udvariatlan, goromba
+disappear - eltűnni, eltűnik
+listener - hallgató, figyelő
+secondly - másodszor, másodikként
+happily - boldogan, örömmel
+crowded - zsúfolt, tömött
+maths - matematika, matek
+behave - viselkedik
+thief - tolvaj
+lend - kölcsönad
+unhappy - boldogtalan
+recycle - újrahasznosít
+rubbish - szemét
+upstairs - fent, felső szinten
+firstly - először, elsőként
+divorced - elvált
+boil - forral, főz
+curly - göndör
+polite - udvarias
+hers - övé
+stair - lépcsőfok, lépcső
+greet - üdvözöl, köszön
+tidy - rendezett, tiszta, rendet rak
+businessman - üzletember, vállalkozó
+biscuit - keksz, aprósütemény
+downstairs - lent, alsó szinten
+loudly - hangosan
+invent - feltalál, kitalál
+cupboard - szekrény, konyhaszekrény
+pronounce - kiejt, kiejteni
+lorry - teherautó, kamion
+according to - szerint, ... alapján
+all right - rendben, jó, elfogadható
+any more - már nem, többé nem
+bear - medve
+can - konzervdoboz, doboz
+close - közeli, közel
+last - utoljára, utolsóként
+last - tart, kitart
+lead - vezet, irányít
+light - felkapcsol, meggyújt
+light - könnyű
+mine - enyém
+per cent - százalék, százalékos, százalékosan
+race - verseny, versenyez
+refuse - visszautasít, elutasít
+rest - maradék, többi
+rest - pihenés, pihen
+ring - gyűrű
+ring - felhív, hív
+rock - kő
+rock - rockzene, rock
+second - második,másodszor
+used to - régen,korábban
+wind - szél
+that - annyira,olyan
+by - mellett,által
+this - ez,ilyen,ennyire
+IT - IT,informatika,informatikai osztály
+will - akarat
+contact - kapcsolat,elérhetőség,kapcsolattartó
+now - most,nos
+view - megnéz,megtekint
+click - kattint,kattintás
+state - állandó,kijelent,közöl
+next - következő
+go - próba,kísérlet,kör
+policy - irányelv, szabályzat
+software - szoftver, program
+need - kell, szükséges
+program - programoz, beprogramoz
+management - vezetés, irányítás
+store - tárol, raktároz
+development - fejlődés, fejlesztés
+type - gépel, beír
+local - helyi lakos, helybéli
+within - belül
+file - fájl, irat
+version - verzió, változat
+related - kapcsolódó, összefüggő
+security - biztonság, védelem
+while - időszak, ideig, kis idő
+total - teljes, összes, összeg
+place - helyez, tesz, elhelyez
+following - követők, rajongótábor, követőtábor
+access - hozzáférés, elérés
+current - jelenlegi, aktuális
+water - öntöz, locsol, meglocsol
+since - óta, mióta
+board - felszáll, beszáll
+location - hely, helyszín, elhelyezkedés
+account - számla, fiók, beszámoló
+level - vízszintes, egyenletes, kiegyensúlyozott
+previous - előző, korábbi
+property - ingatlan, tulajdon, birtok
+still - mozdulatlan, nyugodt, álló
+private - magán, privát, zártkörű
+value - érték
+press - sajtó, megnyom, vasal
+point - rámutat, mutat
+advanced - fejlett, haladó
+category - kategória, csoport
+note - feljegyez, megjegyez
+market - piacra visz, népszerűsít, forgalmaz
+better - jobb, javulás
+application - kérelem, alkalmazás, program
+staff - személyzet, alkalmazottak
+comment - megjegyez, kommentál
+financial - pénzügyi
+standard - szabvány, norma, megszokott
+tax - adó, adóztat, megadóztat
+payment - fizetés,kifizetés
+legal - jogi,megengedett
+act - cselekedet,tett
+performance - teljesítmény,előadás
+quote - idéz,idézet
+experience - átél,tapasztal
+key - beír,beüt
+young - fiatal,ifjúság
+age - öregszik,érik
+latest - legújabb,legfrissebb
+issue - probléma,kérdés
+range - választék,tartomány
+court - bíróság,törvényszék
+result - eredményez,származik
+release - elenged,kiad,megjelenés,szabadulás
+analysis - elemzés
+request - kér, kérvényez
+hand - átad, odanyújt
+share - rész, részesedés
+reference - hivatkozás, forrás
+net - háló
+journal - napló
+central - központi, középső
+original - eredeti
+head - vezet, irányít
+once - mihelyt, ha egyszer
+entertainment - szórakozás, szórakoztatás
+agreement - megállapodás, egyezség
+safety - biztonság
+trade - kereskedelem, kereskedik
+marketing - marketing, értékesítés, piacra vitel
+further - tovább, messzebb
+living - élő, megélhetés
+collection - gyűjtemény, kollekció
+daily - naponta, napi
+whether - vajon, hogy
+due - esedékes, várható
+upon - után, rá, rajta
+planning - tervezés, előkészítés
+official - hivatalos, illetékes
+average - átlagol, átlagosan van
+technical - műszaki, technikai
+direct - irányít, vezet, rendez; közvetlen(ül)
+update - frissít, frissítés
+resource - erőforrás, forrás, segédanyag
+written - írott, írásos
+centre - középre helyez, középpontba helyez
+cheap - olcsón
+cover - fedő, borító, takaró, huzat
+function - funkció, feladat
+global - globális, világméretű
+far - távoli, messze
+economic - gazdasági
+though - bár, habár, viszont
+risk - kockázat, kockáztat, veszély
+various - különféle, különböző
+production - termelés, gyártás, előállítás
+commercial - kereskedelmi, reklám
+treatment - kezelés, ellátás
+currently - jelenleg, most
+clear - kitakarít, tisztít, eltávolít
+chapter - fejezet
+beauty - szépség, báj
+sort - rendez, válogat
+engineering - mérnöki munka, mérnökség
+whole - egész, teljes
+basic - alapvető, egyszerű, alap
+fire - meggyújt, lelő, tüzel, beindul
+loss - veszteség, elvesztés
+face - szembesül, szembenéz
+brand - márka, márkáz
+discount - kedvezmény, árengedmény
+political - politikai
+base - alap, bázis, alapul
+environmental - környezeti, környezetvédelmi
+stuff - cucc, holmi, dolog
+entry - bejegyzés, feljegyzés, beírás
+summary - összefoglalás, kivonat
+growth - növekedés, fejlődés
+western - nyugati
+force - erő, kényszer
+employment - foglalkoztatás, munka
+ad - hirdetés, reklám
+package - csomag, küldemény
+port - kikötő
+album - album, lemez
+double - kétszeres, dupla
+exchange - csere, kicserél
+effective - hatékony, eredményes
+tour - túrázni, körbejárni
+addition - hozzáadás,kiegészítés,bővítés
+supply - ellátás,készlet,szállítás
+union - szakszervezet,szövetség,egyesülés
+move - mozdulat,lépés,költözés,mozgatás
+length - hossz,hosszúság
+client - ügyfél,megrendelő
+sample - minta,próba
+consumer - fogyasztó,vevő
+channel - csatorna,útvonal
+custom - szokás,hagyomány,megszokás
+located - található,elhelyezkedő
+editor - szerkesztő
+responsible - felelős,megbízható
+win - győzelem,nyerés
+primary - elsődleges,legfontosabb
+spring - ugrani, felugrani
+communication - kommunikáció, közlés
+feature - bemutat, szerepeltet, tartalmaz
+deal - megállapodás, üzlet
+therefore - ezért, tehát
+simply - egyszerűen, csupán
+cut - vágás, seb
+worldwide - világszerte, világméretű
+connection - kapcsolat, összefüggés
+impact - hatás, hatni, befolyásol
+accommodation - szállás, elhelyezés
+basis - alap, alapja
+award - jutalmaz, díjaz
+involved - érintett, résztvevő
+extra - többlet, kiegészítő, extra
+operation - művelet, műtét, működés
+warning - figyelmeztetés, jelzés
+vote - szavazat, szavazni
+directly - közvetlenül, egyenesen, rögtön
+rule - uralkodik, irányít, szabályoz
+authority - hatalom, tekintély, jogosultság
+agent - ügynök, képviselő, közvetítő
+charge - díj, felszámít, kér
+cool - lehűt, hűl le
+normal - normális állapot, megszokott állapot, normál
+educational - oktatási, tanító, nevelő
+leading - vezető, első, kiemelkedő
+fitness - fittség, erőnlét, fizikai kondíció
+alternative - alternatív, másik, választási lehetőség
+responsibility - felelősség, kötelesség, feladat
+pass - bérlet, belépőkártya, jegy
+photography - fényképezés, fotózás
+academic - akadémiai, iskolai, tanulmányi
+expected - várt, várható
+grade - jegy, osztályzat, érdemjegy
+northern - északi
+require - megkövetel, igényel
+outdoor - szabadtéri, kinti
+deep - mélyen, mély
+politics - politika, politikai ügyek
+string - madzag, zsinór, cérna
+pack - csomag, készlet, falka
+goods - áruk, árucikkek
+unless - hacsak nem
+except - kivéve, leszámítva
+southern - déli
+battery - akkumulátor, elem
+youth - ifjúság, fiatalság, fiatalok
+pressure - nyomás, nyomásérzés, kényszer
+medium - közepes
+throughout - szerte, egész idő alatt
+studio - stúdió, műterem
+rent - bérleti díj, lakbér, bérel
+remote - távoli, messzi, eldugott
+theory - elmélet
+surface - felszín, felület
+host - házigazda, műsorvezető
+block - kocka, tömb, akadály
+repair - javítás, felújítás
+fixed - rögzített, változatlan, állandó
+wrong - rosszul, helytelenül
+respect - tisztelet, tisztel, megbecsülés
+worth - ér, megér, érdemes
+campus - kampusz, egyetemi terület
+benefit - előny, haszon
+transport - szállít, fuvaroz
+complex - összetett, bonyolult
+flow - folyik, áramlik, áramlás
+literature - irodalom, irodalmi művek
+setting - helyszín, környezet
+economy - gazdaság, gazdasági rendszer
+frame - keret, bekeretez, képkeret
+musical - musical, zenés színjáték
+definition - meghatározás, definíció, jelentés
+path - ösvény, út, járda
+royal - királyi, uralkodói
+switch - átvált, átáll, vált
+nation - nemzet, ország
+highly - nagyon, rendkívül
+emergency - vészhelyzet, sürgősségi helyzet
+currency - pénznem, valuta
+leather - bőr, bőrből készült anyag
+determine - meghatároz, megállapít, eldönt
+historical - történelmi, történeti
+scientific - tudományos
+particularly - nagyon, különösen
+cultural - kulturális
+edge - szél, perem, él
+balance - egyenleg, egyensúly, kiegyensúlyozottság
+graduate - diplomás, végzős, diplomázik
+label - címke, felirat
+waste - pazarlás, pazarol, hulladék
+effort - erőfeszítés, törekvés, igyekvés
+generally - általában, általánosságban, rendszerint
+count - számlálás, darabszám, összes
+religion - vallás, hit
+claim - állítani, állítás, igény, követelés
+generation - nemzedék, generáció
+chemical - kémiai, vegyszer, anyag
+nor - sem, illetve sem
+diamond - gyémánt
+fuel - üzemanyag, tüzelő
+eastern - keleti
+limit - korlát, határ, korlátoz, korlátozni
+essential - lényeges, alapvető, elengedhetetlen
+covered - letakart,borított,fedett
+drop - csepp,cseppnyi
+solid - szilárd,tömör,masszív
+presentation - előadás,bemutató
+theme - téma,motívum
+campaign - kampány,hadjárat
+improvement - javulás,fejlesztés
+spirit - lélek,szellem,hangulat
+challenge - kihívás,próbatétel
+touch - érint, érintés
+hire - foglalkoztat, felvesz, alkalmaz
+election - ág,fiók
+branch - mágia,varázslat,varázs
+magic - varázslat, mágia, bűvészet
+smart - okos, eszes, értelmes
+element - elem, összetevő
+separate - elkülönít, különválaszt
+define - meghatároz, definiál
+racing - versenyzés, verseny
+religious - vallásos, egyházi
+chain - lánc, sorozat
+approximately - körülbelül, hozzávetőleg
+comparison - összehasonlítás, viszonyítás
+mental - mentális, szellemi
+damage - kár, sérülés, károsít, megrongál
+truth - igazság, valóság
+native - anyanyelvi, őshonos, bennszülött
+printing - nyomtatás, nyomdai munka
+equal - egyenlő, azonos, kitesz
+profit - nyereség, haszon
+determined - elszánt, határozott
+nuclear - nukleáris, atom-
+signal - jel, jelzés
+criminal - bűnöző, bűnügyi
+powerful - erős, hatalmas, befolyásos
+promote - népszerűsít, elősegít, reklámoz
+flag - zászló, lobogó
+iron - vas, vasalni
+script - forgatókönyv, szövegkönyv
+prepared - felkészült, előkészített
+mix - kever, keverék
+frequently - gyakran, gyakorta
+measure - mér, mérés, intézkedés
+duty - kötelesség, feladat
+laboratory - laboratórium, labor
+lack - hiány, hiányzik
+whatever - bármi, bármely, bármilyen
+explore - felfedez, feltérképez
+reality - valóság
+destination - úticél, célhely
+intelligence - intelligencia, értelem
+battle - csata, harc
+tape - ragasztószalag, szalag, kazetta
+judge - bíró, ítél, megítél
+remain - marad, megmarad
+marriage - házasság
+roll - gurít, gördül, zsemle, gurulás
+translation - fordítás
+slightly - enyhén, kissé
+assist - segít, asszisztál
+rare - ritka, szokatlan
+rise - emelkedés, növekedés
+practical - praktikus, gyakorlati, hasznos
+originally - eredetileg, kezdetben
+aim - céloz, törekszik, cél
+tip - borravalót ad
+secondary - másodlagos, nem elsődleges
+import - behozni, behozatal, import
+ahead - előtt, előre, elöl
+despite - annak ellenére, dacára
+strength - erő, erősség
+proper - megfelelő, rendes, helyes
+fear - fél, tart vmitől
+previously - korábban, előzőleg
+outdoors - kint, szabadban
+luxury - luxus, fényűzés
+indeed - valóban, tényleg
+layer - réteg, rétegszint
+slow - lelassít, lassít
+spot - folt, hely, pont
+relative - rokon, relatív, viszonylagos
+identity - azonosság, személyazonosság
+influence - befolyás, hatás, befolyásol
+importance - fontosság, jelentőség
+empty - kiürít, üresít
+specifically - kifejezetten, konkrétan, pontosan
+represent - képvisel, jelképez
+cream - krémszínű, törtfehér
+aware - tudatában, tisztában
+cap - sapka, kupak
+competitive - versengő, versenyszellemű, versenyképes
+poetry - költészet, versek
+bell - harang, csengő
+pin - tű, gombostű, kitűző
+alcohol - alkohol, szesz, alkoholos ital
+sharp - éles, hegyes
+export - export, kivitel, kivinni
+occur - történik, előfordul, bekövetkezik
+percentage - százalék, arány
+immediate - azonnali, közvetlen, rögtöni
+spread - terjeszt, kiterjeszt, szétterít
+coach - edző, edz, oktat, betanít
+expand - nagyít, bővít, tágul, kiterjeszt
+participate - részt vesz, közreműködik
+experienced - tapasztalt, gyakorlott
+totally - teljesen,egészen,totálisan
+indicate - mutat,jelez,utal
+prince - herceg
+soil - talaj,föld
+wave - integet
+cotton - pamut
+border - határ,határvonal
+leisure - szabadidő,pihenés
+historic - történelmi,korszakalkotó
+reflect - visszatükröz,tükröz,elgondolkodik
+deliver - kézbesít,szállít
+wonder - tűnődik,csodálat,csoda
+qualified - képzett,alkalmas
+confirm - megerősít,igazol
+warm - melegít,felmelegít
+neither - egyik sem, sem
+relation - kapcsolat, viszony
+volunteer - önkéntes, önként jelentkezik
+encourage - bátorít, ösztönöz
+continuous - folyamatos, megszakítás nélküli
+pan - serpenyő, edény
+episode - epizód, rész
+candidate - jelölt, aspiráns
+hate - gyűlölet, ellenszenv
+liquid - folyadék, folyékony
+reservation - foglalás, előjegyzés
+guard - őr, őriz
+properly - helyesen, rendesen
+illegal - illegális, törvénytelen
+keyboard - billentyűzet, klaviatúra
+suitable - alkalmas, megfelelő
+absolutely - teljesen, abszolút
+push - tolás, lökés
+muscle - izom
+shell - héj, kagyló
+reliable - megbízható, biztos
+doubt - kétely, kétség, kételkedik
+unable - képtelen, nem képes
+fighting - harc, verekedés, harcolás
+suit - illik, megfelel, passzol
+shift - váltás, változás, műszak
+spending - kiadás, költés
+effectively - hatékonyan, eredményesen
+treat - kezel, bánik, megvendégel
+poverty - szegénység, nyomor
+mystery - rejtély,titok
+pull - húzás,rántás
+technique - technika,módszer,eljárás
+plot - cselekmény,történet
+possibly - esetleg,talán
+typically - általában,rendszerint
+smooth - sima,zökkenőmentes,egyenletes
+mention - említés,megemlítés
+scan - átfut,átvizsgál,beolvas
+reaction - reakció,válasz
+aged - idős,koros,érlelt
+successfully - sikeresen
+tight - szoros,szűk,feszes
+contrast - ellentét,kontraszt
+recommendation - ajánlás,javaslat
+organized - szervezett,rendezett
+seed - mag
+eventually - végül,idővel
+conclusion - következtetés,befejezés
+valuable - értékes,hasznos
+forever - örökké,mindörökké
+captain - kapitány,csapatvezető
+heating - fűtés
+wing - szárny
+commit - elkötelez,elkövet
+tiny - apró,pici
+tube - cső,tubus
+proud - büszke
+giant - óriási,hatalmas,óriás
+alarm - riasztó,ébresztő
+worst - legrosszabbul
+garage - garázs, autószerelőműhely
+pleasure - öröm, élvezet
+prayer - ima, fohász
+appointment - időpont, találkozó
+hurricane - hurrikán, trópusi vihar
+producer - producer, producens, gyártó
+apart - külön, szét
+mad - dühös, mérges
+strongly - erősen, határozottan
+horror - borzalom, rémület
+familiar - ismerős, megszokott
+till - amíg, -ig
+sand - homok
+mainly - főként, elsősorban
+substance - anyag, anyagféleség
+pipe - cső, vezeték
+lay - letesz, fektet, helyez
+donate - adományoz, ad, felajánl
+prove - bizonyít, igazol
+exhibition - kiállítás, bemutató
+necessarily - feltétlenül, szükségszerűen
+trend - trend, irányzat, tendencia
+obviously - nyilvánvalóan, egyértelműen
+worse - rosszabbul, rosszabb
+escape - megszökik, elmenekül, menekülés, kijutás
+obvious - nyilvánvaló, egyértelmű
+folk - nép, emberek, népi
+arrival - érkezés, megérkezés
+princess - hercegnő
+mall - pláza, bevásárlóközpont
+yard - kert, udvar
+murder - gyilkosság, megöl
+pour - önt
+dust - por
+seriously - komolyan
+atmosphere - levegő, hangulat
+kiss - csók, megcsókol
+experiment - kísérletezik, kísérlet
+assignment - feladat, házi feladat
+glad - örül, boldog
+receipt - nyugta, blokk, bizonylat
+ghost - szellem, kísértet
+champion - bajnok, szószóló
+personally - személy szerint, személyesen
+plenty - bőven,sok,elég
+throat - torok
+ignore - figyelmen kívül hagy,mellőz,nem vesz figyelembe
+toe - lábujj
+whenever - amikor csak,bármikor
+fairly - meglehetősen,elég,viszonylag
+enemy - ellenség
+repeat - ismétlés,ismétel
+drum - dob
+flood - árvíz,eláraszt
+announcement - bejelentés,közlemény
+appreciate - értékel,megbecsül,hálás
+clause - mondatrész,záradék,kikötés
+indoor - beltéri,fedett
+regularly - rendszeresen,gyakran
+tend - hajlamos, szokott
+hunt - vadászik, keres
+complaint - panasz, reklamáció
+locate - megtalál, lokalizál
+chest - mellkas, láda
+passion - szenvedély, lelkesedés
+sight - látás, látvány
+worry - aggodalom, aggodás
+leaf - levél, falevél
+combine - összekapcsol, kombinál
+romantic - romantikus
+examine - megvizsgál, vizsgál
+rugby - rögbi
+kick - rúg, rúgás
+unlike - ellentétben, nem olyan, mint
+pot - fazék, edény, lábas
+achievement - eredmény, teljesítmény, siker
+convenient - kényelmes, praktikus, alkalmas
+silent - csendes, néma
+childhood - gyermekkor, gyerekkor
+talent - tehetség, adottság
+shoot - lő, rúg, dob
+robot - robot, automatizált gép
+powder - por, poralakú anyag
+entrance - bejárat, bejáró
+attitude - hozzáállás, magatartás
+engaged - foglalt, lekötött
+difficulty - nehézség, probléma
+container - tartály, edény, tároló
+departure - indulás, távozás, elutazás
+belief - hit, meggyőződés, vélemény
+killing - gyilkosság, megölés
+attraction - vonzalom, vonzerő, látványosság
+ban - betilt, megtilt, tilalom, tiltás
+odd - furcsa, különös, szokatlan
+mood - hangulat, kedv
+occasion - alkalom, esemény
+victim - áldozat, sértett
+photographer - fotós, fényképész
+coal - szén, kőszén
+pleasant - kellemes, élvezetes
+announce - bejelent, kihirdet
+rough - durva, érdes, nehéz
+shelf - polc
+decade - évtized, tíz év
+honest - őszinte,becsületes
+hang - felakaszt,lóg
+retired - nyugdíjas,visszavonult
+stadium - stadion,aréna
+translate - fordít,lefordít
+costume - jelmez,kosztüm
+perfectly - tökéletesen,hibátlanul
+tin - ón,konzervdoboz
+portrait - portré,arckép
+equally - egyenlően,ugyanúgy
+guilty - bűnös,vétkes
+naturally - természetesen,magától
+tail - farok
+violent - erőszakos,heves
+underwear - alsónemű,fehérnemű
+cottage - házikó, kunyhó, vidéki ház
+drunk - részeg, berúgott
+documentary - dokumentumfilm, dokumentum műsor
+ceiling - mennyezet, plafon
+afford - megengedheti magának, megfizet, telik rá
+quit - abbahagy, felmond, kilép
+highlight - kiemel, hangsúlyoz, fénypont, legfontosabb rész
+spoken - beszélt, szóbeli
+grain - gabona, szem, mag
+breath - lélegzet, levegővétel
+similarly - hasonlóképpen, hasonlóan
+coin - érme, pénzérme
+bomb - bomba, robbanószerkezet, bombáz, felrobbant
+investigate - kivizsgál, nyomoz, megvizsgál
+repeated - ismételt, ismétlődő, többszörös
+tongue - nyelv
+invest - befektet, ráfordít
+cheat - csal, csaló
+celebration - ünnepség, ünneplés
+viewer - néző, szemlélő
+cloth - anyag, szövet, rongy
+weapon - fegyver
+fold - hajt, hajtás
+qualify - megfelel, jogosult
+diagram - diagram, ábra
+attach - csatol, rögzít
+bend - hajlik, kanyar, hajlítás
+unemployment - munkanélküliség
+profession - hivatás, szakma
+friendship - barátság
+frozen - befagyott, lefagyott, fagyott
+ceremony - ceremónia, ünnepség, szertartás
+nail - szög, köröm
+mixture - keverék, elegy
+impressive - lenyűgöző, impozáns, hatásos
+poem - vers, költemény
+hardly - alig
+bubble - buborék
+admit - beismer, elismer
+fancy - szeret, kedvel, díszes, elegáns
+relate - azonosul, kapcsolódik, megért
+swim - úszás, fürdőzés
+suffer - szenved
+confused - zavart, összezavarodott
+bee - méh
+bride - menyasszony
+surely - biztosan,bizonyára
+pray - imádkozni,könyörögni
+injured - sérült,megsérült
+unlikely - valószínűtlen,nem valószínű
+rarely - ritkán,alig valaha
+advise - tanácsol,javasol
+survive - túlél,életben marad,megmarad
+protest - tiltakozás,tüntetés,tiltakozni,tüntetni
+trick - trükk,csel,becsapás
+dirt - kosz,por,föld
+heavily - erősen,nagy mértékben
+sink - elsüllyed,süllyed
+meanwhile - mindeközben,eközben,ezalatt
+innocent - ártatlan,vétlen
+intention - szándék, cél
+happiness - boldogság
+impression - benyomás, hatás
+calm - nyugodt, megnyugtat, nyugalom
+lip - ajak
+gather - összegyűjt, összegyűl
+indirect - közvetett, kerülő
+wool - gyapjú
+arrest - letartóztat, letartóztatás
+attract - vonz, vonzani
+lonely - magányos
+confident - magabiztos, biztos
+ought - kellene, illene
+ugly - csúnya
+priest - pap, lelkész
+queue - sor, várakozósor
+sculpture - szobor
+punishment - büntetés
+prediction - jóslat, előrejelzés
+mess - rendetlenség, zűrzavar
+sudden - hirtelen
+rope - kötél, zsinór
+gentle - gyengéd, szelíd
+headline - címsor, főcím
+narrative - elbeszélés, történet
+consist - áll (vmiből), tartalmaz
+shake - rándítás, rázás
+silly - bolondos, ostoba
+mild - enyhe
+fur - bunda, szőr, szőrme
+fence - kerítés, sövény
+breathing - légzés, lélegzés
+divide - feloszt, szétoszt, eloszt
+tent - sátor, kempingsátor
+qualification - képesítés, végzettség, szakképesítés
+consequence - következmény, eredmény
+earthquake - földrengés
+poet - költő, költőnő
+organizer - szervező, rendező
+reject - elutasít, visszautasít
+peaceful - békés, nyugodt
+conclude - befejezni, lezárni, következtetni
+talented - tehetséges, ügyes
+horrible - borzalmas, szörnyű
+dressed - felöltözött, öltözött
+intend - szándékozik, tervez
+bite - harap, harapás
+mud - sár
+grateful - hálás
+shine - ragyog, süt
+explosion - robbanás
+concentrate - koncentrál, összpontosít
+keen - lelkes, szeretne
+needle - tű
+generous - nagylelkű,bőkezű
+climb - mászás,felmászás,hegymászás
+fascinating - képzett, művelt
+educated - sápadt, halvány
+pale - sápadt, halvány, világos
+stranger - idegen, ismeretlen
+painful - fájdalmas, fájdalmat okozó
+remind - emlékeztet, eszébe juttat
+annoying - idegesítő, bosszantó
+upset - zaklatott, feldúlt, felzaklat
+helicopter - helikopter
+freeze - megfagy, lefagyaszt
+unnecessary - felesleges, szükségtelen
+disappointed - csalódott, kiábrándult
+excitement - izgalom, lelkesedés
+sail - vitorlázás, hajóút
+brave - bátor, merész
+favour - szívesség, támogatás
+knock - kopogás, dörömbölés
+ours - miénk
+flour - liszt
+gentleman - úriember, úr
+prisoner - rab, fogoly
+bother - zavar, bosszant
+poison - méreg, mérgez
+countryside - vidék, vidéki táj
+incredibly - hihetetlenül, nagyon
+similarity - hasonlóság, egyezés
+ingredient - összetevő, hozzávaló
+curtain - függöny, drapéria
+expedition - expedíció, kutatóút
+sailor - tengerész, matróz
+statue - szobor
+quotation - idézet, idézés
+relaxing - pihentető, nyugtató
+emotion - érzelem, érzés
+educate - oktat, nevel
+glove - kesztyű
+slice - szelet, szeletel
+relaxed - nyugodt, ellazult
+unfair - igazságtalan, méltánytalan
+fry - süt, kisüt
+servant - szolgáló, szolga
+clue - nyom, nyomra vezető információ
+shy - félénk, visszahúzódó
+cruel - kegyetlen, durva
+warn - figyelmeztet, óv
+convince - meggyőz, rábeszél
+alcoholic - alkoholos, alkoholista
+breathe - lélegezni, lélegzik
+coloured - színes, színezett
+bake - süt
+symptom - tünet
+unemployed - munkanélküli, állástalan
+definite - határozott, egyértelmű
+immigrant - bevándorló, migráns
+neighbourhood - környék, szomszédság
+weigh - mér, megmér
+hurry - siet, sietség
+retire - nyugdíjba megy, nyugdíjaz
+sensible - ésszerű, józan
+revise - átnéz, javít, felülvizsgál
+backwards - hátrafelé, visszafelé
+competitor - versenytárs, ellenfél
+analyse - elemez, vizsgál
+ambitious - ambiciózus, törekvő
+pretend - tettet, színlel
+shiny - fényes, csillogó, ragyogó
+spicy - csípős, fűszeres
+consume - fogyaszt, elfogyaszt, felhasznál
+amazed - elámult, megdöbbent, ámulatba ejtett
+uncomfortable - kényelmetlen
+bury - elás, eltemet
+entertain - szórakoztat, mulattat
+supporter - támogató, szurkoló, híve
+ambition - ambíció, törekvés, vágy
+apologize - bocsánatot kér, elnézést kér
+politician - politikus
+disadvantage - hátrány, negatívum
+indoors - bent, beltéren, fedett helyen
+disappointing - csalódást keltő, kiábrándító
+statistic - statisztika, adat
+imaginary - képzeletbeli, elképzelt
+fashionable - divatos, trendi
+admire - csodál, tisztel
+summarize - összefoglal, röviden összegez
+theirs - az övék, övéké
+decorate - díszít, dekorál, feldíszít
+dislike - nem kedvel, ellenszenv
+punish - büntet, megbüntet
+persuade - meggyőz, rábeszél
+tyre - gumiabroncs, kerékpárgumi, gumi
+explode - felrobban, robban
+unpleasant - kellemetlen, nem kellemes
+cheerful - vidám, derűs
+embarrassing - zavarbaejtő, kínos
+annoyed - bosszús,ideges
+confuse - összezavar,megzavar
+frightened - megrémült,megijedt
+embarrassed - zavarban,kínos
+frightening - ijesztő,riasztó
+annoy - idegesít,bosszantan
+poisonous - mérgező,toxikus
+careless - gondatlan,figyelmetlen
+injure - megsérteni,megsebesíteni
+fasten - bekapcsol,gombol,rögzít
+frighten - megrémít,megijeszt
+bank - part,folyópart
+close - közel,közelében
+content - tartalom
+kind - kedves,barátságos
+lead - ólom
+lie - hazudik, hazugság
+like - kedvelés, tetszés
+live - élő, élőben
+mine - bánya
+old-fashioned - régimódi, elavult
+plus - plusz
+race - rassz, faj
+ring - gyűrű
+row - sor
+set - tenni, helyezni
+set - készlet, szett
+stick - odaragaszt, beleszúr
+stick - bot, gally
+used - hozzászokott, megszokott
+used - hozzászokott, szokott
+free - felszabadít, kienged, szabadít
+but - kivéve, kivételével
+time - időzít, meghatároz
+price - áraz, megállapítja az árát
+date - randevúzik, jár valakivel, randizik
+back - támogat, pártol
+make - márka, gyártmány, típus
+high - csúcs, eufória
+very - maga, pontosan, éppen az
+privacy - magánélet, magánszféra
+map - feltérképez, megtervez
+way - sokkal, messze, jóval
+line - sorba állít, szegélyez
+national - állampolgár
+address - megszólít, címez, kezel
+subject - kitéve, alávetett
+even - egyenletes, sima, egyenlő
+being - lény, élőlény, lét
+file - iktat, fájlba helyez
+project - tervez, előrejelez, becsül
+found - alapít, létrehoz
+house - otthont ad, elhelyez, befogad
+county - megye
+power - ellát energiával, működtet
+following - után, követően
+current - áram, áramlat
+rate - értékel, osztályoz
+account - magyaráz, indokol
+level - kiegyenlít, síkba hoz
+title - címet ad, elnevez
+insurance - biztosítás
+low - mélypont, alacsony pont
+value - értékel, nagyra tart
+print - nyomat, másolat
+process - feldolgoz
+stock - készlet, raktárkészlet
+credit - elismerni, tulajdonítani, hinni
+estate - birtok, vagyon
+select - kiválaszt, választ
+register - regisztrál, bejegyez, nyilvántartás
+model - példát mutat, modellez, bemutat
+feedback - visszajelzés
+additional - további, extra
+latest - legfrissebb, legújabb
+status - státusz, állapot, helyzet
+issue - kiad, kibocsát, közzétesz
+range - változik, terjed, kiterjed
+picture - ábrázol, elképzel, bemutat
+professional - szakember, profi
+yet - mégis, azonban
+committee - bizottság, testület
+delivery - kézbesítés, szállítás, kiszállítás
+term - nevez, megnevez, elnevez
+try - próba, próbálkozás, kísérlet
+cell - cella, sejt
+self - én, önmagam, önazonosság
+council - tanács, testület
+track - követ, nyomon követ
+edition - kiadás, változat
+association - egyesület, kapcsolat
+display - kijelző, bemutat, kiállítás
+limited - korlátozott, kevés
+means - eszköz, mód, anyagi forrás
+official - hivatalnok, tisztségviselő
+district - kerület, körzet, negyed
+document - dokumentál, rögzít, feljegyez
+material - anyagi, fizikai
+bill - számláz, kiszámláz
+via - által, keresztül, útján
+finance - pénzügy, finanszíroz, pénzel
+edit - szerkeszt, javít
+function - működik, funkcionál
+submit - benyújt, beküld
+amount - kitesz, összeadódik, elér
+feel - érzés, hangulat, benyomás
+construction - építkezés, építés, kivitelezés
+protection - védelem, oltalom
+loan - kölcsön, hitel
+position - elhelyez, pozícionál, helyez
+step - lép, meglép
+annual - éves, évente ismétlődő
+corporate - vállalati, céges
+purchase - vásárol, vásárlás, vétel
+figure - kitalál, rájön, megold
+speed - gyorsan halad, gyorshajt, gyorsan vezet
+discount - leáraz, kedvezményt ad, engedményt ad
+stuff - bedug, töm, belegyömöszöl
+agency - ügynökség, hivatal
+income - jövedelem, bevétel
+overall - átfogó, összességében, általánosságban
+commission - jutalék, bizottság, megbízni
+package - csomagol, becsomagol
+regional - regionális, helyi
+administration - adminisztráció, igazgatás
+bar - kizár, eltilt, megakadályoz
+institute - intézet
+screen - szűr, ellenőriz, átvizsgál
+selection - kiválasztás, választék
+volume - térfogat, hangerő
+executive - vezető, igazgató, végrehajtó
+lower - leenged, csökkent
+bush - bokor
+military - katonai, hadsereg, katonaság
+leave - szabadság, távollét
+cable - kábel,vezeték
+division - felosztás,részleg
+object - tiltakozni,ellenezni
+appropriate - megfelelő,alkalmas
+sample - kóstolni,mintát venni,kipróbálni
+investment - befektetés,ráfordítás
+flash - villanás,villog,felmutat
+structure - szerkezetbe rendez,felépít
+fund - alap,pénzalap,finanszíroz
+contract - szerződés,megállapodás,szerződni
+multiple - több,többszörös
+distribution - elosztás,megosztás
+industrial - ipari
+potential - potenciális,lehetséges,lehetőség
+associated - kapcsolódó,összekapcsolt
+cancer - rák
+schedule - ütemez, beütemez, időpontot egyeztet
+approach - megközelítés, hozzáállás, közelítés
+hold - fogás, tartás, markolat
+unique - egyedi, különleges, páratlan
+survey - felmér, megkérdez, vizsgál
+feed - takarmány, eleség
+secure - biztosít, rögzít, lezár; biztonságos, védett, biztos
+round - forduló, kör, menet
+master - mester, gazda, szakértő; elsajátít, megtanul
+transfer - átutal, áthelyez, átvisz; áthelyezés, átutalás
+ship - szállít, küld, postáz, kiküld
+classic - klasszikus, időtlen; klasszikus mű
+command - parancs, utasítás; parancsol, utasít
+assessment - értékelés, felmérés, vizsgálat
+ensure - biztosít, gondoskodik, garantál
+thus - így, ezáltal, tehát
+budget - költségvetés, büdzsé, pénzügyi keret
+maximum - maximális, legnagyobb, maximum
+forward - előre, előrefelé, előremutató
+significant - jelentős, számottevő, fontos
+housing - lakhatás, lakások, lakóhely
+senior - idősebb, rangidős, tapasztalt
+grand - impozáns, nagyszabású, fenséges
+trial - próba, tárgyalás, kísérlet
+entire - egész, teljes
+positive - pozitívum, előny
+publication - kiadvány, publikáció
+trust - bizalom, bízni, megbízni
+session - ülés, foglalkozás, alkalom
+academic - egyetemi oktató, akadémikus, kutató
+grade - osztályoz, értékel
+panel - tábla, panel, bizottság
+otherwise - különben, másként, egyébként
+mission - küldetés, feladat
+sense - érez, megérez, észlel
+stage - megszervez, bemutat, színre visz
+internal - belső
+detailed - részletes, alapos
+target - céloz, megcéloz, célba vesz
+debt - adósság, tartozás
+medium - közepes, közeg, médium
+core - mag, lényeg, központi rész
+fee - díj, illeték
+virtual - virtuális, számítógépes
+external - külső, kívülről jövő
+aid - segély, segítség, támogatás
+minimum - minimum, legkisebb, minimális
+visual - vizuális, látással kapcsolatos
+host - vendégül lát, házigazdaként működik, szervez
+civil - udvarias, polgári, állampolgári
+steel - acél
+wrong - tévedés, igazságtalanság
+sector - szektor, ágazat
+capacity - kapacitás, befogadóképesség, teljesítőképesség
+fully - teljesen, teljes mértékben
+unknown - ismeretlen
+trip - megbotlani, elbotlani
+worth - érték
+progress - halad, fejlődik, előrehalad
+funding - finanszírozás, támogatás
+lord - úr, földesúr, Úr
+grant - megad, támogatás, ösztöndíj
+beyond - túl, kívül
+former - korábbi, előző
+zone - övezet, zóna
+complex - komplexum, együttes
+scale - skála, mérték, arány
+stand - árusítóstand, árusítóhely, árusbódé
+critical - kritikus, döntő, bíráló
+chief - fő, legfőbb, vezető
+detail - részletez
+switch - kapcsoló
+relevant - releváns, lényeges
+justice - igazságosság, igazságszolgáltatás
+demand - követelés,követel,kereslet
+advance - előrelépés,előleg,előzetes
+firm - cég,vállalat,firma
+species - faj,fajta
+resort - üdülőhely,menedék,végső megoldás
+facility - létesítmény,szolgáltatás,eszköz
+minister - miniszter
+monitor - monitor,képernyő,figyel
+vision - látás,jövőkép,vízió
+patient - türelmes
+actual - valós,tényleges
+satellite - műhold
+root - gyökér
+shot - lövés,feles,adag
+initial - kezdeti,első
+league - liga, szövetség
+chair - elnököl, vezet
+phase - fázis, szakasz
+motor - motor, motoros, motorizált
+install - telepít, felszerel
+mass - tömeg, mennyiség, tömeges
+breast - mell, csirkemell
+surgery - műtét
+component - alkatrész, összetevő
+enable - lehetővé tesz, engedélyez
+guarantee - garantál, biztosít, garancia
+fuel - meghajt, táplál
+freedom - szabadság
+stream - patak, áramlás, áradat
+pick - választás, kiválasztás
+hearing - hallás, meghallgatás
+therapy - terápia, kezelés
+upper - felső, felsőbb
+prime - kiváló, elsőrendű, legfontosabb
+urban - városi
+load - rakomány, teher, megpakol, felpakol
+finding - megállapítás, eredmény, felfedezés
+challenge - kihív, megkérdőjelez
+intended - szándékolt, tervezett, szánt
+hire - bérlés, alkalmazás
+mount - felszáll, növekszik
+rank - rang, helyezés, rangsorol
+procedure - eljárás, folyamat
+leadership - vezetés, vezetői képesség
+faith - hit, bizalom
+chain - láncol, összeköt
+domestic - otthoni, háztartási, belföldi
+reach - hatótávolság, elérési távolság
+sequence - sorozat, sorrend
+inch - hüvelyk
+opening - nyitás, kezdés, álláslehetőség
+reserve - tartalék, fenntart, lefoglal
+produce - termény, friss zöldség és gyümölcs
+failure - kudarc, sikertelenség
+approval - jóváhagyás, helyeslés, engedély
+draft - vázlat, tervezet, megfogalmaz
+chart - ábrázol, diagramot készít
+equal - egyenrangú, egyenlő
+matching - egyező, illeszkedő
+disc - korong, lemez
+sponsor - szponzor,támogat,szponzorál
+cast - dob,szereplők,szereplőgárda
+soul - lélek
+maintain - fenntart,megtart,karbantart
+priority - elsőbbség,prioritás
+brief - rövid,tömör
+fix - javítás,megoldás,megjavít
+handle - kezel, megfog, kilincs, fogantyú
+associate - szerez,nyer,nyereség
+gain - szerez,növekedés,nyereség
+depth - fogalom,koncepció,elképzelés
+concept - eredet,származás,kezdet
+origin - eredet, származás, forrás
+battle - harcol, küzd, vív
+wire - drót, vezeték, huzal
+rural - vidéki, falusi
+obtain - megszerez, szerez, kap
+negative - tagadó válasz, negatív
+proposal - javaslat, ajánlat
+conduct - vezet, lefolytat, viselkedés
+representative - képviselő, jellemző
+frequency - gyakoriság
+minor - kisebb, jelentéktelen
+extreme - véglet, extrém, szélsőség
+creation - létrehozás, alkotás
+chairman - elnök
+violence - erőszak
+permanent - állandó, tartós
+seat - leültet, helyet ad
+philosophy - filozófia, világnézet
+regulation - szabály,rendelet
+reduction - csökkenés,csökkentés
+junior - junior,fiatalabb
+whom - akit
+presence - jelenlét,ottlét
+majority - többség,nagyobb rész
+scheme - terv,séma
+combination - kombináció,keverék
+comfort - kényelem,vigasz,megvigasztal
+appeal - fellebbezés,kérés,vonzóerő
+beat - ütés,ritmus
+household - háztartás
+arms - fegyverek
+contemporary - kortárs,modern
+spot - észrevenni,meglátni
+reasonable - ésszerű,méltányos
+relief - megkönnyebbülés,enyhülés
+permit - enged,engedélyez,engedély
+proof - bizonyíték,igazolás
+instance - példa,eset
+ideal - ideál,eszmény
+evil - gonosz,rossz,ártalmas
+shape - alakít,formál
+concerned - aggódó,törődő
+mixed - vegyes,kevert
+preparation - felkészülés,előkészítés
+attempt - kísérlet,próbálkozás,megkísérel
+accurate - pontos,precíz
+raw - nyers,feldolgozatlan
+establish - létrehoz,alapít,megállapít
+extent - mérték, kiterjedés, fok
+aircraft - repülőgép, légijármű
+conflict - konfliktus, összecsapás, ellentét
+concern - aggodalom, aggály, aggaszt
+trouble - gondot okoz, zavar, probléma
+spread - terjedés, elterjedés, kiterjedés
+specialist - szakember, szakértő, specialista
+investigation - nyomozás, vizsgálat, kutatás
+institution - intézmény, szervezet
+seek - keres, törekszik, próbál
+agenda - napirend, program
+psychology - pszichológia, lélektan
+wildlife - vadon élő állatok, vadvilág
+plain - egyszerű, dísztelen, sima
+launch - elindít, bevezet, indítás, bevezetés
+holy - szent, szakrális
+bond - kötelék, kapcsolat, kötődés
+requirement - követelmény, feltétel, előírás
+border - határol, határos
+debate - vita, vitatkozás, megbeszélés
+efficient - hatékony, eredményes
+commitment - elkötelezettség, kötelezettség
+constant - állandó, folyamatos
+pure - tiszta, eredeti, szennyeződésmentes
+hell - pokol, rémálom
+assume - feltételez, feltesz
+confidence - magabiztosság, bizalom
+consistent - következetes, állandó
+objective - cél, objektív; objektív (mn.)
+crew - legénység, stáb, csapat
+genre - műfaj, stílus
+slide - csúszik, csúsztat, csúszás, csúszda
+enhance - javít, fokoz
+contribute - hozzájárul, ad
+tank - tartály, harckocsi
+estimate - becsül, megbecsülés
+cancel - lemond, töröl
+delay - késleltet, késés, késleltetés
+initiative - kezdeményezés, kezdeményezőkészség
+examination - vizsga, vizsgálat
+modify - módosít, megváltoztat
+truly - valóban, igazán
+universe - világegyetem, univerzum
+perspective - nézőpont, perspektíva, szemlélet
+consideration - megfontolás, szempont
+broad - széles,kiterjedt,átfogó
+labour - munka,munkaerő
+saving - megtakarítás,spórolás
+vary - változni,eltérni,különbözni
+contest - verseny,vitás,megmérettetés
+sum - összeg,összeadás
+significantly - jelentősen,lényegesen,számottevően
+temporary - ideiglenes,átmeneti
+contribution - hozzájárulás,közreműködés,adomány
+measurement - mérés,mérték,méret
+solar - napenergiás,napelemes,szoláris
+catch - elkapás,fogás
+transition - átmenet, váltás
+split - szétoszt, feloszt, hasadás
+heaven - menny, mennyország, paradicsom
+pregnant - terhes
+spiritual - lelki, spirituális
+hunting - vadászat, vadászás
+shift - áthelyez, eltol, vált
+flexible - rugalmas
+numerous - számos, sok
+relatively - viszonylag
+crisis - válság, krízis
+massive - hatalmas, óriási, masszív
+revolution - forradalom
+landscape - táj, tájkép
+rapid - gyors
+sensitive - érzékeny
+calculate - kiszámít, számol
+broadcast - sugároz, közvetít, adás
+anniversary - évforduló,jubileum
+resident - lakos,lakó,rezidens
+plot - kitervel,tervez,összeesküszik
+regard - tekint,tart,tisztelet,figyelem
+strike - üt,lesújt,sztrájkol
+narrow - szűkít,leszűkít,szűkül
+threat - fenyegetés,veszély
+willing - hajlandó,kész,szívesen
+operate - üzemeltet,működik,kezel
+stable - stabil,állandó,egyensúlyos
+severe - súlyos,komoly,erős
+generate - termel,létrehoz,előállít
+capture - elfog,megrögzít,rögzít,elfogás
+desire - vágy,kívánság,óhaj
+rubber - gumi, gumianyag, kaucsuk
+inner - belső
+tone - hangnem,tónus
+alarm - riaszt,megriaszt
+angle - szög,nézőpont
+worst - legrosszabb
+convert - átalakít,átvált
+principle - elv,alapelv
+gang - banda,csapat
+fellow - társ,munkatárs
+blind - vak
+capable - képes,alkalmas
+victory - győzelem
+joy - öröm,boldogság
+parliament - parlament
+citizen - állampolgár,polgár
+absolute - abszolút, teljes
+concentration - koncentráció, összpontosítás
+evaluate - értékel, felmér
+tropical - trópusi
+bet - fogadni, tét, fogadás
+existence - létezés
+apparently - látszólag, állítólag
+surrounding - környező, körülvevő
+popularity - népszerűség, kedveltség
+desert - elhagy, otthagy
+worse - rosszabb
+fundamental - alapvető, lényeges
+somewhat - némileg, kissé
+emphasis - hangsúly, kiemelés
+aspect - szempont, aspektus
+crash - baleset,összeütközés,összeütközik
+shadow - árnyék,árny
+infection - fertőzés,gyulladás
+expense - költség,kiadás
+extend - meghosszabbít,kiterjeszt,nyújt
+entirely - teljesen,egészen
+rescue - megment,mentés,megmentés
+closely - figyelmesen,alaposan
+shooting - lövöldözés,forgatás,felvétel
+elsewhere - másutt,máshol
+conservative - konzervatív,megfontolt
+shock - sokk,megrázkódtatás,megdöbbent
+demonstrate - bemutat,igazol,mutat
+rush - siet,rohan,rohanás
+whereas - míg,ezzel szemben
+acceptable - elfogadható, megengedett
+satisfied - elégedett, megelégedett
+sentence - ítél, kiszab
+wealth - vagyon, gazdagság
+venue - helyszín, hely
+vital - életfontosságú, létfontosságú
+obligation - kötelezettség, kötelesség
+insight - belátás, megértés
+outcome - eredmény, kimenetel
+armed - felfegyverzett, fegyveres
+partly - részben
+hunt - vadászat, keresés
+moral - erkölcsi, tanulság
+burn - égés, égési sérülés
+tough - kemény, nehéz, szívós
+incident - incidens, eset, esemény
+decrease - csökken, csökkent, csökkenés
+minority - kisebbség
+defence - védelem, védekezés
+wise - bölcs, okos
+vitamin - vitamin
+widely - széles körben, szélesen
+emotional - érzelmes, érzelmi
+fault - hiba, felelősség
+silk - fájdalom, seb
+hurt - fájdalom, sérülés, megbántottság
+slip - szemtanú, tanú; lát, tanúja lenni
+witness - szemtanú, tanú, tanúja lenni, tanúskodik
+assess - felmér, értékel, megítél
+loose - laza, nem szoros, meglazult
+increasingly - egyre, egyre inkább
+routine - rutinszerű, megszokott, rutin
+basically - alapvetően, tulajdonképpen
+pace - tempó, ütem, járkál, ütemez
+wage - bér, munkabér, fizetés
+observation - megfigyelés, észrevétel
+opposition - ellenállás, ellentét, ellenvetés
+recall - emlékezik, felidéz, eszébe jut
+rapidly - gyorsan, hirtelen, gyors ütemben
+vast - óriási, hatalmas, kiterjedt
+outline - vázlat, körvonal, vázol
+wrap - becsomagol, betakar, beburkol
+licence - engedély, jogosítvány
+discipline - fegyelem, fegyelmezés
+commonly - általában, gyakran
+inform - tájékoztat, értesít, közöl
+cry - sírás, kiáltás
+largely - nagyrészt, főként
+stretch - nyújt, kinyújt, szakasz, terület
+furthermore - továbbá, ráadásul
+decline - elutasít, visszautasít, csökkenés, hanyatlás
+adopt - örökbe fogad, elfogad, alkalmaz
+outer - külső
+crop - termény, vetés, termés
+reputation - hírnév, reputáció
+curve - görbe, ív, kanyar
+passage - részlet, átjáró, folyosó
+logical - logikus, ésszerű
+criticism - kritika, bírálat
+initially - kezdetben, eleinte
+pointed - hegyes, csúcsos
+mistake - összetéveszt, elhibáz, eltéveszt
+mineral - ásvány, ásványi anyag
+fortune - sors, szerencse, vagyon
+exploration - feltárás, felfedezés, kutatás
+tune - dallam, melódia, nóta
+slave - rabszolga
+ethical - etikus, erkölcsi
+struggle - küzd, küzdelem, küszködik
+ultimately - végül, végső soron
+artificial - mesterséges, nem természetes
+constantly - folyamatosan, állandóan
+resolve - megold, elhatároz, rendez
+bunch - csomó, fürt, csoport, csokor
+lung - tüdő
+tale - mese,történet,elbeszélés
+opposed - ellenséges,ellenkező,ellene
+cure - meggyógyít,gyógymód,gyógyítás
+harm - kár,ártalom,ár
+engage - részt vesz,bevonz,elköteleződik
+suspect - gyanít,gyanúsított,gyanu
+crucial - döntő,kritikus,lényeges
+pitch - hangmagasság,dobás
+offensive - sértő,bántó
+dozen - tucat,tizenkettő
+occasionally - alkalmanként,néha,időnként
+apparent - nyilvánvaló,egyértelmű,látható
+recover - felépül,meggyógyul,visszanyer
+fold - hajtás,hajtás része,behajtás
+approve - jóváhagy,elfogad,helyesel
+desperate - kétségbeesett, reménytelen
+participant - résztvevő, közreműködő
+drag - húz, vonszol
+rely - támaszkodik, megbízik
+silence - csend, némaság
+organ - szerv, belső szerv
+satisfy - elégedetté tesz, kielégít
+shelter - menedék, oltalom, véd
+preserve - megőriz, konzervál
+praise - dicséret, dícsér
+realistic - realisztikus, életszerű
+float - lebeg, úszik
+acquire - szerez, elsajátít
+retain - megtart, megőriz
+tunnel - alagút
+distribute - eloszt,szétoszt,kioszt,forgalmaz
+dramatic - drámai,látványos,izgalmas,erőteljes
+nevertheless - mindazonáltal,mégis,azonban
+flame - láng,lángnyelv,lángcsóva
+elderly - idős,idősebb,koros
+extraordinary - rendkívüli,kivételes,szokatlan
+illustration - illusztráció,ábra,rajz
+construct - épít,összeállít,felépít
+detect - észlel,kimutat,felfedez
+complicated - bonyolult,összetett,komplikált
+collapse - összeomlik,összeesik,omlás,összeomlás
+barrier - akadály,gát,korlát
+arise - felmerül,keletkezik,felbukkan
+reveal - felfed,feltár,megmutat
+strict - szigorú,merev,szoros
+enquiry - érdeklődés,kérdés
+intense - intenzív,erős,heves
+steady - stabil,egyenletes,állandó
+blame - hibáztat,vádol,felelősség,okolás
+decent - elfogadható,tisztességes,rendes,megfelelő
+anger - harag,düh
+rid - megszabadít,megszabadul
+alter - módosít,megváltoztat
+reward - jutalom,jutalmaz,megjutalmaz
+artistic - művészi,kreatív
+slight - enyhe,csekély,kevés
+deeply - mélyen,nagyon
+pursue - követ,törekszik,követni
+grab - megragad,felkap,elkap
+observe - megfigyel,észlel
+bacteria - baktérium, baktériumok
+transform - átalakít, átváltoztat
+bullet - golyó, lövedék
+encounter - találkozni, találkozás, szembesülés
+notion - elképzelés, fogalom, ötlet
+defend - védeni, megvédeni
+aggressive - agresszív
+dig - ásni
+deny - tagadni, megtagadni, elutasítani
+folding - összecsukható, hajtogatható
+prospect - kilátás, esély, lehetőség
+cite - idézni, hivatkozni
+imagination - képzelet
+shade - árnyék
+rhythm - ritmus
+unexpected - váratlan
+characteristic - jellemző
+defeat - legyőz, vereség
+shame - szégyen
+wherever - akárhol, bárhol
+surround - körülvesz
+divide - szakadék, eltérés
+deserve - megérdemel
+nerve - bátorság, ideg
+acknowledge - elismer, tudomásul vesz
+impressed - lenyűgözött
+slope - lejtő, lejt
+lean - dől, hajol
+excuse - kifogás, megbocsát
+courage - bátorság
+settle - megold, rendez, letelepszik, beilleszkedik
+propose - javasol, ajánl, felvet
+criterion - kritérium, szempont, mérce
+phenomenon - jelenség
+conscious - tudatos, eszméleténél, tudatánál
+remark - megjegyzés, megjegyez, észrevétel
+convinced - meggyőződött, biztos, meg van győződve
+gradually - fokozatosan, lassan
+afterwards - azután, később, utána
+opponent - ellenfél, vetélytárs
+wound - seb, sérülés, megsebesít
+elect - megválaszt, választ
+sticky - ragadós, tapadós
+delight - öröm, megörvendeztet, gyönyör
+declare - kihirdet, kijelent, bejelent
+affair - ügy, eset, viszony
+heel - sarok
+justify - indokol, igazol
+possess - birtokol, rendelkezik
+hollow - üreges, üres
+harmful - ártalmas, káros
+mysterious - rejtélyes, titokzatos
+pose - helyez, felvet, pózol
+nightmare - rémálom, borzalom
+impose - ráerőltet, előír, kiszab
+favour - előnyben részesít, támogat
+urge - sürget, ösztönöz, buzdít
+creature - lény, teremtmény, állat
+sympathy - együttérzés, szimpátia
+resist - ellenáll, kitart
+bent - hajlított,görbe
+interpret - magyaráz,értelmez
+bitter - keserű,maró
+honour - tisztelet,megtiszteltetés,becsület,tisztel
+illustrate - illusztrál,szemléltet
+shallow - sekély,felületes
+pile - halom,kupac,halmoz
+humour - humor,viccesség
+offence - sértés,bűncselekmény,megsértődés
+decoration - díszítés,dísz,dekoráció
+adapt - alkalmazkodik,átalakít,hozzáigazít
+neat - tiszta,rendezett,ügyes
+imply - sejteni,utalni,jelez
+critic - kritikus,bíráló
+enthusiasm - lelkesedés,rajongás
+confusing - zavaró,zavaros
+weakness - gyengeség,gyenge pont
+scream - sikít,kiált,üvölt
+emerge - felbukkan,megjelenik,kiderül
+pupil - tanuló,diák,pupilla,szembogár
+expectation - elvárás,várakozás
+interrupt - félbeszakít,megzavar
+shocked - megdöbbent,ledöbbent
+delighted - örömteli,elragadtatott
+judgement - ítél,megbán,sajnál
+regret - megbán, sajnál, megbánás, sajnálat
+oppose - ellenkezik, ellenez, szembeszáll
+lively - életteli, élénk, mozgalmas
+sweep - felfed,leleplez,kitesz
+expose - felfed, leleplez, kitesz
+inspire - inspirál, ösztönöz, lelkesít
+stiff - merev, feszült, kemény
+accompany - kísér, elkísér, jár vele
+hesitate - habozik, tétovázik
+rub - dörzsöl, súrol
+emphasize - hangsúlyoz, kiemel
+steep - meredek
+forgive - megbocsát, elnéz
+depressed - lehangolt, depressziós
+wealthy - gazdag, tehetős
+govern - irányít, kormányoz, szabályoz
+feather - toll
+owe - tartozik, adós
+melt - olvad, felolvad
+curved - görbe, ívelt
+swear - esküszik, káromkodik
+threaten - fenyeget, megfenyeget
+enthusiastic - lelkes, rajongó
+anxious - aggódó, ideges
+insist - ragaszkodik, követel
+deliberately - szándékosan, tudatosan
+obey - engedelmeskedik, betart
+multiply - szoroz, megsokszoroz
+humorous - humoros, vicces
+dominate - dominál, ural
+abandon - elhagy, felad
+psychologist - pszichológus
+beg - könyörög, kéreget
+sincere - őszinte, szívből jövő
+dismiss - elbocsát, elutasít
+deliberate - szándékos, megfontolt
+impress - lenyűgöz, hatást kelt
+circumstance - körülmény, helyzet
+whisper - suttog, suttogás
+unconscious - eszméletlen, öntudatlan
+ashamed - szégyelli magát, szégyenkező
+stare - bámul, mereven néz
+upwards - felfelé, fölfelé
+depressing - lehangoló, depresszív
+offend - megbánt, sért
+criticize - kritizál, bírál
+accuse - vádol, megvádol
+dishonest - nem őszinte, tisztességtelen
+impatient - türelmetlen
+downwards - lefelé, lefelé irányuló
+bear - elvisel, kibír
+close - vége, zárás
+long-term - hosszú távú, hosszú távon
+pension - nyugdíj
+plus - plusz, ráadás
+tear - széttép, letép, elszakít
+tear - könny, könnycsepp
+wind - kanyarog, tekeredik
+can - tud, képes, konzerv(, konzervdoboz)
+one - egy
+do - csinál, tenni
+like - kedvelés, mint, szeret
+last - utolsó, tart
+long - hosszú
+live - élő, élőben, lakik, él
+second - második, másodperc, másodszor
+light - könnyű, fény, lámpa, meggyújt
+close - közel, bezár, zár, vége
+bank - bank
+kind - kedves, fajta
+match - mérkőzés, illik, meccs, gyufa
+minute - apró, perc, parányi
+lie - hazudik, hazugság
+o'clock - órakor
+info - információ, adat
+terms - feltételek, kifejezések
+forum - fórum
+index - index, mutató
+rating - értékelés, besorolás
+password - jelszó
+audio - hang, hangfelvétel
+making - készítés, gyártás, létrehozás
+id - ösztönén, id
+format - formátum, elrendezés
+electronics - elektronika, elektronikai eszközök
+database - adatbázis, adatállomány
+federal - szövetségi, országos
+mortgage - jelzáloghitel, jelzálog
+corporation - vállalat, cég, társaság
+teens - tizenévesek, tinédzserek, kamaszok
+bid - ajánlat, licit
+logo - logó, embléma, jel
+registration - regisztráció, beiratkozás, jelentkezés
+mode - mód, üzemmód, működési mód
+super - szuper, nagyszerű, remek
+foundation - alap, alapzat
+prior - előző, korábbi
+navigation - navigáció, útvonaltervezés
+kit - készlet, szett, felszerelés
+retail - kiskereskedelem, kiskereskedés
+input - bemenet, adat, hozzájárulás
+valid - érvényes, helytálló, jogos
+testing - tesztelés, vizsgálat
+abstract - absztrakt, elvont
+output - kimenet, eredmény, termelés
+resolution - elhatározás, megoldás, felbontás
+assistance - segítség, támogatás
+graphics - grafika, képek, vizuális elemek
+protein - fehérje
+transportation - közlekedés, szállítás, tömegközlekedés
+membership - tagság, tagsági jog
+moving - megható, megindító
+programming - programozás, kódolás
+evaluation - értékelés, felmérés
+monthly - havi, havi rendszerességű
+basket - kosár, fonott kosár
+weekly - heti, hetentei
+installation - telepítés, beszerelés
+auction - árverés, aukció
+random - véletlenszerű, random
+certificate - tanúsítvány, oklevél, bizonyítvány
+motion - mozgás, javaslat
+trading - kereskedelem, kereskedés
+coverage - lefedettség, biztosítási fedezet
+naked - meztelen, fedetlen
+publishing - kiadás, kiadói tevékenység, publikálás
+palm - tenyér
+manufacturing - gyártás, előállítás, gyártóipar
+fantasy - fantázia, képzelet
+bug - bogár, hiba, programhiba
+rose - rózsa
+joint - közös, ízület
+reporting - jelentés, tudósítás
+nursing - ápolás, betegápolás
+recovery - felépülés, helyreállás
+comprehensive - átfogó, teljes, kimerítő
+universal - egyetemes, univerzális, általános
+counter - pult, számláló, ellentmond
+automatically - automatikusan
+workshop - műhely, workshop, tanfolyam
+extension - kiterjesztés, hosszabbítás
+golden - aranyszínű, arany, értékes
+lighting - világítás
+gene - gén
+icon - ikon, jelkép
+delete - töröl, eltávolít
+aids - segédeszköz, segítség
+graphic - szemléletes, részletes, megrázó
+tag - címke, megjelöl
+framework - keretrendszer, keret, struktúra
+disk - lemez, meghajtó
+revenue - bevétel, jövedelem
+gaming - videójátékok, videojátékozás, játék
+clip - csipesz, kapocs, csat
+partnership - partnerség, együttműködés, társulás
+editorial - szerkesztőségi cikk, szerkesztői vélemény
+economics - közgazdaságtan, közgazdasági tanulmányok
+acid - sav, savas
+failed - sikertelen, meghiúsult, megbukott
+ultimate - végső, legfőbb
+forecast - előrejelzés, jóslat
+accuracy - pontosság, helyesség
+dynamic - dinamikus, lendületes
+gender - nem, nemi identitás
+agriculture - mezőgazdaság, agrárgazdálkodás
+infrastructure - infrastruktúra, alapvető rendszerek
+nutrition - táplálkozás, táplálékbevitel
+instant - azonnali, pillanatnyi
+automatic - automatikus, gépi
+healthcare - egészségügyi ellátás, egészségügy
+participation - részvétel,közreműködés
+convention - kongresszus,konferencia,találkozó
+principal - fő, legfontosabb, iskolaigazgató
+cruise - hajóút,körutazás,cirkál
+dealer - kereskedő,eladó,üzletkötő
+nearby - közeli,a közelben
+exposure - kitettség,expozíció
+signature - aláírás,szignó
+circuit - áramkör,körút
+hip - csípő
+promotion - előléptetés,promóció,akció
+dot - pont,pötty
+hidden - rejtett,elrejtett,titkos
+revision - felülvizsgálat,módosítás
+conservation - természetvédelem,megőrzés
+evolution - evolúció, fejlődés
+operator - üzemeltető, kezelő, szolgáltató
+usage - használat, használati mód, felhasználás
+ink - tinta
+lane - sáv, keskeny út
+sporting - sportszerű, fair
+organic - bio, organikus, természetes
+equivalent - egyenértékű, megfelelő, azonos értékű
+curriculum - tanterv, tananyag, oktatási terv
+investor - befektető
+elementary - alapvető, elemi, kezdő
+exit - kijárat, kilépés, elhagyni
+highway - autópálya, főút
+booking - foglalás, lefoglalás
+portion - rész, adag, részlet
+notebook - füzet,jegyzetfüzet
+disabled - fogyatékkal élő,rokkant,letiltott
+retirement - nyugdíj,nyugdíjba vonulás
+visa - vízum
+lens - lencse,optikai lencse
+democratic - demokratikus
+bound - kötött,kötve,korlátozott
+recognition - elismerés,felismerés
+territory - terület,földterület
+disability - fogyatékosság,fogyatékossággal élés
+extensive - kiterjedt,széleskörű
+affordable - megfizethető
+outstanding - kiváló,kivételes
+tournament - torna,verseny
+terminal - terminál, terminális, végső, halálos
+empire - birodalom, császárság
+newly - újonnan, nemrég
+expansion - terjeszkedés, bővülés, kiterjesztés
+downtown - belváros, városközpont
+implement - megvalósít, végrehajt, bevezet
+sufficient - elegendő, kielégítő
+awareness - tudatosság, tudás
+governor - kormányzó, vezető
+democracy - demokrácia
+insert - beilleszt, betesz, bedug
+biological - biológiai, élettani
+romance - románc, szerelmi történet, szerelem
+bargain - jó vétel, alku
+satisfaction - elégedettség, megelégedés
+intellectual - intellektuális, értelmiségi, szellemi
+carbon - szén, karbon
+interaction - kölcsönhatás, interakció, kapcsolat
+dependent - függő, függ vmitől
+mechanical - mechanikus, gépi, gépies
+applicant - jelentkező, pályázó, kérelmező
+diversity - sokféleség, változatosság, diverzitás
+deposit - letét, előleg, befizetés
+seminar - szeminárium, szeminárium (órafeladat)
+specify - meghatároz, megad, pontosít
+concrete - konkrét, beton
+completion - befejezés, elkészülés
+voting - szavazás, voksolás
+consumption - fogyasztás, felhasználás
+consultant - tanácsadó, konzultáns, szaktanácsadó
+ownership - tulajdon, birtoklás, felelősségvállalás
+sustainable - fenntartható, tartós
+innovation - innováció, újítás
+parallel - párhuzamos, hasonló
+bold - merész, bátor
+opera - opera
+asset - vagyon, eszköz, előny
+exception - kivétel
+duration - időtartam, tartam
+fabric - anyag, szövet, szerkezet
+primarily - elsősorban, főként, leginkább
+recruitment - toborzás, munkaerő-felvétel
+cute - aranyos, cuki, bájos
+expertise - mechanizmus, eljárás, rendszer
+mechanism - jólét, szociális segély, jóléti támogatás
+welfare - jólét, segély, jóléti támogatás
+peer - kortárs, társ, egyenrangú
+innovative - innovatív, újító, korszakalkotó
+legend - legenda, mondai alak, híresség
+monster - szörny, szörnyeteg
+formation - alakzat, képződmény, kialakulás, elrendezés
+rail - sín, korlát, vasrúd
+determination - eltökéltség, elszántság, kitartás
+animation - animáció, rajzfilm, mozgókép
+rob - rabol, kirabol, fosztogat
+ongoing - folyamatos, folyamatban lévő, zajló
+era - éra, korszak, időszak
+analyst - elemző, analitikus
+attachment - melléklet, csatolmány, ragaszkodás
+comic - vicces, komikus, képregény
+jet - sugárhajtású repülőgép, sugárhajtású gép, jet
+crack - repedés, megreped
+craft - kézművesség, alkotni
+terrorism - terrorizmus
+ethnic - etnikai, nemzetiségi
+vertical - függőleges
+interpretation - értelmezés
+deck - fedélzet, terasz
+temple - templom, halánték
+genetic - genetikai, örökletes
+immigration - bevándorlás
+inquiry - érdeklődés, vizsgálat
+exhibit - exponát, kiállít, bemutat
+visible - látható
+receiver - fogadó, vevő, címzett
+progressive - haladó, progresszív
+championship - bajnokság
+depression - depresszió, lehangoltság
+tissue - papírzsebkendő, zsebkendő
+fraud - csalás, csalárd ügyeskedés
+workplace - munkahely
+clinic - klinika, rendelő
+packet - csomag, tasak
+placement - elhelyezés, beosztás
+subsequent - későbbi, azt követő
+mayor - polgármester
+adequate - megfelelő, kielégítő
+hence - ezért, ennélfogva
+occupation - foglalkozás, munka
+radiation - sugárzás, radiáció
+overseas - tengerentúli, külföldi
+globe - föld, földgömb
+medication - gyógyszer, orvosság
+pride - büszkeség
+independence - függetlenség, önállóság
+survival - túlélés
+screening - szűrés, ellenőrzés
+lifetime - élet, élettartam
+puzzle - rejtvény, fejtörő
+penalty - büntetés, szankció
+casual - laza, hétköznapi
+divorce - válás, elválni
+boost - növelés, növel
+scholarship - ösztöndíj
+pension - nyugdíj
+diverse - sokféle, változatos
+genuine - igazi, valódi, őszinte
+overnight - egy éjszaka alatt, éjszaka
+exceed - túllép, meghalad, lép túl
+probability - valószínűség
+literary - irodalmi
+pill - tabletta, pirula
+theft - lopás
+seeker - kereső, kutató
+wisdom - bölcsesség
+deadline - határidő
+shore - part, tengerpart
+destruction - pusztítás, rombolás
+disorder - rendellenesség, zavar
+conventional - hagyományos, megszokott
+habitat - élőhely
+punk - punk,punkzene
+besides - ráadásul,azon kívül
+collector - gyűjtő,kollekcionista
+convenience - kényelem,kényelmi lehetőség
+terror - rettegés,félelem,terror
+clerk - hivatalnok,pénztáros,eladó
+orchestra - zenekar,szimfonikus zenekar
+moreover - ráadásul,továbbá
+lottery - lottó,sorsolás
+aside - oldalra,félre,mellékesen
+trace - nyom,nyomon követ,maradvány
+voluntary - önkéntes,szabadon vállalt
+consult - tanácsot kér,konzultál
+greatly - nagyon,nagymértékben
+arrow - nyíl,nyílvessző
+weird - furcsa, különös
+oxygen - oxigén
+stroke - ütés, szélütés
+headquarters - székhely, központ
+hook - horog, kampó
+proceed - folytat, továbbhalad
+timing - időzítés
+donation - adomány
+workforce - munkaerő
+founder - alapító
+steam - gőz
+restore - helyreállít, visszaállít
+variation - változat, eltérés
+chase - üldöz, hajsza
+fame - hírnév
+extract - kivonat, részlet, kinyerni
+eliminate - eltávolít, megszüntet, kiküszöböl
+preference - preferencia, előny, választás
+shaped - alakú, formájú
+instantly - azonnal, rögtön
+artwork - műalkotás, alkotás
+terrorist - terrorista
+suffering - szenvedés, fájdalom
+neutral - semleges, pártatlan
+rat - patkány
+spectacular - látványos, lenyűgöző
+jury - esküdtszék, zsűri
+potentially - potenciálisan, esetleg
+considerable - jelentős, nagy, tekintélyes
+alien - idegen, földönkívüli
+thesis - szakdolgozat,disszertáció,értekezés
+frequent - gyakori,sűrű
+distinct - eltérő,megkülönböztethető,jellegzetes
+hopefully - remélhetőleg,bizakodva
+differ - különbözni,eltérni
+candle - gyertya
+formerly - korábban,régebben
+comparative - összehasonlító,viszonylagos,komparatív
+strictly - szigorúan,precízen
+psychological - pszichológiai,lelki
+elegant - elegáns,sikkes
+margin - margó,szegély,haszonkulcs
+fake - hamis,mű
+commander - parancsnok,vezető
+interval - időköz,szünet,intervallum
+spare - tartalék, felesleges, szabad
+proportion - arány, részarány, hányad
+significance - jelentőség, fontosság, jelentés
+scenario - forgatókönyv, lehetséges helyzet
+exotic - egzotikus, különleges, távoli eredetű
+mate - barát, társ, pár
+grocery - élelmiszerbolt, bolt
+emission - kibocsátás, emisszió
+balanced - kiegyensúlyozott, egyensúlyban lévő
+exclude - kizár, kihagy, nem tartalmaz
+anxiety - szorongás, aggodalom
+prompt - ösztönöz, buzdít, rávesz
+precious - értékes, drága, fontos
+annually - évente, minden évben
+essentially - lényegében, alapvetően, tulajdonképpen
+isolated - elszigetelt, magányos
+compound - vegyület, összetett dolog
+technological - technológiai, technikai
+demonstration - demonstráció, tüntetés
+addiction - függőség, szenvedélybetegség
+identical - azonos, egyforma
+observer - megfigyelő, szemlélő
+somehow - valahogy
+adjust - beállít, igazít
+sophisticated - kifinomult, fejlett
+darkness - sötétség, sötét
+manufacture - gyárt, előállít
+challenging - kihívást jelentő, nehéz
+landing - leszállás, lépcsőforduló
+composer - zeneszerző
+bias - elfogultság, torzítás
+dairy - tejtermék, tej
+tap - csap, csaptelep, koppint, megérint
+additionally - ráadásul, ezenkívül, továbbá
+martial - harci, katonai
+wheat - búza
+unity - egység, összetartás
+parade - felvonulás, parádé
+trigger - kiváltó ok, kivált, elindít
+fever - láz
+inflation - infláció, áremelkedés
+reasonably - ésszerűen, viszonylag
+treasure - kincs, érték
+limitation - korlátozás, határ
+curious - kíváncsi, érdeklődő
+stunning - lenyűgöző,bámulatos
+ton - tonna
+immune - immunis,védett
+incorrect - helytelen,téves
+perception - észlelés,felfogás,észrevétel
+canal - csatorna,vízcsatorna
+dive - merülés,beugrás,merül,beugrik
+assumption - feltételezés,feltevés
+incentive - ösztönző,motiváció
+assure - biztosít,megnyugtat
+brick - tégla
+shortly - hamarosan,rövidesen
+cabin - kunyhó,faház
+journalism - újságírás,sajtómunka
+interact - kapcsolatba lép,kölcsönhatásba lép,kommunikál
+gorgeous - gyönyörű,lenyűgöző,pompás
+tribe - törzs,törzsi közösség
+skilled - képzett,ügyes,gyakorlott
+confusion - zavartság,összezavarodás
+medal - érem
+harbour - kikötő
+bat - denevér,ütő
+precise - pontos,precíz
+cave - barlang
+creativity - kreativitás,alkotóképesség
+overcome - legyőz,leküzd,túljut
+inspector - ellenőr,felügyelő
+trap - csapda,csapdába ejt
+fool - bolond,bolondos ember
+racial - faji
+integrate - integrál, beilleszt, egyesít
+jail - börtön, fogda
+scratch - karcolás, megkarcol, karmol
+rocket - rakéta
+nasty - kellemetlen, undok, piszkos
+invasion - invázió, megszállás
+strengthen - megerősít, erősít
+motivation - motiváció, indíték
+consistently - következetesen, rendszeresen
+subsequently - ezután, később
+thumb - hüvelykujj
+restriction - korlátozás, megszorítás
+incorporate - beépít, magába foglal
+dominant - domináns, uralkodó, meghatározó
+sponsorship - szponzoráció, támogatás
+fraction - töredék,törtrész,tört
+uncertainty - bizonytalanság,kétség
+marker - filctoll,marker
+beneficial - előnyös,hasznos
+fabulous - csodás,fantasztikus,zseniális
+literally - szó szerint,tényleg
+spice - fűszer,fűszerkeverék
+tension - feszültség
+envelope - boríték
+remarkable - figyelemre méltó,kivételes
+assign - kijelöl,rábíz,feladatot ad
+accommodate - elhelyez,befogad,alkalmazkodik
+lyric - dalszöveg
+dump - eldob,kirak,lerak
+warming - melegedés,felmelegedés,bemelegítés
+entrepreneur - vállalkozó, üzletember
+excessive - túlzott, mértéktelen
+consequently - következésképpen, ezért
+freely - szabadon, korlátlanul
+briefly - röviden, rövid ideig
+genius - zseni
+barely - alig, éppenhogy
+balloon - lufi, léggömb
+urgent - sürgős, halaszthatatlan
+indication - jel, utalás
+roughly - nagyjából, hozzávetőlegesen
+accurately - pontosan, helyesen
+thoroughly - alaposan, teljesen
+questionnaire - kérdőív
+dare - mer, merészel
+conspiracy - összeesküvés, összeesküvés-elmélet
+evident - nyilvánvaló, egyértelmű
+tackle - megküzd, kezel, szerelés
+panic - pánik, pánikroham
+basement - alagsor, pince
+efficiently - hatékonyan, eredményesen
+textbook - tankönyv
+entertaining - szórakoztató, mulatságos
+hypothesis - hipotézis, feltevés
+precisely - pontosan, éppen
+widespread - elterjedt, széles körű
+homeless - hajléktalan, otthontalan
+publicity - nyilvánosság, reklám
+marathon - maraton
+badge - kitűző, jelvény
+wrist - csukló
+civilization - civilizáció
+helmet - sisak
+tsunami - szökőár,cunami
+scholar - tudós,kutató,akadémikus
+accomplish - megvalósít,elér,végrehajt
+myth - mítosz,legenda
+gig - fellépés,alkalmi munka
+accent - akcentus,tájszólás
+fare - viteldíj,menetdíj,tarifa
+herb - fűszer,gyógynövény,fűszernövény
+cliff - sziklafal,szirt
+ballet - balett
+distant - távoli
+worm - féreg
+deadly - halálos
+necessity - szükséglet, szükség
+obesity - elhízás, elhízottság
+survivor - túlélő
+undertake - vállal, elvállal, vállalkozik
+tear - könny, tép, szakít
+tragedy - tragédia
+lately - mostanában, az utóbbi időben
+likewise - hasonlóképpen, szintén, ugyancsak
+charming - elbűvölő, bájos, vonzó
+restrict - korlátoz
+beside - mellett
+ladder - létra
+dramatically - drámaian, jelentősen
+negotiation - tárgyalás, egyeztetés
+controversial - vitatott, ellentmondásos
+blanket - takaró, pléd
+pursuit - törekvés, üldözés
+greenhouse - üvegház, fóliaház
+colony - gyarmat, telep
+temporarily - átmenetileg, ideiglenesen
+transmit - átad, továbbít, sugároz
+hunger - éhség, éhezés
+surgeon - sebész
+magnificent - pompás, nagyszerű, csodálatos
+norm - norma, szokás
+fossil - fosszília, kövület
+therapist - terapeuta, pszichoterapeuta
+promising - ígéretes, reménykeltő
+thorough - alapos, gondos
+cope - megbirkózik,boldogul,megküzd
+controversy - vita,ellentmondás,botrány
+choir - kórus,énekkar
+spokesman - szóvivő
+sufficiently - elegendően,megfelelően,eléggé
+racism - rasszizmus,faji megkülönböztetés
+modest - szerény,visszafogott,mértéktartó
+clarify - tisztáz,tisztábban elmagyaráz,magyaráz
+activate - aktivál,bekapcsol,üzembe helyez
+depart - elindul,távozik,elutazik
+considerably - jelentősen,jóval,lényegeben
+useless - használhatatlan,haszontalan,értéktelen
+enjoyable - élvezetes,kellemes,szórakoztató
+negotiate - tárgyal,alkudozik,megegyezik
+exploit - kihasznál,kizsákmányol,hasznot húz
+permanently - véglegesen, állandóan
+distinguish - megkülönböztet, észrevesz, felismer
+patience - türelem
+sometime - valamikor, egyszer
+alongside - mellette, együtt, mellett
+probable - valószínű
+appropriately - megfelelően, helyesen
+withdraw - kivenni, visszalépni, kivonulni
+pause - szünet, megállás, szüneteltetés
+globalization - globalizáció
+corridor - folyosó, korridor
+rebuild - újjáépít, helyreállít
+memorable - emlékezetes
+monument - emlékmű, emléktábla
+loyal - hűséges, lojális
+spite - rosszindulat,bosszúság
+guideline - irányelv,útmutató
+tendency - hajlam,tendencia
+embrace - elfogad,átölel
+purely - csak,kizárólag
+skull - koponya
+adequately - megfelelően,elegendően
+fragment - töredék,darab
+recruit - újonc,toboroz,felvenni
+ambulance - mentőautó,mentő
+scandal - botrány
+rival - rivális,vetélytárs
+accountant - könyvelő
+offender - elkövető,bűnöző
+refugee - menekült
+mechanic - szerelő, autószerelő
+firmly - szorosan, határozottan, szilárdan
+outfit - öltözék, ruha, viselet
+altogether - teljesen, összesen, együttesen
+equip - felszerel, ellát, felkészít
+compulsory - kötelező
+severely - súlyosan, komolyan, erősen
+whoever - aki, aki(ki), bárki
+regulate - szabályoz, irányít
+shortage - hiány, hiányosság
+spill - kiborít, kiönt, kilöttyent
+goodness - jóság, jószívűség
+bombing - bombázás, robbantás
+inevitable - elkerülhetetlen, szükségszerű
+swallow - lenyel, nyel, lenyelem
+cue - jel, jelzés
+drought - aszály, szárazság
+heal - meggyógyul, gyógyít
+passionate - szenvedélyes, lelkes
+economist - közgazdász
+litter - szemét, hulladék
+viewpoint - nézőpont, álláspont
+cheer - taps, éljenzés, biztatás
+extensively - kiterjedten, alaposan
+ridiculous - nevetséges, abszurd
+elbow - könyök
+specialize - szakosodik, specializálódik
+stimulate - serkent, ösztönöz
+hilarious - nagyon vicces, rendkívül mulatságos
+unfortunate - szerencsétlen, sajnálatos
+defender - védő,védelmező
+racist - rasszista,faji előítéletes
+convey - közvetít,közöl,átad
+fond - kedvel,szeret,odavan
+prohibit - megtilt,tilt
+suspend - felfüggeszt,függeszt
+illusion - illúzió,tévhit
+tragic - tragikus
+stance - álláspont,testtartás,állásfoglalás
+derive - származik,ered,nyer
+dull - unalmas,tompa
+critically - kritikusan
+fortunate - szerencsés
+unacceptable - elfogadhatatlan,tarthatatlan
+honesty - őszinteség,becsületesség
+suburb - külváros, előváros
+relieve - enyhít, csökkent, megkönnyít
+evolve - fejlődik, alakul, kifejlődik
+scare - ijedtség, rémület, megijeszt
+historian - történész
+comprise - áll, tartalmaz, magába foglal
+referee - bíró, játékvezető
+broadly - általánosságban, nagyvonalakban
+speculation - spekuláció, találgatás, feltételezés
+shocking - megrázó, felkavaró, sokkot keltő
+anticipate - egyesít, összehoz, összefog
+unite - tönkretenni, lerombol, romok, pusztulás
+ruin - tönkretenni,pusztulás,rom
+openly - nyíltan,őszintén,nyilvánosan
+convincing - meggyőző,hihető
+optimistic - optimista, derűlátó
+certainty - bizonyosság, biztos tudás
+cheek - arc, pofa, fenék
+predictable - kiszámítható, előrelátható
+pity - sajnálat, együttérzés
+accidentally - véletlenül, akaratlanul
+steadily - folyamatosan, egyenletesen
+undergo - átmegy, aláveti magát, átesik
+troop - csapat, alakulat, csoport
+inevitably - elkerülhetetlenül, szükségszerűen
+nowadays - manapság, napjainkban
+perceive - észlel, észrevesz, érzékel
+disappointment - csalódás, kiábrándultság
+robbery - rablás, erőszakos lopás
+amusing - mulatságos, szórakoztató, mókás
+risky - kockázatos, veszélyes
+desperately - kétségbeesetten, nagyon sürgősen
+reinforce - megerősít, alátámaszt
+emotionally - érzelmileg
+absorb - felszív, elnyel, magába szív
+occupy - elfoglal, lefoglal
+chop - felaprít, hasogat
+compose - összeállít, komponál
+miner - bányász
+spectator - néző, szemlélő
+obstacle - akadály, gát
+gesture - gesztus, kézmozdulat
+litre - liter
+fundamentally - alapvetően, lényegében
+metaphor - metafora, átvitt értelem
+furious - dühös, haragos
+sympathetic - együttérző, megértő
+isolate - elkülönít, elszigetel
+remarkably - figyelemre méltóan, rendkívül
+stall - bódé, stand, akadozás
+miserable - boldogtalan, nyomorult
+trillion - billió, ezer milliárd
+apology - bocsánatkérés, elnézéskérés
+awkward - kínos, kényelmetlen
+wander - bolyong, kószál, bóklász
+relieved - megkönnyebbült, felszabadult
+ancestor - ős, előd
+mosque - mecset, imaház
+terribly - borzasztóan, rettenetesen
+implication - utalás, következmény
+sibling - testvér
+genuinely - őszintén, igazán
+flavour - íz, ízvilág
+motivate - ösztönöz, motivál
+coincidence - véletlen egybeesés, egybeesés
+confess - bevall, bevallani
+fulfil - teljesít, beteljesít
+disagreement - nézeteltérés, vita
+firefighter - tűzoltó
+slogan - szlogen, jelszó
+classify - osztályoz, besorol
+leaflet - szórólap, prospektus
+trait - jellemvonás, tulajdonság
+spokesperson - szóvivő
+resign - lemond, lemondani
+recession - recesszió,gazdasági visszaesés
+astonishing - megdöbbentő,lenyűgöző,ámulatba ejtő
+devote - szán,szentel
+discourage - elbátortalanít,eltántorít
+colourful - színes,élénk
+novelist - regényíró
+inherit - örököl
+spoil - tönkretesz,elkényeztet
+invade - megszáll,betör,ellep
+ethic - etika,erkölcs,erkölcsi elv
+spokeswoman - szóvivőnő
+broadcaster - műsorszolgáltató,műsorszóró
+disturb - megzavar,zavar
+forbid - megtilt,tilt
+reckon - gondol,vél,számít
+infer - következtet,kikövetkeztet
+unfold - kibont,kiterít,kibomlik
+speculate - feltételez,spekulál,találgat
+tonne - tonna
+distract - elvon,elterel
+disappoint - kiábrándít,csalódást okoz
+precede - megelőz,előz
+settler - telepes,beteleplő
+starve - éhezik,éheztet
+firework - tűzijáték
+erupt - kitör,feltör
+inhabitant - lakos,lakó
+protester - tüntető,tiltakozó
+terrify - megrémít,megijeszt
+full-time - teljes munkaidős,teljes munkaidőben
+make-up - smink, arcsmink
+part-time - részmunkaidős, részidős
+short-term - rövid távú, rövid ideig tartó
+so-called - úgynevezett, állítólagos
+rock - kő, szikla, ringat
+lead - vezetés, előny, vezet
+ring - gyűrű, cseng
+rest - pihenés, pihen
+race - verseny, versenyezni
+wind - szél, teker
+bear - medve, elvisel
+mine - bánya, enyém
+refuse - elutasít, visszautasít
+copyright - szerzői jog
+shipping - szállítás, szállítmány
+directory - telefonkönyv,mappa,címtár
+listing - lista,hirdetés,felsorolás
+thread - fonal,szál,üzenetsorozat
+archive - archívum,levéltár
+log - napló,bejegyzés
+auto - autó,automata,önműködő
+newsletter - hírlevél,közlöny
+domain - terület,tartomány,domain
+license - engedélyez,licencel
+hardware - hardver,berendezés
+kingdom - királyság,birodalom
+storage - tárolás,tárolóhely,tárhely
+availability - elérhetőség,rendelkezésre állás
+bay - öböl
+casino - kaszinó,szerencsejáték-ház
+mature - érett, kifejlett
+rental - bérlés, bérleti díj, kölcsönzés
+browser - böngésző, webböngésző
+interface - felület, interfész
+enterprise - vállalkozás, vállalat, nagy vállalkozás
+processing - feldolgozás, kezelés
+republic - köztársaság
+filter - szűrő, szűrni
+default - alapértelmezett, alap
+faculty - kar, oktatótestület, oktatók
+maintenance - karbantartás, gondozás
+desktop - asztal (képernyő), asztali felület
+implementation - kivitelezés, megvalósítás
+respective - saját, illető
+suite - lakosztály, (szoba)csomag, csomag
+skip - kihagy, ugrik, átugor
+gear - fogaskerék, felszerelés, sebességfokozat
+documentation - dokumentáció, leírás
+clinical - klinikai
+commerce - kereskedelem, üzlet
+amateur - amatőr, hobbi
+oral - szóbeli, orális
+functional - funkcionális, működőképes, használható
+patch - folt, javítófolt, javítás
+saint - szent
+premium - prémium, pótdíj, extra
+attorney - ügyvéd, jogi képviselő
+upgrade - frissítés, korszerűsítés, fejlesztés
+administrative - adminisztratív, ügyviteli
+integrated - integrált, egybeépített
+configuration - konfiguráció, beállítás, elrendezés
+merchant - kereskedő, árus, kereskedőcég
+compliance - megfelelés, engedelmesség, szabálykövetés
+marine - tengeri, tengerrel kapcsolatos
+acceptance - elfogadás, beleegyezés
+abuse - bántalmazás, visszaélés
+interactive - interaktív, kölcsönhatásos
+offering - ajánlat, felajánlás, adomány
+variable - változó, ingadozó, változtatható
+applicable - alkalmazható, érvényes, használható
+laser - lézer, lézersugár
+dedicated - elkötelezett, odaadó, elszánt
+assembly - gyűlés, összeszerelés, ülés
+personnel - személyzet, alkalmazottak, személyi állomány
+anonymous - névtelen, anonim
+alert - riasztás, figyelmeztetés, éber
+integration - integráció, beillesztés
+vice - rossz szokás, szenvedély, bűn
+ray - sugár, fénycsóva
+eligible - jogosult, alkalmas
+handling - kezelés, bánásmód, irányítás
+residential - lakó-, lakóövezeti, lakóhelyi
+protocol - protokoll, eljárásrend, szabályzat
+query - lekérdezés, kérdés
+replacement - csere, pótlás, helyettesítés
+strategic - stratégiai, tervszerű
+spam - spam, kéretlen üzenet
+ministry - minisztérium, tárca
+legislation - jogszabály, törvény
+administrator - adminisztrátor, rendszergazda, ügyintéző
+dual - kettős, dupla
+crystal - kristály
+academy - akadémia, intézet
+portfolio - portfólió, mappa
+exclusive - exkluzív, kizárólagos
+toll - útdíj, díj
+prevention - megelőzés, prevenció
+utility - hasznosság, szolgáltatás, közmű
+amendment - módosítás, kiegészítés
+standing - álló, állásban
+bonus - bónusz, jutalom, extra
+subscription - előfizetés, feliratkozás
+gambling - szerencsejáték, fogadás
+provision - ellátás, ellátmány, rendelkezés
+removal - eltávolítás, eltávolítási művelet
+trademark - védjegy, márkajelzés
+interior - belső, belső tér
+optical - optikai
+conversion - átalakítás, átváltás
+serial - sorozatos, sorozatban megjelenő
+broadband - szélessáv, szélessávú internet
+ratio - arány, hányados
+bass - mélyhang, basszus; sügér (hal)
+prescription - orvosi recept, gyógyszerfelírás
+marketplace - piactér, piac
+remains - maradványok, maradék
+generic - általános, nem márkás
+peak - csúcs, tetőpont
+transit - átutazás, tömegközlekedés
+angel - angyal, jótevő
+accordance - egyezés, megfelelés, összhang
+width - szélesség
+array - sorozat, tömb, rendezett lista
+compensation - kártérítés, térítés, díjazás
+backup - biztonsági másolat, mentés, tartalék
+heritage - örökség, kulturális örökség, hagyaték
+agricultural - mezőgazdasági
+plug - dugó, csatlakozó, bedugni
+transmission - átvitel, továbbítás
+logic - logika, gondolkodás
+identification - azonosítás, igazolvány
+guidance - útmutatás, iránymutatás, tanács
+trail - ösvény, nyom, követni
+enforcement - kikényszerítés, végrehajtás, érvényesítés
+buddy - barát, haver, pajtás
+poll - közvélemény-kutatás,felmérés,szavazás
+notify - értesít,közöl,tájékoztat
+scope - hatókör,terjedelem,kiterjedés
+pregnancy - terhesség,gestáció
+biography - életrajz,biográfia
+upcoming - közelgő,következő,mindjárt kezdődő
+efficiency - hatékonyság,eredményesség
+linear - lineáris,egyenes,egyszerű
+reform - reform,átalakítás,javítás
+alliance - szövetség,együttműködés,partnerség
+suck - szopni,pocsék
+rear - hátsó,hátul,hátulja
+parameter - paraméter,korlát,beállítás
+processor - processzor,feldolgozó
+supreme - legfőbb,legmagasabb,felső
+submission - benyújtás, beküldés
+regulatory - szabályozói, szabályozási, hatósági
+inspection - ellenőrzés, vizsgálat, szemle
+transaction - tranzakció, ügylet, művelet
+outlet - üzlet, hírportál, kiút
+execution - végrehajtás, kivégzés
+contractor - vállalkozó, kivitelező, szerződéses munkavállaló
+patent - szabadalom
+slot - rés, nyílás, időpont
+catalogue - katalógus, jegyzék
+behalf - nevében, érdekében
+loop - hurok, kör, ciklus
+resume - folytat, újrakezd
+premier - elsőrangú, vezető, legjobb
+consent - hozzájárulás, beleegyezés, engedély
+audit - ellenőrzés,revízió
+chamber - terem,kamara
+province - tartomány,megye
+formula - képlet,formula,eljárás
+constitution - alkotmány,alapszabály
+consultation - konzultáció,tanácsadás
+resistance - ellenállás,rezisztencia
+memorial - emlékmű,megemlékezés
+forth - ezentúl,innentől,előre
+spy - kém,kémkedik
+classification - osztályozás,besorolás
+physician - orvos
+cutting - vágás,kivágás
+superior - felsőbbrendű,jobb
+magnetic - mágneses,magnetikus
+outlook - kilátás, hozzáállás, nézőpont
+echo - visszhang, ismétlés
+grid - rács, hálózat
+experimental - kísérleti, próbajellegű
+earnings - jövedelem, kereset, bevétel
+banner - zászló, molinó, transzparens, banner
+charter - okirat, alapokmány, chartá
+acquisition - felvásárlás, beszerzés, megszerzés
+reverse - fordított, hátramenet, ellentétes
+pulse - pulzus, lüktetés
+strip - csík, szalag; levenni, lecsupaszítani, levetkőzni
+specification - specifikáció, műszaki leírás, előírás
+accessible - elérhető, hozzáférhető, megközelíthető
+representation - ábrázolás, képviselet, bemutatás
+pump - szivattyú, pumpa; pumpálni
+legislative - törvényhozó,törvényhozási,jogalkotó
+trailer - utánfutó,előzetes,filmelőzetes
+residence - lakóhely,lakhely,rezidencia
+density - sűrűség,denzitás
+statistical - statisztikai
+bulk - nagy rész,tömeg,nagy tétel
+sin - bűn,vétk
+adoption - örökbefogadás,adoptálás
+grace - kegyelem,elegancia
+collaboration - együttműködés,kollaboráció
+detection - észlelés,felismerés,detektálás
+entity - önálló egység,entitás,jogi személy
+settlement - megegyezés,rendezés,település
+operational - üzemkész,működő,működőképes
+liberal - liberális, szabadelvű
+corresponding - megfelelő, kapcsolódó, megfelelően kapcsolódó
+excess - többlet, fölösleg, túlzott
+mining - bányászat
+liberty - szabadság, függetlenség
+commissioner - biztos, felügyelő, főbiztos
+reliability - megbízhatóság
+respectively - rendre, sorrendben
+productivity - termelékenység, hatékonyság
+crown - korona, csúcs
+diagnosis - diagnózis
+gross - undorító, bruttó
+admission - belépés, felvétel, beismerés
+seal - fóka, lezárni, tömíteni
+structural - szerkezeti, struktúrális
+municipal - önkormányzati, városi
+simulation - szimuláció, modellezés
+layout - elrendezés, szerkezet
+cabinet - szekrény, konyhaszekrény
+dose - adag, dózis
+composition - összetétel, fogalmazás
+nationwide - országos, országszerte
+buffer - puffer, védőréteg, tartalék
+commentary - kommentár, magyarázat, ismertetés
+mutual - kölcsönös, közös
+pipeline - csővezeték, folyamat
+attribute - tulajdonság, jellemző, tulajdonít
+coordinator - koordinátor, szervező
+summit - csúcs, csúcstalálkozó
+substantial - jelentős, nagymértékű
+glance - pillantás, pillant
+foster - ösztönöz, támogat, gondoz
+passing - elhaladás, múlás, áthaladás
+spectrum - spektrum, tartomány, skála
+venture - vállalkozás, kockázatos vállalkozás, merészkedik
+involvement - részvétel, bevonódás, érintettség
+disclosure - feltárás, nyilvánosságra hozatal, közzététel
+establishment - intézmény, létesítmény, vállalkozás
+senator - szenátor, törvényhozó
+yield - hozam, termés, ad
+radar - radar
+undergraduate - alapképzéses hallgató, egyetemi hallgató
+combat - harc, küzdelem, harcol
+effectiveness - hatékonyság, eredményesség
+ward - kórházi osztály, osztály, kerület
+beast - vadállat, szörnyeteg
+absence - hiány, távollét
+cluster - csoport, halmaz
+partial - részleges, nem teljes
+ranking - rangsor, helyezés
+verify - ellenőriz, igazol, megerősít
+copper - réz
+warehouse - raktár
+violation - sértés, szabálysértés
+stability - stabilitás, állandóság
+institutional - intézményi
+solo - szóló, egyéni
+excellence - kiválóság, kitűnőség
+vacuum - porszívó
+quest - keresés, küldetés
+pioneer - úttörő, pionír, előfutár
+coastal - tengerparti, part menti
+segment - szegmens, rész
+regardless - függetlenül, attól függetlenül
+latter - utóbbi, második, utóbb említett
+syndrome - szindróma, tünetegyüttes
+attendance - jelenlét, részvétel
+ease - könnyedség, könnyítés, kényelem, enyhít
+arena - aréna, csarnok, stadion
+deputy - helyettes, alhelyettes
+governance - irányítás, kormányzás, vezetés
+mill - malom, üzem, acélmű
+chronic - krónikus, tartós
+tobacco - dohány, dohánynövény
+worship - imádat, istentisztelet, tisztelet
+capability - képesség, alkalmasság
+precision - pontosság, precizitás
+reproduction - reprodukció, másolat, szaporodás
+sole - egyedüli, kizárólagos
+franchise - franchise, jogengedély
+rehabilitation - rehabilitáció, felépülés
+odds - esély, valószínűség
+insider - bennfentes, belső ember
+integrity - becsület, integritás
+discrimination - megkülönböztetés, diszkrimináció
+legacy - örökség, hagyaték
+intermediate - középhaladó, köztes
+pad - párna, alátét, törlőkendő
+glory - dicsőség, hírnév
+versus - ellen, szemben
+rod - rúd, bot, pózna
+preliminary - előzetes, előkészítő
+suspension - felfüggesztés, szüneteltetés
+correction - javítás, korrekció, helyesbítés
+supplement - kiegészítés, pótlás
+infant - csecsemő, baba
+fluid - folyadék, folyékony anyag
+machinery - gépek, gépezet
+equation - egyenlet
+dimension - méret, dimenzió
+devil - ördög, gonosz ember
+comply - eleget tesz, betart
+funeral - temetés, gyászszertartás
+orientation - tájékoztató, bevezetés
+swing - hintázik, leng, hinta
+flexibility - rugalmasság, alkalmazkodóképesség
+boundary - határ, határvonal
+elite - elit, kiváltságos réteg
+spin - forgás, pörgés, forog, pörög
+jurisdiction - joghatóság, illetékesség
+declaration - nyilatkozat, deklaráció
+noble - nemes, előkelő
+recipient - címzett, kedvezményezett, átvevő
+migration - vándorlás, migráció
+judicial - bírósági, igazságügyi, jogi
+adjustment - módosítás, igazítás, beállítás
+collective - kollektív, közös, együttes
+coalition - koalíció, szövetség
+dawn - hajnal
+torture - kínzás, gyötrés, kínoz
+restoration - helyreállítás, restaurálás, felújítás
+confirmation - megerősítés, visszaigazolás
+supervisor - felügyelő, vezető
+liver - máj
+liable - felelős, valószínű
+petition - petíció, kérvény
+literacy - írástudás
+intervention - beavatkozás, közbelépés
+modification - módosítás, átalakítás
+moderate - mérsékelt, közepes
+assurance - biztosítás, megnyugtatás
+beam - gerenda, fénysugár
+minimal - minimális, elenyésző
+allocation - elosztás, kiutalás
+disposal - eldobás, eltávolítás
+mask - maszk, álarc
+intent - szándék, cél, terv
+engagement - elkötelezettség, elfoglaltság, megállapodás
+blade - penge, él
+merely - csupán, csak, pusztán
+cooperative - együttműködő, segítőkész, kooperatív
+transformation - átalakulás, átalakítás, változás
+facilitate - könnyít, elősegít, segít
+subscriber - előfizető
+organizational - szervezeti, szervezési
+dispute - vita, nézeteltérés, per
+adverse - káros, negatív, hátrányos
+discharge - elenged, kienged, kibocsát
+acute - akut, éles, súlyos
+methodology - módszertan, módszer, eljárás
+sue - perel, beperel
+creator - alkotó, teremtő, készítő
+underlying - alapvető, rejtett, háttérben álló
+suicide - öngyilkosság, önhalál
+gathering - gyűlés, összejövetel, találkozó
+projection - becslés, előrejelzés
+mathematical - matematikai
+specialized - specializált, speciális
+courtesy - udvariasság, figyelmesség
+injection - injekció, oltás
+protective - védő, védelmező
+indicator - indikátor, mutató, jel
+canvas - vászon, erős szövet
+threshold - küszöb, határérték
+parish - plébánia, egyházközség
+cemetery - temető, sírkert
+stem - szár, eredet, visszaszorít
+opt - választ, dönt
+bishop - püspök
+constitutional - alkotmányos
+mobility - mobilitás, mozgékonyság
+prospective - leendő, jövőbeli
+coordination - koordináció, összehangolás
+activation - aktiválás, élesítés
+charm - báj, varázs
+lawn - gyep, pázsit
+complexity - bonyolultság, összetettség
+presidential - elnöki
+legislature - törvényhozás, parlament
+fleet - flotta, járműpark
+theoretical - elméleti, elméletbeli
+surveillance - megfigyelés
+substitute - helyettes,helyettesít
+inclusion - befogadás,bevonás
+civic - városi,polgári
+authentic - eredeti,hiteles,valódi
+regime - rezsim,rendszer
+architectural - építészeti
+situated - elhelyezkedik,található
+expenditure - kiadás,költség
+solely - csak,kizárólag
+spotlight - reflektor,középpont
+assault - támadás,megtámad
+junction - csomópont,kereszteződés
+intensive - intenzív,erőteljes
+noon - dél,délben
+correspondence - levelezés, levelek
+supervision - felügyelet, ellenőrzés
+separation - elkülönítés, szétválás
+testimony - vallomás, tanúvallomás
+mandatory - kötelező, kötelező érvényű
+adjacent - szomszédos, mellette lévő
+tuition - tandíj, oktatási díj
+spouse - házastárs, házassági partner
+surgical - sebészeti, műtéti
+deployment - telepítés, bevetés
+cargo - rakomány, teherszállítmány
+burden - teher, terhelés
+blend - keverék, összekever, keverni
+bow - masni, meghajlás, meghajol
+probe - vizsgálat, szonda, kivizsgálni
+timely - időszerű, időben
+explicit - egyértelmű, világos, kifejezett
+calculation - számítás, kalkuláció, számolás
+exceptional - kivételes, rendkívüli, különleges
+whilst - miközben, amíg, míg
+sensitivity - érzékenység, fogékonyság
+preservation - megőrzés, védelme, konzerválás
+interim - ideiglenes, átmeneti
+divine - isteni, mennyei, szent
+intensity - intenzitás, erősség
+abortion - abortusz, terhességmegszakítás
+blast - robbanás, lökés, felrobbantani
+pole - rúd, oszlop, pózna
+harvest - aratás, betakarítás, szüret
+constitute - képez, alkot, jelent
+sacred - szent, tiszteletre méltó
+synthesis - szintézis, összegzés
+pond - tavacska, kis tó
+dam - gát
+warrant - parancs, felhatalmazás, indok
+rally - gyűlés, összegyűjteni, felépülés
+strain - feszültség, terhelés
+provincial - tartományi, vidéki, provinciális
+treaty - egyezmény, szerződés
+vocal - hangos, nyílt, szókimondó
+toxic - mérgező
+span - időtartam, fesztáv, áthidal
+vulnerability - sebezhetőség, sérülékenység
+accountability - elszámoltathatóság, felelősség
+bench - pad, munkapad
+accordingly - ennek megfelelően,úgy
+nursery - bölcsőde,gyermekmegőrző
+ash - hamu,pernye
+tender - gyengéd,puha,érzékeny
+discretion - diszkréció,megfontoltság
+veteran - veterán,tapasztalt
+integral - elválaszthatatlan,alapvető
+congressional - kongresszusi
+sword - kard
+absent - hiányzó,nincs jelen
+contrary - ellentétes,ellentét
+vessel - hajó,edény
+equality - egyenlőség,egyenjogúság
+companion - társ,kísérő
+squad - szakasz,csapat
+execute - végrehajt, véghezvisz
+chaos - káosz, zűrzavar
+accused - vádlott, gyanúsított
+indigenous - őslakos, őshonos, bennszülött
+anchor - horgony, támasz
+corruption - korrupció, vesztegetés
+transcript - átirat, jegyzőkönyv
+bare - csupasz, meztelen, fedetlen
+cattle - szarvasmarha, marhák
+radical - radikális, gyökeres
+pit - gödör, akna
+coordinate - összehangol, koordinál, egyeztet
+exclusively - kizárólag, kizárólagosan
+compile - összeállít, összeválogat
+inspiration - inspiráció, ösztönzés, ihlet
+tribal - törzsi
+tribute - tisztelgés,tiszteletadás
+thereby - ezáltal,így
+circulation - keringés,forgalom
+cognitive - kognitív,megismerő
+closure - bezárás,lezárás
+raid - razzia,rajtaütés
+timber - faanyag,fűrészáru
+ruling - ítélet,határozat,döntés
+withdrawal - kivonás,visszavonás,kivonulás
+screw - csavar,csavaroz,becsavar
+intake - bevitel,fogyasztás
+relevance - jelentőség,kapcsolódás
+reflection - elmélkedés,tükörkép
+grip - fogás, markolat, szorítás, megfogás
+naval - haditengerészeti, tengeri
+medieval - középkori
+warrior - harcos
+consensus - konszenzus, egyetértés
+horn - szarv, kürt, duda
+hazard - veszély, kockázat
+mainland - szárazföld, főföld
+snap - elpattan, csattan, pattint
+substantially - jelentősen, lényegesen
+bizarre - furcsa, bizarr, különös
+handy - praktikus, kéznél lévő, hasznos
+correlation - korreláció, összefüggés
+superb - kiváló, remek, nagyszerű
+transparent - átlátszó, átlátható, világos
+boom - robbanás, fellendülés, dörrenés
+inappropriate - nem megfelelő, illetlen
+harmony - harmónia, összhang
+rip - széttép, felhasít, elszakít
+amend - módosít, javít
+hydrogen - hidrogén
+comparable - összehasonlítható, hasonló
+advocate - támogató, szószóló, pártol
+vulnerable - sebezhető, sérülékeny
+breed - fajta, tenyészet; tenyészteni, szaporít
+mainstream - fősodor, elfogadott, általános
+colonial - gyarmati, koloniális
+embassy - nagykövetség, követség
+proceeds - bevétel, hozam
+horizon - horizont, látóhatár
+tolerance - tolerancia, elfogadás, türelem
+reminder - emlékeztető, figyelmeztetés
+simultaneously - egyszerre, egyidejűleg
+kidney - vese
+verse - versszak, vers
+custody - gondviselés, felügyelet
+alignment - igazítás, összehangolás
+consciousness - tudat, tudatosság
+beneath - alatt, alá
+mere - csupán, pusztán
+surplus - többlet, felesleg
+appreciation - hála, megbecsülés
+gravity - gravitáció, vonzóerő
+essence - lényeg, esszencia
+humanity - emberiség, emberiesség
+twist - csavar, fordulat, megcsavar
+partially - részben, részlegesen
+minimize - minimalizál, csökkent
+debut - bemutatkozás, debüt, első fellépés
+trio - trió, hármas, háromtagú együttes
+proceeding - eljárás, tárgyalás
+breakdown - meghibásodás, összeomlás, részletezés
+reconstruction - újjáépítés, rekonstrukció
+clarity - tisztaság, világosság, érthetőség
+encouraging - bátorító, biztató
+fate - sors, végzet
+robust - erős, masszív, strapabíró
+battlefield - csatatér, harctér
+ecological - ökológiai, környezeti
+donor - adományozó, donor
+homeland - hazája, szülőföld, haza
+eternal - örök,örökkévaló
+rotation - forgás,fordulat
+productive - produktív,eredményes
+varied - változatos,sokféle
+isolation - elszigeteltség,elkülönítés
+rational - racionális,ésszerű
+grave - súlyos,sír
+legitimate - törvényes,jogos
+investigator - nyomozó,vizsgáló
+footage - felvétel,videofelvétel
+worthy - méltó,érdemes
+duo - duó,páros
+lobby - előcsarnok,lobbizni
+punch - ütés,ütni
+distinction - különbség,megkülönböztetés
+tenant - bérlő
+mercy - kegyelem, könyörület
+readily - könnyen, készségesen
+revolutionary - forradalmi, úttörő
+civilian - civil, polgári
+fatal - végzetes, halálos
+remedy - gyógymód, megoldás
+meaningful - jelentős, értelmes
+flesh - hús, testhús
+retreat - visszavonulás, menedék, visszavonul
+meditation - meditáció, elmélkedés
+instrumental - döntő, meghatározó
+shed - hullat, ledob
+memo - feljegyzés, emlékeztető
+tide - ár-apály, dagály
+invisible - láthatatlan
+sheer - meredek,puszta,tiszta
+commodity - árucikk,áru
+bind - köt,kiköt,kötelez
+buck - bak,dollár
+acre - angol hold,acre
+revenge - bosszú,megbosszulás
+patrol - őrjárat,járőrözés,járőr
+consecutive - egymásutáni,sorozatos
+parliamentary - parlamenti,törvényhozási
+barrel - hordó
+deficit - hiány,deficit
+renew - megújít,meghosszabbít
+texture - textúra,állag
+caution - óvatosság,figyelmeztetés
+namely - nevezetesen,pontosabban
+rebel - lázadó,ellenálló
+systematic - módszeres,rendszeres
+magnitude - nagyság,mérték
+fundraising - adománygyűjtés,pénzgyűjtés
+theology - teológia,vallástudomány
+sake - érdek,kedvéért
+merit - érdem,érték
+arbitrary - önkényes,tetszőleges
+prominent - kiemelkedő,feltűnő
+retrieve - visszaszerez,visszakeres
+occasional - alkalmi,időnkénti
+drain - leereszt,leönt,leszív
+explicitly - egyértelműen,kifejezetten
+citizenship - állampolgárság
+strand - szál,tincs,fonal
+lawsuit - per,jogi ügy
+hierarchy - hierarchia,rangsor
+complement - kiegészít,kiegészül
+cult - szekta, kultusz, kultikus
+passive - passzív
+lap - öl,ölem,öled
+doctrine - doktrína,tanítás
+consistency - következetesség,állandóság
+rage - düh,harag
+incidence - előfordulás,incidencia
+alike - hasonló, ugyanilyen, ugyanúgy
+interference - zavarás,interferencia
+parental - szülői
+lesser - kisebb,kevésbé fontos
+proposition - javaslat, ajánlat, indítvány
+allowance - zsebpénz, juttatás, támogatás
+denial - tagadás, visszautasítás
+tremendous - óriási, hatalmas, rendkívüli
+ballot - szavazólap, szavazóív
+validity - érvényesség, helytállóság
+trustee - vagyonkezelő, kurátor, letéteményes
+realm - királyság, birodalom, terület, szféra
+ambassador - nagykövet, követ
+striking - feltűnő, megdöbbentő, szembetűnő
+weed - gyom, gyomnövény
+utilize - használ, alkalmaz, felhasznál
+pledge - fogadalom, ígéret, vállalás
+merger - összeolvadás, egyesülés, fúzió
+hint - utalás, tipp, célzás
+reasoning - érvelés, gondolkodás
+merge - egyesít, összeolvad, összevon
+privilege - kiváltság, előjog
+breach - megszegés, áthágás, biztonsági rés
+benchmark - mérce, referencia, összehasonlító teszt
+competent - kompetens, hozzáértő, alkalmas
+momentum - lendület, impulzus
+pastor - lelkész, pásztor
+contributor - támogató, közreműködő, hozzájáruló
+desirable - kívánatos, vonzó
+dip - márt, belemárt, merít
+magical - varázslatos, mágikus
+miracle - csoda
+conviction - meggyőződés, elítélés
+apparatus - berendezés, készülék, felszerelés
+terrain - terep,domborzat,felszín
+nomination - jelölés,ajánlás
+empirical - empirikus,tapasztalati
+dependence - függőség,függés
+remainder - maradék,hátralévő rész
+intimate - intim,személyes,közeli
+exclusion - kizárás,kirekesztés
+brutal - brutális,kegyetlen
+selective - válogatós,szelektív
+sacrifice - áldozat,feláldozás,lemondás
+suburban - elővárosi,külvárosi
+humanitarian - humanitárius,emberbaráti
+nest - fészek
+tribunal - ítélőszék,törvényszék,bíróság
+cop - rendőr,zsaru
+adolescent - serdülő,tizenéves,ifjú
+occurrence - előfordulás,esemény
+disclose - felfed,nyilvánosságra hoz,közöl
+mentor - mentor,tanácsadó,segítő
+sphere - gömb,szféra
+maximize - maximalizál,megnövel,kihasznál
+workout - edzés,workout,testmozgás
+likelihood - valószínűség,esély
+compromise - kompromisszum,megegyezés,engedmény
+align - igazít,összehangol,egyenesbe hoz
+bless - megáld,áldást ad,jóváhagy
+engaging - érdekes,lekötő,vonzó
+triumph - diadal,győzelem,nagysiker
+electoral - választási,szavazással kapcsolatos
+surge - hirtelen növekedés,hullám,lökés
+trauma - trauma, lelki sérülés
+defensive - védekező, védő
+practitioner - gyakorló szakember, szakember
+dumb - ném, buta
+revelation - leleplezés, felfedezés
+delegation - küldöttség, delegálás
+backing - támogatás, támogatottság
+transparency - átláthatóság, átlátszóság
+endless - végtelen, soha véget nem érő
+spine - gerinc, gerincoszlop
+feat - teljesítmény, bravúr
+endorsement - támogatás, jóváhagyás
+missile - rakéta, lövedék
+persistent - kitartó, tartós
+adaptation - alkalmazkodás, adaptáció
+continually - folyamatosan, újra és újra
+communist - kommunista
+verbal - szóbeli, verbális
+presently - hamarosan, jelenleg
+render - tesz, okoz, nyújt
+thereafter - azután, azt követően
+forge - kovácsol, létrehoz, hamisít
+dense - sűrű, tömött
+harassment - zaklatás
+aluminium - alumínium
+subtle - finom, észrevehetetlen
+legendary - legendás
+wit - szellemesség
+virtue - erény, jó tulajdonság
+burst - kipukkad, kitör
+mandate - mandátum,utasítás,rendelkezés
+fibre - rost,szál
+reproduce - reprodukál,lemásol,szaporodik
+crude - nyers,durva
+compute - kiszámít,számol
+insertion - beillesztés,betét
+constraint - korlát,korlátozás
+asylum - menedék,menedékjog
+stake - tét,részvény,részesedés
+cocktail - koktél,kevert ital
+costly - költséges,drága
+rifle - puska,golyós puska
+notable - figyelemre méltó,kiemelkedő
+warfare - háború,harc,harcmodor
+forthcoming - közelgő,hamarosan megjelenő,nyitott
+detention - fogvatartás, letartóztatás, iskolai büntetés
+gallon - gallon
+psychiatric - pszichiátriai
+distinctive - jellegzetes, megkülönböztető
+supportive - támogató, bátorító
+enforce - betartat, érvényesít
+landlord - bérbeadó, háztulajdonos, lakáskiadó
+leak - szivárgás, szivárogtatás, szivárog
+compelling - meggyőző, lebilincselő
+turnover - forgalom, munkaerőforgás
+imagery - képi ábrázolás, képek
+competence - kompetencia, jártasság, szakértelem
+inadequate - nem megfelelő, elégtelen
+scattered - szétszórt, elszórt, szórványos
+abundance - bőség, nagy mennyiség
+insufficient - nem elegendő, elégtelen
+spark - kivált, szikráztat
+pathway - út, ösvény, útvonal
+stir - kever, megkever, kavar
+tactical - taktikai, ügyes
+prosecution - vádemelés, vád
+viable - kivitelezhető, életképes, megvalósítható
+defect - hiba, rendellenesség, hiányosság
+loyalty - hűség, lojalitás
+beloved - szeretett, kedvenc, drága
+whatsoever - egyáltalán, semmilyen
+leap - ugrás, szökés, ugrik
+manipulation - manipuláció, befolyásolás
+trophy - trófea, serleg, díj
+profitable - jövedelmező, nyereséges
+prejudice - előítélet,elfogultság
+evolutionary - evolúciós
+tenure - szolgálati idő,megbízatás
+regulator - szabályozó,felügyeleti szerv
+carriage - kocsi,szállítórész
+terminate - megszüntet,felmond,lezár
+landmark - tájékozódási pont,jellegzetes épület
+idiot - idióta,hülye
+symbolic - szimbolikus,jelképes
+demon - démon,ördög
+renowned - neves,híres
+philosophical - filozófiai
+justification - indoklás,igazolás
+manuscript - kézirat
+inherent - velejáró,veleszületett
+grief - gyász, bánat, szomorúság
+taxpayer - adózó, adófizető
+deficiency - hiány, hiányosság
+wholly - teljesen, egészében
+initiate - kezdeményez, elindít, megindít
+critique - kritika, bírálat, értékelés
+prevalence - elterjedtség, gyakoriság
+authorize - engedélyez, jóváhagy, felhatalmaz
+bounce - pattog, visszapattan, ugrál
+dedication - elkötelezettség, odaadás, elszántság
+marginal - marginális, jelentéktelen, kis mértékű
+collision - ütközés, összeütközés, baleset
+pirate - kalóz, tengeri rabló
+propaganda - propaganda, agitáció
+melody - dallam, melódia, nóta
+burial - temetés, eltemetés
+neglect - elhanyagolás, elhanyagol
+discourse - diskurzus, értekezés, beszéd
+socialist - szocialista
+slavery - rabszolgaság
+credibility - hitelesség, megbízhatóság
+deed - cselekedet, tett
+sustain - fenntart, eltart, támogat
+rejection - elutasítás, visszautasítás
+shareholder - részvényes
+eager - lelkes, alig váró
+counselling - tanácsadás, pszichológiai tanácsadás
+profound - mély, alapos, komoly
+strive - törekedni, igyekezni, küzdeni
+sketch - vázlat, vázlatrajz, skicc
+harsh - zord, szigorú, durva
+substitution - helyettesítés, csere
+cease - abbahagy, megszűnik, felhagy
+overwhelming - elsöprő, túl nagy, megterhelő
+dignity - méltóság, tisztelet
+accumulation - felhalmozódás, gyarapodás
+activist - aktivista, mozgalmár
+exploitation - kizsákmányolás, kihasználás
+surrender - megadja magát, felad, átad
+dub - elnevez, kinevez, megnevez
+niche - réspiac, speciális terület, rés
+nonetheless - mindazonáltal, mégis
+liberation - felszabadítás, felszabadulás
+blessing - áldás, szerencse, segítség
+presidency - elnökség, elnöki tisztség
+delicate - kényes,törékeny,finom
+intact - ép,sértetlen,érintetlen
+delegate - képviselő,megbízott,delegált
+refuge - menedék,menedékhely,oltalom
+prestigious - rangos,tekintélyes,presztízsű
+deploy - telepít,bevet,alkalmaz
+drift - sodródik,elsodródik,elkalandozik
+inability - képtelenség,képesség hiánya
+theatrical - színházi,színpadi,túlzottan drámai
+ritual - szertartás,rituálé,szokás
+slam - becsap,csap,lecsap
+correspond - megegyezik,megfelel,levelezik
+straightforward - egyszerű,világos,közvetlen
+monopoly - monopólium,kizárólagos uralom
+debris - törmelék,roncs,szilánkok
+widow - özvegy,özvegyasszony
+troubled - nyugtalan,problémás,aggódó
+vibrant - élettel teli,élénk,életteli
+corrupt - korrupt,megvesztegethető,romlott
+correspondent - tudósító,riporter,levelező
+ignorance - tudatlanság,tájékozatlanság
+explosive - robbanékony,robbanásveszélyes,robbanóanyag
+prosperity - jólét,virágzás,anyagi jólét
+seemingly - látszólag,úgy tűnik
+breakthrough - áttörés,átütő siker,felfedezés
+administer - adminisztrál,kezel,bead,lebonyolít
+glorious - dicsőséges,csodás,fenséges
+bail - kaució,óvadék
+endorse - támogat,jóváhagy,ajánl
+objection - kifogás,ellenvetés,ellenzés
+appoint - kinevez, kijelöl
+humble - alázatos, egyszerű
+hostile - ellenséges, barátságtalan
+diplomatic - diplomatikus, tapintatos
+ego - ego, önérzet, énkép
+conception - elképzelés, fogalom, kezdet
+willingness - hajlandóság, készség
+terrific - nagyszerű, remek, erős
+congregation - gyülekezet, közösség
+misleading - félrevezető, megtévesztő
+predator - ragadozó
+whereby - amely által, ezáltal
+capitalism - kapitalizmus, tőkés rendszer
+inequality - egyenlőtlenség
+educator - oktató, pedagógus
+interfere - beavatkozni, közbelépni, megzavarni
+guilt - bűntudat
+fade - fakulni, elhalványulni
+scrutiny - alapos vizsgálat, szigorú ellenőrzés
+nonsense - butaság, hülyeség
+mob - csőcselék, tömeg
+monk - szerzetes
+conscience - lelkiismeret
+crush - összetörni, összenyomni, legyőzni
+enthusiast - rajongó, lelkes
+meantime - időközben, ezalatt
+revival - újjáéledés, fellendülés
+specimen - minta, példány
+councillor - tanácsos, önkormányzati képviselő
+influential - befolyásos, hatásos
+beneficiary - kedvezményezett, haszonélvező, juttatásban részesülő
+offspring - utód, ivadék, kölyök, leszármazott
+clash - összecsapás, ütközés, összeütközés, konfliktus
+emergence - megjelenés, felbukkanás, kialakulás, feltűnés
+feminist - feminista, nőjogi aktivista
+compassion - együttérzés, részvét, szánalom
+pronounced - kifejezett, hangsúlyos, erőteljes, jól hallható
+reign - uralkodás, uralom, királyság, uralkodik
+accountable - felelős, elszámoltatható, felelőssé tehető
+appealing - tetszetős, vonzó, csábító, érdekes
+stark - szembeötlő, kifejezett, határozott, sivár
+consolidate - egyesít, megerősít, összevon, konszolidál
+refusal - visszautasítás, elutasítás, tagadás, nemetmondás
+secular - világi, nem vallási, laikus
+distress - szenvedés, szorongás, fájdalom, baj
+notably - különösen, figyelemre méltóan
+presumably - feltehetőleg, valószínűleg
+plea - kérés, könyörgés
+prey - zsákmány, préda
+violate - megsért, megszeg
+whip - ostoroz, csapkod
+lifelong - élethosszig tartó, egész életen át
+handful - maroknyi, kevés, pár
+expire - lejár, érvényét veszti
+midst - közepén, vminek a közepén
+appetite - étvágy, vágy
+sensation - érzés, szenzáció
+morality - erkölcs, moralitás
+successor - utód, követő, helyettes
+prosecutor - ügyész
+aide - segéd,asszisztens
+columnist - publicista,rovatíró
+elaborate - bonyolult,részletes,alapos
+descent - leereszkedés,származás
+disturbing - nyugtalanító,felkavaró,zavaró
+notorious - hírhedt,rettegett
+residue - maradék,maradvány,lerakódás
+assert - állít,kijelent
+inspect - ellenőriz,megvizsgál
+casualty - áldozat,sérült
+designate - kinevez,megjelöl,kijelöl
+grasp - megragad,megértés,megfog
+irrelevant - lényegtelen,irreleváns
+shrink - összemegy,összehúzódik,csökken
+fairness - igazságosság,korrektség
+quota - kvóta,részarány
+unprecedented - példátlan,soha nem látott
+frustration - frusztráció,csalódottság
+ally - szövetséges,szövetséges partner
+solidarity - szolidaritás,összetartás
+frustrated - frusztrált,bosszús
+verdict - ítélet,döntés
+nominee - jelölt,jelölésre kiválasztott
+allegedly - állítólag,feltehetően
+rhetoric - retorika,szónoki fogás
+accelerate - gyorsít,felgyorsít
+hatred - gyűlölet,utálat
+manifest - megnyilvánul,megmutat
+smash - összetör,szétzúz
+destructive - pusztító,romboló
+countless - számtalan, megszámlálhatatlan
+sigh - sóhajtás, sóhajt
+frankly - őszintén, nyíltan
+encouragement - bátorítás, biztatás
+cooperate - együttműködik, kooperál, együtt dolgozik
+premise - feltevés, alapfeltevés, kiindulópont
+epidemic - járvány, járványkitörés
+realization - rájövés,ráébredés,megvalósítás
+reportedly - állítólag,beszámolók szerint,hírek szerint
+dilemma - dilemma,nehéz választás
+aesthetic - esztétikai,esztétikus,ízléses
+outbreak - véna, ér
+vein - véna, ér
+lethal - halálos, végzetes
+succession - sorozat, egymás után
+allocate - kioszt, kijelöl, eloszt
+aftermath - utóhatás, következmény
+squeeze - kinyom, beprésel, présel
+amid - közben, közepette, között
+worthwhile - érdemes, megéri
+ideology - ideológia, világnézet
+gut - gyomor, megérzés
+suspicious - gyanús, bizalmatlan
+imprisonment - börtönbüntetés, fogság
+halt - megállás, megállít, leállít
+autonomy - autonómia, önállóság
+slash - elvág, megvág, csökkent
+assertion - állítás, kijelentés
+dismissal - elbocsátás, elutasítás, felmondás
+supposedly - állítólag, feltehetően
+patron - pártfogó, támogató, vendég
+induce - okoz, előidéz, kivált
+sovereignty - szuverenitás, állami függetlenség
+credible - hihető, megbízható, hiteles
+crawl - mászik, kúszik, csúszik
+rotate - forog, vált, forgat
+fragile - törékeny, sérülékeny
+wipe - letöröl, töröl, áttöröl
+referendum - népszavazás
+subsidy - támogatás, szubvenció
+exile - száműzetés, számkivetés
+reside - él, lakik, tartózkodik
+hail - üdvözöl, dicsér, méltat
+genocide - népirtás
+seldom - ritkán, alig
+vague - homályos,bizonytalan
+diagnose - diagnosztizál,megállapít
+curiosity - kíváncsiság,érdeklődés
+thoughtful - figyelmes,megfontolt
+damaging - ártalmas,káros
+successive - egymást követő,sorozatos
+philosopher - filozófus
+lengthy - hosszú,terjedelmes
+undoubtedly - kétségtelenül,bizonyosan
+reluctant - vonakodó,kelletlen
+inclined - hajlamos,lejtős
+utterly - teljesen,teljes mértékben
+solicitor - ügyvéd,jogi tanácsadó
+glimpse - pillantás,rövid pillantás
+attain - elér,megszerez
+riot - zavargás, lázongás
+adhere - tapad, ragaszkodik
+enquire - érdeklődik, kérdez
+toss - eldob, feldob
+aspire - törekszik, vágyik
+fixture - szerelvény, állandó esemény
+massacre - mészárlás, vérengzés
+problematic - problémás, kényes
+assemble - összeszerel, összehív
+predominantly - főként, túlnyomórészt
+restraint - önuralom, korlátozás
+disruption - zavar, fennakadás
+manipulate - manipulál, befolyásol
+collaborate - együttműködik, kooperál
+fierce - heves, vad, dühös
+resignation - lemondás, lelépés
+sack - zsákol, kirúg
+aggression - agresszió, erőszakosság
+halfway - félúton, részben
+compensate - kártalanít, kompenzál
+suspicion - gyanú
+privatization - privatizáció
+peculiar - különös, furcsa
+commence - megkezd, kezdődik
+obsession - megszállottság, mánia
+grind - őröl, darál, keményen dolgozik
+albeit - habár, noha
+rebellion - lázadás, felkelés
+misery - szenvedés, nyomor
+sentiment - érzés, vélemény
+frustrating - frusztráló, bosszantó, idegtépő
+coup - puccs, államcsíny
+dominance - dominancia, fölény, uralom
+overly - túl, túlságosan, túlzottan
+chunk - darab, tömb, darabka
+limb - végtag, kar, láb
+immense - óriási, hatalmas, mérhetetlen
+capitalist - kapitalista, tőkés
+affection - szeretet, gyengédség, ragaszkodás
+vicious - kegyetlen, gonosz, veszedelmes
+stimulus - inger, ösztönző
+constituency - választókerület, választókörzet, szavazókörzet
+invoke - hivatkozni, alkalmazni, segítségül hívni
+memoir - emlékirat, memoár
+dispose - eldob, kidob, megszabadul
+intriguing - izgalmas, érdekes
+flaw - hiba, hiányosság, gyenge pont
+conquer - meghódít, legyőz
+testify - tanúskodik, vallomást tesz
+analogy - hasonlat, analógia
+irony - irónia, ellentmondás
+concession - engedmény, kompromisszum
+nod - bólogat, bólint
+suppress - elnyom, elfojt
+precedent - precedens, korábbi példa
+steer - irányít, kormányoz, terel
+confession - vallomás, beismerés
+absurd - abszurd, nevetséges
+motive - motívum, indíték, ok
+infamous - hírhedt, rosszhírű
+gaze - tekintet, bámulás
+assassination - merénylet, gyilkosság
+lad - fiú, srác
+characterize - jellemez, leír
+hostage - túsz
+contention - vita, nézeteltérés
+cater - ételt szolgáltat, kiszolgál
+simulate - szimulál, modellez
+grin - vigyor, széles mosoly
+contempt - megvetés
+erect - emel, felállít
+confront - szembesít, szembenéz
+inmate - rab, fogvatartott
+thrilled - izgatott, elragadtatott
+indictment - vádirat, vádemelés
+flawed - hibás,tökéletlen,hiányos
+imminent - közelgő,hamarosan bekövetkező,várható
+injustice - igazságtalanság,méltánytalanság
+slap - megüt,pofon üt,pofon
+prescribe - felír,előír
+nominate - jelöl,javasol,kinevez
+firearm - lőfegyver,fegyver
+ideological - ideológiai,eszmei
+bleed - vérzik,vérez
+incur - magára von,elszenved,vállal
+hopeful - reményteljes,reménykedő,bizakodó
+predecessor - előd,korábbi
+discard - eldob,kidob,elvet
+weave - sző,kanyargik,kígyózik
+insult - sértés,megsért,serteget
+differentiate - megkülönböztet, elkülönít
+instinct - ösztön, megérzés
+empower - felhatalmaz, megerősít, jogosít
+prevail - győz, érvényesül, felülkerekedik
+undermine - aláás, gyengít, megingat
+endure - elvisel, kibír, kitart
+inhibit - gátol, akadályoz, fékez
+oversee - felügyel, irányít, ellenőriz
+contradiction - ellentmondás, ellentét
+tolerate - eltűr, elvisel, tolerál
+neighbouring - szomszédos, közeli
+seize - megragad, lefoglal, megszerez
+decisive - határozott, döntő, elhatározott
+accomplishment - eredmény, teljesítmény, vívmány
+cautious - óvatos, körültekintő, elővigyázatos
+counterpart - megfelelő, párja, ellenérték
+militia - milícia, helyi fegyveres csoport, önkéntes erő
+formulate - megfogalmaz, kialakít, kidolgoz
+arguably - valószínűleg, vitathatóan
+endeavour - erőfeszítés, törekvés, kísérlet
+thrive - virágozik, jól fejlődik, gyarapodik
+turnout - részvétel, megjelenés, részvételi arány
+persist - kitart, fennmarad, makacsul folytatódik
+creep - mászik, lopakodik, lassan növekszik
+supervise - felügyel, ellenőriz, irányít
+confrontation - konfrontáció, összetűzés, szembesülés
+backdrop - háttér, díszlet, hátteret adó kép
+articulate - kifejt, megfogalmaz, érthetően kifejez
+ironic - ironikus, ellentmondásos
+await - vár, megvár, várakozik
+soar - szárnyal, emelkedik, magasra száll
+flee - elmenekül, elszökik, elfut
+favourable - kedvező, előnyös
+optimism - optimizmus, derűlátás
+accumulate - felhalmoz, gyűjt, összegyűjt
+ironically - ironikusan, furamód
+regain - visszaszerez, visszanyer, visszakap
+soak - beáztat, áztat, átáztat
+infect - fertőz, megfertőz
+outing - kirándulás, kiruccanás
+instruct - utasít, oktat, irányít
+plunge - belezuhan, alámerül, lezuhan
+resemble - hasonlít, hasonló, emlékeztet
+yell - kiabál, ordít, felkiált
+intervene - közbelép, beavatkozik, közbeavatkozik
+tactic - taktika,módszer
+stab - szúr,megszúr,döf
+sanction - engedély,jóváhagyás,szankció,büntetés
+magistrate - bíró,helyi bíró
+faction - frakció,csoport
+bureaucracy - bürokrácia,hivatalnoki rendszer
+conserve - megtakarít,megőriz,takarékoskodik
+overlook - nem vesz észre,figyelmen kívül hagy,elenged
+militant - militáns, harcias, harcos
+outrage - felháborodás, megbotránkozás, düh
+encompass - magában foglal,tartalmaz,kiterjed
+contend - állít,érvel,vitat
+indulge - megenged magának,elkényeztet
+coincide - egybeesik,egyezik
+enrich - gazdagít,dúsít
+preach - prédikál, hirdet
+thankfully - szerencsére
+depict - ábrázol, bemutat
+confer - egyeztet, tanácskozik
+dictate - diktál, utasít
+condemn - elítél, bírál
+cynical - cinikus
+diminish - csökken, csökkent
+originate - származik, ered
+peasant - földműves, paraszt
+spectacle - látvány, látványosság
+hostility - ellenségeskedés, ellenszenv
+tighten - meghúz, szigorít
+dictator - diktátor, zsarnok
+disrupt - megzavar, felborít
+deem - tart, vél, tekint
+guerrilla - gerilla, partizán
+diplomat - diplomata, követségi képviselő
+loom - leselkedik, fenyegetően közelít, körvonalazódik
+devise - kitalál, megtervez, kidolgoz
+uphold - fenntart, támogat, érvényesít
+dissolve - oldódik, felold, feloszlat
+allegation - vád, állítás
+conceive - elképzel, fogan, teherbe esik
+disastrous - katasztrofális, katasztrofikus, tragikus
+presume - feltételez, vél, gondol
+enact - elfogad, törvényt hoz, életbe léptet
+revive - újraéleszt, feléleszt, feltámaszt
+embarrassment - zavar, szégyenérzet, kínos helyzet
+boast - dicsekszik, büszkélkedik, henceg
+embed - beágyaz, beépít
+flourish - virágzik, fejlődik
+stabilize - stabilizál, kiegyensúlyoz
+inject - bead, befecskendez, injekciót ad
+widen - szélesít, kiszélesít
+outsider - kívülálló, idegen
+drown - megfullad, eláraszt
+aspiration - törekvés, ambíció
+cultivate - művel, termel, fejleszt
+plead - könyörög, kérlel
+vow - megesküdik, megfogad
+commentator - kommentátor, kommentáló
+conceal - elrejt, eltitkol
+congratulate - gratulál, köszönt
+stumble - megbotlik, botlik
+exert - kifejt, gyakorol, alkalmaz, fejt ki
+portray - ábrázol, bemutat, leír, jellemez
+prosecute - vádat emel, vádol, beperel
+embark - nekikezd, elindul, nekivág, hozzákezd
+descend - leszáll, leereszkedik, lemegy, lejut
+contender - esélyes, jelölt, versenyző
+correlate - korrelál, összefügg, kapcsolatban van
+weaken - gyengít, meggyengít, csökkent
+complication - bonyodalom, komplikáció, nehezítés, szövődmény
+stun - megdöbbent, sokkol, elkábít
+compel - kényszerít, rákényszerít, kötelez
+divert - eltérít, elterel, elvon
+proclaim - kihirdet, kijelent, bejelent
+haunt - kísérteni, kísér, üldöz
+circulate - kering, körbejár, terjed, eljut
+provoke - provokál,kivált,ingerel
+carve - farag,vés,kifarag
+cling - kapaszkodik,ragaszkodik,tapad
+rumour - pletyka,híresztelés
+foreigner - külföldi,idegen
+extremist - szélsőséges,radikális
+contemplate - elgondolkozik,fontolgat,megfontol,átgondol
+applaud - tapsol,megtapsol,helyesel
+abolish - eltöröl,megszüntet,kiküszöböl
+counsellor - tanácsadó,segítő
+vanish - eltűnik,megszűnik
+postpone - elhalaszt,késleltet,halogat
+enrol - beiratkozik,feliratkozik,jelentkezik
+mobilize - mozgósít,aktivizál,szervez
+stereotype - sztereotípia,sablonkép
+accusation - vád, vádpont, vádaskodás
+convict - elítél, elítélni
+recount - elbeszél, beszámol, elmesél
+evoke - felidéz, előidéz, eszébe juttat
+elevate - felemel, emel, fokoz
+defy - szembeszáll, ellenszegül, kihív
+unveil - leleplez, bemutat, felfed
+concede - elismer, beismer, belát
+intensify - fokoz, erősít, intenzívebbé tesz
+shrug - vállat von, vállat rándít
+deprive - megvon, megfoszt, elvenni
+evacuate - kimenekít, evakuál, kiürít
+linger - elidőzik, marad, tovább tart
+distort - torzít, elferdít, meghamisít
+inflict - okoz, kárt okoz, megsebez
+allege - állít, vádol
+unify - egyesít, egyesülít
+motorist - autós, gépjárművezető
+overturn - felborít, megsemmisít, megdönt
+reassure - megnyugtat, biztosít
+embody - megtestesít, kifejez
+confine - korlátoz, tart, bezár
+betray - elárul, árul
+villager - falusi, falubeliek
+deteriorate - romlik, leromlik, rosszabbodik
+youngster - fiatal, gyerek, ifjonc
+kidnap - elrabol, rabol
+escalate - eszkalálódik, fokozódik, súlyosbodik
+shatter - összetör, szilánkosra tör, széttör
+overwhelm - túlterhel, eláraszt
+preside - elnököl, vezet
+tempt - kísért, csábít
+displace - elmozdít, kiszorít, helyettesít
+detain - őrizetbe vesz, visszatart, feltartóztat
+denounce - elítél, nyilvánosan bírál
+entitle - jogosít, feljogosít
+sceptical - szkeptikus, kételkedő
+oblige - kötelez, kényszerít, szívességet tesz
+heighten - fokoz, növel, erősít
+ensue - következik, bekövetkezik
+atrocity - szörnyűség, rémtett, barbárság
+exaggerate - eltúloz, túlzásba visz
+imprison - bebörtönöz, börtönbe zár
+devastate - elpusztít, tönkretesz, letarol
+obsess - másszáll? No. rágódik, megszáll
+decision-making - döntéshozatal, döntéshozás
+film-maker - filmkészítő, filmrendező, producer
+high-profile - nagy nyilvánosságot kapó, közismert
+large-scale - nagyszabású, nagy léptékű
+line-up - összeállítás, fellépőlista, sor
+long-standing - régóta fennálló, hosszan tartó
+long-time - régóta, hosszú ideje tartó
+non-profit - nonprofit, nem profitorientált
+post-war - háború utáni, posztháborús
+set-up - beállítás, kialakítás, elrendezés
+thought-provoking - elgondolkodtató
+well-being - jóllét, jólét
+used - használt
+set - szett, készlet, elhelyez, beállít
+content - tartalom, elégedett
+plus - plusz,ráadásul,pluszjel
+row - sor,fasor
+stick - bot,ragaszt

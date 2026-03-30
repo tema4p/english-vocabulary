@@ -1,0 +1,5312 @@
+the - ה
+of - של
+and - ו, וגם
+to - ל, אל, כדי
+a - אחד, (אין מאמר)
+in - ב, בתוך
+for - ל, בשביל, במשך
+on - על, על־גבי
+that - ש, ההוא, זה
+by - על ידי, ליד
+this - זה, זאת
+with - עם
+I - אני
+you - אתה, את, אתם, אתן
+it - זה, זאת
+not - לא
+or - או
+be - להיות
+from - מ, מן
+at - ב, אצל
+as - כ, בתור
+your - שלך
+all - כל, כולם
+have - יש, להחזיק
+new - חדש
+more - עוד, יותר
+an - אחד
+we - אנחנו
+will - יהיה, עתיד
+home - בית, הביתה
+us - אותנו, לנו, אלינו
+about - על, לגבי, בערך
+if - אם, במידה ש
+page - עמוד, דף
+my - שלי
+free - חינמי, חופשי, פנוי
+but - אבל, אך
+our - שלנו
+other - אחר, נוסף
+no - לא, אין
+information - מידע
+time - זמן, שעה
+they - הם, הן
+he - הוא
+up - למעלה,מעלה
+May - מאי, חודש מאי
+what - מה, איזה
+which - איזה, אילו
+their - שלהם, שלהן
+news - חדשות
+out - בחוץ, החוצה
+use - להשתמש, לנצל
+any - כל, כלשהו, מישהו
+there - שם
+see - לראות
+only - רק, בלבד
+so - כל כך, לכן
+his - שלו
+when - מתי, כאשר, כש
+here - כאן
+business - עסק, עסקים
+who - מי
+also - גם
+now - עכשיו
+help - לעזור, עזרה
+get - לקבל, להשיג
+online - מקוון, באינטרנט
+first - ראשון
+would - הייתי
+how - איך
+me - לי, אותי
+some - קצת, כמה
+its - שלו
+than - מאשר, מ
+find - למצוא, למצוא
+price - מחיר, עלות
+date - תאריך, פגישה
+back - גב, אחורה, בחזרה
+people - אנשים, בני אדם
+list - רשימה
+name - שם, לקרוא בשם
+just - רק, זה עתה, בדיוק
+over - מעל, מעבר, נגמר
+year - שנה
+day - יום, יממה
+into - לתוך, אל תוך
+email - מייל, דואר אלקטרוני
+two - שניים, שתיים
+health - בריאות
+world - עולם, תבל
+next - הבא, הבא/הבאה, הקרוב
+go - ללכת, לנסוע, לצאת
+work - לעבוד, עבודה
+most - הרוב, הכי הרבה, בגדול
+music - מוזיקה
+buy - לקנות, לרכוש
+make - לעשות, להכין, ליצור
+them - אותם, אותן, להם/להן
+should - צריך, כדאי
+product - מוצר, פריט
+post - פוסט, לפרסם, לשלוח בדואר
+her - אותה, שלה, לה
+city - עיר, עיירה גדולה
+add - להוסיף, לצרף
+number - מספר
+please - בבקשה
+message - הודעה, מסר
+after - אחרי, לאחר
+best - הכי טוב, הטוב ביותר
+then - אז, ואז
+good - טוב, מצוין
+video - וידאו, סרטון
+well - טוב, היטב, בריא, ובכן
+where - איפה, היכן, שבו
+high - גבוה
+school - בית ספר, מוסד חינוכי
+through - דרך, באמצעות, לאורך
+each - כל, כל אחד, לכל אחד
+she - היא
+order - להזמין, הזמנה
+very - מאוד,ממש
+book - ספר
+company - חברה
+read - לקרוא
+group - קבוצה
+need - צריך
+many - הרבה,רבים
+under - מתחת,תחת
+university - אוניברסיטה
+January - ינואר
+full - מלא
+map - מפה
+life - חיים
+know - לדעת,להכיר
+way - דרך,אופן
+part - חלק
+could - יכול, יכולתי
+great - נהדר, גדול
+hotel - מלון
+real - אמיתי, ממשי
+must - חייב, צריך
+travel - לנסוע, לטייל, נסיעה
+report - דוח, לדווח
+off - כבוי, הרחק
+member - חבר
+line - קו, תור
+before - לפני
+send - לשלוח
+right - נכון, ימין
+type - סוג
+because - כי, מפני ש, בגלל ש
+local - מקומי, אזורי
+office - משרד, מקום עבודה
+car - מכונית, רכב
+design - עיצוב, לעצב, לתכנן
+take - לקחת, להביא, להסיע
+internet - אינטרנט, הרשת
+address - כתובת
+area - אזור, שטח
+want - רצות, רוצה, לרצות
+phone - טלפון, להתקשר
+DVD - דיסק, DVD, תקליטור
+subject - נושא, מקצוע
+between - בין
+family - משפחה, בני משפחה
+show - להראות, מופע
+even - אפילו, באופן שווה
+black - שחור
+check - לבדוק
+special - מיוחד
+website - אתר אינטרנט, אתר
+much - הרבה, כמה, מאוד
+open - פתוח, לפתוח
+today - היום
+south - דרום, דרומי
+project - פרויקט, מיזם
+same - אותו, זהה, אותו דבר
+section - חלק, קטע
+own - משלי, של עצמי, פרטי
+house - בית
+both - שניהם, שתיהן
+photo - תמונה, צילום
+game - משחק
+down - למטה
+computer - מחשב
+three - שלוש, שלושה
+place - מקום
+end - סוף, לסיים
+him - אותו, לו
+without - בלי, ללא
+think - לחשוב
+north - צפון
+big - גדול
+water - מים
+history - היסטוריה
+art - אמנות, יצירה
+personal - אישי, פרטי
+shop - חנות, לחנות
+change - לשנות, שינוי, להשתנות
+white - לבן, צבע לבן
+text - טקסט, הודעה כתובה
+small - קטן, זעיר
+during - במהלך, במשך
+return - לחזור, להחזיר, חזרה
+shopping - קניות, קניית דברים
+form - טופס, ליצור, לעצב
+love - אהבה, לאהוב
+old - ישן, זקן
+main - ראשי, עיקרי, מרכזי
+call - להתקשר, לקרוא, שיחה
+title - כותרת, תואר
+description - תיאור
+another - עוד, אחר, נוסף
+why - למה, מדוע
+class - שיעור, כיתה
+CD - תקליטור, דיסק
+still - עדיין
+money - כסף
+every - כל
+country - מדינה
+little - קטן, מעט, קצת
+visit - לבקר, ביקור
+customer - לקוח
+December - דצמבר
+compare - להשוות
+include - לכלול,כולל
+college - מכללה,קולג'
+article - מאמר,כתבה
+man - גבר,איש
+card - כרטיס,קלף
+food - אוכל,מזון
+different - שונה
+learn - ללמוד
+around - מסביב,סביב
+course - קורס,מסלול
+job - עבודה,משרה
+room - חדר
+too - גם,מדי
+point - נקודה,טיעון
+join - להצטרף
+science - מדע, מדעים
+west - מערב, מערבי, מערבה
+look - להסתכל, להביט
+left - שמאל, שמאלי, שמאלה
+team - צוות, קבוצה
+box - קופסה, תיבה
+week - שבוע
+note - פתק, הערה, תזכיר
+large - גדול
+table - שולחן
+however - אולם, עם זאת
+June - יוני
+October - אוקטובר
+November - נובמבר
+market - שוק
+library - ספרייה
+really - באמת
+action - פעולה
+start - להתחיל
+model - דגם, מודל
+air - אוויר
+plan - תוכנית, לתכנן
+TV - טלוויזיה
+yes - כן
+hot - חם
+cost - עלות, לעלות
+movie - סרט
+March - מרץ
+September - ספטמבר
+better - טוב יותר
+say - לומר, להגיד
+July - יולי
+test - מבחן, בדיקה, לבדוק
+friend - חבר, חברה
+come - לבוא, להגיע
+study - ללמוד, לימודים
+again - שוב, מחדש
+play - לשחק, משחק, הצגה
+April - אפריל
+never - לעולם לא, אף פעם לא
+complete - גמור, שלם, מלא, להשלים
+street - רחוב
+topic - נושא
+person - אדם, בן אדם
+below - מתחת, למטה, להלן
+blog - בלוג
+party - מסיבה
+student - תלמיד,סטודנט
+let - לאפשר,להרשות
+above - מעל
+park - פארק,גן ציבורי
+problem - בעיה
+red - אדום
+give - לתת
+August - אוגוסט
+language - שפה
+story - סיפור
+sell - למכור
+create - ליצור
+key - מפתח, חיוני, מרכזי
+body - גוף
+young - צעיר
+important - חשוב
+few - מעט, מעטים
+east - מזרח
+paper - נייר
+age - גיל
+club - מועדון, חוג, אגודה
+example - דוגמה
+something - משהו
+road - דרך, כביש
+question - שאלה
+night - לילה
+hard - קשה
+pay - לשלם
+four - ארבע, ארבעה
+building - בניין, מבנה
+February - פברואר
+always - תמיד
+result - תוצאה
+write - לכתוב
+blue - כחול
+easy - קל
+event - אירוע
+picture - תמונה, ציור
+possible - אפשרי
+month - חודש
+star - כוכב
+future - עתיד
+space - מרחב, מקום ריק
+hand - יד, כף־יד
+sun - שמש
+meeting - פגישה, ישיבה
+become - להפוך ל, להיהפך
+interest - עניין, ריבית
+child - ילד, ילדה
+keep - לשמור, להחזיק
+share - לשתף, לחלוק
+similar - דומה
+garden - גינה, פארק קטן
+million - מיליון
+baby - תינוק, תינוקת
+run - לרוץ
+popular - פופולרי, נפוץ
+film - סרט
+put - לשים, להניח
+try - לנסות
+welcome - ברוך הבא, לקבל בברכה
+head - ראש
+radio - רדיו
+until - עד
+away - הרחק, לא כאן
+once - פעם, פעם אחת
+sure - בטוח, משוכנע
+tell - להגיד, לספר
+fun - כיף, הנאה
+green - ירוק
+common - נפוץ, שכיח
+drive - לנהוג, לנסוע ב
+short - קצר
+lot - הרבה, המון
+ask - לשאול, לבקש
+beach - חוף, חוף ים
+past - עבר
+natural - טבעי
+five - חמש
+period - תקופה, פרק זמן
+weather - מזג אוויר
+land - אדמה, יבשה
+window - חלון
+island - אי
+style - סגנון, סטייל
+front - חזית, קדמי
+statement - הצהרה, משפט
+ever - אי פעם, מעולם
+early - מוקדם, בזמן מוקדם
+sound - צליל, להשמיע קול
+present - להעניק, נוכחי, מתנה
+ago - לפני
+word - מילה
+bill - חשבון, חשבונית
+talk - לדבר, לשוחח
+final - סופי, אחרון
+adult - מבוגר, בוגר
+thing - דבר, חפץ, עניין
+centre - מרכז, אמצע
+cheap - זול, לא יקר
+true - נכון, אמיתי
+else - אחר, משהו אחר
+third - שלישי
+reading - קריאה, קריאת טקסט
+bad - רע, גרוע
+usually - לרוב, בדרך כלל
+together - ביחד, יחד
+fast - מהיר, מהר
+fact - עובדה, אמת
+meet - לפגוש, להיפגש
+far - מרוחק, רחוק
+player - שחקן, משתתף
+often - לעיתים קרובות, בתדירות גבוהה
+watch - להסתכל, שעון (יד)
+feel - להרגיש, לחוש
+thanks - תודה, תודות
+everything - הכול, הכל
+town - עיר קטנה, עיירה
+choose - לבחור, לבחור ב
+magazine - מגזין, כתב-עת, ביטאון
+camera - מצלמה
+girl - ילדה, בת
+half - חצי, מחצית
+quick - מהיר, זריז
+Friday - יום שישי, שישי
+later - מאוחר יותר, אחר כך
+practice - תרגול, אימון, פרקטיקה
+fire - אש, להבה
+holiday - חופשה, חג, יום חופש
+enough - מספיק, די
+writing - כתיבה, כתב
+face - פנים
+remember - לזכור, להיזכר
+yellow - צהוב
+near - קרוב,ליד,סמוך
+oh - אה
+stay - להישאר,לשהות
+turn - לפנות,להסתובב,תור
+mean - להתכוון,להיות משמעותי
+Monday - יום שני
+activity - פעילות,עיסוק
+river - נהר
+stop - לעצור,עצירה,תחנה
+dog - כלב
+build - לבנות,להקים
+soon - בקרוב,עוד מעט
+across - מעבר,מול,לצד השני
+someone - מישהו
+anything - כל דבר, משהו, כלום
+believe - להאמין, לחשוב
+Sunday - יום ראשון
+menu - תפריט
+anyone - כל אחד, מישהו, אף אחד
+hope - לקוות, תקווה
+nothing - כלום, שום דבר
+fine - בסדר, טוב
+hour - שעה
+six - שש
+advice - עצה, ייעוץ
+career - קריירה, מקצוע
+leave - לעזוב, לצאת, לעבור
+woman - אישה
+move - להזיז, לעבור
+Tuesday - יום שלישי,שלישי
+object - חפץ,עצם
+machine - מכונה,מכשיר
+nice - נחמד,טוב
+OK - אוקיי,בסדר,טוב
+capital - בירה,עיר בירה,הון
+follow - לעקוב,ללכת אחרי,לציית
+Saturday - יום שבת,שבת
+culture - תרבות
+band - להקה
+Thursday - יום חמישי,חמישי
+hi - היי,שלום
+airport - שדה תעופה,נמל תעופה
+artist - אמן,אמנית
+outside - בחוץ,מחוץ
+letter - מכתב
+Wednesday - יום רביעי
+summer - קיץ
+song - שיר
+late - מאוחר
+fall - ליפול, נופל, נופלים
+idea - רעיון
+win - לנצח, מנצח, מנצחים
+reason - סיבה
+spring - אביב
+answer - תשובה, לענות, עונה
+friendly - ידידותי
+bed - מיטה
+police - משטרה
+everyone - כולם, כל אחד, כל האנשים
+brown - חום, שוקולדי
+glass - זכוכית, כוס
+happy - שמח, מאושר
+thank - להודות, לומר תודה
+telephone - טלפון, להתקשר
+sport - ספורט, ענף ספורט
+ready - מוכן, מוכנה
+animal - חיה, בעל חיים
+station - תחנה, תחנת רכבת
+understand - להבין
+probably - כנראה
+sea - ים
+cut - לחתוך
+improve - לשפר
+kitchen - מטבח
+strong - חזק, עוצמתי
+hospital - בית חולים
+perfect - מושלם
+hair - שיער
+tree - עץ
+wall - קיר
+extra - נוסף, עוד
+success - הצלחה
+quite - די, למדי, במידה רבה
+boy - ילד
+beautiful - יפה
+wine - יין
+horse - סוס
+useful - שימושי, מועיל
+son - בן
+rule - כלל, חוקים
+bring - להביא, להביא עמו
+mother - אמא, אם
+traffic - תנועה, עומס תנועה
+programme - תוכנית, תכנית
+modern - מודרני, עכשווי
+door - דלת, פתח
+cool - מגניב, קריר, נחמד
+positive - חיובי, אופטימי
+opinion - דעה, עמדה
+football - כדורגל
+vacation - חופשה
+century - מאה
+mountain - הר
+behind - מאחורי, אחרי
+floor - רצפה
+morning - בוקר
+plant - צמח
+pool - בריכה
+partner - שותף, שותפה
+fish - דג
+eye - עין
+born - נולד
+maybe - אולי
+pretty - יפה, די
+yourself - עצמך
+winter - חורף
+television - טלוויזיה
+interested - מעוניין, מעוניינת
+break - לשבור, הפסקה
+dance - לרקוד,ריקוד
+reader - קורא,קוראת
+dark - חשוך,כהה
+apple - תפוח,תפוח עץ
+enjoy - ליהנות
+wrong - לא נכון,שגוי
+beginning - התחלה,ראשית
+fat - שמן,שומני
+father - אב,אבא
+driver - נהג,נהגת
+restaurant - מסעדה
+trip - טיול,נסיעה
+poor - עני,גרוע
+teacher - מורה
+farm - חווה,משק
+agree - להסכים, מסכים
+hear - לשמוע, שומע
+sometimes - לפעמים
+museum - מוזיאון
+interesting - מעניין, מסקרן
+wife - אישה, רעיה
+ten - עשר
+cat - חתול
+die - למות
+flat - דירה
+parent - הורה, אבא, אמא
+stand - לעמוד
+detail - פרט, פרטים
+begin - להתחיל, מתחיל
+clean - נקי,לנקות
+cup - כוס,ספל
+diet - תזונה,דיאטה
+difference - הבדל,שוני
+correct - נכון,לתקן
+piece - חלק,חתיכה
+seven - שבע
+ball - כדור
+listen - להקשיב,להאזין
+discuss - לדון,לשוחח
+situation - מצב,סיטואציה
+difficult - קשה,מאתגר
+village - כפר
+coffee - קפה
+ice - קרח
+pink - ורוד,ורודה
+bus - אוטובוס
+dictionary - מילון
+cold - קר, ההצטננות, הצטננות
+chair - כיסא
+bag - תיק
+shirt - חולצה
+foot - כף רגל
+quickly - מהר, במהירות
+miss - להתגעגע, לפספס, להחמיץ
+doctor - רופא
+exercise - התעמלות, אימון, לתרגל
+flight - טיסה
+walk - ללכת, הליכה
+wait - להמתין, לחכות
+orange - תפוז, כתום
+rich - עשיר, עשירה
+guitar - גיטרה
+quarter - רבע, רבע דולר
+breakfast - ארוחת בוקר
+moment - רגע
+sorry - מצטער, סליחה
+snow - שלג
+weekend - סוף שבוע
+dollar - דולר
+fill - למלא
+chart - תרשים, גרף
+yesterday - אתמול
+funny - מצחיק
+brother - אח
+boat - סירה
+theatre - תיאטרון, אולם
+evening - ערב
+mouse - עכבר, עכבר מחשב
+false - שקרי, לא נכון, שגוי
+flower - פרח
+carry - לשאת, להוביל, לנשוא
+hello - שלום, היי
+eight - שמונה
+interview - ראיון
+desk - שולחן, שולחן עבודה
+festival - פסטיבל, חגיגה
+train - רכבת
+speak - לדבר, לשוחח
+cent - סנט
+apartment - דירה
+bath - אמבטיה, רחצה
+negative - שלילי
+healthy - בריא
+married - נשוי, נשואה
+birthday - יום הולדת
+wear - ללבוש
+finish - לסיים
+sleep - לישון, ישן
+bird - ציפור
+famous - מפורסם, ידוע
+writer - סופר, כותב
+drink - לשתות, משקה
+eat - לאכול
+colour - צבע
+meaning - משמעות, פירוש
+wonderful - נהדר, נפלא, מצוין
+ticket - כרטיס, כרטיס נסיעה, כרטיס כניסה
+guess - לנחש, לשער, ניחוש
+fly - לעוף, לטוס
+daughter - בת, ילדה
+hey - היי
+tea - תה
+dress - שמלה, ללבוש, להלביש
+happen - להתרחש, לקרות
+clothes - בגדים, לבוש
+newspaper - עיתון
+slow - איטי, לא מהיר
+nine - תשע
+spend - להוציא, לבזבז, לבלות
+grow - לגדול, לצמוח
+amazing - מדהים,מדהימה,מופלא,מרהיב
+clock - שעון,שעון קיר
+feeling - רגש,תחושה
+rain - גשם
+tennis - טניס
+bedroom - חדר שינה
+ride - לרכוב,לנסוע
+pair - זוג
+dinner - ארוחת ערב,ארוחה
+cream - שמנת,קרם
+yeah - כן,בהחלט
+fourth - רביעי,רביעית
+euro - אירו
+salt - מלח
+forget - לשכוח
+sister - אחות
+explain - להסביר
+paragraph - פסקה
+describe - לתאר
+cook - לבשל
+hat - כובע
+bike - אופניים
+blonde - בלונדיני, בלונדינית
+favourite - מועדף, אהוב
+lose - לאבד, להפסיד
+cooking - בישול
+arm - זרוע
+chocolate - שוקולד
+husband - בעל
+concert - קונצרט, מופע
+mouth - פה
+fruit - פרי, פירות
+draw - לצייר, לשרטט
+warm - חם, חמים
+sugar - סוכר
+mile - מייל
+paint - צבע, לצבוע
+dish - צלחת, כלי
+painting - ציור, תמונה
+hate - לשנוא
+rice - אורז
+twenty - עשרים
+prepare - להתכונן, להכין
+tomorrow - מחר
+milk - חלב
+decide - להחליט, להכריע
+boot - מגף, מגפיים
+lunch - ארוחת צהריים, צהריים
+chicken - עוף, בשר עוף
+shower - מקלחת, להתקלח
+tonight - הלילה, הערב
+dear - אהוב, יקר
+beer - בירה
+swimming - שחייה
+classroom - כיתה
+visitor - מבקר, אורח
+twice - פעמיים
+sit - לשבת
+piano - פסנתר
+journey - מסע, נסיעה
+teach - ללמד, מלמד
+afternoon - אחר הצהריים
+exam - מבחן
+hundred - מאה
+grey - אפור
+bathroom - חדר רחצה, שירותים
+lesson - שיעור
+cinema - קולנוע
+expensive - יקר, יקרה
+plane - מטוס
+bottle - בקבוק
+thousand - אלף
+meat - בשר
+busy - עסוק, עסוקה
+fantastic - מדהים, נהדר
+imagine - לדמיין, להעלות בדמיון
+leg - רגל
+jacket - ג'קט, מעיל קצר
+dangerous - מסוכן
+exciting - מרגש, מלהיב
+nurse - אחות, אח
+quiet - שקט
+cheese - גבינה
+cake - עוגה
+cafe - בית קפה
+pen - עט
+shoe - נעל
+actor - שחקן, שחקנית
+fifth - חמישי
+dirty - מלוכלך
+worker - עובד, עובדת
+prefer - להעדיף
+sick - חולה
+purple - סגול, סגולה, צבע סגול
+skill - מיומנות, יכולת, כשרון
+dad - אבא, אבא שלי, אב
+tourist - תייר
+ear - אוזן
+everybody - כולם
+nobody - אף אחד, אין איש
+sentence - משפט
+tall - גבוה
+dancing - ריקוד
+wake - להתעורר, להעיר
+repeat - לחזור על, לחזור, להגיד שוב
+pound - פאונד, לירה, מכה
+bread - לחם, כיכר
+conversation - שיחה, דו-שיח
+geography - גאוגרפיה, מדעי הארץ
+phrase - ביטוי, צירוף מילים
+introduce - להציג, להכיר
+sad - עצוב
+meal - ארוחה, סעודה
+egg - ביצה
+wash - לשטוף, להרחיץ
+routine - שגרה
+coat - מעיל
+singer - זמר, זמרת
+thirty - שלושים
+opposite - מנוגד, הפוך, מול
+jeans - ג'ינס, מכנסי ג'ינס
+arrive - להגיע
+dialogue - שיחה, דו־שיח, דיאלוג
+midnight - חצות, חצות הלילה
+lion - אריה
+twelve - שנים-עשר, שתים-עשרה
+tired - עייף, עייפה
+sing - לשיר
+somebody - מישהו, מישהי
+photograph - תמונה, צילום
+juice - מיץ
+afraid - מפוחד, מפוחדת
+mistake - טעות, שגיאה
+farmer - חקלאי, איכר
+soup - מרק
+nose - אף
+skirt - חצאית
+gym - חדר כושר, מכון כושר
+laugh - לצחוק, צחוק
+butter - חמאה
+pepper - פלפל
+autumn - סתיו
+toilet - שירותים, אסלה
+excited - נרגש, נלהב
+angry - כועס, זועם
+passport - דרכון
+homework - שיעורי בית
+sheep - כבש
+salad - סלט
+relax - להירגע, לנוח
+swim - לשחות
+terrible - נורא, נוראי
+scientist - מדען
+spell - לאיית
+bicycle - אופניים
+cow - פרה
+hobby - תחביב
+fifty - חמישים
+uncle - דוד
+snake - נחש
+delicious - טעים
+vegetable - ירק
+forty - ארבעים
+spelling - איות, כתיב
+taxi - מונית
+pig - חזיר
+actress - שחקנית
+boring - משעמם
+bye - ביי, להתראות
+potato - תפוח אדמה
+onion - בצל
+sandwich - כריך, סנדוויץ'
+girlfriend - חברה (רומנטית)
+fifteen - חמישה עשר
+hungry - רעב
+elephant - פיל
+eleven - אחד עשר
+climb - לטפס
+tomato - עגבניה
+banana - בננה
+tooth - שן
+pencil - עיפרון
+bored - משועמם, משועממת
+sixty - שישים
+boyfriend - חבר, בן זוג
+goodbye - להתראות, שלום
+aunt - דודה
+cousin - בן דוד, בת דודה
+umbrella - מטרייה
+dancer - רקדן, רקדנית
+grandfather - סבא
+trousers - מכנסיים
+sweater - סוודר
+mum - אמא
+grandmother - סבתא
+sixteen - שש-עשרה
+thirteen - שלוש-עשרה
+eighteen - שמונה-עשרה
+fourteen - ארבע-עשרה
+teenager - נער,נערה,מתבגר/ת
+supermarket - סופרמרקט,מרכול
+seventy - שבעים
+ninety - תשעים
+upstairs - למעלה,בקומה העליונה
+eighty - שמונים
+metre - מטר
+seventeen - שבע-עשרה
+carrot - גזר
+neighbour - שכן,שכנה
+downstairs - למטה,בקומה התחתונה
+practise - לתרגל, להתאמן
+nineteen - תשע-עשרה, 19
+waiter - מלצר, מלצרית
+policeman - שוטר, שוטרת
+thirsty - צמא, צמאה
+grandparent - סבא, סבתא
+kilometre - קילומטר, ק"מ
+cannot - לא יכול, אי אפשר
+bank - בנק
+can - יכול, יכולה
+close - לסגור
+do - לעשות
+have to - חייב, צריך
+ice cream - גלידה
+kind - סוג, מין
+last - אחרון, סופי
+lie - לשכב
+light - אור, קל
+like - כמו
+like - לאהוב, לחבב
+live - לחיות, להתגורר
+long - ארוך, במשך זמן רב
+match - משחק, תואם
+minute - דקה
+next to - ליד, לצד
+no one - איש לא, אף אחד
+o’clock - בשעה
+one - אחד
+second - שני, השני
+second - שנייה
+T-shirt - טי-שירט, חולצת טי
+as - כמו, בעוד ש
+all - לגמרי, כל
+have - יש, להחזיק
+home - בית, ביתי
+search - לחפש, חיפוש
+free - בחינם, חופשי
+site - אתר, מיקום
+may - אולי, מותר
+use - שימוש, להשתמש
+any - כל, כלשהו
+his - שלו
+web - רשת, קורי עכביש, אינטרנט
+view - נוף, מראה
+first - ראשון
+service - שירות
+back - אחורי, מאחור
+top - חלק העליון, פסגה, העליון
+state - מצב, מדינה
+data - נתונים, מידע
+system - מערכת, שיטה
+number - לשים מספרים, לסמן במספרים
+such - כזה, כאלה
+please - לשמח, לרצות
+available - זמין, פנוי
+support - לתמוך, תמיכה
+after - אחרי, לאחר
+best - הכי טוב, הטוב ביותר
+good - טוב, תועלת
+public - ציבורי,ציבור
+high - גבוה, בגובה רב
+review - ביקורת, לסקור
+book - להזמין, לקבוע
+need - צורך, צריך
+user - משתמש
+general - כללי
+research - מחקר, לחקור
+mail - דואר, לשלוח בדואר
+program - תוכנית, תוכנית מחשב
+united - מאוחד, מאחד
+item - פריט
+international - בינלאומי
+store - חנות
+report - לדווח, להודיע
+before - לפני,קודם,בעבר
+education - חינוך, השכלה
+national - לאומי, ארצי
+community - קהילה, ציבור
+between - בין
+based - מבוסס על, מבוסס
+code - קוד
+check - בדיקה
+sign - שלט, לחתום
+link - קשר, קישור
+technology - טכנולוגיה
+case - מקרה, נרתיק
+own - להחזיק, להיות בעל
+power - כוח, סמכות, חשמל
+while - בעוד ש, בזמן ש
+care - טיפול, דאגה, תשומת לב, לדאוג
+network - רשת, מערכת
+following - הבא, שאחריו
+download - להוריד, הורדה
+per - לכל, לכל יחידה
+media - התקשורת, מדיה
+law - חוק, דין
+control - שליטה, לשלוט, לפקח
+size - גודל, מידה
+since - מאז, מכיוון ש
+including - כולל, כולל את
+guide - מדריך, להדריך
+board - לוח
+text - לשלוח הודעה, להקליד הודעה
+rate - שיעור, קצב
+government - ממשלה, שלטון
+level - מפלס, רמה
+digital - דיגיטלי, אלקטרוני
+profile - פרופיל, תיאור
+image - תמונה, דימוי
+department - מחלקה, אגף
+shall - (מילולי/פורמלי) יהיה, צריך
+quality - איכות
+little - מעט, קטן
+save - לשמור, לחסוך
+low - נמוך
+reply - להשיב, תשובה
+provide - להעניק, לספק
+source - מקור
+author - מחבר, סופר
+sale - מכירה, מבצע
+print - להדפיס, הדפס
+process - תהליך
+training - אימון, הכשרה
+credit - אשראי, הכרה
+look - מבט, מראה
+gallery - גלריה, אולם תצוגה
+start - התחלה, פתיחה
+series - סדרה
+industry - תעשייה, ענף
+human - אנושי, אדם
+better - יותר טוב, טוב יותר
+medical - רפואי
+comment - הערה, תגובה
+working - עובד, פועל
+against - נגד
+mobile - נייד, סלולרי, טלפון נייד
+less - פחות
+equipment - ציוד
+recent - לא מזמן, עדכני
+side - צד
+act - לפעול, לשחק, להתנהג
+memory - זיכרון
+social - חברתי
+experience - ניסיון, חוויה
+field - שדה, מגרש
+single - יחיד, רווק, סינגל
+gift - מתנה
+question - לשאול
+pay - שכר, משכורת
+war - מלחמה
+offer - להציע, הצעה
+request - לבקש, בקשה
+might - אולי, עלול
+professional - מקצועי, מקצועית
+yet - עדיין
+major - עיקרי, משמעותי
+star - לככב, לשחק בתפקיד הראשי
+future - עתידי, עתיד
+enter - להיכנס
+learning - למידה, לימוד
+energy - אנרגיה, כוח
+run - ריצה
+term - מונח, תקופה, סמסטר
+film - לצלם, להקליט וידאו
+welcome - קבלת פנים, ברכה
+president - נשיא, נשיאה, ראש מדינה
+notice - להבחין, לשים לב, הודעה, מודעה
+god - אלוהים, אל
+original - מקורי, חדש
+track - שביל, מסילה, מסלול
+discussion - דיון, שיחה, ויכוח
+least - הכי מעט, הכי פחות, לפחות
+society - חברה, ציבור
+sure - בטוח, בטח
+further - נוסף, עוד, רחוק יותר
+able - מסוגל, יכול
+fun - כיף, מהנה
+already - כבר
+drive - לנהוג, נסיעה
+specific - ספציפי, מסוים, מדויק
+several - כמה, מספר
+gold - זהב, מוזהב
+director - מנהל, במאי
+daily - יומיומי, יומי
+past - ליד, מעבר, עבר
+land - לנחות
+average - ממוצע, רגיל
+region - אזור, מחוז
+record - רשומה, תיעוד
+direct - ישיר
+conference - וועידה, כנס
+environment - סביבה
+present - להעניק, להציג
+either - או, אחד משני
+document - מסמך, תיעוד
+material - חומר, בד
+talk - שיחה, דיבור
+final - סופי, אחרון, מבחן סופי
+adult - מבוגר, בוגר
+mark - לסמן, סימן
+third - שלישי, שליש
+individual - יחיד, אישי, פרטני
+cover - לכסות, כיסוי
+unit - יחידה, יחידת מידה
+amount - כמות, סכום
+included - כלול, נכלל
+weight - משקל
+heart - לב
+advertising - פרסום, פרסומות
+knowledge - ידע
+error - טעות, שגיאה
+clear - ברור, מובן
+golf - גולף
+receive - לקבל
+wide - רחב
+manager - מנהל, מנהלת
+position - מיקום, עמדה
+sort - סוג
+half - חצי
+step - צעד
+simple - פשוט, קל
+none - אף אחד, כלום
+lake - אגם
+whole - שלם, מלא
+later - מאוחר יותר, אחר כך
+church - כנסייה, קהילה נוצרית
+method - שיטה, דרך
+active - פעיל, נמרץ
+response - תגובה, תשובה
+figure - דמות, צורה, אישיות
+chat - לדבר, לשוחח, שיחה
+along - לאורך, ביחד, יחד
+among - בין, בקרב
+death - מוות
+speed - מהירות, קצב
+oil - שמן, נפט
+bit - קצת, חתיכה, מעט
+increase - להגדיל, עלייה, גידול
+advertise - להפרסם, לפרסם
+thought - מחשבה, רעיון, דעה
+stay - להישאר, לשהות, שהייה
+nature - טבע
+king - מלך, שליט
+copy - להעתיק, עותק, עותק
+although - למרות ש, אף על פי ש
+drug - תרופה, סם
+cash - מזומן, כסף מזומן
+engine - מנוע
+bar - בר, מוט
+double - כפול, פעמיים
+screen - מסך, מסך תצוגה
+electronic - אלקטרוני
+continue - להמשיך
+season - עונה
+apply - להגיש בקשה, ליישם, למרוח
+printer - מדפסת
+condition - מצב, תנאי
+organization - ארגון, מוסד
+effect - השפעה, תוצאה
+mind - מוח, ראש
+lost - אבוד, אבד
+tour - סיור, טיול
+cross - לחצות, לעבור, צלב, סימן
+hope - תקווה, לקוות
+silver - כסף, כסוף
+wish - לאחל, משאלה, רצון
+inside - בתוך, פנימי, בפנים
+solution - פתרון
+role - תפקיד, משימה
+rather - די, יותר, עדיף
+certain - בטוח, מסוים
+running - ריצה
+necessary - נחוץ, חיוני, הכרחי
+clothing - ביגוד, לבוש
+particular - מיוחד, מסוים, ספציפי
+gas - גז
+decision - החלטה
+huge - ענק, עצום, גדול מאוד
+middle - אמצע, מרכז, אמצעי
+actually - בעצם, למעשה
+score - לקלוע, להשיג נקודות, תוצאה, ניקוד
+choice - בחירה, אפשרות, ברירה
+foreign - זר, מחו"ל
+outside - בחוץ, מחוץ, חיצוני
+furniture - ריהוט, רהיטים
+structure - מבנה, ארגון
+allow - לאפשר, להרשות
+degree - מעלה, תואר
+button - כפתור, לחצן
+male - זכר, זכרי, גבר
+matter - עניין, להיות חשוב
+almost - כמעט
+cause - גורם, לגרום
+focus - להתמקד, מוקד
+fall - סתיו
+female - נקבה, נשית, אישה
+tool - כלי, כלי עבודה
+voice - קול
+schedule - לוח זמנים, תוכנית זמנים
+purpose - מטרה, כוונה
+feature - תכונה,מאפיין
+independent - עצמאי,בלתי תלוי
+physical - גופני,פיזי
+hill - גבעה,תל
+medicine - תרופה,רפואה
+deal - לטפל,לעסוק
+hold - להחזיק,לאחוז
+safe - בטוח,מוגן
+survey - סקר,שאלון
+feed - להאכיל,להזין
+population - אוכלוסייה,תושבים
+regular - קבוע,רגיל
+evidence - ראייה,הוכחה
+round - עגול,סביב
+option - אפשרות,בחירה
+valley - עמק, גיא
+recently - לאחרונה, בזמן האחרון
+blood - דם
+hall - אולם, מבואה, מסדרון
+earth - כדור הארץ, אדמה, ארץ
+introduction - הקדמה, מבוא, הצגה
+wedding - חתונה, נישואין
+ground - קרקע, אדמה, פני שטח
+ship - אונייה, ספינה
+disease - מחלה
+excellent - מצוין, מעולה, נהדר
+opportunity - הזדמנות, אפשרות
+express - להביע, לבטא
+award - פרס, אות, מענק
+distance - מרחק
+especially - במיוחד, בעיקר
+forward - קדימה, לעבר העתיד
+owner - בעל, בעלים, בעל הבית
+strategy - אסטרטגיה, תוכנית
+bin - פח, פח אשפה
+teaching - הוראה, לימוד
+instead - במקום, במקום זאת
+normal - נורמלי, רגיל, טבעי
+metal - מתכת
+likely - סביר, כנראה
+develop - לפתח, להתפתח
+alternative - חלופה, אלטרנטיבה, אפשרות
+guest - אורח, מבקר
+pass - לעבור, להעביר, למסור
+van - ואן, מסחרית
+skin - עור
+pop - פופ, פיצוץ קצר
+vehicle - רכב, כלי רכב
+consider - לשקול, להביא בחשבון
+deep - עמוק
+plant - לשתול, לנטוע
+hit - להכות, לפגוע, מכה
+fish - לדוג, לתפוס דגים
+sense - חוש, הבנה, תחושה
+pack - לארוז
+stage - שלב, במה
+background - רקע, היסטוריה
+target - מטרה, יעד
+except - מלבד, חוץ מ
+character - דמות, אופי
+ability - יכולת, כישרון
+wood - עץ, חומר עץ
+itself - בעצמו, בעצמה
+device - מכשיר, התקן
+dark - חושך, חשיכה
+remove - להסיר, להוציא
+variety - מגוון, רבגוניות
+repair - לתקן, לשפץ
+fair - הוגן, צודק
+understanding - הבנה, ידיעה
+finally - לבסוף, סוף סוף
+fat - שומן, שומן גוף
+electric - חשמלי, אלקטרי
+officer - קצין, שוטר
+dead - מת, לא חי
+relationship - קשר, מערכת יחסים
+farm - לעבד, לגדל
+peace - שלום, שקט
+traditional - מסורתי
+creative - יצירתי, חדשני
+coast - חוף, קו החוף
+benefit - תועלת, יתרון
+progress - התקדמות, קידום
+fiction - בדיה, סיפורת
+themselves - עצמם, את עצמם
+fan - מעריץ, מאוורר
+transport - תחבורה, הובלה
+flat - שטוח, מישורי
+helpful - מועיל, עוזר
+musical - מוזיקלי, מחזמתי
+secretary - מזכיר, מזכירה
+employee - עובד
+bottom - תחתית, תחתון
+pet - חיית מחמד, חיה מבוית
+guy - בחור, גבר
+connect - לחבר, לקשר
+square - מרובע, ריבוע
+attention - תשומת לב, קשב
+army - צבא
+sheet - סדין, דף
+jump - לקפוץ, קפיצה
+fashion - אופנה
+forest - יער
+whose - של מי
+couple - זוג, כמה
+chance - הזדמנות, סיכוי
+ending - סיום, סוף
+accept - לקבל, להסכים
+goal - מטרה, יעד
+successful - מצליח, מוצלח
+appear - להופיע, להיראות
+temperature - טמפרטורה, חום
+patient - חולה, מטופל
+stone - אבן
+perhaps - אולי, יתכן
+fit - להתאים, מתאים, בכושר
+pain - כאב
+easily - בקלות
+poster - פוסטר, כרזה
+closed - סגור
+architecture - אדריכלות, ארכיטקטורה
+thinking - חשיבה, מחשבה
+recommend - להמליץ, להציע
+fishing - דיג
+professor - פרופסור, מרצה
+context - הקשר, סביבה
+crime - פשע, עבירה
+count - לספור
+driving - נהיגה
+permission - היתר, רשות
+heat - חום, לחמם
+wild - פראי
+task - משימה, מטלה
+reduce - להפחית, לצמצם
+himself - בעצמו, את עצמו
+leader - מנהיג, מוביל
+soft - רך
+alone - לבד, לבדו
+wait - המתנה
+pocket - כיס
+argument - ויכוח, טענה
+competition - תחרות
+fresh - טרי, רענן
+factor - גורם
+pick - לבחור, לקטוף
+serious - רציני
+quantity - כמות
+myself - בעצמי, עצמי
+platform - רציף, פלטפורמה
+immediately - מיד, מייד
+heavy - כבד
+expert - מומחה, מומחית
+protect - להגן, לשמור על
+drop - להפיל, לשחרר
+prevent - למנוע
+seem - להיראות, להידמות
+touch - לגעת
+towards - לקראת, לעבר, אל
+suggest - להציע, להמליץ
+serve - לשרת, להגיש
+avoid - להימנע, להתרחק מ
+manage - לנהל, להתמודד עם
+corner - פינה
+birth - לידה
+virus - וירוס, נגיף
+separate - נפרד, נבדל
+column - עמוד, טור
+identify - לזהות, להכיר
+missing - נעדר, חסר
+reach - להגיע, להשיג
+attack - להתקיף, התקפה
+lab - מעבדה
+plastic - פלסטיק, פלסטיקי
+produce - לייצר, לגדל
+camp - מחנה, ללון באוהל
+bridge - גשר
+movement - תנועה, תזוזה
+baseball - בייסבול
+adventure - הרפתקה
+assistant - עוזר, עוזרת
+advertisement - מודעה, פרסומת
+expect - לצפות
+parking - חניה, חניית כלי רכב
+completely - לגמרי, לחלוטין
+electrical - חשמלי
+pattern - דפוס, תבנית
+classical - קלאסי, מסורתי
+direction - כיוון
+basketball - כדורסל, כדור סל
+criminal - עבריין, פושע
+brain - מוח
+dream - חלום, לחלום
+advantage - יתרון
+tourism - תיירות
+straight - ישר, בקו ישיר
+queen - מלכה, אשת המלך
+clearly - בבהירות, באופן ברור
+fix - לתקן, לסדר
+sweet - מתוק, נחמד, ממתק
+truck - משאית
+ocean - אוקיינוס, ים גדול
+laptop - מחשב נייד, לפטופ
+train - לאמן, להכשיר, לאלף
+exactly - בדיוק, במדויק
+dry - יבש, לייבש
+nearly - כמעט
+billion - מיליארד
+route - מסלול, נתיב, נתיב נסיעה
+broken - שבור, מקולקל, פגוע
+blow - לנשוף, לנשוב
+expression - הבעה, ביטוי
+speech - נאום, דיבור
+fight - להילחם, להיאבק, מריבה
+height - גובה
+zero - אפס, 0, כלום
+speaker - דובר, רמקול
+designer - מעצב
+secret - סוד, חשאי
+perform - להופיע, לבצע
+injury - פציעה, נזק גוף
+lawyer - עו"ד, עורך דין
+fail - להיכשל, לכשל
+jazz - ג'אז
+finish - סיום, קו הסיום
+physics - פיזיקה
+extreme - קיצוני
+cycle - מחזור, מעגל, לחזור, להתחלף
+contain - להכיל, לכלול
+rise - לעלות, להתרומם
+sleep - שינה
+scene - סצנה, זירה
+lady - גברת, אישה
+seat - מושב, כיסא
+recording - הקלטה, תיעוד
+tip - עצה, טיפ
+ski - לגלוש, סקי
+soccer - כדורגל
+connected - מחובר, מקושר
+moon - ירח
+fly - זבוב
+manner - אופן, דרך, צורה
+fear - פחד, חשש
+beat - להכות, לנצח, להקציף
+smoking - עישון
+achieve - להשיג, להצליח
+sky - שמיים, רקיע
+hide - להחביא, להסתתר
+refer - להתייחס, להפנות
+certainly - בהחלט, כמובן
+toy - צעצוע, צעצועי
+mostly - בעיקר, ברובו
+factory - מפעל, בית חרושת
+onto - על
+planet - כוכב לכת
+recipe - מתכון
+empty - ריק, ריקה
+hole - חור
+ride - נסיעה, רכיבה
+ideal - אידיאלי, מושלם
+stress - לחץ, מתח, להדגיש
+discover - לגלות, למצוא
+shape - צורה
+exist - להתקיים, להיות
+wheel - גלגל
+noise - רעש
+climate - אקלים
+instruction - הוראה, הנחיה
+kill - להרוג
+mathematics - מתמטיקה
+employer - מעסיק, מעביד
+trouble - בעיה, צרה
+coach - מאמן, מדריך
+audience - קהל, מאזינים
+cook - להכין אוכל, בישול
+affect - להשפיע על
+plate - צלחת
+extremely - מאוד, בקיצון
+chemistry - כימיה
+anyway - בכל מקרה, בכל אופן
+circle - מעגל, להקיף, להסתובב
+anywhere - בכל מקום, בשום מקום
+wet - רטוב
+respond - להשיב, להגיב
+wave - גל
+symbol - סמל, סימן
+celebrity - סלבריטי, ידוען
+pub - פאב, בר
+biology - ביולוגיה
+ancient - עתיק, קדום
+crazy - משוגע, מטורף
+comedy - קומדיה
+gun - אקדח, רובה
+discovery - תגלית, גילוי
+neither - אף אחד מהשניים, לא זה ולא זה
+engineer - מהנדס, מהנדסת
+lifestyle - אורח חיים, סגנון חיים
+replace - להחליף, להחליף את
+exact - מדויק
+formal - רשמי, פורמלי
+lock - לנעול, מנעול
+hockey - הוקי, הוקי קרח
+storm - סערה
+bowl - קערה
+kid - ילד, ילדה
+pilot - טייס
+novel - רומן
+winner - מנצח, זוכה
+mirror - מראה
+salary - שכר, משכורת
+raise - להרים, להעלות
+drama - דרמה
+push - לדחוף
+typical - אופייני, רגיל
+tower - מגדל
+yours - שלך
+attend - להשתתף, להגיע, להיות נוכח
+dear - אוי
+catch - לתפוס
+sir - אדוני
+earn - להרוויח
+twin - תאום, זהה
+drawing - ציור, שרטוט
+instrument - מכשיר, כלי, כלי נגינה
+normally - בדרך כלל
+suit - חליפה
+chip - שבב, צ'יפ
+wow - וואו
+cartoon - סרט מצויר, קריקטורה
+comfortable - נוח, נעים
+bright - בהיר, מואר, בוהק
+pull - למשוך, לגרור
+accident - תאונה, מקרה
+airline - חברת תעופה, קו תעופה
+narrow - צר
+castle - טירה, מבצר
+strange - מוזר, משונה
+mention - להזכיר, לציין
+blank - ריק, משבצת, לא ממולא
+flying - טיסה, מעופף
+camping - קמפינג, מחנאות
+jewellery - תכשיטים
+bone - עצם, עצמות
+gate - שער
+neck - צוואר
+taste - טעם, לטעום
+gap - פער, מרווח, חריץ
+belt - חגורה
+disaster - אסון, קטסטרופה
+instructor - מדריך, מאמן
+usual - רגיל, שכיח, מקובל
+worst - הכי גרוע, הגרוע ביותר
+possibility - אפשרות, סיכוי
+unfortunately - לצערי, למרבה הצער
+pants - מכנסיים
+luck - מזל
+carefully - בזהירות, בקפידה
+underground - תת-קרקעי, מתחת לאדמה
+appearance - מראה, הופעה
+smoke - עשן; לעשן
+prize - פרס, זכייה
+lecture - הרצאה, להרצות
+ill - חולה
+alive - חי
+promise - הבטחה, להבטיח
+thin - דק, רזה
+collect - לאסוף, לצבור
+definitely - בהחלט, בוודאות
+prison - כלא, בית סוהר
+everyday - יום-יומי, יומיומי, שגרתי
+throw - לזרוק
+desert - מדבר
+worse - גרוע יותר
+impossible - בלתי אפשרי, אי אפשר
+explanation - הסבר
+electricity - חשמל
+lift - להרים, להעלות, הסעה, נסיעה
+motorcycle - אופנוע
+diary - יומן
+pollution - זיהום
+abroad - בחו"ל
+tie - לקשור, עניבה
+roof - גג
+experiment - ניסוי
+surprise - הפתעה, להפתיע
+lamp - מנורה
+palace - ארמון
+ordinary - רגיל, נורמלי, פשוט
+boss - מנהל, בוס
+reporter - עיתונאי
+uniform - מדים, תלבושת אחידה
+somewhere - איפשהו, במקום כלשהו
+recognize - להכיר, לזהות
+publish - להוציא לאור, לפרסם
+behaviour - התנהגות
+charity - צדקה, ארגון צדקה
+intelligent - חכם, נבון
+stupid - טיפש, מטומטם
+realize - להבין, לשים לב
+lucky - בר מזל
+thick - עבה, סמיך
+lovely - נחמד, מקסים, יפה
+smile - לחייך, חיוך
+tradition - מסורת, מנהג
+finger - אצבע
+burn - לשרוף, להישרף
+ourselves - את עצמנו, בעצמנו
+wooden - עשוי עץ, מעץ
+herself - את עצמה, בעצמה
+solve - לפתור
+ah - אה, אהה
+weak - חלש
+reception - קבלה, דלפק קבלה
+correctly - נכון, בצורה נכונה
+worry - לדאוג
+pleased - מרוצה, שמח
+danger - סכנה
+slowly - לאט
+communicate - לתקשר
+hurt - להכאיב, לפגוע, כואב, פצוע
+grass - דשא, עשב
+passenger - נוסע, נוסעת
+wash - שטיפה, רחצה
+illness - מחלה, בעיה בריאותית
+teenage - מתבגר/ת, של בני נוער
+soap - סבון
+jam - ריבה
+unusual - לא רגיל, יוצא דופן
+hero - גיבור, גיבורה
+carpet - שטיח
+app - אפליקציה, יישום
+shoulder - כתף
+invite - להזמין, לקרוא
+suppose - להניח, לשער
+involve - לכלול, לערב
+attractive - מושך, אטרקטיבי
+careful - זהיר, זהירה
+essay - חיבור, מסה
+shut - לסגור, סגור
+cry - לבכות, בכי
+suddenly - פתאום
+arrangement - הסדר, סידור, תיאום
+beef - בשר בקר
+crowd - קהל, המון
+personality - אישיות, אופי
+skiing - סקי, גלישת סקי
+cloud - ענן
+knife - סכין
+incredible - מדהים, בלתי יאומן
+everywhere - בכל מקום
+photograph - לצלם, צילום
+sauce - רוטב
+railway - מסילת רכבת,מערכת רכבות
+flu - שפעת
+tablet - טאבלט,טבלייה
+anybody - מישהו,כל אחד
+singing - שירה
+brilliant - מבריק,נהדר
+depend - להסתמך,להיות תלוי
+surprised - מופתע
+suggestion - הצעה
+soldier - חייל,לוחם
+brush - מברשת,לצחצח
+monkey - קוף
+oven - תנור
+destroy - להרוס,להשמיד
+stamp - בול, חותמת
+chef - שף, טבח מקצועי
+spider - עכביש
+sailing - שיט, הפלגה
+compete - להתחרות
+belong - שייך, להשתייך
+possession - רכוש, חפץ, בעלות
+trainer - מאמן, מדריך
+lemon - לימון
+joke - בדיחה
+celebrate - לחגוג
+architect - אדריכל
+bean - שעועית, פולים
+loud - רועש, בקול רם
+knee - ברך
+argue - להתווכח, לטעון
+invention - המצאה, חידוש
+washing - כביסה, שטיפה
+informal - לא פורמלי, בלתי רשמי
+invitation - הזמנה
+frog - צפרדע
+disagree - להיות לא מסכים, לחלוק על
+nervous - לחוץ, נרגש (בפחד)
+farming - חקלאות, עיבוד אדמה
+fork - מזלג
+organize - לארגן, לסדר
+arrange - לארגן, לסדר
+succeed - להצליח
+runner - רץ, אתלט ריצה
+stomach - קיבה
+penny - סנט
+cigarette - סיגריה
+enormous - ענק,עצום
+shake - לנער,ללחוץ
+smell - להריח,ריח
+worried - מודאג
+nut - אגוז
+steal - לגנוב
+predict - לנבא,לחזות
+differently - בצורה שונה,אחרת
+musician - מוזיקאי
+researcher - חוקר
+traveller - מטייל,נוסע
+journalist - עיתונאי
+employ - להעסיק
+lazy - עצלן, עצל
+nowhere - בשום מקום
+scary - מפחיד
+surprising - מפתיע
+fridge - מקרר
+detective - בלש, חוקר
+colleague - עמית, קולגה
+badly - בצורה גרועה, מאוד
+sail - להפליג, לשוט
+awful - נורא, מזעזע
+knock - לדפוק, לנקוש
+continent - יבשת
+scared - מפוחד, מבוהל
+athlete - ספורטאי, אתלט
+towel - מגבת
+habit - הרגל, מנהג
+clever - חכם, פיקח
+dentist - רופא שיניים, דנטיסט
+complain - להתלונן
+insect - חרק
+marry - להתחתן
+headache - כאב ראש
+smartphone - טלפון חכם, סמארטפון
+painter - צייר, צובע
+cooker - כיריים, סיר בישול
+ankle - קרסול
+borrow - לשאול, ללוות
+react - להגיב, להשיב
+spoon - כף
+fortunately - למזלנו, למרבה המזל
+asleep - ישן, נרדם
+shout - לצעוק, צעקה
+sadly - בעצב, למרבה הצער
+quietly - בשקט, ללא רעש
+laughter - צחוק
+sock - גרב, גרביים
+noisy - רועש
+petrol - דלק, בנזין
+rude - חצוף, גס
+disappear - להיעלם, נעלם
+listener - מאזין, מאזינה
+secondly - שנית
+happily - בשמחה, באושר
+crowded - צפוף, מלא אנשים
+maths - מתמטיקה
+behave - להתנהג
+thief - גנב
+lend - להשאיל, להלוות
+unhappy - עצוב, לא מרוצה
+recycle - למחזר, לעבד מחדש
+rubbish - זבל, פסולת
+upstairs - מעל, בקומה העליונה, למעלה
+firstly - ראשית, קודם כל
+divorced - גרוש, גרושה
+boil - לרתוח, לבשל
+curly - מתולתל, מסולסל
+polite - מנומס, אדיב
+hers - שלה
+stair - מדרגה, מדרגות
+greet - לברך, לקבל את פני
+tidy - מסודר, לסדר
+businessman - איש עסקים
+biscuit - ביסקוויט, עוגייה
+downstairs - למטה, בקומה התחתונה
+loudly - בקול רם, בקול חזק
+invent - להמציא, ליצור
+cupboard - ארון, ארון מטבח
+pronounce - לבטא, להגות
+lorry - משאית, משאית הובלה
+according to - לפי, על פי
+all right - בסדר, טוב
+any more - כבר לא
+bear - דוב
+can - פחית, מיכל מתכתי
+close - קרוב
+last - אחרון,בסוף
+last - להימשך,להחזיק מעמד
+lead - להוביל,להנהיג
+light - להדליק
+light - קל,לא כבד
+mine - שלי
+per cent - אחוז,באחוזים
+race - מרוץ
+refuse - לסרב
+rest - שאר,החלק שנשאר
+rest - מנוחה,לנוח
+ring - טבעת
+ring - להתקשר,לחייג
+rock - אבן,סלע
+rock - רוק
+second - שני, שנית
+used to - נהג ל, היה רגיל ל
+wind - רוח
+that - עד כך, כל כך
+by - על ידי, ליד
+this - זה, כל כך
+IT - טכנולוגיות מידע, מחשוב
+will - רצון, נחישות
+contact - קשר, איש קשר, ליצור קשר
+now - עכשיו, כעת
+view - לצפות, לראות, לבחון
+click - ללחוץ, להקיש, קליק
+state - לציין, להצהיר, קבוע
+next - הבא, הבא בתור
+go - ניסיון, תור
+policy - מדיניות, כלל
+software - תוכנה, תוכנות
+need - צריך, להידרש
+program - לתכנת, לכתוב קוד
+management - ניהול, הנהלה
+store - לאחסן, לשמור
+development - פיתוח, התפתחות
+type - להקליד, לכתוב במקלדת
+local - מקומי, תושב מקומי
+within - בתוך, לא יותר מ־
+file - קובץ, תיק
+version - גרסה, מהדורה
+related - קשור, משויך
+security - ביטחון, אבטחה
+while - זמן, משך זמן, קצת זמן
+total - כולל, סך הכל, סה״כ
+place - להניח, לשים, למקם
+following - קהל עוקבים, תומכים
+access - גישה, כניסה
+current - נוכחי, עכשווי
+water - להשקות
+since - מאז
+board - לעלות על, לעלות
+location - מיקום, מקום
+account - חשבון, דיווח
+level - מאוזן, יציב
+previous - קודם, לשעבר
+property - נכס, רכוש, בעלות
+still - שקט, נייח, ללא תנועה
+private - פרטי, אישי
+value - ערך, שווי, חשיבות
+press - ללחוץ, להגהץ, עיתונות
+point - להצביע, להראות
+advanced - מתקדם, ברמה גבוהה
+category - קטגוריה, סוג
+note - לרשום, לתעד
+market - לשווק, לפרסם
+better - הטוב יותר, עדיף
+application - בקשה, אפליקציה, טופס
+staff - צוות, עובדים
+comment - להגיב, להעיר
+financial - תקן, רגיל, סטנדרטי
+standard - תקן, סטנדרט, רמה
+tax - מס, מיסוי
+payment - תשלום, פירעון
+legal - חוקי, משפטי
+act - מעשה, פעולה
+performance - ביצוע, הופעה, ביצועים
+quote - לצטט, ציטוט, אמרה
+experience - לחוות, לחוש
+key - להקליד, להזין
+young - צעיר, צעירים, נוער
+age - להזדקן, להתבגר
+latest - האחרון, העדכני, החדש ביותר
+issue - בעיה, סוגיה, נושא
+range - טווח, מגוון, תחום
+court - בית משפט, בית-משפט
+result - להיגרם, לנבוע, להסתיים
+release - לשחרר, שחרור, להוציא
+analysis - ניתוח, בחינה
+request - לבקש, לפנות בבקשה
+hand - להעביר, למסור, לתת
+share - חלק, נתח
+reference - הפניה, מקור
+net - רשת
+journal - יומן, פנקס
+central - מרכזי
+original - מקור, גרסה מקורית
+head - להנהיג, לעמוד בראש, להוביל
+once - ברגע ש, כאשר
+entertainment - בידור, שעשוע
+agreement - הסכמה, הסכם
+safety - בטיחות
+trade - סחר, מסחר, לסחור
+marketing - שיווק
+further - יותר,עוד,רחוק יותר
+living - חי,מחיה,פרנסה
+collection - אוסף
+daily - יומי,כל יום
+whether - האם,אם,בין אם
+due - מגיע,צפוי
+upon - על,בעת,עם
+planning - תכנון
+official - רשמי
+average - להיות בממוצע,בממוצע
+technical - טכני
+direct - להנחות,לנהל,לביים,ישירות
+update - לעדכן,עדכון
+resource - משאב,מקור
+written - כתוב, בכתב
+centre - למקם במרכז, לרכז, להציב במרכז
+cheap - זול, בזול
+cover - כיסוי, עטיפה
+function - תפקיד, פונקציה, מטרה
+global - עולמי, גלובלי
+far - רחוק, מרוחק
+economic - כלכלי, כלכלית
+though - אם כי, למרות ש, אף על פי ש
+risk - סיכון, לסכן
+various - מגוונים, שונים
+production - ייצור, הפקה
+commercial - מסחרי, פרסומת
+treatment - טיפול, טיפול רפואי
+currently - כרגע, כיום
+clear - ברור, לנקות, לפנות
+chapter - פרק
+beauty - יופי
+sort - למיין, לסווג
+engineering - הנדסה
+whole - הכול, שלם
+basic - בסיסי, פשוט
+fire - להידלק, לירות
+loss - אובדן, הפסד
+face - להתמודד, לעמוד מול
+brand - מותג, למתג
+discount - הנחה
+political - פוליטי, מדיני
+base - בסיס, לבסס
+environmental - סביבתי, אקולוגי
+stuff - דברים, חפצים, חומרים
+entry - רשומה, ערך
+summary - סיכום, תמצית
+growth - צמיחה, גדילה, גידול
+western - מערבי, של המערב
+force - כוח, לאלץ
+employment - תעסוקה, עבודה, משרה
+ad - מודעה, פרסומת
+package - חבילה, אריזה
+port - נמל, נמל ימי
+album - אלבום, אוסף
+double - כפול, פעמיים
+exchange - החלפה, להחליף
+effective - יעיל, אפקטיבי
+tour - לטייל, לסייר
+addition - תוספת, הוספה
+supply - אספקה, לספק, מלאי
+union - איגוד, איחוד
+move - מעבר, מהלך, תזוזה
+length - אורך
+client - לקוח
+sample - מדגם, דוגמה, דוגמית
+consumer - צרכן
+channel - ערוץ, תעלה
+custom - מנהג, מסורת, נוהג
+located - ממוקם, נמצא
+editor - עורך
+responsible - אחראי
+win - ניצחון, זכייה
+primary - ראשי, עיקרי, ראשוני
+spring - לקפוץ, לזנק
+communication - תקשורת, העברת מידע
+feature - להציג, לכלול, להכיל
+deal - הסכם, עסקה
+therefore - לכן, לפיכך
+simply - בפשטות, פשוט, רק
+cut - חתך, פצע
+worldwide - עולמי, ברחבי העולם, גלובלי
+connection - קשר, חיבור
+impact - השפעה, פגיעה, להשפיע
+accommodation - מקום לינה, לינה, מגורים
+basis - בסיס, יסוד, עיקרון
+award - להעניק, לתת
+involved - מעורב, קשור, משתתף
+extra - נוסף,עוד,תוספת,מיותר
+operation - פעולה, תהליך, מבצע, ניתוח
+warning - אזהרה, התרעה
+vote - הצבעה, קול, להצביע
+directly - ישירות, במישרין, באופן ישיר, מיד
+rule - לשלוט, למשול
+authority - סמכות, רשות, כוח
+agent - סוכן, נציג
+charge - חיוב, תשלום, לדרוש תשלום
+cool - לצנן, להתקרר
+normal - מצב רגיל, שגרה, נורמה
+educational - חינוכי, לימודי
+leading - מוביל, בולט
+fitness - כושר, כושר גופני
+alternative - חלופי, אלטרנטיבי, אפשרות חלופית
+responsibility - אחריות, תפקיד
+pass - כרטיס,מנוי,מעבר
+photography - צילום
+academic - אקדמי,לימודי
+expected - צפוי
+grade - ציון,דרגה
+northern - צפוני
+require - לדרוש,להצריך,לחייב
+outdoor - חיצוני,בחוץ
+deep - עמוק,לעומק
+politics - פוליטיקה,ענייני ממשל
+string - חוט,מיתר
+pack - חבילה,להקה,חבורה
+goods - מוצרים,סחורות
+unless - אלא אם,אם לא
+except - חוץ מ,למעט
+southern - דרומי, של הדרום
+battery - סוללה, מצבר
+youth - נעורים, צעירות, צעירים
+pressure - לחץ
+medium - בינוני, בגודל בינוני
+throughout - בכל, לאורך כל
+studio - סטודיו, אולפן
+rent - שכר דירה, לשכור, להשכיר
+remote - מרוחק, רחוק
+theory - תיאוריה, השערה
+surface - משטח, פני השטח
+host - מארח, מנחה
+block - גוש, קובייה, לחסום
+repair - תיקון, לתקן
+fixed - קבוע, יציב
+wrong - לא נכון,שגוי
+respect - כבוד,הערכה
+worth - שווה,כדאי
+campus - קמפוס,שטח האוניברסיטה
+benefit - תועלת,הטבה
+transport - להעביר,להוביל,להסיע
+complex - מורכב,מאתגר
+flow - לזרום,זרם,זרימה
+literature - ספרות
+setting - רקע,מקום,סביבה
+economy - כלכלה,משק
+frame - מסגרת,להמסגר
+musical - מחזמר
+definition - הגדרה,פירוש
+path - שביל,מסלול,נתיב
+royal - מלכותי,מלכותית
+switch - להחליף,לשנות
+nation - אומה,מדינה
+highly - מאוד,במידה רבה
+emergency - מצב חירום,חירום
+currency - מטבע
+leather - עור
+determine - להחליט,לברר,לקבוע
+historical - היסטורי,היסטורית
+scientific - מדעי
+particularly - במיוחד
+cultural - תרבותי,תרבותית
+edge - קצה
+balance - איזון,שיווי משקל,לאזן
+graduate - בוגר, לסיים (לימודים)
+label - תווית, תג
+waste - לבזבז, בזבוז, פסולת
+effort - מאמץ
+generally - בדרך כלל, בדרך-כלל
+count - לספור, ספירה
+religion - דת, אמונה
+claim - לטעון, טענה, תביעה
+generation - דור
+chemical - כימי, חומר כימי
+nor - ולא, גם לא
+diamond - יהלום
+fuel - דלק
+eastern - מזרחי, של המזרח
+limit - מגבלה, להגביל, גבול
+essential - חיוני, הכרחי
+covered - מכוסה, מקורה
+drop - טיפה
+solid - מוצק
+presentation - מצגת, הצגה
+theme - נושא
+campaign - קמפיין, לערוך קמפיין
+improvement - שיפור
+spirit - רוח
+challenge - אתגר
+touch - מגע, נגיעה
+hire - להעסיק
+election - בחירות
+branch - ענף, סניף
+magic - קסם, קסום
+smart - חכם, פיקח
+element - יסוד, רכיב
+separate - להפריד, להבדיל
+define - להגדיר, להסביר
+racing - מירוצים, מירוץ
+religious - דתי, דתית
+chain - שרשרת, רשת
+approximately - בערך, בסביבות
+comparison - השוואה
+mental - מנטלי, נפשי
+damage - נזק, לפגוע
+truth - אמת
+native - מקומי, יליד, מולדת
+printing - הדפסה, דפוס
+equal - שווה, שווים
+profit - רווח
+determined - נחוש, החלטי
+nuclear - גרעיני
+signal - אות, סימן, איתות
+criminal - פושע, פלילי
+powerful - חזק, עוצמתי
+promote - לקדם, לפרסם
+flag - דגל
+iron - ברזל, לגהץ
+script - תסריט, כתב
+prepared - מוכן, ערוך
+mix - לערבב, תערובת
+frequently - לעתים קרובות, בתדירות גבוהה
+measure - למדוד, מדידה, מידה
+duty - חובה, תפקיד
+laboratory - מעבדה
+lack - לחסר, חוסר, מחסור
+whatever - מה שלא, כל, כל דבר
+explore - לחקור, לסייר, לגלות
+reality - מציאות, ממשות
+destination - יעד, תחנה סופית
+intelligence - אינטליגנציה, תבונה, שכל
+battle - קרב, מאבק
+tape - סרט, קלטת, סרט דבק
+judge - שופט, לשפוט
+remain - להישאר, להימצא, נשאר
+marriage - נישואין, נישואים
+roll - לגלגל, להתגלגל, לחמנייה
+translation - תרגום
+slightly - קצת, במעט
+assist - לעזור, לסייע
+rare - נדיר, לא שכיח
+rise - עלייה, גידול
+practical - מעשי, שימושי
+originally - במקור, בתחילה
+aim - לכוון, לשאוף, מטרה, יעד
+tip - לתת תשר, לתת טיפ
+secondary - שְׁנִיּוֹנִי, משני
+import - יבוא, לייבא
+ahead - קדימה, לפני, מראש
+despite - למרות
+strength - כוח, חוזק
+proper - נכון, מתאים, הולם
+fear - לפחד, לחשוש
+previously - בעבר, קודם
+outdoors - בחוץ, באוויר הפתוח
+luxury - מותרות, פאר
+indeed - אכן, באמת
+layer - שכבה
+slow - להאט
+spot - כתם, מקום
+relative - יחסי, קרוב משפחה
+identity - זהות
+influence - השפעה, להשפיע
+importance - חשיבות
+empty - לרוקן
+specifically - במיוחד, באופן ספציפי
+represent - לייצג
+cream - קרם, שמנת
+aware - מודע
+cap - כובע, מכסה
+competitive - תחרותי, תחרותית
+poetry - שירה
+bell - פעמון
+pin - סיכה, להצמיד
+alcohol - אלכוהול
+sharp - חד, חדה
+export - יצוא, לייצא
+occur - להתרחש, לקרות
+percentage - אחוז, אחוזים
+immediate - מיידי, מיידית
+spread - להתפשט, למרוח
+coach - לאמן, מאמן
+expand - להתרחב, להרחיב
+participate - להשתתף
+experienced - מנוסה, בעל ניסיון
+totally - לגמרי, לחלוטין
+indicate - להראות, להעיד על, לרמוז
+prince - נסיך
+soil - אדמה, קרקע
+wave - לנופף, להניף
+cotton - כותנה
+border - גבול
+leisure - פנאי, זמן פנוי
+historic - היסטורי, בעל חשיבות היסטורית
+reflect - להשתקף, לשקף, להרהר
+deliver - למסור, לספק, לחלק
+wonder - לתהות, להתפלא, פליאה
+qualified - מוסמך, כשיר
+confirm - לאשר, לאמת
+warm - לחמם
+neither - לא זה ולא זה, גם לא
+relation - קשר, יחס
+volunteer - מתנדב, להתנדב
+encourage - לעודד, לתמוך
+continuous - מתמשך, רציף
+pan - מחבת, תבנית
+episode - פרק
+candidate - מועמד, מועמדת
+hate - שנאה, לשנוא
+liquid - נוזל, נוזלי
+reservation - הזמנה, שמירת מקום
+guard - שומר, לשמור
+properly - כראוי, נכון
+illegal - לא חוקי, בלתי חוקי
+keyboard - מקלדת
+suitable - מתאים, הולם, ראוי
+absolutely - בהחלט, לגמרי
+push - דחיפה, דחף
+muscle - שריר
+shell - קליפה, מעטפת, קונכייה
+reliable - אמין, מהימן
+doubt - ספק, להטיל ספק
+unable - לא מסוגל, בלתי יכול
+fighting - לחימה, מריבה, קרב
+suit - להתאים
+shift - שינוי, משמרת
+spending - הוצאות, הוצאה
+effectively - ביעילות, באופן יעיל
+treat - להתייחס, לפנק, להזמין
+poverty - עוני
+mystery - תעלומה, סוד
+pull - משיכה, משך
+technique - טכניקה, שיטה
+plot - עלילה, סיפור
+possibly - ייתכן, אולי
+typically - בדרך כלל, בדרך טיפוסית
+smooth - חלק, חלק (לא מחוספס)
+mention - אזכור, הזכרה
+scan - לסרוק, לעבור במהירות
+reaction - תגובה, ריאקציה
+aged - מבוגר, מיושן
+successfully - בהצלחה, בהצלחה רבה
+tight - הדוק, צמוד
+contrast - ניגוד, ניגודיות, להשוות
+recommendation - המלצה, ייעוץ
+organized - מאורגן, מסודר
+seed - גרעין, זרע
+eventually - לבסוף, בסופו של דבר
+conclusion - מסקנה, סיום
+valuable - יקר, בעל ערך, חשוב
+forever - לנצח, לעד, לתמיד
+captain - קפטן, רב-חובל, קברניט
+heating - חימום, מערכת חימום
+wing - כנף, אגף
+commit - להתחייב, לבצע
+tiny - זעיר, קטנטן, קטן מאוד
+tube - צינור, שפופרת
+proud - גאה, מתגאה
+giant - ענק, עצום
+alarm - אזעקה, התראה
+worst - הכי גרוע, בצורה הגרועה ביותר
+garage - מוסך, חנייה סגורה
+pleasure - עונג, תענוג, הנאה
+prayer - תפילה
+appointment - פגישה, תור
+hurricane - הוריקן, סופת הוריקן
+producer - מפיק/מפיקה, יצרן
+apart - בנפרד, מרוחקים
+mad - כועס, זועם, נרגז
+strongly - בחוזקה, בדחיפות, מאוד
+horror - אימה
+familiar - מוכר/מוכרת, ידוע
+till - עד
+sand - חול
+mainly - בעיקר, בעיקרו של דבר
+substance - חומר, מהות
+pipe - צינור, צנרת
+lay - להניח, לשים
+donate - לתרום, להעניק
+prove - להוכיח, להראות
+exhibition - תערוכה, תצוגה
+necessarily - בהכרח
+trend - מגמה, טרנד
+obviously - כמובן, ברור
+worse - גרוע יותר, רע יותר
+escape - להימלט, לברוח, מפלט, מילוט
+obvious - ברור, מובן
+folk - אנשים, עם, עממי
+arrival - הגעה
+princess - נסיכה
+mall - קניון, מרכז קניות
+yard - חצר, חצר אחורית
+murder - רצח, לרצוח
+pour - לשפוך, למזוג
+dust - אבק
+seriously - ברצינות
+atmosphere - אווירה, אטמוספירה
+kiss - נשיקה, לנשק
+experiment - לערוך ניסוי, להתנסות
+assignment - מטלה, משימה
+glad - שמח, מרוצה
+receipt - קבלה
+ghost - רוח רפאים, רוח
+champion - אלוף, תומך
+personally - אישית, באופן אישי
+plenty - הרבה, שפע
+throat - גרון, לוע
+ignore - להתעלם, לא לשים לב
+toe - בהונה, אצבע רגל
+whenever - מתי ש-, בכל פעם ש-
+fairly - די, במידה מסוימת, באופן סביר
+enemy - אויב, יריב
+repeat - חזרה, לחזור על
+drum - תוף
+flood - שיטפון, הצפה
+announcement - הודעה, הכרזה
+appreciate - להעריך, להוקיר
+clause - סעיף, פסוקית
+indoor - פנימי, מקורה
+regularly - בדרך קבע, באופן קבוע
+tend - לנטות, נוטה
+hunt - לצוד, לחפש
+complaint - תלונה
+locate - לאתר, למקם
+chest - חזה, תיבה
+passion - תשוקה, התלהבות
+sight - ראייה, מראה
+worry - דאגה, חשש
+leaf - עלה
+combine - לשלב, לאחד
+romantic - רומנטי
+examine - לבחון, לבדוק
+rugby - רוגבי
+kick - לבעוט, בעיטה
+unlike - בשונה מ-, לא כמו
+pot - סיר
+achievement - ישג
+convenient - נוח, נגיש
+silent - שקט, דומם
+childhood - ילדות
+talent - כישרון
+shoot - לירות, לבעוט
+robot - רובוט
+powder - אבקה
+entrance - כניסה
+attitude - גישה, עמדה
+engaged - מעורב, עסוק
+difficulty - קושי
+container - מיכל, כלי, מכולה
+departure - עזיבה, יציאה
+belief - אמונה, דעה
+killing - הריגה, רצח, הרג
+attraction - משיכה, אטרקציה
+ban - לאסור, איסור
+odd - מוזר, לא רגיל
+mood - מצב רוח
+occasion - אירוע, הזדמנות
+victim - קורבן
+photographer - צלם
+coal - פחם
+pleasant - נעים, מרגיע
+announce - להודיע, להכריז
+rough - מחוספס, קשה
+shelf - מדף
+decade - עשור
+honest - כנה, ישר
+hang - לתלות
+retired - בגמלאות, פורש
+stadium - אצטדיון
+translate - לתרגם
+costume - תחפושת
+perfectly - באופן מושלם, בצורה מושלמת
+tin - בדיל, פח
+portrait - דיוקן, פורטרט
+equally - באופן שווה, בצורה שווה
+guilty - אשם
+naturally - באופן טבעי
+tail - זנב
+violent - אלים
+underwear - תחתונים, ביגוד תחתון
+cottage - בקתה, בית כפרי
+drunk - שיכור
+documentary - סרט תיעודי, תוכנית תיעודית
+ceiling - תקרה
+afford - להרשות לעצמי, לעמוד בעלות
+quit - להפסיק, להתפטר
+highlight - להדגיש, להבליט, שיא, הדגשה
+spoken - מדוברת, בעל פה
+grain - דגן, גרגר
+breath - נשימה
+similarly - באופן דומה, בדומה
+coin - מטבע
+bomb - פצצה, להפציץ
+investigate - לחקור, לבדוק
+repeated - חוזר, שוב ושוב
+tongue - לשון
+invest - להשקיע
+cheat - לרמות, רמאי, נוכל
+celebration - חגיגה
+viewer - צופה
+cloth - בד, מטלית
+weapon - נשק
+fold - לקפל, קיפול
+qualify - להיות זכאי, לעמוד בתנאים
+diagram - תרשים, דיאגרמה, שרטוט
+attach - לצרף, לחבר
+bend - לכופף, לעקם, פנייה, עיקול
+unemployment - אבטלה
+profession - מקצוע
+friendship - חברות, ידידות
+frozen - קפוא, קר מאוד
+ceremony - טקס, טקס רשמי
+nail - מסמר, ציפורן
+mixture - תערובת, תמהיל
+impressive - מרשים, מרהיב
+poem - שיר, פיוט
+hardly - כמעט לא, בקושי
+bubble - בועה
+admit - להודות, להכיר (בעובדה)
+fancy - לרצות, לחפוץ, מפואר, מהודר
+relate - להזדהות, להתייחס, לקשר
+swim - שחייה, רחצה
+suffer - לסבול, לחוות כאב
+confused - מבולבל, מוסח
+bee - דבורה
+bride - כלה
+surely - בוודאי, בטח, בוודאות
+pray - להתפלל
+injured - פצוע, פגוע
+unlikely - לא סביר, בלתי סביר
+rarely - לעתים נדירות, במיעוט הפעמים
+advise - לייעץ
+survive - לשרוד, להישרד
+protest - מחאה, למחות
+trick - טריק, תחבולה, להטעות
+dirt - לכלוך, אדמה, אבק
+heavily - בחוזקה, בכבדות, במידה רבה
+sink - לשקוע, לטבוע
+meanwhile - בינתיים, במקביל
+innocent - חף מפשע, תמים
+intention - כוונה, תכלית
+happiness - אושר, שמחה
+impression - רושם, התרשמות
+calm - רגוע, להרגיע, שקט
+lip - שפה, שפתיים
+gather - לאסוף, להתאסף, לכנס
+indirect - עקיף, לא ישיר
+wool - צמר
+arrest - לעצור, מעצר
+attract - למשוך, למשוך תשומת לב
+lonely - בודד, לבד
+confident - בטוח, בטוח בעצמו
+ought - צריך, כדאי
+ugly - מכוער, מכוערת
+priest - כומר, כוהן
+queue - תור
+sculpture - פסל
+punishment - עונש
+prediction - ניבוי
+mess - בלגן
+sudden - פתאומי
+rope - חבל
+gentle - עדין
+headline - כותרת
+narrative - נרטיב, סיפור
+consist - להיות מורכב מ
+shake - ניעור, רטט
+silly - מטופש, מגוחך
+mild - מתון, עדין
+fur - פרווה
+fence - גדר
+breathing - נשימה
+divide - לחלק, לפצל
+tent - אוהל
+qualification - הסמכה, כישורים
+consequence - תוצאה, השלכה
+earthquake - רעידת אדמה
+poet - משורר
+organizer - מארגן
+reject - לדחות, לסרב
+peaceful - שקט, שליו
+conclude - לסיים, להסיק
+talented - מוכשר
+horrible - נורא, מחריד
+dressed - לבוש, לובש/ת
+intend - להתכוון, לתכנן
+bite - לנשוך, נשיכה
+mud - בוץ
+grateful - מודה, אסיר תודה
+shine - לזנק/לזהור, להאיר, לנצנץ
+explosion - פיצוץ
+concentrate - להתרכז, להתמקד
+keen - נלהב, מעוניין מאוד
+needle - מחט
+generous - נדיב
+climb - לטפס, טיפוס
+fascinating - מרתק
+educated - משכיל, בעל השכלה
+pale - חיוור, בהיר
+stranger - אדם זר, זר
+painful - כואב, מכאיב, מצער
+remind - להזכיר
+annoying - מעצבן, מרגיז
+upset - מוטרד, נסער, מעוצבן
+helicopter - מסוק
+freeze - להקפיא, לקפוא
+unnecessary - מיותר, בלתי נחוץ
+disappointed - מאוכזב, מאוכזבת
+excitement - התרגשות, התלהבות
+sail - שייט, הפלגה
+brave - אמיץ, נועז
+favour - טובה, חסד
+knock - דפיקה, נקישה
+ours - שלנו
+flour - קמח
+gentleman - אדון, ג'נטלמן
+prisoner - אסיר, כלוא
+bother - להפריע, להציק, להטריד
+poison - רעל, להרעיל
+countryside - אזור כפרי, כפר
+incredibly - באופן מדהים, להפליא
+similarity - דמיון
+ingredient - מרכיב, רכיב
+curtain - וילון
+expedition - משלחת, מסע
+sailor - ימאי, מלח
+statue - פסל
+quotation - ציטוט
+relaxing - מרגיע, משחרר
+emotion - רגש, תחושה
+educate - ללמד, להשכיל
+glove - כפפה
+slice - פרוסה, חתיכה
+relaxed - רגוע, נינוח
+unfair - לא הוגן, לא צודק
+fry - לטגן
+servant - משרת, משרתת
+clue - רמז
+shy - ביישן, ביישנית
+cruel - אכזרי, אכזרית
+warn - להזהיר, להתריע
+convince - לשכנע
+alcoholic - אלכוהולי, מכיל אלכוהול
+breathe - לנשום
+coloured - צבעוני, בצבע
+bake - לאפות, אפייה
+symptom - תסמין, סימפטום
+unemployed - מובטל, מובטלת
+definite - ברור, ודאי
+immigrant - מהגר, מהגרת
+neighbourhood - שכונה, רובע
+weigh - לשקול, למדוד משקל
+hurry - למהר, חיפזון
+retire - לפרוש, לצאת לפנסיה
+sensible - הגיוני, סביר, נבון
+revise - לעדכן, לשפר, לתקן
+backwards - לאחור, אחורה, בהיפוך
+competitor - מתחרה, יריב
+analyse - לנתח, לבחון
+ambitious - שאפתן, שאפתנית
+pretend - להעמיד פנים,להתיימר
+shiny - מבריק,מבריק
+spicy - חריף,פיקנטי
+consume - לצרוך,להשתמש ב-,לאכול
+amazed - מופתע,נדהם
+uncomfortable - לא נוח,לא נעים
+bury - לקבור,להטמין
+entertain - לבדר,להשעשע
+supporter - תומך,אוהד
+ambition - שאיפה,שאפתנות,אמביציה
+apologize - להתנצל,לבקש סליחה
+politician - פוליטיקאי,נבחר ציבור
+disadvantage - חיסרון,חסרון,מגרעון
+indoors - בפנים,בתוך הבניין
+disappointing - מאכזב
+statistic - נתון, נתון סטטיסטי, סטטיסטיקה
+imaginary - דמיוני, מדומה
+fashionable - אופנתי, טרנדי
+admire - להעריץ, להוקיר
+summarize - לסכם
+theirs - שלהם, שלהן
+decorate - לקשט, לעטר
+dislike - לא לאהוב, אי-חיבה
+punish - להעניש, להטיל עונש
+persuade - לשכנע
+tyre - צמיג
+explode - להתפוצץ, לפוצץ
+unpleasant - לא נעים, בלתי נעים
+cheerful - עליז, שמח
+embarrassing - מביך, מביש
+annoyed - מרוגז,מעוצבן
+confuse - לבלבל,להטעות
+frightened - מפוחד,נבהל
+embarrassed - נבוך,מביך
+frightening - מפחיד,מבהיל
+annoy - להרגיז,להכעיס
+poisonous - רעיל,רעלני
+careless - לא זהיר,רשלן
+injure - לפצוע,לפגוע
+fasten - להדק,לסגור
+frighten - להפחיד
+bank - גדה,גדת הנהר
+close - קרוב,ליד
+content - תוכן,תכנים
+kind - נדיב,טוב לב
+lead - עופרת
+lie - לשקר, שקר
+like - חיבה
+live - חי, בשידור חי
+mine - מכרה
+old-fashioned - מיושן, ישן
+plus - פלוס, ועוד
+race - גזע
+ring - טבעת
+row - שורה
+set - לשים, להציב, להניח
+set - סט, קבוצת פריטים
+stick - להדביק, להצמיד
+stick - מקל, ענף
+used - רגיל, מורגל
+used - מוכר, רגיל, מורגל
+free - לשחרר
+but - חוץ מ־, מלבד
+time - לתזמן, לקבוע זמן
+price - לתמחר, לקבוע מחיר
+date - לצאת עם, להיות בקשר רומנטי
+back - לתמוך, לגבות
+make - דגם, מותג
+high - שיא, גובה
+very - ממש, מאוד, בדיוק
+privacy - פרטיות
+map - למפות, למפות מסלול
+way - הרבה, במידה רבה
+line - לסדר בשורה, להתייצב בתור
+national - אזרח
+address - לפנות אל, לדבר עם, לטפל ב
+subject - כפוף ל, נתון ל, תלוי ב
+even - שטוח, חלק, שווה
+being - יצור חי, ישות, אדם
+file - לתייק, לאחסן
+project - לאמוד, לתכנן
+found - לייסד, להקים
+house - לאכסן, לאחסן
+county - מחוז, נפה
+power - לספק כוח, להזין באנרגיה
+following - לאחר, אחרי
+current - זרם
+rate - לדרג, להעריך
+account - להסביר, לנמק, להיות הסיבה ל
+level - ליישר, להשוות גבהים
+title - לתת כותרת, לכנות
+insurance - ביטוח, פוליסה
+low - שפל, רמה נמוכה
+value - להעריך, לתת ערך
+print - הדפס, תמונה מודפסת
+process - לעבד
+stock - מלאי, סחורה
+credit - להאמין, לייחס קרדיט
+estate - אחוזה, עיזבון, נכסים
+select - לבחור, לבחור בקפידה
+register - להירשם, רשימה, רישום
+model - להדגים, להוות דוגמה
+feedback - משוב, תגובה
+additional - נוסף
+latest - העדכון האחרון, החדשות האחרונות
+status - סטטוס, מעמד, מצב
+issue - להנפיק, לפרסם, להכריז
+range - להשתרע בין, לנוע בין, להשתנות בין
+picture - לתאר, לדמיין, להמחיש
+professional - איש מקצוע, מקצוען/ית, מומחה
+yet - אך, עם זאת, ועדיין
+committee - ועדה
+delivery - משלוח, מסירה
+term - לכנות, לקרוא בשם, לקרוא ל
+try - ניסיון, ניסיון נסיוני
+cell - תא, יחידה תאית
+self - האני, העצמי
+council - מועצה
+track - לעקוב, לעקוב אחרי, למפות
+edition - מהדורה
+association - אגודה,התאחדות,קשר,אסוציאציה
+display - להציג,תצוגה,מסך
+limited - מוגבל,מצומצם
+means - אמצעי,דרך,אמצעים,משאבים
+official - פקיד,נציג רשמי,בעל תפקיד רשמי
+district - רובע,אזור,מחוז
+document - לתעד,לתעד בכתב
+material - חומרי,פיזי,מוחשי
+bill - לחייב,לשלוח חשבון
+via - דרך,באמצעות
+finance - מימון,כספים,לממן
+edit - לערוך,לתקן
+function - לתפקד,לפנות להגיש,להגיש
+submit - להסתכם,להגיע לסכום
+amount - להסתכם, להגיע לסכום של, להיות שווה ל
+feel - תחושה, הרגשה
+construction - בנייה, הקמה
+protection - הגנה, שמירה
+loan - הלוואה, אשראי
+position - למקם, להעמיד
+step - לצעוד, לסגת, להיכנס
+annual - שנתי
+corporate - תאגידי, של החברה
+purchase - רכישה, קנייה
+figure - למצוא, להבין, לחשב
+speed - לנהוג במהירות, להאיץ
+discount - להנמיך מחיר, להעניק הנחה
+stuff - למלא, לדחוס, להכניס
+agency - סוכנות, יכולת פעולה
+income - הכנסה, הכנסות
+overall - בסך הכול, באופן כללי
+commission - עמלה, ועדה
+package - לארוז, אריזה
+regional - אזורי
+administration - מינהל, ניהול, הנהלה
+bar - לחסום, למנוע
+institute - מכון, מוסד
+screen - לסנן, לבדוק
+selection - בחירה, מבחר
+volume - נפח, עוצמת קול
+executive - מנהל בכיר, ניהולי
+lower - להנמיך, להוריד
+bush - שיח, סבך
+military - צבאי, צבא
+leave - חופשה, היעדרות
+cable - כבל
+division - חלוקה, חטיבה
+object - להתנגד
+appropriate - מתאים, הולם
+sample - לטעום, לדגום
+investment - השקעה
+flash - הבזק, להבהב
+structure - לארגן, לבנות
+fund - קרן, לממן
+contract - חוזה, לחתום על חוזה
+multiple - מרובה, רב
+distribution - הפצה, חלוקה
+industrial - תעשייתי
+potential - פוטנציאלי, פוטנציאל
+associated - קשור, משויך
+cancer - סרטן
+schedule - לתזמן, לקבוע
+approach - גישה, להתקרב
+hold - אחיזה, החזקה
+unique - ייחודי, יחיד במינו
+survey - לסקר, לערוך סקר
+feed - מזון לבעלי חיים, אוכל לבעלי חיים
+secure - לאבטח, להבטיח, בטוח, מאובטח
+round - סבב, סיבוב
+master - מומחה, אדון, לשלוט, להשתלט
+transfer - להעביר, העברה
+ship - לשלוח, להוביל
+classic - קלאסי, קלאסיקה
+command - פקודה, לצוות, לפקד
+assessment - הערכה, מבחן, בדיקה
+ensure - להבטיח, לוודא
+thus - כך, לכן
+budget - תקציב
+maximum - מקסימום, מרבי
+forward - קדימה, קדמי, לעתיד
+significant - משמעותי, חשוב
+housing - דיור, מגורים
+senior - בכיר, בכירה, מנוסה
+grand - מפואר, מרשים, גדול
+trial - ניסיון, ניסוי, משפט
+entire - שלם, כולו, כל
+positive - יתרון, דבר חיובי
+publication - פרסום, מהדורה
+trust - אמון, לסמוך, לבטוח
+session - מפגש, ישיבה
+academic - אקדמאי,חוקר,מרצה
+grade - להעריך,לתת ציון,לדרג
+panel - פאנל,לוח,וועדה
+otherwise - אחרת,אם לא כן
+mission - משימה,שליחות,מטלה
+sense - להרגיש,להבחין,להבין
+stage - להעלות,לארגן,להציג
+internal - פנימי,פנימית
+detailed - מפורט,מדוקדק
+target - למקד,לכוון,להתמקד
+debt - חוב,חובות
+medium - בינוני,אמצעי,חומר,אמצעי תקשורת
+core - ליבה,גרעין,עיקר
+fee - עמלה,דמי,תשלום
+virtual - וירטואלי,מדומה
+external - חיצוני
+aid - עזרה, סיוע
+minimum - מינימום, מינימלי
+visual - ויזואלי, חזותי
+host - לארח, להנחות
+civil - אזרחי, מנומס
+steel - פלדה
+wrong - טעות, עוול
+sector - מגזר
+capacity - קיבולת, תפוקה
+fully - לגמרי, במלואו
+unknown - לא ידוע, לא מוכר
+trip - למעד, למעוד
+worth - שווי, ערך
+progress - להתקדם, להתפתח
+funding - מימון, תקצוב
+lord - אדון
+grant - להעניק, מענק
+beyond - מעבר ל-, מעבר לכך
+former - לשעבר, קודם
+zone - אזור, תחום
+complex - מתחם, קומפלקס
+scale - סולם, מדידה
+stand - דוכן, עמדת מכירה
+critical - קריטי, ביקורתי
+chief - ראשי, עיקרי, ראש, מנהיג
+detail - לפרט, לתאר בפירוט
+switch - מתג, מפסק
+relevant - רלוונטי, קשור
+justice - צדק
+demand - לדרוש,ביקוש,דרישה
+advance - התקדמות,מקדמה,קידום
+firm - חברה,משרד
+species - מין,סוג
+resort - אתר נופש,פתרון אחרון
+facility - מתקן,שירות
+minister - שר
+monitor - מסך,לנטר,לעקוב
+vision - ראייה,חזון
+patient - סבלני
+actual - אמיתי,ממשי
+satellite - לווין
+root - שורש
+shot - ירי,שוט
+initial - ראשוני,התחלתי
+league - ליגה, איגוד
+chair - להנחות, לנהל
+phase - שלב, תקופה
+motor - מנוע, מוטורי
+install - להתקין
+mass - מסה, המון
+breast - חזה, שד
+surgery - ניתוח
+component - רכיב, מרכיב, חלק
+enable - להאפשר
+guarantee - להבטיח, הבטחה
+fuel - להניע, להזין באנרגיה
+freedom - חופש, חירות
+stream - נחל, זרם
+pick - לבחור, בחירה, ברירה
+hearing - שמיעה, שימוע
+therapy - טיפול, תרפיה
+upper - עליון, עליוני
+prime - ראשי, עיקרי, מצוין
+urban - עירוני
+load - מטען, עומס, להעמיס
+finding - ממצא, גילוי
+challenge - לאתגר, אתגר
+intended - מיועד, מכוון
+hire - השכרה, שכירות, העסקה
+mount - לעלות על, לטפס על, לגדול
+rank - דרגה, לדרג
+procedure - נוהל, תהליך, פרוצדורה
+leadership - מנהיגות, הנהגה
+faith - אמונה, אמון
+chain - לקשור, לשרשר
+domestic - ביתי, פנימי, מקומי
+reach - טווח הגעה, היקף
+sequence - רצף, סדרה
+inch - אינץ', אינצ'ים
+opening - פתיחה, התחלה, משרה פנויה
+reserve - להזמין, לשמור, עתודה, רזרבה
+produce - תוצרת חקלאית, תוצרת
+failure - כישלון, כשלון
+approval - אישור, הסכמה
+draft - טיוטה, לנסח
+chart - לייצר תרשים, להציג בגרף
+equal - שווה
+matching - תואם, מתאים
+disc - דיסק, תקליטור
+sponsor - מממן, נותן חסות
+cast - לזרוק, צוות שחקנים
+soul - נשמה
+maintain - לשמור, לתחזק
+priority - עדיפות
+brief - קצר, תמציתי
+fix - לתקן, תיקון, פתרון
+handle - לטפל, ידית
+associate - לקשר, לשייך
+gain - להשיג, להרוויח, רווח
+depth - עומק
+concept - מושג, רעיון
+origin - מקור, מוצא
+battle - להילחם, להיאבק
+wire - חוט, כבל
+rural - כפרי, שאינו עירוני
+obtain - להשיג, לקבל
+negative - שלילה, תשובה שלילית
+proposal - הצעה, יוזמה
+conduct - לנהל, לערוך, התנהגות
+representative - נציג, מייצג, אופייני
+frequency - תדירות, שכיחות
+minor - זניח, קטן, משני
+extreme - קיצון, קצה
+creation - יצירה, בריאה
+chairman - יו"ר, יושב ראש
+violence - אלימות
+permanent - קבוע, תמידי
+seat - להושיב, לתת מקום לשבת
+philosophy - פילוסופיה, תורת חיים
+regulation - תקנה, רגולציה
+reduction - הפחתה, צמצום
+junior - זוטר, צעיר בדרגה
+whom - אותו, את מי
+presence - נוכחות, הימצאות
+majority - רוב, חלק גדול
+scheme - תוכנית, מתווה
+combination - שילוב, קומבינציה
+comfort - נחמה, נוחות, לנחם
+appeal - ערעור, בקשה, למשוך
+beat - מקצב, פעימה
+household - משק בית, משפחה
+arms - נשק, כלי נשק
+contemporary - עכשווי, מודרני
+spot - לזהות, להבחין
+reasonable - סביר, הוגן
+relief - הקלה, נחמה
+permit - להרשות, היתר, רישיון
+proof - הוכחה, ראיה
+instance - מקרה, דוגמה
+ideal - אידיאל, מופת
+evil - רע, רשע
+shape - לעצב, צורה
+concerned - מודאג, מוטרד
+mixed - מעורב, מעורבב
+preparation - הכנה
+attempt - ניסיון, לנסות
+accurate - מדויק, נכון
+raw - גולמי, נא
+establish - להקים, לייסד
+extent - היקף, מידה
+aircraft - מטוס, כלי טיס
+conflict - סכסוך, קונפליקט, עימות
+concern - דאגה, חשש, עניין
+trouble - להטריד, לגרום לבעיות
+spread - התפשטות, הפצה
+specialist - מומחה, מתמחה
+investigation - חקירה, בדיקה
+institution - מוסד, ארגון
+seek - לחפש, לנסות להשיג, לבקש
+agenda - סדר יום, אג'נדה, נושאי דיון
+psychology - פסיכולוגיה
+wildlife - חיי בר, חיות בר
+plain - פשוט, לא מקושט
+launch - להשיק, לשגר, השקה, שיגור
+holy - קדוש, מקודש
+bond - קשר, זיקה
+requirement - דרישה, תנאי
+border - לגבול, גובל
+debate - דיון, לדון, להתווכח
+efficient - יעיל
+commitment - התחייבות, מחויבות
+constant - קבוע, מתמיד
+pure - טהור, נקי
+hell - גיהנום
+assume - להניח, לשער
+confidence - ביטחון, אמון
+consistent - עקבי, קבוע
+objective - מטרה, אובייקטיבי
+crew - צוות
+genre - ז'אנר, סגנון
+slide - להחליק, החלקה, מגלשה
+enhance - לשפר, להגביר, לשדרג
+contribute - לתרום, להוסיף
+tank - מיכל, טנק
+estimate - להעריך, אומדן, הערכה
+cancel - לבטל, להפסיק
+delay - לעכב, עיכוב, לדחות
+initiative - יוזמה
+examination - מבחן, בדיקה, בחינה
+modify - לשנות מעט, לשנות
+truly - באמת
+universe - יקום
+perspective - נקודת מבט, פרספקטיבה
+consideration - שיקול, התחשבות
+broad - רחב, נרחב
+labour - עבודה, כוח אדם
+saving - חיסכון, חסכונות
+vary - להשתנות, להיות שונה
+contest - תחרות, להתחרות
+sum - סכום, לסכם
+significantly - באופן משמעותי, בצורה משמעותית
+temporary - זמני, ארעי
+contribution - תרומה, השתתפות
+measurement - מדידה, מידה
+solar - שמשי, סולארי
+catch - תפיסה, תפס
+transition - מעבר, שינוי
+split - לפצל, פיצול, חלוקה
+heaven - גן עדן, שמים
+pregnant - הרה, בהריון
+spiritual - רוחני, רוחנית
+hunting - ציד
+shift - להעביר, להזיז, לשנות
+flexible - גמיש, גמישה
+numerous - רב, רבים
+relatively - יחסית, באופן יחסי
+crisis - משבר
+massive - מאסיבי, עצום
+revolution - מהפכה
+landscape - נוף
+rapid - מהיר, זריז
+sensitive - רגיש, רגישה
+calculate - לחשב
+broadcast - להשדר, שידור
+anniversary - יום שנה, יום־זיכרון, יום נישואין
+resident - תושב, דייר, תושבת
+plot - לתכנן, לזמום
+regard - להחשיב, להתייחס, כבוד, תשומת לב
+strike - להכות, לשבות, שביתה
+narrow - להצר, לצמצם
+threat - איום, סכנה
+willing - מוכן, נלהב
+operate - להפעיל, לפעול, לנהל
+stable - יציב, יציבה
+severe - חמור, קשה
+generate - להפיק, לייצר
+capture - לתפוס, ללכוד, לכידה, תפיסה
+desire - רצון, תשוקה
+rubber - גומי
+inner - פנימי, פנימית
+tone - טון
+alarm - להדאיג, להבהיל
+angle - זווית
+worst - הגרוע ביותר, הכי גרוע
+convert - להמיר
+principle - עיקרון, כלל
+gang - כנופיה, חבורה
+fellow - עמית, חבר
+blind - עיוור
+capable - מסוגל
+victory - ניצחון
+joy - שמחה
+parliament - פרלמנט, בית מחוקקים
+citizen - אזרח
+absolute - מוחלט, אבסולוטי
+concentration - ריכוז, התמקדות
+evaluate - להעריך, לשפוט
+tropical - טרופי
+bet - להמר, הימור
+existence - קיום, הוויה
+apparently - ככל הנראה, לפי מה שנראה
+surrounding - סמוך, מסביב, סובב
+popularity - פופולריות, אהדה
+desert - לנטוש, לעזוב
+worse - הגרוע, גרוע יותר
+fundamental - יסודי, בסיסי, מהותי
+somewhat - קצת, במידה מסוימת, מעט
+emphasis - הדגשה, חשיבות מיוחדת
+aspect - היבט, פן
+crash - התנגשות, תאונה, התרסקות, להתנגש
+shadow - צל, צללית
+infection - זיהום, דלקת
+expense - הוצאה, הוצאות, עלות
+extend - להאריך, להרחיב, להאריך זמן
+entirely - לגמרי, לחלוטין, באופן מלא
+rescue - להציל, הצלה
+closely - בקפידה, בתשומת לב, באופן קפדני
+shooting - ירי, צילום, צילומים
+elsewhere - במקום אחר, לא כאן
+conservative - שמרן, מסורתי
+shock - הלם, זעזוע, להמם, לזעזע
+demonstrate - להדגים, להראות, להוכיח
+rush - להמהר, למהר, בהלה, פרץ
+whereas - בעוד ש, ואילו
+acceptable - מקובל, קביל
+satisfied - מרוצה, שבע רצון
+sentence - לגזור דין, לגזור עונש
+wealth - עושר, הון
+venue - אולם, מקום אירוע
+vital - חיוני, מהותי
+obligation - חובה, מחויבות
+insight - תובנה, הבנה
+outcome - תוצאה, ממצא
+armed - מזויין, חמוש
+partly - חלקית, במידה מסוימת
+hunt - ציד, מצוד
+moral - מוסרי, אתי, לקח
+burn - כווייה
+tough - חזק, קשוח, קשה
+incident - תקרית,אירוע,מקרה
+decrease - להתמעט,להפחית,ירידה
+minority - מיעוט,קבוצת מיעוט
+defence - הגנה
+wise - חכם,נבון
+vitamin - וויטמין,ויטמין
+widely - נרחב,באופן נרחב,במקומות רבים
+emotional - רגשי,רגשני
+fault - טעות,אשמה,פגם
+silk - משי
+hurt - כאב,פגיעה
+slip - להחליק,להכניס בשקט
+witness - עד,להעיד
+assess - להעריך,לבחון
+loose - רופף,רפוי,רחב
+increasingly - יותר ויותר,בהדרגה יותר
+routine - שגרתי,רגיל
+basically - בעצם,באופן כללי
+pace - קצב,מהירות,לשמור על קצב
+wage - שכר,משכורת
+observation - תצפית,התבוננות,הערה
+opposition - התנגדות,אופוזיציה
+recall - להיזכר,לזכור
+rapidly - במהירות רבה,מהר מאוד
+vast - עצום,נרחב
+outline - מתווה,סקיצה
+wrap - לעטוף,לכרוך
+licence - רישיון,אישור
+discipline - משמעת,אימון
+commonly - בדרך כלל,לעתים קרובות
+inform - להודיע, ליידע
+cry - לבכות, בכה, צעקה
+largely - בעיקר, לרוב
+stretch - למתוח, להאריך, קטע, מרחק
+furthermore - יתרה מזו, בנוסף
+decline - לדחות, לרדת, ירידה, הידרדרות
+adopt - לאמץ, לקבל
+outer - חיצוני, חיצוני יותר
+crop - יבול, תבואה
+reputation - מוניטין, שם
+curve - עקומה, פנייה, להתעקם
+passage - קטע, מעבר
+logical - לוגי, הגיוני
+criticism - ביקורת, הערה שלילית
+initially - תחילה, בהתחלה, ראשית
+pointed - מחודד, חד
+mistake - לטעות, לשגות
+mineral - מינרל, חומר מינרלי
+fortune - מזל, גורל, הון
+exploration - חקירה, חיפוש, חקר
+tune - מנגינה, לחן, שיר
+slave - עבד, משועבד
+ethical - אתי, מוסרי
+struggle - להתאמץ, להיאבק, מאבק, מאמץ
+ultimately - לבסוף, בסופו של דבר
+artificial - מלאכותי, לא טבעי
+constantly - תמיד, ללא הפסקה, תדיר
+resolve - לפתור, להחליט
+bunch - צרור, אשכול, חבורה
+lung - ריאה, ריאות
+tale - סיפור,מעשייה
+opposed - מתנגד,נגד
+cure - לרפא,מרפא,תרופה
+harm - נזק,פגיעה,להזיק
+engage - להשתתף,להיות מעורב
+suspect - לחשוד,חשוד
+crucial - חיוני,קריטי
+pitch - גובה הצליל,טון
+offensive - פוגעני,פוגע
+dozen - תריסר
+occasionally - לפעמים,לעתים
+apparent - נראה,ברור
+recover - להחלים,להתאושש
+fold - קפל
+approve - לאשר,להסכים
+desperate - נואש, נואשת
+participant - משתתף, משתתפת
+drag - לגרור, למשוך
+rely - להסתמך, לסמוך
+silence - שקט, דממה
+organ - איבר
+satisfy - לשביע רצון, לספק
+shelter - מקלט, מחסה, להגן
+preserve - לשמר, לשמור
+praise - שבח, לשבח, הלל
+realistic - ריאלי, מציאותי
+float - לצוף, לרחף
+acquire - להשיג, לרכוש
+retain - להשאיר, לשמור
+tunnel - מנהרה
+distribute - לחלק, להפיץ
+dramatic - דרמטי, מרגש
+nevertheless - למרות זאת, עם זאת
+flame - להבה
+elderly - קשיש, מבוגר
+extraordinary - יוצא דופן, מיוחד
+illustration - איור, המחשה
+construct - לבנות, להקים
+detect - לגלות, לזהות
+complicated - מסובך, מורכב
+collapse - להתמוטט, לקרוס
+barrier - מכשול, מחסום
+arise - להתרחש, לצוץ
+reveal - לחשוף, להראות
+strict - קפדן, מחמיר
+enquiry - שאלה, בירור
+intense - עוצמתי, עז
+steady - יציב, קבוע
+blame - להאשים, אשמה, להטיל אשמה
+decent - הולם, סביר
+anger - כעס, זעם
+rid - להיפטר מ, להסיר
+alter - לשנות, לשנות קלות
+reward - תגמול, פרס, לתגמל
+artistic - אמנותי, יצירתי
+slight - קל, מועט
+deeply - לעומק, מאוד, עמוקות
+pursue - לרדוף אחר, לשאוף ל
+grab - לתפוס, לחטוף
+observe - להתבונן, לשים לב, להבחין
+bacteria - חיידק, חיידקים
+transform - להפוך, לשנות
+bullet - קליע, כדור
+encounter - להיתקל, מפגש, להיתקל ב
+notion - רעיון, מושג, דעה
+defend - להגן, להגן על
+aggressive - תוקפני, אגרסיבי
+dig - לחפור
+deny - להכחיש, לסרב
+folding - מתקפל, שניתן לקיפול
+prospect - סיכוי, אפשרות
+cite - להזכיר, לצטט, לציין
+imagination - דמיון, יכולת דמיון
+shade - צל
+rhythm - קצב
+unexpected - לא צפוי,פתאומי
+characteristic - מאפיין,תכונה,אופייני
+defeat - להביס,תבוסה
+shame - בושה,חרפה
+wherever - בכל מקום ש,לא משנה איפה
+surround - להקיף,להתגודד סביב
+divide - חלוקה,פער,הפרדה
+deserve - להגיע לו,להיות ראוי ל
+nerve - אומץ,עצב
+acknowledge - להכיר,להודות
+impressed - מתרשם,נדהם
+slope - מדרון,שיפוע
+lean - להישען,להטות
+excuse - תירוץ,להתנצל
+courage - אומץ,גבורה
+settle - להסדיר, להרגיע, להתיישב, להחליט
+propose - להציע
+criterion - קריטריון, מדד
+phenomenon - תופעה, אירוע
+conscious - בהכרה, מודע
+remark - להעיר, הערה
+convinced - משוכנע, בטוח
+gradually - בהדרגה, לאט לאט
+afterwards - לאחר מכן, אחר כך
+opponent - יריב, מתחרה
+wound - פצע, לפצוע
+elect - לבחור
+sticky - דביק, נדבק
+delight - לשמח, תענוג
+declare - להכריז, להצהיר
+affair - אירוע, פרשה, רומן
+heel - עקב
+justify - להצדיק
+possess - להחזיק, להיות בעל
+hollow - חלול, ריק מבפנים
+harmful - מזיק
+mysterious - מסתורי
+pose - להעמיד, להוות
+nightmare - סיוט
+impose - להטיל, לכפות
+favour - להעדיף, לתמוך ב
+urge - להפציר, לעודד
+creature - יצור, חיה
+sympathy - חמלה, השתתפות
+resist - להתנגד, לעמוד בפני
+bent - עקום, כפוף
+interpret - להסביר, לפרש
+bitter - מר, מריר, ממורמר
+honour - כבוד, הוקרה
+illustrate - להמחיש, להראות, לאייר
+shallow - רדוד, שטחי
+pile - ערימה, צבר, ערימה
+humour - הומור, חוש הומור
+offence - עבירה, עלבון, פגיעה
+decoration - קישוט, עיטור
+adapt - להתאים, להסתגל
+neat - מסודר, נקי, נחמד
+imply - לרמוז, לרמז על
+critic - מבקר, פרשן
+enthusiasm - התלהבות
+confusing - מבלבל, בלתי ברור
+weakness - חולשה, נקודת תורפה
+scream - לצרוח, לצעוק, צרחה, זעקה
+emerge - להופיע, להתברר, לצוץ
+pupil - תלמיד, אישון
+expectation - ציפייה, ציפיות
+interrupt - להפריע, לקטוע
+shocked - בהלם, מזועזע
+delighted - מאושר, שמח, מרוצה
+judgement - שיקול דעת, חרטה, להתחרט
+regret - להתחרט, חרטה
+oppose - להתנגד
+lively - תוסס, נמרץ, עליז
+sweep - לחשוף, להראות
+expose - לחשוף, להציג, לפרסם
+inspire - לעורר השראה,להלהיב
+stiff - נוקשה,קשיח
+accompany - ללוות,להצטרף
+hesitate - להיסס,להתלבט
+rub - לשפשף,למרוח
+emphasize - להדגיש,להבליט
+steep - תלול,חד
+forgive - לסלוח
+depressed - מדוכא,עצוב מאוד
+wealthy - עשיר,אמיד
+govern - לשלוט,לנהל
+feather - נוצה
+owe - להיות חייב,לחייב
+melt - להימס,למוס
+curved - מעוקל,קמור
+swear - להישבע,לקלל
+threaten - לאיים
+enthusiastic - נלהב,התלהב
+anxious - מודאג,לחוץ
+insist - להתעקש
+deliberately - במכוון,בכוונה
+obey - לציית,להישמע
+multiply - להכפיל,להתרבות
+humorous - משעשע,הומוריסטי
+dominate - לשלוט,להשתלט
+abandon - לנטוש,לעזוב
+psychologist - פסיכולוג,מטפל נפשי
+beg - להתחנן,לבקש בתחינה
+sincere - כנה,אמיתי
+dismiss - לפטר,לדחות
+deliberate - בכוונה,שקול,מְחושָׁב
+impress - להרשים,לגרום להתפעלות
+circumstance - נסיבה,מצב,תנאי
+whisper - ללחש,לחישה
+unconscious - לא בהכרה,מחוסר הכרה
+ashamed - מתבייש,נבוך
+stare - להביט ממושך,להביט בעקשנות
+upwards - למעלה,כלפי מעלה,מעלה
+depressing - מעציב,מדכא
+offend - להעליב,לפגוע
+criticize - לבקר,להעביר ביקורת
+accuse - להאשים,להטיל אשמה
+dishonest - לא ישר,מרמה,מטעה
+impatient - לא סבלני,חסר סבלנות
+downwards - למטה,כלפי מטה,מטה
+bear - לעמוד ב, לשאת, לסבול
+close - סיום, סגירה
+long-term - ארוך טווח, לטווח ארוך
+pension - קצבה, פנסיה
+plus - נוסף, בנוסף, פלוס
+tear - לקרוע, קרע
+tear - דמעה, דמעות
+wind - ללפף, להתפתל
+can - פחית, יכול
+one - אחד
+do - לעשות
+like - לאהוב, כמו, חיבה
+last - אחרון, להימשך
+long - ארוך, במשך זמן רב
+live - לגור, לחיות, בשידור חי, חי
+second - שני, שנייה
+light - קל, אור
+close - קרוב, לסגור, סגירה
+bank - בנק
+kind - אדיב, סוג
+match - משחק, להתאים
+minute - דקה, זעיר
+lie - לשקר, שקר
+o'clock - בדיוק בשעה, בשעה
+info - מידע
+terms - תנאים, מונחים
+forum - פורום, פלטפורמה
+index - אינדקס, מפתח
+rating - דירוג, ציון
+password - סיסמה
+audio - אודיו, שמע
+making - הכנה, יצירה, עשייה
+id - איד, תת-האני
+format - פורמט, תבנית, עיצוב
+electronics - אלקטרוניקה, ציוד אלקטרוני
+database - מסד נתונים, מאגר נתונים
+federal - פדרלי, ממשלתי מרכזי
+mortgage - משכנתא, הלוואה לדיור
+corporation - תאגיד, חברה גדולה
+teens - גיל העשרה, בני נוער
+bid - הצעה, להציע, הצעת מחיר
+logo - לוגו, סמל מסחרי
+registration - הרשמה, רישום
+mode - מצב, אופיין פעולה
+super - מעולה, מצוין, סופר
+foundation - יסוד, בסיס, קרן
+prior - קודם, קודם לכן, טרום
+navigation - ניווט, התמצאות
+kit - ערכת, ערכת כלים, קיט
+retail - קמעונאות, קמעונאי
+input - קלט, הזנה, נתון
+valid - תקף, בתוקף, חוקי
+testing - בדיקה, בדיקות, ניסוי
+abstract - מופשט, אבסטרקטי
+output - פלט, תפוקה, תוצאה
+resolution - החלטה, פתרון, ניסיון להחליט
+assistance - סיוע, עזרה
+graphics - גרפיקה, תמונות, עיצובים חזותיים
+protein - חלבון, פרוטאין
+transportation - תחבורה, הובלה
+membership - חברות, חברות במועדון, מנוי
+moving - מרגש, נוגע ללב
+programming - תכנות, כתיבת קוד
+evaluation - הערכה, שיפוט
+monthly - חודשי
+basket - סל, סלסלה
+weekly - שבועי
+installation - התקנה, הצבה
+auction - מכירה פומבית, מכרז
+random - אקראי, מקרי
+certificate - תעודה, אישור
+motion - תנועה, הצעה
+trading - מסחר, סחר
+coverage - כיסוי, סיקור
+naked - עירום, חשוף
+publishing - הוצאה לאור,פרסום
+palm - כף היד
+manufacturing - ייצור,תעשייה
+fantasy - פנטזיה,דמיון
+bug - חרק,תקלה
+rose - ורד
+joint - משותף,מפרק
+reporting - דיווח,כתיבה עיתונאית
+nursing - סיעוד,אחיות
+recovery - החלמה,שיקום
+comprehensive - מקיף,מלא
+universal - עולמי,כללי
+counter - דלפק,להתנגד,להפריך
+automatically - אוטומטית,באופן אוטומטי
+workshop - סדנה,סמינר מעשי
+extension - הארכה,תוספת
+golden - זהוב,בעל ערך
+lighting - תאורה,אור
+gene - גן
+icon - אייקון,סמל
+delete - למחוק,מחק
+aids - סיוע,עזרה,עזרים
+graphic - גרפי,מפורט
+tag - תג,תווית,לתייג
+framework - מסגרת,תשתית
+disk - דיסק,כונן
+revenue - הכנסה,הכנסות
+gaming - גיימינג,משחקי וידאו
+clip - מהדק,קליפ,סיכה
+partnership - שותפות
+editorial - מאמר מערכת, עריכתי
+economics - כלכלה
+acid - חומצה, חומצי
+failed - נכשל, כושל
+ultimate - סופי, מוחלט, הטוב ביותר
+forecast - תחזית, לחזות
+accuracy - דיוק
+dynamic - דינמי, דינמיקה, פעיל
+gender - מגדר, מין
+agriculture - חקלאות
+infrastructure - תשתית, תשתיות
+nutrition - תזונה
+instant - מיידי, מיידית
+automatic - אוטומטי, אוטומטית
+healthcare - שירותי בריאות, טיפול רפואי
+participation - השתתפות, מעורבות
+convention - כנס, ועידה
+principal - ראשי, עיקרי, מנהל בית ספר
+cruise - שיט, הפלגה, לשוט
+dealer - סוחר, מוכר
+nearby - קרוב, סמוך, בקרבת מקום
+exposure - חשיפה
+signature - חתימה
+circuit - מעגל, מסלול
+hip - ירך, מפרק הירך
+promotion - קידום, מבצע
+dot - נקודה, נקודה קטנה
+hidden - מוסתר, נסתר, חבוי
+revision - תיקון, עדכון, עריכה
+conservation - שימור, שמירה
+evolution - אבולוציה, התפתחות
+operator - מפעיל, מפעילה, מפעיל שירות
+usage - שימוש, שימושים
+ink - דיו
+lane - נתיב, מסלול, נתיב תנועה
+sporting - ספורטיבי, הוגן
+organic - אורגני, טבעי
+equivalent - שווה ערך, מקביל
+curriculum - תוכנית לימודים, תוכן הלימודים
+investor - משקיע, משקיעה
+elementary - בסיסי, יסודי
+exit - יציאה, לצאת
+highway - כביש מהיר, כביש ראשי
+booking - הזמנה, שריון
+portion - חלק, מנה, קטע
+notebook - מחברת
+disabled - נכה, מושבת, מוגבל
+retirement - פרישה, יציאה לגמלאות
+visa - ויזה
+lens - עדשה
+democratic - דמוקרטי
+bound - קשור, מחויב, מוגבל
+recognition - הכרה, זיהוי, הוקרה
+territory - שטח, טריטוריה
+disability - נכות, מוגבלות
+extensive - נרחב, מקיף
+affordable - בר-השגה, במחיר סביר
+outstanding - מצוין, יוצא מן הכלל
+tournament - טורניר, תחרות
+terminal - סופי, מסוף, טרמינל
+empire - אימפריה, קיסרות
+newly - זה עתה, לאחרונה
+expansion - התרחבות, הרחבה
+downtown - מרכז העיר,לב העיר,מרכז מסחרי
+implement - ליישם, לממש
+sufficient - מספיק
+awareness - מודעות, הכרה
+governor - מושל
+democracy - דמוקרטיה
+insert - להכניס, לשים
+biological - ביולוגי
+romance - רומן, רומנטיקה, סיפור אהבה
+bargain - מציאה, עסקה טובה
+satisfaction - סיפוק, שביעות רצון
+intellectual - אינטלקטואלי, אינטלקטואל
+carbon - פחמן
+interaction - אינטראקציה, יחסי גומלין
+dependent - תלוי, תלויה
+mechanical - מכני
+applicant - מועמד, מבקש
+diversity - מגוון, גיוון
+deposit - פיקדון, להפקיד
+seminar - סמינר
+specify - לציין, לפרט, להגדיר
+concrete - בטון, מוחשי
+completion - השלמה, סיום
+voting - הצבעה
+consumption - צריכה, שימוש
+consultant - יועץ
+ownership - בעלות
+sustainable - בר-קיימא, מקיים
+innovation - חדשנות, חידוש
+parallel - מקביל, סימולטני
+bold - נועז, אמיץ, בולט
+opera - אופרה, מופע אופרה
+asset - נכס, יתרון
+exception - יוצא מן הכלל, חריג
+duration - משך, תקופה
+fabric - בד, מרקם, חומר
+primarily - בעיקר, בעיקרו
+recruitment - גיוס, גיוס עובדים
+cute - חמוד, מקסים
+expertise - מומחיות, ידע מקצועי
+mechanism - מנגנון, שיטה
+welfare - רווחה, סיוע
+peer - בן-גיל, עמית, שווה-מעמד
+innovative - חדשני, פורץ דרך
+legend - אגדה, דמות מפורסמת, סיפור עתיק
+monster - מפלצת, יצור מפחיד
+formation - תצורה, צורה, היווצרות
+rail - מסילה, מעקה
+determination - נחישות, החלטיות
+animation - אנימציה, סרט מצויר
+rob - לשדוד, לגנוב בכוח
+ongoing - מתמשך, שממשיך
+era - תקופה, עידן
+analyst - אנליסט, מנתח נתונים
+attachment - קובץ מצורף, התקשרות, חיבור רגשי
+comic - מצחיק,קומיקס,הומוריסטי
+jet - מטוס סילון, מטוס מהיר
+crack - סדק, חריץ
+craft - מלאכה, אמנות-יד, מיומנות, ליצור
+terrorism - טרור, טרוריזם
+ethnic - אתני, עדתי
+vertical - אנכי, מאונך
+interpretation - פרשנות, פירוש
+deck - סיפון, דק, מרפסת
+temple - מקדש, רקה
+genetic - גנטי, תורשתי
+immigration - הגירה, עלייה
+inquiry - בירור, שאלה, חקירה
+exhibit - להציג, תערוכה, פריט
+visible - נראה, גלוי
+receiver - מקבל, מקלט
+progressive - מתקדם, פרוגרסיבי
+championship - אליפות, תחרות
+depression - דיכאון, שפל כלכלי
+tissue - טישו, מפית נייר
+fraud - הונאה, רמאות
+workplace - מקום עבודה
+clinic - מרפאה, קליניקה
+packet - חבילה, אריזה קטנה
+placement - מיקום, הצבה, שיבוץ
+subsequent - לאחר מכן, הבא
+mayor - ראש העיר, ראש העירייה
+adequate - מספיק, מספק, הולם
+hence - לפיכך, לכן
+occupation - מקצוע, עיסוק, תעסוקה
+radiation - קרינה
+overseas - בחו"ל, מעבר לים
+globe - גלובוס, כדור הארץ
+medication - תרופה, טיפול תרופתי
+pride - גאווה, תחושת גאווה
+independence - עצמאות, חופש החלטה
+survival - הישרדות, שימור חיים
+screening - סינון, בדיקה
+lifetime - משך חיים, אורך חיים
+puzzle - חידה, פאזל
+penalty - קנס, עונש
+casual - לא רשמי, קליל
+divorce - גירושין, התגרשות
+boost - דחיפה, חיזוק, הגברה
+scholarship - מלגה, מענק לימודים
+pension - פנסיה, קצבת זקנה
+diverse - מגוון, רב-גוני
+genuine - אמיתי, כנה
+overnight - בלילה, בין־לילה, עד למחרת
+exceed - לחרוג, לעבור
+probability - סבירות, הסתברות, סיכוי
+literary - ספרותי
+pill - כדור, גלולה, טבליה
+theft - גניבה, גזל
+seeker - מחפש, מבקש
+wisdom - חכמה, תבונה
+deadline - מועד אחרון, דדליין
+shore - חוף, שפת המים
+destruction - הרס, חורבן, השמדה
+disorder - הפרעה, מחלה
+conventional - מקובל, מסורתי, שגרתי
+habitat - בית גידול, סביבה טבעית
+punk - פאנק, פאנקיסט
+besides - מלבד, בנוסף, חוץ מ
+collector - אספן, אוסף
+convenience - נוחות, נוחיות
+terror - אימה, פחד עז
+clerk - פקיד, פקיד בחנות
+orchestra - תזמורת
+moreover - יתרה מזאת, בנוסף לכך, חוץ מזה
+lottery - הגרלה, לוטו
+aside - לצד, הצידה
+trace - עקבה, סימן, לעקוב, לאתר
+voluntary - התנדבותי, מרצון
+consult - להתייעץ, לפנות ל
+greatly - במידה רבה, מאוד
+arrow - חץ
+weird - מוזר, משונה
+oxygen - חמצן
+stroke - מכה, שבץ
+headquarters - מטה, משרד ראשי
+hook - וו, קרס, לתלות
+proceed - להמשיך, להתקדם
+timing - תזמון
+donation - תרומה
+workforce - כוח אדם, כוח-עבודה
+founder - מייסד, מייסדת
+steam - קיטור, אדים
+restore - לשחזר, לשקם, להחזיר
+variation - שינוי, שונות, וריאציה
+chase - רדיפה, מרדף, לרדוף
+fame - תהילה, פרסום
+extract - להוציא, לחלץ, קטע, תמצית
+eliminate - להסיר, לחסל, להיפטר מ
+preference - העדפה, בחירה מועדפת
+shaped - בצורה של, מעוצב
+instantly - מייד, מידית, באופן מיידי
+artwork - יצירת אמנות, יצירה, עבודת אמנות
+terrorist - מחבל, טרוריסט
+suffering - סבל, ייסורים
+neutral - נייטרלי, שאינו נוטה לצד
+rat - עכברוש, חולדה
+spectacular - מרהיב, מרשים
+jury - מושבעים, חבר מושבעים
+potentially - יתכן, באופן פוטנציאלי, עשוי
+considerable - ניכר, משמעותי
+alien - זר, חייזר, חוצני
+thesis - תזה, עבודת מחקר
+frequent - תדיר, לעתים תכופות
+distinct - מובהק, מובחן, שונה
+hopefully - בתקווה
+differ - להיות שונה, להיבדל
+candle - נר
+formerly - בעבר, קודם
+comparative - השוואתי, יחסתי
+strictly - בקפדנות, במפורש
+psychological - פסיכולוגי, נפשי
+elegant - אלגנטי, מהודר
+margin - שוליים, רווח
+fake - מזויף, לא אמיתי
+commander - מפקד
+interval - הפסקה, מרווח
+spare - נוסף, רזרבי, להקדיש, לחסוך
+proportion - יחס, חלק, שיעור
+significance - חשיבות, משמעות
+scenario - תרחיש, תסריט
+exotic - אקזוטי, זר, בלתי רגיל
+mate - חבר, בן־זוג, להזדווג, להתאים
+grocery - מכולת, חנות מכולת, מצרכים
+emission - פליטה, פליטת גזים, פליטות
+balanced - מאוזן
+exclude - לא לכלול, להוציא, למנוע
+anxiety - חרדה, דאגה, חשש
+prompt - לעורר, לגרום, להזכיר
+precious - יקר, יקר ערך, נערץ
+annually - שנתי, מדי שנה, בכל שנה
+essentially - בעצם, בעיקר, במהותו
+isolated - מבודד, מנותק, בודד
+compound - תרכובת, תערובת
+technological - טכנולוגי, טכני
+demonstration - הפגנה, מחאה
+addiction - התמכרות, תלות
+identical - זהה, שווה בדיוק
+observer - צופה, משקיף
+somehow - איכשהו, באופן כלשהו
+adjust - להתאים, לכוונן, לשנות קלות
+sophisticated - מתוחכם, משוכלל, מתורבת
+darkness - חושך, חשיכה
+manufacture - לייצר, לייצור
+challenging - מאתגר, קשה אך מעניין
+landing - נחיתה, מנחת המדרגות
+composer - מלחין
+bias - הטיה, דעה קדומה
+dairy - מוצרי חלב, חלב
+tap - ברז, להקיש, לנקוש
+additionally - בנוסף, נוסף לכך
+martial - צבאי, לחימה, לחמי
+wheat - חיטה
+unity - אחדות, איחוד
+parade - מצעד, תהלוכה
+trigger - טריגר, גורם מעורר, לעורר
+fever - חום, קדחת
+inflation - אינפלציה, עליית מחירים
+reasonably - באופן סביר, יחסית
+treasure - אוצר, נכס יקר
+limitation - הגבלה, מגבלה
+curious - סקרן, סקרנית
+stunning - מהמם, מדהים, מרהיב
+ton - טון
+immune - חסין, מוגן
+incorrect - שגוי, לא נכון
+perception - תפיסה, הבנה, ראייה
+canal - תעלה
+dive - לצלול, צלילה, לקפוץ למים
+assumption - הנחה, השערה
+incentive - תמריץ
+assure - להבטיח, להרגיע
+brick - לבנה
+shortly - בקרוב, בעוד זמן קצר
+cabin - בקתה, בקתת עץ
+journalism - עיתונאות
+interact - לתקשר, ליצור אינטראקציה, לפעול יחד
+gorgeous - מדהים,מרהיב,מדהים לעין
+tribe - שבט
+skilled - מיומן,מוכשר
+confusion - בלבול,התבלבלות
+medal - מדליה
+harbour - נמל,מבטח למעגן
+bat - עטלף,מחבט
+precise - מדויק
+cave - מערה
+creativity - יצירתיות
+overcome - להתגבר,לגבור על
+inspector - מפקח,בודק
+trap - מלכודת,פח
+fool - טיפש
+racial - גזעי
+integrate - לשלב, לאחד
+jail - כלא, בית סוהר
+scratch - שריטה, לגרד
+rocket - רקטה, טיל
+nasty - מגעיל, מרושע
+invasion - פלישה
+strengthen - לחזק, להגביר
+motivation - מוטיבציה, דחף
+consistently - בעקביות, בהתמדה
+subsequently - לאחר מכן, בהמשך
+thumb - אגודל
+restriction - הגבלה, איסור
+incorporate - לשלב, לכלול
+dominant - דומיננטי, שולט
+sponsorship - חסות, מימון
+fraction - שבר, חלק
+uncertainty - אי־וודאות, חוסר וודאות
+marker - טוש סימון, טוש, מרקר
+beneficial - מועיל, מיטיב
+fabulous - נפלא, מדהים, נהדר
+literally - מילולית, באופן מילולי, ממש
+spice - תבלין
+tension - מתח, מתיחות
+envelope - מעטפה
+remarkable - יוצא דופן, מדהים, ראוי לציון
+assign - להקצות, למנות, להטיל
+accommodate - להכיל, לאכסן, להתאים
+lyric - מילות שיר, מילים של שיר
+dump - להשליך, לזרוק
+warming - חימום, התחממות
+entrepreneur - יזם, יזמת
+excessive - מופרז, מיותר, מוגזם
+consequently - לכן, כתוצאה מכך, בעקבות זאת
+freely - בחופשיות, באופן חופשי, ללא הגבלה
+briefly - בקצרה, לזמן קצר
+genius - גאון, מבריק
+barely - בקושי, כמעט שלא
+balloon - בלון
+urgent - דחוף
+indication - סימן, רמז, אינדיקציה
+roughly - בערך, בקירוב
+accurately - בדיוק, במדויק
+thoroughly - ביסודיות, באופן יסודי
+questionnaire - שאלון
+dare - להעז
+conspiracy - קנוניה, קשר
+evident - ברור, מובן
+tackle - לטפל, להתמודד, עצירה (כדורגל)
+panic - בהלה, פאניקה
+basement - מרתף
+efficiently - ביעילות, באופן יעיל
+textbook - ספר לימוד, ספר לימודי
+entertaining - מבדר, מהנה
+hypothesis - השערה, היפותזה
+precisely - בדיוק, במדויק
+widespread - נפוץ, נרחב
+homeless - חסר בית, ללא קורת גג
+publicity - פרסום, חשיפה ציבורית
+marathon - מרתון
+badge - תג, תג זיהוי
+wrist - פרק כף היד
+civilization - ציוויליזציה, חברה מתקדמת
+helmet - קסדה
+tsunami - צונאמי, גל צונאמי
+scholar - מלומד, חוקר אקדמי
+accomplish - להשיג, לבצע, להשלים
+myth - מיתוס, אגדה
+gig - הופעה, עבודה זמנית
+accent - מבטא
+fare - דמי נסיעה, מחיר נסיעה
+herb - עשב תיבול, צמח מרפא
+cliff - צוק, מצוק
+ballet - בלט
+distant - מרוחק, רחוק
+worm - תולעת, תולעת אדמה
+deadly - קטלני, מميت, מסוכן מאוד
+necessity - הכרח, צורך, נחיצות
+obesity - השמנת יתר, שמנת יתר
+survivor - ניצול, שורד
+undertake - להתחייב, לקחת על עצמך, לשאת באחריות
+tear - דמעה, לקרוע, קריעה
+tragedy - טרגדיה, אסון
+lately - לאחרונה, בזמן האחרון
+likewise - באופן דומה, גם, כן
+charming - מקסים, חינני, נעים
+restrict - להגביל, לצמצם, למנוע
+beside - ליד, לצד, לצידו של
+ladder - סולם
+dramatically - באופן דרמטי, בצורה חדה, באופן משמעותי
+negotiation - משא ומתן, מו"מ, משאומתן
+controversial - שנוי במחלוקת, מעורר מחלוקת
+blanket - שמיכה, כיסוי
+pursuit - שאיפה, מאמץ, מרדף
+greenhouse - חממה
+colony - מושבה, קולוניה
+temporarily - זמנית
+transmit - להעביר, לשדר
+hunger - רעב
+surgeon - מנתח
+magnificent - מרהיב, מפואר
+norm - נורמה, תקן מקובל
+fossil - מאובן, שריד מאובני
+therapist - מטפל/ת, מטפל פסיכולוגי
+promising - מבטיח
+thorough - יסודי, מקיף
+cope - להתמודד, להסתדר
+controversy - מחלוקת, ויכוח
+choir - מקהלה
+spokesman - דובר, נציג
+sufficiently - מספיק, באופן מספק
+racism - גזענות
+modest - צנוע, פשוט
+clarify - להבהיר, להסביר
+activate - להפעיל, להניע
+depart - לצאת, לעזוב
+considerably - במידה ניכרת, באופן משמעותי
+useless - חסר תועלת, לא מועיל
+enjoyable - מהנה, נעים
+negotiate - לנהל משא ומתן, להתמקח
+exploit - לנצל, לנצל לרעה
+permanently - לצמיתות, לתמיד, באופן קבוע
+distinguish - להבחין, להבדיל
+patience - סבלנות
+sometime - מתישהו, אי-פעם
+alongside - לצד, ביחד עם
+probable - סביר, צפוי
+appropriately - בהתאמה, כראוי
+withdraw - למשוך, לסגת
+pause - הפסקה, להשהות, לעצור
+globalization - גלובליזציה, עולמיות
+corridor - מסדרון
+rebuild - לבנות מחדש, לשקם
+memorable - בלתי נשכח, זכור
+monument - אנדרטה, מונומנט
+loyal - נאמן, מסור
+spite - זדון, טינה
+guideline - הנחיה, קו מנחה, הוראה
+tendency - נטייה, מגמה
+embrace - לחבק, לקבל, לאמץ
+purely - בלבד, לחלוטין, אך ורק
+skull - גולגולת
+adequately - במידה מספקת, כראוי
+fragment - שבר, חתיכה, קטע
+recruit - מגויס, חייל חדש, לגייס, לצרף
+ambulance - אמבולנס, רכב חירום רפואי
+scandal - שערורייה, פרשה
+rival - מתחרה, יריב
+accountant - רואה חשבון, חשב
+offender - עבריין, פושע
+refugee - פליט, מבקש מקלט
+mechanic - מכונאי, מכונאית
+firmly - בעוצמה, בחוזקה
+outfit - תלבושת, סט בגדים, לבוש
+altogether - לגמרי, בסך-הכול
+equip - לצייד, לספק, מצייד
+compulsory - חובה, הכרחי
+severely - בחומרה, בקיצוניות
+whoever - כל מי ש, מי ש
+regulate - לפקח על, להסדיר, לווסת
+shortage - מחסור, חוסר
+spill - לשפוך, להישפך
+goodness - טוב לב, חסד, (הבעת הפתעה) אוי
+bombing - הפצצה, תקיפה אווירית
+inevitable - בלתי נמנע
+swallow - לבלוע
+cue - רמז, אות, סימן
+drought - בצורת, תקופת יובש
+heal - להחלים, לרפא
+passionate - נלהב, מלא תשוקה
+economist - כלכלן
+litter - אשפה, זבל
+viewpoint - נקודת מבט, השקפה
+cheer - עידוד, צהלות, לעודד
+extensively - בהרחבה, באופן נרחב
+ridiculous - מגוחך, מטופש
+elbow - מרפק
+specialize - להתמחות, להתמקד
+stimulate - לגרות, לעורר
+hilarious - מצחיק מאוד, היסטרי
+unfortunate - מצער, חסר מזל, לא מוצלח
+defender - מגן, מגונן, שומר
+racist - גזעני, גזען
+convey - להעביר, לבטא, לתקשר
+fond - אוהב, מחבב, חיבה ל
+prohibit - לאסור, למנוע
+suspend - להשעות, לתלות, להשהות
+illusion - אשליה, חזיון שווא
+tragic - טראגי, מצער, עצוב מאוד
+stance - עמדה, תנוחה
+derive - להפיק, לנבוע מ, להיווצר מ
+dull - משעמם, קהה, עמום
+critically - בביקורתיות, באופן ביקורתי
+fortunate - בלתי מקובל, לא מקובל
+unacceptable - לא מקובל, בלתי מקובל
+honesty - כנות, יושרה
+suburb - פרוור, שכונה פרברית
+relieve - להקל, להפחית
+evolve - להתפתח, להשתנות
+scare - פחד, להפחיד
+historian - היסטוריון, חוקר היסטוריה
+comprise - להכיל, לכלול
+referee - שופט, שופט משחק
+broadly - באופן כללי, באופן רחב
+speculation - השערה, סברה
+shocking - מזעזע
+anticipate - לצפות, להיערך
+unite - לאחד, להתאחד
+ruin - להרוס, חורבן
+openly - בגלוי, בפתיחות
+convincing - משכנע
+optimistic - אופטימי,אופטימית
+certainty - ודאות
+cheek - לחי,ישבן
+predictable - צפוי,ניתן לחיזוי
+pity - רחמים,חמלה
+accidentally - בטעות,בשוגג
+steadily - בעקביות,באופן קבוע
+undergo - לעבור,לחוות
+troop - כוח,חבורה,גדוד
+inevitably - בלתי נמנע
+nowadays - כיום,בימינו
+perceive - להבחין,להבין,לתפוס
+disappointment - אכזבה
+robbery - שוד
+amusing - משעשע,מצחיק,מבדר
+risky - מסוכן, בעל סיכון
+desperately - בנואשות, בדחיפות רבה
+reinforce - לחזק, לתמוך
+emotionally - רגשית, מבחינה רגשית
+absorb - לספוג, לקלוט
+occupy - לתפוס, למלא
+chop - לקצוץ, לחתוך
+compose - לחבר, ליצור, להרכיב
+miner - כורה, פועל במכרה
+spectator - צופה, משקיף
+obstacle - מכשול, מחסום
+gesture - מחווה, תנועת גוף
+litre - ליטר
+fundamentally - בעיקרון, ביסודיות, באופן יסודי
+metaphor - מטאפורה, דימוי
+furious - זועם, כועס מאוד
+sympathetic - אמפתית, מבין
+isolate - לבודד
+remarkably - להפליא, באופן יוצא דופן
+stall - דוכן, עיכוב
+miserable - אומלל, לא שמח
+trillion - טריליון
+apology - התנצלות
+awkward - מביך, לא נוח
+wander - לשוטט, לנוע בלי כיוון
+relieved - מוקל, מרגיש הקלה
+ancestor - קדמון, קרוב משפחה קדום
+mosque - מסגד
+terribly - נורא, מאוד
+implication - השלכה, רמז, משמעות
+sibling - אח, אחות
+genuinely - באמת, בכנות
+flavour - טעם, ריח
+motivate - לדרבן, לעודד, להניע
+coincidence - צירוף מקרים, במקרה
+confess - להודות, להתוודות
+fulfil - להשלים, לקיים, למלא
+disagreement - אי הסכמה, מחלוקת
+firefighter - כבאי, לוחם אש
+slogan - סלוגן, סיסמה
+classify - לסווג, למיין
+leaflet - עלון, פלייר
+trait - תכונה, מאפיין
+spokesperson - דובר, דוברת
+resign - להתפטר, לעזוב את התפקיד
+recession - מיתון
+astonishing - מדהים, מפתיע
+devote - להקדיש
+discourage - להרתיע, לייאש
+colourful - צבעוני, תוסס
+novelist - סופר
+inherit - לרשת
+spoil - לקלקל, לפנק
+invade - לפלוש, לחדור
+ethic - אתיקה, עיקרון מוסרי
+spokeswoman - דוברת
+broadcaster - משדר, רשת שידור
+disturb - להפריע, להטריד
+forbid - לאסור
+reckon - לחושב, להעריך
+infer - להסיק, לשער
+unfold - לפרוש, לפתוח, להיפתח
+speculate - להשער, להעלות השערות
+tonne - טון (1,000 ק"ג)
+distract - להסיח את הדעת, להפריע
+disappoint - לאכזב
+precede - להקדים, לבוא לפני
+settler - מתיישב
+starve - לרעוב, למות מרעב
+firework - זיקוק/זיקוקים
+erupt - להתפרץ
+inhabitant - תושב
+protester - מפגין
+terrify - להפחיד
+full-time - משרה מלאה, במשרה מלאה
+make-up - איפור, קוסמטיקה
+part-time - חלקי, במשרה חלקית
+short-term - קצר-טווח, לזמן קצר
+so-called - כביכול, מה שנקרא
+rock - סלע, אבן, לנוע מצד לצד
+lead - להוביל, הובלה, יתרון
+ring - טבעת, לצלצל
+rest - מנוחה, לנוח
+race - מרוץ, להתחרות, לרוץ
+wind - רוח, ללפף
+bear - דוב, לשאת, לסבול
+mine - מכרה, שלי
+refuse - לסרב
+copyright - זכויות יוצרים
+shipping - משלוח, שינוע
+directory - מדריך, ספר כתובות, תיקיה
+listing - רשימה, מודעה, פרסום
+thread - חוט, שרשור
+archive - ארכיון, מאגר
+log - יומן, לתעד, לרשום
+auto - אוטו, אוטומטי
+newsletter - ניוזלטר, עלון
+domain - תחום, דומיין
+license - להעניק רישיון, לאשר
+hardware - חומרה, רכיבים פיזיים
+kingdom - ממלכה
+storage - אחסון, שטח אחסון
+availability - זמינות
+bay - מפרץ
+casino - קזינו
+mature - בוגר, בשל, להתבגר, להבשיל
+rental - השכרה, שכירות, דמי שכירות
+browser - דפדפן, דפדפן אינטרנט
+interface - ממשק, חיבור בין מערכות
+enterprise - מיזם, חברה, יזמות
+processing - עיבוד, עיבוד נתונים
+republic - רפובליקה
+filter - מסנן, לסנן, פילטר
+default - ברירת מחדל
+faculty - סגל, צוות הוראה
+maintenance - תחזוקה, אחזקה
+desktop - שולחן עבודה (מחשב), מסך שולחן העבודה
+implementation - יישום, ביצוע, הטמעה
+respective - של כל אחד בנפרד, בהתאמה
+suite - סוויטה, חבילת תוכנה, סט חדרים
+skip - דלג על, לדלג
+gear - גלגל שיניים, הילוך, ציוד
+documentation - תיעוד, מסמכים, הוראות
+clinical - קליני
+commerce - מסחר, סחר
+amateur - חובב, חובבני, לא מקצועי
+oral - בעל פה, אוראלי
+functional - פונקציונלי, תפקודי
+patch - טלאי, חתיכה שמכסה, כתם
+saint - קדוש
+premium - פרימיום, תשלום נוסף, איכות גבוהה
+attorney - עורך דין, פרקליט
+upgrade - שדרוג, לשדרג, שיפור
+administrative - מנהלתי, אדמיניסטרטיבי
+integrated - משולב, אינטגרלי
+configuration - תצורה, קונפיגורציה, סידור
+merchant - סוחר, רוכל, סיטונאי
+compliance - ציות, עמידה בדרישות
+marine - ימי, ימיים
+acceptance - קבלה, הסכמה
+abuse - התעללות, שימוש לרעה
+interactive - אינטראקטיבי, תגובתי
+offering - הצעה, מתנה, תרומה
+variable - משתנה, בלתי קבוע
+applicable - חל, ישים, רלוונטי
+laser - לייזר, קרן לייזר
+dedicated - מסור, מסור/מסורה, מקדיש
+assembly - אסיפה, הרכבה, כינוס
+personnel - צוות, כוח אדם, אנשי צוות
+anonymous - אנונימי, בלתי מזוהה
+alert - ערני,התראה,להתריע,אזעקה
+integration - אינטגרציה,שילוב,השתלבות
+vice - הרגל רע,חטא,מגרה
+ray - קרן,קרן אור
+eligible - זכאי,עומד בתנאים
+handling - טיפול,התנהלות,אחיזה
+residential - למגורים,מגורים,מגורי
+protocol - פרוטוקול,נהלים
+query - שאילתה,שאלה,פנייה
+replacement - תחליף,מחליף,החלפה
+strategic - אסטרטגי,מתוכנן בקפידה
+spam - ספאם,דואר זבל,הודעות לא רצויות
+ministry - משרד,משרד ממשלתי
+legislation - חקיקה,חוק,חוקים
+administrator - מנהל,מנהל מערכת,אדמיניסטרטור
+dual - דו-; כפול
+crystal - גביש, קריסטל
+academy - אקדמיה, מוסד לימוד
+portfolio - תיק עבודות, פורטפוליו
+exclusive - בלעדי, ייחודי
+toll - אגרה, תשלום מעבר
+prevention - מניעה
+utility - תועלת, שירות שימושי, שירות ציבורי
+amendment - תיקון, שינוי, תוספת
+standing - עומד, בעמידה
+bonus - בונוס, תוספת, פרס
+subscription - מנוי, רישום בתשלום
+gambling - הימורים
+provision - אספקה, סידור
+removal - הסרה, הוצאה, העברה
+trademark - סימן מסחרי, סמל מסחרי, מותג רשום
+interior - פנים, פנימי, חלק פנימי
+optical - אופטי, חזותי
+conversion - המרה, שינוי צורה
+serial - סדרתי, שפורסם בחלקים
+broadband - ברודבנד, אינטרנט מהיר
+ratio - יחס, שיעור
+bass - בס (צליל נמוך), דג בס
+prescription - מרשם, מרשם רפואי
+marketplace - שוק, שוק מקוון, אתר מסחר
+remains - שאריות, שרידים
+generic - גנרי, כללי, שאינו מותג
+peak - שיא, פסגה
+transit - מעבר, תחבורה ציבורית
+angel - מלאך, אדם נדיב
+accordance - בהתאם, לפי
+width - רוחב
+array - מערך
+compensation - פיצוי, שכר
+backup - גיבוי, עותק גיבוי
+heritage - מורשת, מסורת
+agricultural - חקלאי
+plug - תקע, פקק, לחבר
+transmission - העברה, שידור
+logic - הגיון, לוגיקה
+identification - זיהוי, תעודה מזהה
+guidance - הדרכה, הנחיה, ייעוץ
+trail - שביל, שובל, לעקוב
+enforcement - אכיפה
+buddy - חבר, ידיד
+poll - סקר, משאל
+notify - להודיע, להודיע ל
+scope - היקף, טווח
+pregnancy - הריון
+biography - ביוגרפיה, תולדות חיים
+upcoming - מתקרב, קרוב
+efficiency - יעילות, חיסכון
+linear - ישר, ליניארי
+reform - רפורמה, שיפור
+alliance - ברית, הסכם שיתוף פעולה
+suck - למצוץ, לשאוב, להיות גרוע
+rear - אחורי, חלק אחורי
+parameter - פרמטר, גבול, ערך
+processor - מעבד, יחידת עיבוד
+supreme - עליון, הכי גבוה
+submission - הגשה, מסירה
+regulatory - רגולטורי, פיקוחי
+inspection - בדיקה, פיקוח
+transaction - עסקה, טרנזקציה
+outlet - מוצא, ערוץ, נקודת מכירה
+execution - ביצוע, הוצאה לפועל, הוצאה להורג
+contractor - קבלן, קבלן משנה
+patent - פטנט, זכות המצאה
+slot - חריץ, משבצת, משבצת זמן
+catalogue - קטלוג, רשימת מוצרים
+behalf - בשם, מטעם
+loop - לולאה, מעגל, מחזור
+resume - להמשיך, לשוב ולהתחיל
+premier - ראשי, מוביל, מצטיין
+consent - הסכמה, רשות, אישור
+audit - ביקורת, בדיקה
+chamber - חדר, אולם
+province - מחוז, פרובינציה
+formula - נוסחה, נוסח
+constitution - חוקה
+consultation - התייעצות, ייעוץ
+resistance - התנגדות
+memorial - אנדרטה, זיכרון
+forth - קדימה, הלאה, מכאן והלאה
+spy - מרגל, מרגלת
+classification - סיווג
+physician - רופא
+cutting - חיתוך, קטע
+superior - טוב יותר, עליון
+magnetic - מגנטי, בעל מגנט
+outlook - {השקפה}, מבט לעתיד
+echo - {הד}, תהודה, להדהד
+grid - {רשת}, סריג
+experimental - {ניסיוני}, התנסותי
+earnings - {הכנסות}, רווחים
+banner - {באנר}, שלט
+charter - {אמנה}, כתב הרשאה
+acquisition - {רכישה}, השגה
+reverse - {להפוך}, ההפך, אחורי
+pulse - {דופק}, פעימה
+strip - {רצועה}, פס, להסיר
+specification - {מפרט}, דרישה
+accessible - {נגיש}, זמין
+representation - {ייצוג}, נציגות
+pump - {משאבה}, לשאוב, לנפח
+legislative - חקיקתי, של הרשות המחוקקת
+trailer - טריילר, עגלה נגררת
+residence - מקום מגורים, מגורים
+density - צפיפות, דחיסות
+statistical - סטטיסטי
+bulk - מרבית, בכמויות גדולות
+sin - חטא
+adoption - אימוץ
+grace - חן, חינניות
+collaboration - שיתוף פעולה
+detection - גילוי, זיהוי
+entity - ישות, גוף
+settlement - הסדר, יישוב
+operational - תפעולי, פעיל
+liberal - ליברלי, פתוח
+corresponding - מקביל, תואם
+excess - עודף, יתר
+mining - כרייה, חציבה
+liberty - חירות, חופש
+commissioner - נציב, ממונה
+reliability - אמינות, מהימנות
+respectively - בהתאמה, לפי הסדר
+productivity - תפוקה, פרודוקטיביות
+crown - כתר, חלק עליון
+diagnosis - אבחון, דיאגנוזה
+gross - מגעיל, ברוטו
+admission - כניסה, הודאה
+seal - כלב-ים, לאטום
+structural - מבני, סטרוקטורלי
+municipal - עירוני, מוניציפלי
+simulation - סימולציה, הדמיה
+layout - פריסה, סידור
+cabinet - ארון, יחידת אחסון
+dose - מנה, מינון
+composition - הרכב, חיבור
+nationwide - ארצי, ברחבי המדינה
+buffer - חוצץ, בולם
+commentary - פרשנות, סיקור
+mutual - הדדי, משותף
+pipeline - תהליך, קו צינורות
+attribute - תכונה, מאפיין, לייחס
+coordinator - מתאם, רכז
+summit - פסגה, כינוס
+substantial - מהותי, משמעותי, גדול
+glance - מבט חטוף, להציץ, הצצה
+foster - לטפח, לעודד, לטפל זמנית
+passing - מעבר, חלוף
+spectrum - ספקטרום, טווח
+venture - מיזם, להעז, להסתכן
+involvement - מעורבות, השתתפות
+disclosure - גילוי, חשיפה
+establishment - מוסד, ארגון
+senator - סנאטור, חבר סנאט
+yield - להניב, תוצרת, תפוקה
+radar - רדאר, מכ"ם
+undergraduate - סטודנט לתואר ראשון, סטודנט באוניברסיטה
+combat - קרב, להילחם, מאבק
+effectiveness - יעילות, אפקטיביות
+ward - מחלקה, רובע
+beast - חיה, חיה פראית, מפלצת
+absence - היעדרות, העדר
+cluster - אשכול, קבוצה
+partial - חלקי, לא שלם
+ranking - דירוג, מיקום בדירוג
+verify - לאמת, לבדוק, לאשר
+copper - נחושת, מתכת אדמדמת
+warehouse - מחסן, אולם אחסון
+violation - הפרה, עבירה
+stability - יציבות, קביעות
+institutional - מוסדי, ארגוני, של המוסד
+solo - סולו, לבד, יחיד
+excellence - מצוינות, מצוינות מקצועית
+vacuum - שואב אבק, ואקום
+quest - מסע חיפוש, חיפוש ממושך
+pioneer - חלוץ, פורץ דרך
+coastal - חופי, סמוך לחוף
+segment - מקטע, חלק
+regardless - ללא קשר, בלי קשר
+latter - השני, האחרון
+syndrome - תסמונת
+attendance - נוכחות, הגעה
+ease - קלות, הקלה, להקל
+arena - ארנה, זירה, איצטדיון
+deputy - סגן, ממלא-מקום
+governance - ממשל, ניהול
+mill - טחנה, מפעל
+chronic - כרוני, מתמשך
+tobacco - טבק
+worship - סגידה, פולחן, לסגוד
+capability - יכולת, כושר
+precision - דיוק, קפדנות
+reproduction - רבייה, העתקה, שחזור
+sole - בלעדי, יחיד
+franchise - זיכיון, רישיון עסקי
+rehabilitation - שיקום, החלמה
+odds - סיכויים, סבירות
+insider - איש מבפנים, מקור פנימי
+integrity - יושרה, יושר
+discrimination - אפליה
+legacy - מורשת, ירושה
+intermediate - ביניים, ברמה בינונית
+pad - רפידה, מטלית, משטח רך
+glory - תהילה, הוד
+versus - נגד, מול, לעומת
+rod - מוט, מקל
+preliminary - מקדים, ראשוני, מקדמי
+suspension - השעיה, הפסקה זמנית
+correction - תיקון, תיקון טעות
+supplement - תוסף, תוספת, השלמה
+infant - תינוק, תינוק
+fluid - נוזל, חומר זורם
+machinery - מכונות, ציוד מכני
+equation - משוואה
+dimension - ממד, מימד
+devil - שטן, שד
+comply - לציית, להיענות, להתאים
+funeral - הלוויה, טקס הלוויה
+orientation - הדרכה, היכרות ראשונית
+swing - נדנדה, להתנדנד
+flexibility - גמישות, גמישותיות
+boundary - גבול, תחום
+elite - אליטה, מובחרים
+spin - סיבוב, להסתובב
+jurisdiction - סמכות שיפוטית, סמכות
+declaration - הצהרה, הכרזה
+noble - אצילי, נשגב
+recipient - מקבל, נמען
+migration - הגירה, נדידה
+judicial - שיפוטי, משפטי
+adjustment - התאמה, כיוונון
+collective - קולקטיבי, משותף
+coalition - קואליציה, ברית
+dawn - שחר, זריחה
+torture - עינוי, לענות
+restoration - שיקום, השבה
+confirmation - אישור, אימות
+supervisor - מפקח, ממונה
+liver - כבד
+liable - אחראי משפטית, צפוי
+petition - עצומה, בקשה רשמית
+literacy - אוריינות, יכולת קריאה וכתיבה
+intervention - התערבות
+modification - שינוי, תיקון, התאמה
+moderate - מתון, בינוני
+assurance - הבטחה, ביטחון
+beam - קורה, קרן (אור)
+minimal - מינימלי, זעום
+allocation - הקצאה, חלוקה
+disposal - השלכה, סילוק
+mask - מסכה, הסוואה
+intent - כוונה, מטרה
+engagement - התחייבות, מעורבות, תיאום
+blade - להב, חוד
+merely - רק, פשוט
+cooperative - שיתופי, משתף פעולה
+transformation - שינוי משמעותי, תמורה
+facilitate - להקל על, לסייע, לאפשר
+subscriber - מנוי, נרשם
+organizational - ארגוני, של ארגון
+dispute - מחלוקת, סכסוך, ויכוח
+adverse - מזיק, שלילי
+discharge - לשחרר, לפלוט
+acute - חמור, חד, חריף
+methodology - שיטת עבודה, מתודולוגיה, שיטה
+sue - לתבוע, להגיש תביעה
+creator - יוצר, בורא
+underlying - יסודי, בסיסי, נסתר
+suicide - התאבדות
+gathering - התכנסות, מפגש, אסיפה
+projection - תחזית, הערכה, חיזוי
+mathematical - מתמטי, מספרי
+specialized - מיוחד, מותאם, ממוקד
+courtesy - נימוס, אדיבות
+injection - הזרקה, זריקה
+protective - מגן, מָגִינִי
+indicator - סמן, מדד, אינדיקטור
+canvas - קנבס, בד לציור
+threshold - סף, נקודת גבול
+parish - קהילה כנסייתית
+cemetery - בית עלמין, בית קברות
+stem - גבעול, מקור, גזע
+opt - לבחור, להחליט
+bishop - בישוף
+constitutional - חוקתי
+mobility - ניידות, תנועה
+prospective - עתידי, צפוי, פוטנציאלי
+coordination - תיאום, קואורדינציה
+activation - הפעלה, הפעלת מערכת
+charm - קסם, חן
+lawn - דשא, מדשאה
+complexity - מורכבות, סיבוכיות
+presidential - נשיאותי, של הנשיא
+legislature - מוסד מחוקק, פרלמנט, בית מחוקקים
+fleet - צי, קבוצת כלי רכב
+theoretical - תיאורטי
+surveillance - מעקב, השגחה
+substitute - תחליף, מחליף
+inclusion - הכללה, שילוב
+civic - אזרחי, עירוני
+authentic - אותנטי, אמיתי
+regime - משטר, שלטון
+architectural - אדריכלי, ארכיטקטוני
+situated - ממוקם, נמצא
+expenditure - הוצאה, הוצאות
+solely - בלבד, רק
+spotlight - זרקור, מוקד תשומת לב
+assault - תקיפה, לתקוף
+junction - צומת, מפגש
+intensive - אינטנסיבי, מרוכז
+noon - צהריים, 12:00
+correspondence - התכתבות, מכתבים, הודעות
+supervision - פיקוח, השגחה
+separation - הפרדה, בידוד, נתק
+testimony - עדות, הצהרה
+mandatory - חובה, מחייב, נדרש
+adjacent - צמוד, סמוך, ליד
+tuition - שכר לימוד, דמי לימוד
+spouse - בן זוג, בת זוג, בן/בת זוג
+surgical - כירורגי, ניתוחי
+deployment - פריסה, הצבה, השקה
+cargo - מטען, סחורות, משא
+burden - נטל, מעמסה, משא
+blend - תערובת, שילוב
+bow - פפיון, קשת, להשתחוות
+probe - חקירה, בדיקה, חקר
+timely - בעיתו, בזמן
+explicit - מפורש, ברור, ישיר
+calculation - חישוב, חשבון
+exceptional - יוצא מן הכלל, מעולה, יוצא דופן
+whilst - בעוד ש, בזמן ש, בעוד
+sensitivity - רגישות, עדינות
+preservation - שימור, שמירה
+interim - זמני, ביניים
+divine - אלוהי, שמיימי, מופלא
+intensity - עוצמה, כוח, חוזק
+abortion - הפלה, הפסקת הריון
+blast - פיצוץ, לפוצץ, להשמיע בעוצמה
+pole - מוט, עמוד
+harvest - קציר, לקצור
+constitute - להוות, להרכיב, לחבר
+sacred - קדוש, מקודש
+synthesis - סינתזה, שילוב
+pond - בריכה, אגם קטן
+dam - סכר
+warrant - צו, הרשאה
+rally - עצרת, התאוששות
+strain - לחץ, עומס, מאמץ
+provincial - מחוזי, פרובינציאלי
+treaty - אמנה, הסכם
+vocal - קולני, בוטה
+toxic - רעיל, מזיק
+span - טווח, משך, לשתרע
+vulnerability - פגיעות, חשיפה
+accountability - אחריות, דין וחשבון
+bench - ספסל, שולחן עבודה
+accordingly - בהתאם לכך, בהתאם, לפיכך
+nursery - מעון יום, גן ילדים
+ash - אפר
+tender - עדין, רך, רגיש
+discretion - שיקול דעת, דיסקרטיות, זהירות
+veteran - ותיק, מנוסה
+integral - חיוני, מהותי, בלתי נפרד
+congressional - קשור לקונגרס, של הקונגרס
+sword - חרב
+absent - נעדר, לא נוכח
+contrary - מנוגד, הפוך, ההפך, להפך
+vessel - אונייה, כלי לאחסון נוזלים, כלי שיט
+equality - שוויון
+companion - בן לוויה, חבר, שותף
+squad - צוות, יחידה, קבוצה קטנה
+execute - לבצע, להוציא לפועל, להריץ
+chaos - כאוס, בלגן, תוהו ובוהו
+accused - נאשם, חשוד
+indigenous - מקומי, ילידי, אנדמי
+anchor - עוגן, עיגון
+corruption - שחיתות, מעילה
+transcript - תמליל, העתק כתוב
+bare - חשוף, ערום, פשוט
+cattle - בקר, פרות, עדר
+radical - רדיקלי, קיצוני, מהפכני
+pit - בור, גומה
+coordinate - לתאם, לסנכרן
+exclusively - בלעדי, רק, באופן בלעדי
+compile - לאסוף, לערוך, להרכיב
+inspiration - השראה, רעיון מעורר
+tribal - שבטי, שייך לשבט
+tribute - מחווה, הוקרה
+thereby - ובכך, כתוצאה מכך
+circulation - מחזור, זרימה, תנועה
+cognitive - קוגניטיבי, מנטלי
+closure - סגירה, סיום, תחושת סגירה
+raid - פשיטה, מבצע פתע
+timber - עץ לבנייה, חומר גלם מעץ
+ruling - פסיקה, החלטה רשמית
+withdrawal - משיכה, נסיגה
+screw - ברג, בורג, להבריג
+intake - צריכה, כניסה
+relevance - רלוונטיות, קשר לנושא
+reflection - הרהור, השתקפות, מחשבה
+grip - אחיזה, אחיזה חזקה
+naval - ימי, ימית
+medieval - ביניימי, ימי־ביניים
+warrior - לוחם
+consensus - הסכמה, קונצנזוס
+horn - קרן, צופר
+hazard - סכנה, סיכון
+mainland - היבשה, היבשת הראשית
+snap - להישבר פתאום, לסגור בפתאומיות
+substantially - במידה ניכרת, באופן משמעותי
+bizarre - מוזר, משונה
+handy - נוח, שימושי, בהישג יד
+correlation - מתאם, קורלציה, קשר
+superb - מעולה, מצוין
+transparent - שקוף, גלוי
+boom - בום, זינוק
+inappropriate - בלתי הולם, לא מתאים, לא ראוי
+harmony - הרמוניה, התאמה
+rip - לקרוע
+amend - לתקן, לשנות, לשפר
+hydrogen - מימן
+comparable - ניתן להשוואה, דומה
+advocate - תומך, סניגור, למחות, לתמוך
+vulnerable - פגיע, חשוף
+breed - זן, גזע, להתרבות, לגדל
+mainstream - מקובל, ראשי, מיינסטרים
+colonial - קולוניאלי, של קולוניה
+embassy - שגרירות
+proceeds - הכנסות, כספים שהתקבלו
+horizon - אופק, גבול הידע
+tolerance - סובלנות
+reminder - תזכורת
+simultaneously - באותו זמן, במקביל
+kidney - כליה
+verse - בית, פסוק
+custody - משמורת, אפוטרופסות
+alignment - יישור, התאמה
+consciousness - הכרה, תודעה
+beneath - מתחת, תחת
+mere - רק, בלבד
+surplus - עודף
+appreciation - הערכה, הכרת תודה
+gravity - משיכה, כבידה
+essence - עיקר, מהות
+humanity - אנושות, אנושיות
+twist - לסובב, פיתול, תפנית
+partially - חלקית, באופן חלקי
+minimize - להקטין, לצמצם
+debut - בכורה, הופעה ראשונה
+trio - טריו, שלישייה
+proceeding - הליך, דיון רשמי
+breakdown - תקלה, פירוט
+reconstruction - שיקום, בנייה מחדש
+clarity - בהירות
+encouraging - מעודד, מעורר תקווה
+fate - גורל
+robust - עמיד, חזק
+battlefield - שדה קרב
+ecological - אקולוגי, סביבתי
+donor - תורם
+homeland - מולדת, ארץ מולדת
+eternal - נצחי, תמידי
+rotation - סיבוב, סבב
+productive - פורה, פרודוקטיבי, יעיל
+varied - מגוון, משתנה
+isolation - בידוד, ניתוק
+rational - רציונלי, הגיוני
+grave - חמור, רציני, קבר
+legitimate - לגיטימי, חוקי, מוצדק
+investigator - חוקר, בלש
+footage - חומר וידאו, הקלטה
+worthy - ראוי, זכאי
+duo - צמד, זוג
+lobby - לובי, לשדל
+punch - מכה, להכות
+distinction - הבחנה, הבדל
+tenant - שוכר, דייר
+mercy - רחמים, חמלה
+readily - בקלות, ברצון
+revolutionary - מהפכני, חדשני
+civilian - אזרח, אזרחי
+fatal - קטלני, גורלי
+remedy - תרופה, פתרון
+meaningful - משמעותי, בעל משמעות
+flesh - בשר, רקמה
+retreat - נסיגה, מפלט, להתבודד
+meditation - מדיטציה, התבוננות פנימית
+instrumental - מכריע, מסייע
+shed - להשיל, להסיר, לזרוק
+memo - מזכר, הודעה פנימית
+tide - גאות, שפל
+invisible - בלתי נראה, נסתר
+sheer - תלול, מוחלט, טהור
+commodity - סחורה, מוצר
+bind - לקשור, לחייב
+buck - אייל, דולר
+acre - אקר
+revenge - נקמה
+patrol - סיור, לסייר
+consecutive - ברצף, רצוף
+parliamentary - פרלמנטרי, של הפרלמנט
+barrel - חבית
+deficit - גירעון, חוסר
+renew - לחדש, להאריך
+texture - מרקם
+caution - זהירות, אזהרה
+namely - כלומר
+rebel - מורד, מתקומם
+systematic - שיטתי, מסודר
+magnitude - גודל, היקף, עוצמה
+fundraising - גיוס כספים
+theology - תיאולוגיה
+sake - למען, בשביל
+merit - מעלה, ערך, יתרון
+arbitrary - אקראי, שרירותי
+prominent - בולט, ידוע, חשוב
+retrieve - לאחזר, להשיב, להחזיר
+occasional - מדי פעם, מזדמן
+drain - לנקז, לרוקן
+explicitly - במפורש, בצורה ברורה
+citizenship - אזרחות
+strand - שערה, סיב, גדיל
+lawsuit - תביעה, תביעה משפטית
+hierarchy - היררכיה, דרגתי
+complement - להשלים, להשביח, להעשיר
+cult - כת, פולחן
+passive - פסיבי, לא פעיל
+lap - חיק, על הברכיים
+doctrine - דוקטרינה, עיקרון, אמונה
+consistency - עקביות, יציבות
+rage - זעם, כעס חזק
+incidence - שכיחות, הופעה
+alike - דומה, באופן דומה
+interference - הפרעה, התערבות
+parental - הורי, של הורים
+lesser - קטן יותר, פחות חשוב, נחות
+proposition - הצעה
+allowance - קצבה, דמי כיס
+denial - הכחשה, שלילה
+tremendous - עצום, אדיר, נהדר
+ballot - טופס הצבעה, פתק הצבעה
+validity - תוקף, תקפות
+trustee - נאמן, אפוטרופוס
+realm - ממלכה, תחום, מרחב
+ambassador - שגריר, נציג
+striking - בולט, מרשים, מדהים
+weed - עשב בר, עשב שוטה
+utilize - להשתמש, לנצל, להפעיל
+pledge - הבטחה, התחייבות
+merger - מיזוג, איחוד
+hint - רמז, רמיזה
+reasoning - היגיון, טיעון
+merge - למזג, להתמזג
+privilege - זכות יתר, פריבילגיה, הטבה מיוחדת
+breach - הפרה, פריצה; להפר, לפרוץ
+benchmark - מדד, נקודת ייחוס, קו יסוד
+competent - כשיר, מסוגל, מוסמך
+momentum - תנופה, מומנטום, תנע
+pastor - כומר, רועה קהילה
+contributor - תורם, משתתף, מסייע
+desirable - רצוי, נחשק, מבוקש
+dip - לטבול, לטבול במהירות
+magical - קסום, מכושף, פלאי
+miracle - נס, פלא
+conviction - אמונה נחרצת, הרשעה
+apparatus - ציוד, מכשיר, מתקן
+terrain - שטח, נוף
+nomination - מינוי, מועמדות
+empirical - אמפירי
+dependence - תלות, הסתמכות
+remainder - שארית, יתרה
+intimate - אינטימי, קרוב
+exclusion - החרגה, הדרה
+brutal - אכזרי, ברוטלי
+selective - בררני, סלקטיבי
+sacrifice - הקרבה, להקריב
+suburban - פרברי
+humanitarian - הומניטרי
+nest - קן
+tribunal - בית דין, טריבונל
+cop - שוטר
+adolescent - מתבגר, מתבגרת
+occurrence - אירוע, מקרה
+disclose - לחשוף, לגלות
+mentor - מנטור, מדריך
+sphere - כדור, צורה כדורית
+maximize - למקסם, להגביר עד המקסימום
+workout - אימון, אימון כושר
+likelihood - סבירות, הסתברות
+compromise - פשרה, להתפשר
+align - ליישר, להתאים, לסנכרן
+bless - לברך
+engaging - מעניין, מרתק, מסקרן
+triumph - ניצחון, הישג גדול
+electoral - בחירותי, של בחירות
+surge - עלייה פתאומית, גל, לזנק
+trauma - טראומה, חבלה נפשית
+defensive - מגן, מתגונן, הגנתי
+practitioner - מטפל, איש מקצוע, מומחה
+dumb - טיפש, לא חכם, אילם
+revelation - גילוי, התגלות
+delegation - משלחת, הקצאת סמכויות, ייפוי כוח
+backing - תמיכה, גיבוי, סיוע
+transparency - שקיפות, פתיחות
+endless - אינסופי, בלתי נגמר, ללא סוף
+spine - עמוד השדרה, חוט השדרה
+feat - הישג, מעשה גבורה
+endorsement - המלצה, תמיכה פומבית, אישור
+missile - טיל
+persistent - עקשני, מתמיד, מתמשך
+adaptation - התאמה, עיבוד, הסתגלות
+continually - באופן רציף, שוב ושוב
+communist - קומוניסטי
+verbal - בע״פ, בעל-פה
+presently - כעת, בקרוב
+render - להפוך, לגרום, לספק
+thereafter - לאחר מכן, מעתה והלאה
+forge - לחשל, ליצור, לזייף
+dense - צפוף, דחוס, מסובך
+harassment - הטרדה, התנכלות
+aluminium - אלומיניום
+subtle - עדין, דק, לא בולט
+legendary - אגדי, מיתולוגי
+wit - שנינות, חריפות השכל
+virtue - מעלה, תכונה טובה
+burst - להתפוצץ, להתפרץ
+mandate - צו, הוראה רשמית, מנדט
+fibre - סיב, סיבים, סיבים תזונתיים
+reproduce - לשכפל, להעתיק, להתרבות
+crude - גס, גולמי, לא מעודן
+compute - לחשב, לבצע חישוב
+insertion - הכנסה, החדרה, הוספה
+constraint - מגבלה, אילוץ, גבול
+asylum - מקלט, מחסה, מקלט מדיני
+stake - הימור, סיכון, חלק בבעלות
+cocktail - קוקטייל, משקה מעורב
+costly - יקר, יקר מאוד
+rifle - רובה, נשק קל ארוך
+notable - בולט, ראוי לציון, ידוע
+warfare - לחימה, לוחמה, מלחמה
+forthcoming - צפוי, זמין, פתוח
+detention - עונש ישיבה, מעצר
+gallon - גלון
+psychiatric - פסיכיאטרי
+distinctive - מובהק, בולט, מיוחד
+supportive - תומך, מסייע, מעודד
+enforce - לאכוף
+landlord - בעל הבית, משכיר
+leak - דליפה, נזילה
+compelling - משכנע, מרתק
+turnover - מחזור, תחלופה
+imagery - דימויים, תמונות מילוליות
+competence - יכולת, כשירות
+inadequate - בלתי מספק, לא מספק
+scattered - מפוזר, פזור
+abundance - שפע, עודף
+insufficient - לא מספיק, חסר
+spark - לעורר, להצית, לגרום ל
+pathway - שביל, מסלול, נתיב
+stir - לערבב, להקציף
+tactical - טקטי, מחושב
+prosecution - העמדה לדין, תביעה פלילית, פרקליטות
+viable - ישים, אפשרי, בר־קיימא
+defect - פגם, לקות, תקלה
+loyalty - נאמנות, מסירות
+beloved - אהוב, יקר, נערץ
+whatsoever - בכלל, בשום צורה
+leap - קפיצה, לקפוץ
+manipulation - מניפולציה, תמרון
+trophy - גביע, פרס
+profitable - רווחי, משתלם
+prejudice - דעה קדומה, הטיה, דעה מקדימה
+evolutionary - אבולוציוני, התפתחותי
+tenure - כהונה, תקופת כהונה, קביעות
+regulator - רגולטור, רשות פיקוח, מפקח
+carriage - עגלה, קרון, נשא
+terminate - לסיים, להפסיק, לבטל
+landmark - נקודת ציון, ציון דרך, אתר בולט
+idiot - אידיוט, טיפש, טמבל
+symbolic - סמלי, סימבולי
+demon - שד, שדון
+renowned - מפורסם, נודע, ידוע
+philosophical - פילוסופי, עיוני
+justification - צידוק, נימוק, הצדקה
+manuscript - כתב יד, נוסח, כתב-יד
+inherent - טבוע, מובנה, מהותי
+grief - אבל, יגון, צער
+taxpayer - נישום, משלם מיסים
+deficiency - חוסר, מחסור
+wholly - לגמרי, לחלוטין
+initiate - ליזום, להתחיל, לפתוח
+critique - ביקורת, הערכה
+prevalence - שכיחות, היות נפוץ
+authorize - לאשר, להעניק אישור
+bounce - לקפוץ, להקפיץ, לנענע
+dedication - מסירות, הקדשה, מחויבות
+marginal - שולי, קלוש, מזערי
+collision - התנגשות, פגיעה
+pirate - שודד ים, פיראט
+propaganda - תעמולה, הסתה
+melody - מלודיה, מנגינה, לחן
+burial - קבורה,הלויה
+neglect - הזנחה,להזניח
+discourse - שיח,דיון
+socialist - סוציאליסטי
+slavery - עבדות
+credibility - מעשה,פעולה
+deed - מעשה, פעולה
+sustain - לתמוך, לקיים, להמשיך
+rejection - בעל מניות
+shareholder - בעל מניות, מחזיק מניות
+eager - להוט, נלהב
+counselling - ייעוץ, טיפול ייעוצי
+profound - עמוק, מעמיק
+strive - להשתדל, לשאוף
+sketch - סקיצה, שרטוט
+harsh - קשוח,חמור,קשה
+substitution - החלפה,תחליף,שינוי
+cease - להפסיק,להיגמר,לחדול
+overwhelming - מכריע,עצום,מכביד
+dignity - כבוד,הדר,ערך עצמי
+accumulation - הצטברות,איסוף,גידול
+activist - פעיל,אקטיביסט,פעיל ציבורי
+exploitation - ניצול,ניצול לרעה,שימוש לרעה
+surrender - להיכנע,להתמסר,לוותר
+dub - לכנות,לקרוא בשם,לתת תואר
+niche - נישה,תחום צר,שוק ממוקד
+nonetheless - למרות זאת,אף על פי כן,בכל זאת
+liberation - שחרור,השתחררות,שחרור מידי שליטה
+blessing - ברכה,מתנה טובה,מזל טוב
+presidency - נשיאות,כהונה,תפקיד נשיא
+delicate - עדין, שברירי, רגיש
+intact - שלם, לא פגוע, ללא נזק
+delegate - נציג, שליח
+refuge - מחסה, מקלט, מפלט
+prestigious - יוקרתי, מכובד, בעל יוקרה
+deploy - לפרוס, להציב, להפעיל
+drift - להיסחף, לנדוד, לשוט
+inability - חוסר יכולת, אי-יכולת
+theatrical - תיאטרלי, דרמטי, בימתי
+ritual - טקס, ריטואל, מנהג קבוע
+slam - לטרוק, להטיח, להניח בכוח
+correspond - להתאים, להתכתב, להיות תואם
+straightforward - פשוט, ברור, ישיר
+monopoly - מונופול, שליטה בלעדית
+debris - הריסות, שברים, פסולת
+widow - אלמנה
+troubled - מוטרד, מודאג
+vibrant - תוסס, ססגוני, מלא חיים
+corrupt - מושחת
+correspondent - כתב, עיתונאי
+ignorance - בורות, חוסר ידע
+explosive - נפיץ, חומר נפץ, מתפוצץ
+prosperity - שגשוג, פריחה
+seemingly - לכאורה, כנראה
+breakthrough - פריצת דרך, הישג חשוב
+administer - להעניק, לנהל, להפעיל
+glorious - מדהים, מרהיב, מפואר
+bail - ערבות, שחרור בערבות
+endorse - לתמוך, לאשר
+objection - התנגדות, הסתייגות
+appoint - למנות, למנות לתפקיד
+humble - צנוע, עָנָו
+hostile - עוין, עויין
+diplomatic - דיפלומטי, זהיר, מנומס
+ego - אגו, יוהרה
+conception - תפיסה, רעיון, הבנה
+willingness - נכונות, רצון
+terrific - נהדר, מצוין, עצום
+congregation - קהל מתפללים, קהילה דתית
+misleading - מטעה, מבלבל
+predator - טורף, חיה טורפת
+whereby - שבו, שבעזרתו, שבאמצעותו
+capitalism - קפיטליזם, כלכלת שוק
+inequality - אי-שוויון, חוסר שוויון
+educator - מחנך, מורה, עובד חינוך
+interfere - להתערב, להפריע
+guilt - אשמה
+fade - לדעוך, להתעמעם
+scrutiny - בדיקה קפדנית, בחינה מדוקדקת
+nonsense - שטות, חסר טעם
+mob - המון, קהל פרוע
+monk - נזיר
+conscience - מצפון
+crush - לרסק, למחוץ, להביס
+enthusiast - חובב, נלהב
+meantime - בינתיים
+revival - תחייה, התחדשות
+specimen - מדגם, דגימה, דוגמה
+councillor - חבר מועצה
+influential - בעל השפעה, משפיע
+beneficiary - מוטב, נהנה, מקבל הטבה
+offspring - צאצא, ילד/ה, דור
+clash - עימות, התנגשות, סכסוך
+emergence - הופעה, התהוות, התגלות
+feminist - פמיניסטית, פמיניסטי, תומך בשוויון המגדרי
+compassion - חמלה, רחמים, אמפתיה
+pronounced - ברור, בולט, מובלט
+reign - מלוכה, שלטון, לשלוט
+accountable - אחראי, נתון לאחריות, חייב לדין וחשבון
+appealing - מושך, מפתה, נעים
+stark - נחרץ, חד, חמור
+consolidate - לאחד, לאגד, לחזק
+refusal - דחייה, סירוב
+secular - חילוני, לא דתי, שאינו קשור לדת
+distress - מצוקה, ייסורים, סבל
+notably - בעיקר, במיוחד, באופן בולט
+presumably - כנראה, יסודיתו 'ככל הנראה'
+plea - תחנון, בקשה נרגשת
+prey - טרף
+violate - להפר, לפגוע
+whip - להצליף, להמריץ
+lifelong - לכל החיים
+handful - חופן, קומץ
+expire - לפוג, להסתיים
+midst - אמצע, בלב
+appetite - תיאבון, חשק לאכול
+sensation - תחושה, ריגוש
+morality - מוסר, מוסריות
+successor - יורש, מחליף בתפקיד
+prosecutor - תובע, נציג התביעה
+aide - עוזר, עוזר אישי
+columnist - כותב טורים, טורן
+elaborate - מפורט, מורכב
+descent - ירידה, מוצא
+disturbing - מטריד, מדאיג
+notorious - ידוע לשמצה, מפורסם לרעה
+residue - שארית, משקע
+assert - להצהיר, לטעון
+inspect - לבחון, לבדוק
+casualty - נפגע, קורבן
+designate - למנות, לייעד
+grasp - להבין, אחיזה, לתפוס
+irrelevant - לא רלוונטי, לא חשוב
+shrink - להתכווץ, לצמצם
+fairness - הוגנות, צדק
+quota - קוֹטָה, מכסה
+unprecedented - חסר תקדים, שלא נראה קודם
+frustration - תסכול
+ally - בן ברית, בת ברית
+solidarity - סולידריות, אחדות
+frustrated - מתוסכל, מתוסכלת
+verdict - פסק דין, הכרעה
+nominee - מועמד, מועמדת
+allegedly - כביכול, לכאורה
+rhetoric - רטוריקה, שפה שכנועית
+accelerate - להאיץ, לזרז
+hatred - שנאה, איבה
+manifest - להראות, להתגלות, להפגין
+smash - לשבור, לרסק
+destructive - הרסני, מזיק
+countless - אינספור, רבים מאוד
+sigh - אנחה, להיאנח
+frankly - בכנות, בגלוי
+encouragement - עידוד, תמיכה
+cooperate - לשתף פעולה, לעבוד יחד
+premise - הנחה, יסוד
+epidemic - מגפה, אפידמיה
+realization - הבנה פתאומית, מימוש
+reportedly - לפי הדיווחים, לפי השמועות
+dilemma - דילמה, בחירה קשה
+aesthetic - אסתטי, אסתטיקה
+outbreak - התפרצות, פרץ
+vein - וריד, פס
+lethal - קטלני, מַמית
+succession - רצף, סדרה
+allocate - להקצות, להקציב
+aftermath - השלכות, תוצאות
+squeeze - לסחוט, ללחוץ, להידחס
+amid - בתוך, בין, בעיצומו של
+worthwhile - שווה, כדאי
+ideology - אידאולוגיה, מערכת אמונות
+gut - בטן, תחושת בטן, אינסטינקט
+suspicious - חשדני, חשוד, מעורר חשד
+imprisonment - מאסר, כליאה
+halt - עצירה, להפסיק
+autonomy - אוטונומיה, עצמאות
+slash - לחתוך, לקצץ
+assertion - טענה, הצהרה
+dismissal - פיטורין, דחייה
+supposedly - לכאורה, כביכול
+patron - פטרון, מממן, תומך
+induce - להביא ל, לגרום ל, לעורר
+sovereignty - ריבונות, עצמאות מדינית
+credible - אמין, משכנע, ראוי לאמון
+crawl - לזחול, לזחול על ארבע, לזחול לאט
+rotate - להסתובב, לסובב, להחליף בתור
+fragile - שביר, עדין, רגיש
+wipe - לנגב, למחוק, לנקות
+referendum - משאל עם, רפרנדום
+subsidy - סובסידיה, תמיכה כספית, מענק
+exile - גלות, גולה, גירוש
+reside - לגור, להתגורר, לשכון
+hail - לשבח, לקבל בברכה, לברך
+genocide - רצח עם, השמדת עם
+seldom - לעתים רחוקות, נדיר, בקושי
+vague - מעורפל, לא ברור
+diagnose - לאבחן, לאתר
+curiosity - סקרנות
+thoughtful - מתחשב, אכפתי
+damaging - מזיק, פוגעני
+successive - רציף, עוקב
+philosopher - פילוסוף, הוגה דעות
+lengthy - ממושך, ארוך
+undoubtedly - ללא ספק, בהחלט
+reluctant - מהסס, לא רוצה
+inclined - נוטה, משופע
+utterly - לגמרי, לחלוטין
+solicitor - עורך דין, יועץ משפטי
+glimpse - מבט חטוף, הצצה
+attain - להשיג, להגיע ל
+riot - מהומה, פרעות
+adhere - להיצמד, לדבוק, לעקוב
+enquire - לשאול, לברר
+toss - לזרוק, להשליך
+aspire - לשאוף, לשאוף ל
+fixture - מתקן קבוע, פריט קבוע, אירוע קבוע
+massacre - טבח, רצח המוני
+problematic - בעייתי, מסובך
+assemble - לאסוף, להרכיב, להתכנס
+predominantly - בעיקר, ברובו, בעיקרו
+restraint - התאפקות, שליטה עצמית, מגבלה
+disruption - הפרעה, שיבוש
+manipulate - לתמרן, להשפיע, לנצל
+collaborate - לשתף פעולה, לעבוד יחד
+fierce - עוצמתי, פראי, עז
+resignation - התפטרות, פרישה
+sack - לשים בשק, לפטר
+aggression - תוקפנות, אגרסיביות
+halfway - באמצע, למחצה
+compensate - לפצות, לתת פיצוי
+suspicion - חשד, חשדנות
+privatization - הפרטה, העברה לבעלות פרטית
+peculiar - מוזר, יוצא דופן
+commence - להתחיל, להתחיל באופן רשמי
+obsession - אובססיה, כפייתיות
+grind - לטחון, לעבוד קשה
+albeit - למרות ש, אף על פי ש
+rebellion - מרד, התמרדות
+misery - סבל, ייסורים, אומללות
+sentiment - רגש, דעה, תחושה
+frustrating - מתסכל, מעצבן
+coup - הפיכה, הפיכה צבאית
+dominance - שליטה, עליונות, דומיננטיות
+overly - יותר מדי, באופן מוגזם
+chunk - גוש, חתיכה, קטע
+limb - גפה, יד, רגל
+immense - עצום, אדיר
+capitalist - קפיטליסטי, תומך שוק פרטי
+affection - חיבה, חום, אהבה
+vicious - אכזרי, מרושע
+stimulus - גירוי
+constituency - מחוז בחירה, בוחרים
+invoke - להפעיל, להסתמך על, לפנות אל
+memoir - ספר זיכרונות, ממואר
+dispose - להיפטר מ, להשליך, לפנות
+intriguing - מסקרן, מעניין, מרתק
+flaw - פגם, חסרון, לקות
+conquer - לכבוש, להתגבר על, לנצח
+testify - להעיד, להצהיר
+analogy - אנלוגיה, השוואה, דימוי
+irony - אירוניה, סתירה
+concession - וויתור, הקלה
+nod - להנהן, הנהון
+suppress - לדכא, להשתיק, למנוע
+precedent - תקדים, דוגמה קודמת
+steer - להנחות, לכוון, לנווט
+confession - הודאה, וידוי
+absurd - אבסורדי, מוזר, מגוחך
+motive - מניע, סיבה, מוטיבציה
+infamous - ידוע לשמצה, מפורסם לרעה
+gaze - להביט, להתבונן, מבט ממושך, התבוננות
+assassination - התנקשות, חיסול, רצח פוליטי
+lad - בחור, נער, ילד
+characterize - לתאר, לאפיין
+hostage - בן־ערובה, שבוי
+contention - מחלוקת, ויכוח, מחלוקת קשה
+cater - לספק קייטרינג, לארגן מזון, להגיש אוכל
+simulate - לדמות, לחקות, לחקות במודל
+grin - חיוך רחב, לחייך בחיוך רחב, חיוך
+contempt - בוז, זלזול
+erect - להקים, לבנות, להציב
+confront - להתעמת, להתמודד, לעמוד מול
+inmate - אסיר, דייר בכלא
+thrilled - נרגש מאוד, מתלהב
+indictment - כתב אישום, האשמה רשמית
+flawed - פגום, לקוי
+imminent - קרוב לבוא, צפוי בקרוב
+injustice - עוול, אי-צדק
+slap - סטירה, לסטור
+prescribe - לרשום תרופה, לרשום
+nominate - להציע, למנות, להמליץ
+firearm - נשק חם, כלי ירי
+ideological - אידאולוגי
+bleed - לדמם
+incur - לגרום לעצמך, לעורר על עצמך
+hopeful - מלא תקווה, אופטימי
+predecessor - הקודם, קודמו
+discard - להיפטר, לזרוק, לדחות
+weave - לארוג, לשזור
+insult - עלבון, להעליב
+differentiate - להבחין, להבדיל
+instinct - אינסטינקט, דחף
+empower - להעצים, להעניק כוח
+prevail - לנצח, לגבור
+undermine - להחליש, לערער
+endure - להחזיק מעמד, לסבול
+inhibit - לעכב, למנוע
+oversee - לפקח, להשגיח
+contradiction - סתירה, ניגוד
+tolerate - לקבל, לסבול
+neighbouring - שכני, סמוך
+seize - לתפוס, להשתלט על
+decisive - נחרץ, החלטי
+accomplishment - הישג, הצלחה
+cautious - זהיר, זהירה
+counterpart - מקביל, עמית
+militia - מיליציה, כוח אזרחי חמוש
+formulate - לגבש, לנסח
+arguably - ניתן לטעון, כנראה
+endeavour - מאמץ, ניסיון קשה
+thrive - לשגשג, לפרוח
+turnout - נוכחות, שיעור ההצבעה
+persist - להתמיד, להימשך
+creep - לזחול, להתגנב
+supervise - לפקח על, להשגיח על
+confrontation - עימות, התנגשות
+backdrop - רקע, תפאורה
+articulate - לבטא בבירור, להבהיר
+ironic - אירוני, סתירי
+await - להמתין ל, לחכות ל
+soar - להמריא, להתרומם
+flee - לברוח, להימלט
+favourable - מועיל, נוח, מבטיח
+optimism - אופטימיות, תקווה
+accumulate - להצטבר, לצבור, לאסוף
+ironically - באופן אירוני, למרבה האירוניה
+regain - להשיב, לקבל בחזרה
+soak - להשרות, להרטיב, לספוג
+infect - להדביק, לזיהם
+outing - טיול קצר, יציאה
+instruct - להורות, להדריך, להנחות
+plunge - לצלול, לצנוח, לקפוץ פנימה
+resemble - להידמות ל, להיראות כמו, להיות דומה ל
+yell - לצעוק, לזעוק
+intervene - להתערב, להיכנס לעימות
+tactic - טקטיקה, אסטרטגיה
+stab - לדקור, דקירה
+sanction - סנקציה, אישור רשמי, עונש רשמי
+magistrate - שופט, שופט מקומי
+faction - פלג, סיעה
+bureaucracy - בירוקרטיה, ביורוקרטיה
+conserve - לחסוך, לשמר, לשמור
+overlook - להתעלם, לפספס
+militant - לוחמני, מיליטנטי, לוחם
+outrage - זעם, זעזוע; להכעיס, לזעזע
+encompass - להכיל, לכלול, להקיף
+contend - לטעון, לטעון ש
+indulge - להתפנק, לפנק, להיענות לתשוקה
+coincide - לחפוף, לקרות באותו זמן, להתאים
+enrich - להעשיר, לשפר, להוסיף ערך
+preach - להטיף, לנאום דתי
+thankfully - למזלי, למרבה המזל
+depict - להציג, לתאר
+confer - להתייעץ, לדון
+dictate - להכתיב, לקבוע
+condemn - לגנות, להוקיע
+cynical - ציני, סקפטי
+diminish - להקטין, להפחית
+originate - להתחיל, לנבוע
+peasant - איכר, איכר עני
+spectacle - מופע, מחזה מרהיב
+hostility - עוינות, איבה
+tighten - להדק, להקשיח
+dictator - דיקטטור, עריץ
+disrupt - להפריע, לשבש
+deem - להחשיב, לשקול, להעריך
+guerrilla - לוחם גרילה, לוחם צבאי בלתי רשמי
+diplomat - דיפלומט, נציג דיפלומטי
+loom - להתנשא, להיראות מאיים
+devise - להמציא, לתכנן, לפתח
+uphold - לשמור על, לתמוך, לאכוף
+dissolve - להתמוסס, לפרק, להפסיק להתקיים
+allegation - האשמה, טענה
+conceive - להעלות בדעתו, להרות, לחשוב על
+disastrous - קטסטרופלי, הרסני
+presume - להניח, לשער
+enact - לחוקק, להנהיג
+revive - להחזיר לחיים, להחיות
+embarrassment - בושה, אי-נוחות, מבוכה
+boast - להתפאר, להתהדר
+embed - להטמיע, לשלב
+flourish - לשגשג, לפרוח
+stabilize - לייצב, להתייצב
+inject - להזריק, להחדיר
+widen - להרחיב, להתרחב
+outsider - זר, לא שייך, אדם מבחוץ
+drown - לטבוע, להטביע
+aspiration - שאיפה, מטרה
+cultivate - לעבד, לטפח, לגדל
+plead - להתחנן, לבקש מאוד
+vow - להישבע, להתחייב
+commentator - פרשן, מגיש פרשנות
+conceal - להסתיר, לטמון
+congratulate - לברך
+stumble - למעוד, להתקל, להתבלבל
+exert - להפעיל, להפעיל לחץ
+portray - לתאר, להציג, לצייר
+prosecute - להעמיד לדין, להגיש אישום
+embark - להתחיל, לצאת לדרך
+descend - לרדת
+contender - מתמודד, מועמד, מתחרה
+correlate - להיות קשור, להתאים
+weaken - להחליש, להיחלש
+complication - סיבוך, קושי
+stun - להדהים, להמם
+compel - לאלץ, לכפות, לחייב
+divert - להסיט, להסב, לסטות
+proclaim - לרדוף, להטריד
+haunt - להסתובב, להתפשט, להפיץ
+circulate - להסתובב, לעבור מיד ליד, להתפשט, להפיץ
+provoke - לעורר, להכעיס, להסית
+carve - לפסל, לחרוט, לחתוך
+cling - להיצמד, להידבק, להיתלות
+rumour - שמועה
+foreigner - זר, אדם מחו"ל
+extremist - קיצוני, פעיל קיצוני
+contemplate - להרהר, לשקול, להגות
+applaud - למחוא כפיים, להריע, לשבח
+abolish - לבטל, להסיר
+counsellor - יועץ, יועצת
+vanish - להיעלם, להסתלק
+postpone - לדחות, להשהות, לעכב
+enrol - להירשם, להצטרף
+mobilize - לארגן, לגייס, להניע
+stereotype - סטריאוטיפ, הכללה
+accusation - האשמה, טענה
+convict - להרשיע
+recount - לספר, לתאר בפירוט
+evoke - לעורר
+elevate - להעלות, להרים, לקדם
+defy - להתריס, לסרב לציית, להתנגד
+unveil - לחשוף, להציג
+concede - להודות, להכיר בכך
+intensify - להעצים, להחמיר, להגביר
+shrug - למשוך בכתפיים
+deprive - לשלול, למנוע, לקחת
+evacuate - לפנות, להוציא
+linger - להישאר, להמתין, להתעכב
+distort - לעוות
+inflict - להסב, לגרום, להמיט
+allege - לטעון, לייחס
+unify - לאחד, לאחד ליחידה
+motorist - נהג רכב, נהג
+overturn - להתהפך, להפוך, לבטל
+reassure - להרגיע, להנחם
+embody - לגלם, לייצג, להמחיש
+confine - להגביל, לכלוא, לצמצם
+betray - לבגוד, לחשוף סוד
+villager - תושב כפר, כפרי
+deteriorate - להידרדר, להחמיר
+youngster - צעיר, ילד, נער
+kidnap - לחטוף, חטיפה
+escalate - להסלים, להחריף
+shatter - להתנפץ, לשבור, לרסק
+overwhelm - להעמיס על, להציף
+preside - לנהל, להנחות, לכהן כראש
+tempt - לפַתות, לפתות
+displace - להזיז, להעתיק, להחליף
+detain - להחזיק במעצר, לעצור, לעכב
+denounce - להוקיע, לגנות, לגנות בפומבי
+entitle - להעניק זכות, להקנות זכאות
+sceptical - ספקן, חסר אמון
+oblige - לחייב, להכריח, להיענות לבקשה
+heighten - להגביר, להעצים
+ensue - להתרחש לאחר מכן, לנבוע
+atrocity - זוועה, מעשה אכזרי
+exaggerate - להגזים, להפריז
+imprison - לכלוא, להכניס לכלא
+devastate - להשמיד, להרוס, להמיט הרס
+obsess - להיות אובססיבי, לשקוע במחשבות
+decision-making - קבלת החלטות, תהליך קבלת החלטות
+film-maker - יוצר סרטים, במאי, מפיק
+high-profile - בולט מאוד, בעל פרופיל ציבורי
+large-scale - רחב היקף, בקנה מידה גדול, נרחב
+line-up - הרכב, רשימת משתתפים
+long-standing - ותיק, קיים זמן רב, ארוך שנים
+long-time - ותיק, ממושך, קיים זמן רב
+non-profit - לא למטרות רווח, ארגון ללא רווח, עמותה
+post-war - לאחר המלחמה, שאחרי המלחמה
+set-up - הסידור, תצורה, ארגון
+thought-provoking - מעורר מחשבה, מעורר חשיבה
+well-being - רווחה, שלוה, טובת החיים
+used - משומש, יד שנייה, לא חדש
+set - סט, לסדר, לקבוע
+content - תוכן, מרוצה
+plus - נוסף, פלוס
+row - שורה
+stick - מקל, להדביק, להידבק
